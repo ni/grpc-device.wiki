@@ -87,6 +87,13 @@ taking into account the following considerations:
 2. Each RPC method accepts a `Request` and `Response` protobuf message where the fields of the `Request` correspond to the input parameters of the C function and the fields of the `Response` message correspond to the return value and output parameters in the C function.
    - Input parameters related to the size of output arrays and strings may be omitted from the request message. For example, the `bufSize` parameter of `niScope_GetAttributeViString` is automatically calculated and is not included in the `GetAttributeViStringRequest` message in `niscope.proto`.
    - Initialization functions can accept an additional session name which can be used to enable multiple clients to share a single session to a device.
-3. Many of the constants defined in the C header are grouped into to enums in the `.proto` file. These enum types are used in the request message fields to which those values apply.
-   - The request messages that use enum types will also have a `_raw` field that can be set to the raw numeric or string value. This allows a client to specify values other than those included in the enum.
-   - The `value` fields in the request messages for variations of `GetAttribute` and `SetAttribute` do not use enum types. For integer attributes, clients such as C++ and Python can set the `value` field of the request message directly to the enum value that applies.
+3. Many of constants defined in the C header are grouped into enums in the `.proto` file. Request message fields to which those values apply can be set using corresponding enums.
+   - The request messages that use enum types will also have a `_raw` field that can be used to set the raw numeric or string value. This allows a client to specify values other than those included in the enum.
+For example, while performing single point fetch for NI-DMM, you can specify `maximum_time` parameter using `TimeLimit` enum or specify it as an integer value.
+     ```python
+     fetch_result = dmm_service.fetch(vi = vi, maximum_time = nidmm_grpc.TimeLimit.TIME_LIMIT_NIDMM_VAL_TIME_LIMIT_AUTO)
+     fetch_result = dmm_service.fetch(vi = vi, maximum_time_raw = 10)
+     ```
+   - Constants that can used to set `value` field in request messages for `SetAttribute` and `CheckAttribute` functions are grouped into an enum that corresponds to the required field value type. For example, constants in the `NiDMMInt32AttributeValues` enum provide values for value field of `niDMM_SetAttributeViInt32` function in the NI-DMM API.
+   - The `.proto` file only supports use of 32-bit numeric values as constants within enums. To support other value types, we have created unique 32-bit numeric values to map to constants such as a string or other type of numeric value, and use them in corresponding enums in the `.proto` file. These values should only be used for assigning to fields with `_mapped` suffix in the request message.
+   - Response messages from API calls to GetAttribute functions do not use enum types in the value fields.
