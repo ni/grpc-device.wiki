@@ -84,19 +84,28 @@ The gRPC API is based on the C APIs for each supported driver. See [Driver Docum
 taking into account the following considerations:
 1. Each of the functions in the C header have a corresponding RPC service method in the `.proto` file.<br>
    Example: the [`niScope_InitWithOptions`](https://github.com/ni/grpc-device/wiki/niScope_setup_functions#niScope_InitWithOptions) function defined in `niScope.h` corresponds to the `InitWithOptions` method on the `NiScope` service in `niscope.proto`.
+
 2. Each RPC method accepts a `Request` and `Response` protobuf message where the fields of the `Request` correspond to the input parameters of the C function and the fields of the `Response` message correspond to the return value and output parameters in the C function.
    - Input parameters related to the size of output arrays and strings may be omitted from the request message. For example, the `bufSize` parameter of `niScope_GetAttributeViString` is automatically calculated and is not included in the `GetAttributeViStringRequest` message in `niscope.proto`.
    - Initialization functions can accept an additional session name which can be used to enable multiple clients to share a single session to a device.
+
 3. Many of the constants defined in the driver C header file are grouped into enums in the `.proto` file. It is recommended to use these enum values in Request/Response message fields.
-   - If enum is not available for the value that you want to pass as a function parameter, use corresponding _<param_name>_raw_ parameter for assigning the value directly.
-For example, If you want to set _maximum_time_ to 10 while calling _fetch_ API below, since enum corresponding to 10 does not exist you should use _maximum_time_raw_ parameter for passing the value.
+
+   - If enum is not available for the value that you want to pass as a function parameter, use corresponding `<param_name>_raw` parameter for assigning the value directly.
+For example, If you want to set **maximum_time** to 10 while calling **fetch** API below, since enum corresponding to 10 does not exist you should use **maximum_time_raw** parameter for passing the value.
      ```python
      fetch_result = dmm_service.fetch(vi = vi, maximum_time_raw = 10)
      ```
-**NOTE:** BetterProto compiler does not support setting enum values in the message containing `oneof` types. Use raw fields in this case.
-   - For _CheckAttribute_ and _SetAttribute_ APIs, enum values for different attributes of that datatype are available under enums associated with that datatype. For example, predefined constants for attribute value parameters of _niDMM_SetAttributeViInt32_ API are available in _NiDmmInt32AttributeValues_ enum. Similarly for NI-DCPower, attribute value parameters of _niDCPower_SetAttributeReal64_ API are available in _NiDCPowerReal64AttributeValues_ enum.
-   - For the enums associated with constants defined in C header file which cannot be represented as 32-bit integer (string, float), <param_name>_mapped field should be used for storing such values. 
-For example, the current_source field of ConfigureCurrentSource API of NI-DMM accepts a float value, so current_source_mapped field should be used instead.
-    ```python
+
+     **NOTE:** BetterProto compiler does not support setting enum values in the message containing `oneof` types. Use raw fields in this case.
+
+   - For `CheckAttribute` and `SetAttribute` APIs, enum values for different attributes of that datatype are available under enums associated with that datatype. For example, predefined constants for attribute value parameters of `niDMM_SetAttributeViInt32` API are available in `NiDmmInt32AttributeValues` enum. Similarly for NI-DCPower, attribute value parameters of `niDCPower_SetAttributeReal64` API are available in `NiDCPowerReal64AttributeValues` enum.
+
+     **NOTE:** No enums are available for `GetAttribute` APIs
+
+
+   - For the enums associated with constants defined in C header file which cannot be represented as 32-bit integer (string, float), `<param_name>_mapped` field should be used for storing such values. 
+For example, the **current_source** field of **ConfigureCurrentSource** API of NI-DMM accepts a float value, so **current_source_mapped** field should be used instead.
+     ```python
      configure_current_source = dmm_service.ConfigureCurrentSource(vi=vi, current_source_mapped = nidmm_grpc.NiDmmNonInt32BitAttributeValues.NON_INT_32_BIT_NIDMM_VAL_1_MICROAMP)
      ```
