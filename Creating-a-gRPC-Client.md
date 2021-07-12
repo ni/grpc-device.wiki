@@ -87,13 +87,16 @@ taking into account the following considerations:
 2. Each RPC method accepts a `Request` and `Response` protobuf message where the fields of the `Request` correspond to the input parameters of the C function and the fields of the `Response` message correspond to the return value and output parameters in the C function.
    - Input parameters related to the size of output arrays and strings may be omitted from the request message. For example, the `bufSize` parameter of `niScope_GetAttributeViString` is automatically calculated and is not included in the `GetAttributeViStringRequest` message in `niscope.proto`.
    - Initialization functions can accept an additional session name which can be used to enable multiple clients to share a single session to a device.
-3. Many of constants defined in the C header are grouped into enums in the `.proto` file. Request message fields to which those values apply can be set using corresponding enums.
-   - The request messages that use enum types will also have a `_raw` field that can be used to set the raw numeric or string value. This allows a client to specify values other than those included in the enum.
-For example, while performing single point fetch for NI-DMM, you can specify `maximum_time` parameter using `TimeLimit` enum or specify it as an integer value.
+3. Many of the constants defined in the driver C header file are grouped into enums in the `.proto` file. It is recommended to use these enum values in Request/Response message fields.
+   - If enum is not available for the value that you want to pass as a function parameter, use corresponding _<param_name>_raw_ parameter for assigning the value directly.
+For example, If you want to set _maximum_time_ to 10 while calling _fetch_ API below, since enum corresponding to 10 does not exist you should use _maximum_time_raw_ parameter for passing the value.
      ```python
-     fetch_result = dmm_service.fetch(vi = vi, maximum_time = nidmm_grpc.TimeLimit.TIME_LIMIT_NIDMM_VAL_TIME_LIMIT_AUTO)
      fetch_result = dmm_service.fetch(vi = vi, maximum_time_raw = 10)
      ```
-   - Constants that can used to set `value` field in request messages for `SetAttribute` and `CheckAttribute` functions are grouped into an enum that corresponds to the required field value type. For example, constants in the `NiDMMInt32AttributeValues` enum provide values for value field of `niDMM_SetAttributeViInt32` function in the NI-DMM API.
-   - The `.proto` file only supports use of 32-bit numeric values as constants within enums. To support other value types, we have created unique 32-bit numeric values to map to constants such as a string or other type of numeric value, and use them in corresponding enums in the `.proto` file. These values should only be used for assigning to fields with `_mapped` suffix in the request message.
-   - Response messages from API calls to GetAttribute functions do not use enum types in the value fields.
+**NOTE:** BetterProto compiler does not support setting enum values in the message containing `oneof` types. Use raw fields in this case.
+   - For _CheckAttribute_ and _SetAttribute_ APIs, enum values for different attributes of that datatype are available under enums associated with that datatype. For example, predefined constants for attribute value parameters of _niDMM_SetAttributeViInt32_ API are available in _NiDmmInt32AttributeValues_ enum. Similarly for NI-DCPower, attribute value parameters of _niDCPower_SetAttributeReal64_ API are available in _NiDCPowerReal64AttributeValues_ enum.
+   - For the enums associated with constants defined in C header file which cannot be represented as 32-bit integer (string, float), <param_name>_mapped field should be used for storing such values. 
+For example, the current_source field of ConfigureCurrentSource API of NI-DMM accepts a float value, so current_source_mapped field should be used instead.
+    ```python
+     configure_current_source = dmm_service.ConfigureCurrentSource(vi=vi, current_source_mapped = nidmm_grpc.NiDmmNonInt32BitAttributeValues.NON_INT_32_BIT_NIDMM_VAL_1_MICROAMP)
+     ```
