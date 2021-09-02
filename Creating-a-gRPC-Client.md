@@ -47,8 +47,8 @@ Refer to this [video](https://www.youtube.com/watch?v=nI6i1hjKUt8) or the below 
    ```
    >  mkdir nidevice
    >  cd nidevice
-   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. --grpc_python_out=. session.proto
-   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. --grpc_python_out=. niscope.proto
+   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. session.proto
+   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. niscope.proto
    ```
    
    Output for NI-SCOPE will be `__init__.py`, `niscope_pb2_grpc.py`, `session_pb2_grpc.py`, and a `grpc` folder.
