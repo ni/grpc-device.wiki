@@ -18,7 +18,7 @@
         <summary><a href="C-API-Documentation">C API Docs</a></summary>
         <blockquote>
                 <!--  --------------NI-DAQMX details block------------------- -->
-                <details>
+<               <details>
                         <summary><a href="NI-DAQMX-C-Function-Reference">NI-DAQmx</a></summary>
                         <blockquote>
                                 <details>
@@ -33,25 +33,25 @@
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStartNewFile">DAQmxStartNewFile</a></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStopTask">DAQmxStopTask</a></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxWaitUntilTaskDone">DAQmxWaitUntilTaskDone</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#events">Events</a></li>
-                                                <li><ul>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#events">Events</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterDoneEvent">DAQmxRegisterDoneEvent</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterEveryNSamplesEvent">DAQmxRegisterEveryNSamplesEvent</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterSignalEvent">DAQmxRegisterSignalEvent</a></li>
-                                                </ul></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#advanced">Advanced</a></li>
-                                                <li><ul>
+                                                </ul></details></li>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#advanced">Advanced</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxGetNthTaskChannel">DAQmxGetNthTaskChannel</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxGetNthTaskDevice">DAQmxGetNthTaskDevice</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxTaskControl">DAQmxTaskControl</a></li>
-                                                </ul></li>
+                                                </ul></details></li>
                                         </ul>
                                 </details>
                                 <details>
                                         <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation">Channel Configuration And Creation</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_input_channels">Create Analog Input Channels</a></li>
-                                                <li><ul>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_input_channels">Create Analog Input Channels</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccelChan">DAQmxCreateAIAccelChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccel4WireDCVoltageChan">DAQmxCreateAIAccel4WireDCVoltageChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccelChargeChan">DAQmxCreateAIAccelChargeChan</a></li>
@@ -86,9 +86,9 @@
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosEddyCurrProxProbeChan">DAQmxCreateAIPosEddyCurrProxProbeChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosLVDTChan">DAQmxCreateAIPosLVDTChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosRVDTChan">DAQmxCreateAIPosRVDTChan</a></li>
-                                                </ul></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_teds_analog_input_channels">Create TEDS Analog Input Channels</a></li>
-                                                <li><ul>
+                                                </ul></details></li>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_teds_analog_input_channels">Create TEDS Analog Input Channels</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIAccelChan">DAQmxCreateTEDSAIAccelChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAICurrentChan">DAQmxCreateTEDSAICurrentChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIBridgeChan">DAQmxCreateTEDSAIBridgeChan</a></li>
@@ -107,23 +107,23 @@
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIVoltageChanWithExcit">DAQmxCreateTEDSAIVoltageChanWithExcit</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIPosLVDTChan">DAQmxCreateTEDSAIPosLVDTChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIPosRVDTChan">DAQmxCreateTEDSAIPosRVDTChan</a></li>
-                                                </ul></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_output_channel">Create Analog Output Channel</a></li>
-                                                <li><ul>
+                                                </ul></details></li>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_output_channel">Create Analog Output Channel</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOCurrentChan">DAQmxCreateAOCurrentChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOFuncGenChan">DAQmxCreateAOFuncGenChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOVoltageChan">DAQmxCreateAOVoltageChan</a></li>
-                                                </ul></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_digital_input_channels">Create Digital Input Channels</a></li>
-                                                <li><ul>
+                                                </ul></details></li>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_digital_input_channels">Create Digital Input Channels</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateDIChan">DAQmxCreateDIChan</a></li>
-                                                </ul></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_digital_output_channels">Create Digital Output Channels</a></li>
-                                                <li><ul>
+                                                </ul></details></li>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_digital_output_channels">Create Digital Output Channels</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateDOChan">DAQmxCreateDOChan</a></li>
-                                                </ul></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_counter_input_channels">Create Counter Input Channels</a></li>
-                                                <li><ul>
+                                                </ul></details></li>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_counter_input_channels">Create Counter Input Channels</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIAngVelocityChan">DAQmxCreateCIAngVelocityChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCICountEdgesChan">DAQmxCreateCICountEdgesChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIDutyCycleChan">DAQmxCreateCIDutyCycleChan</a></li>
@@ -139,86 +139,84 @@
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCILinEncoderChan">DAQmxCreateCILinEncoderChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIAngEncoderChan">DAQmxCreateCIAngEncoderChan</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIGPSTimestampChan">DAQmxCreateCIGPSTimestampChan</a></li>
-                                                </ul></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_counter_output_channels">Create Counter Output Channels</a></li>
-                                                <li><ul>
+                                                </ul></details></li>
+                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_counter_output_channels">Create Counter Output Channels</a></summary>
+                                                <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanFreq">DAQmxCreateCOPulseChanFreq</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanTicks">DAQmxCreateCOPulseChanTicks</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanTime">DAQmxCreateCOPulseChanTime</a></li>
-                                                </ul></li>
+                                                </ul></details></li>
                                         </ul>
                                 </details>
-                        </blockquote>
-                </details>
-                        <!--  --------------NI-DC POWER details block------------------- -->
-                        <details>
-                                <summary><a href="NI-DCPOWER-C-Function-Reference">NI-DCPOWER</a></summary>
-                                <blockquote>
-                                        <details>
-                                                <summary><a href="NI-DCPOWER-Setup-Functions">Setup Functions</a></summary>
-                                                <ul>
-                                                        <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels">niDCPower_InitializeWithIndependentChannels</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels">niDCPower_InitializeWithChannels</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_close">niDCPower_close</a>
-                                                        </li>
-                                                </ul>
-                                        </details>
-                                        <details>
-                                                <summary><a href="NI-DCPOWER-Configure-Functions">Configure Functions</a>
-                                                </summary>
-                                                <ul>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevel">niDCPower_ConfigureVoltageLevel</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevelRange">niDCPower_ConfigureVoltageLevelRange</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLimit">niDCPower_ConfigureCurrentLimit</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLimitRange">niDCPower_ConfigureCurrentLimitRange</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureOutputResistance">niDCPower_ConfigureOutputResistance</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLevel">niDCPower_ConfigureCurrentLevel</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLevelRange">niDCPower_ConfigureCurrentLevelRange</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLimit">niDCPower_ConfigureVoltageLimit</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLimitRange">niDCPower_ConfigureVoltageLimitRange</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLevel">niDCPower_ConfigurePulseVoltageLevel</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLevelRange">niDCPower_ConfigurePulseVoltageLevelRange</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasVoltageLevel">niDCPower_ConfigurePulseBiasVoltageLevel</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLimit">niDCPower_ConfigurePulseCurrentLimit</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLimitRange">niDCPower_ConfigurePulseCurrentLimitRange</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasCurrentLimit">niDCPower_ConfigurePulseBiasCurrentLimit</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLevel">niDCPower_ConfigurePulseCurrentLevel</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLevelRange">niDCPower_ConfigurePulseCurrentLevelRange</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasCurrentLevel">niDCPower_ConfigurePulseBiasCurrentLevel</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLimit">niDCPower_ConfigurePulseVoltageLimit</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLimitRange">niDCPower_ConfigurePulseVoltageLimitRange</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasVoltageLimit">niDCPower_ConfigurePulseBiasVoltageLimit</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureSourceModeWithChannels">niDCPower_ConfigureSourceModeWithChannels</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureSourceMode">niDCPower_ConfigureSourceMode</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureOutputFunction">niDCPower_ConfigureOutputFunction</a>
-                                                        </li>
-                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_SetSequence">niDCPower_SetSequence</a>
-                                                        </li>
+                                                <!--  --------------NI-DC POWER details block------------------- -->
+                                                <details>
+                                                        <summary><a href="NI-DCPOWER-C-Function-Reference">NI-DCPOWER</a></summary>
+                                                        <blockquote>
+                                                                <details>
+                                                                        <summary><a href="NI-DCPOWER-Setup-Functions">Setup Functions</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels">niDCPower_InitializeWithIndependentChannels</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels">niDCPower_InitializeWithChannels</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_close">niDCPower_close</a>
+                                                                                </li>
+                                                                        </ul>
+                                                                </details>
+                                                                <details>
+                                                                        <summary><a href="NI-DCPOWER-Configure-Functions">Configure Functions</a>
+                                                                        </summary>
+                                                                        <ul>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevel">niDCPower_ConfigureVoltageLevel</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevelRange">niDCPower_ConfigureVoltageLevelRange</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLimit">niDCPower_ConfigureCurrentLimit</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLimitRange">niDCPower_ConfigureCurrentLimitRange</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureOutputResistance">niDCPower_ConfigureOutputResistance</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLevel">niDCPower_ConfigureCurrentLevel</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLevelRange">niDCPower_ConfigureCurrentLevelRange</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLimit">niDCPower_ConfigureVoltageLimit</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLimitRange">niDCPower_ConfigureVoltageLimitRange</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLevel">niDCPower_ConfigurePulseVoltageLevel</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLevelRange">niDCPower_ConfigurePulseVoltageLevelRange</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasVoltageLevel">niDCPower_ConfigurePulseBiasVoltageLevel</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLimit">niDCPower_ConfigurePulseCurrentLimit</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLimitRange">niDCPower_ConfigurePulseCurrentLimitRange</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasCurrentLimit">niDCPower_ConfigurePulseBiasCurrentLimit</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLevel">niDCPower_ConfigurePulseCurrentLevel</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLevelRange">niDCPower_ConfigurePulseCurrentLevelRange</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasCurrentLevel">niDCPower_ConfigurePulseBiasCurrentLevel</a>
+                                                                                </li>
+                                                                                <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLimit">niDCPower_ConfigurePulseVoltageLimit</a>
+                                                                                </li>
+                                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLimitRange">niDCPower_ConfigurePulseVoltageLimitRange</a>
+                                                                        </li>
+                                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasVoltageLimit">niDCPower_ConfigurePulseBiasVoltageLimit</a>
+                                                                        </li>
+                                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureSourceModeWithChannels">niDCPower_ConfigureSourceModeWithChannels</a>
+                                                                        </li>
+                                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureSourceMode">niDCPower_ConfigureSourceMode</a>
+                                                                        </li>
+                                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureOutputFunction">niDCPower_ConfigureOutputFunction</a>
+                                                                        </li>
+                                                                        <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_SetSequence">niDCPower_SetSequence</a>
+                                                                        </li>
                                                         <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_ConfigureOutputEnabled">niDCPower_ConfigureOutputEnabled</a>
                                                         </li>
                                                         <li><a href="NI-DCPOWER-Configure-Functions#niDCPower_CreateAdvancedSequenceWithChannels">niDCPower_CreateAdvancedSequenceWithChannels</a>
