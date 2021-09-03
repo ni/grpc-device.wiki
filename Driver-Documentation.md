@@ -11,3 +11,4 @@ Older versions of the documentation are available on ni.com
  - [NI TClk Synchronization Help](https://zone.ni.com/reference/en-XX/help/370956M-01/)
  - [Digital Pattern Help](https://zone.ni.com/reference/en-XX/help/375145E-01/)
  - [NI FGEN Help](https://zone.ni.com/reference/en-XX/help/370524V-01/)
+ - [NI-DAQmx Help](https://zone.ni.com/reference/en-XX/help/370471AM-01/)
