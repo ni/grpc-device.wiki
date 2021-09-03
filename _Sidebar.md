@@ -150,7 +150,6 @@
                                 </details>
                                 </blockquote>
                                 </details>
-
                                                 <!--  --------------NI-DC POWER details block------------------- -->
                                                 <details>
                                                         <summary><a href="NI-DCPOWER-C-Function-Reference">NI-DCPOWER</a></summary>
