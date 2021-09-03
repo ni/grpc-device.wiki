@@ -18,7 +18,7 @@
         <summary><a href="C-API-Documentation">C API Docs</a></summary>
         <blockquote>
                 <!--  --------------NI-DAQMX details block------------------- -->
-<               <details>
+                <details>
                         <summary><a href="NI-DAQMX-C-Function-Reference">NI-DAQmx</a></summary>
                         <blockquote>
                                 <details>
