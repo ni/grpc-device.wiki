@@ -598,7 +598,8 @@
                                                 </li>
                                                 <li><a href="NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTRIBUTE_PULSE_BIAS_CURRENT_LIMIT_LOW">NIDCPOWER_ATTRIBUTE_PULSE_BIAS_CURRENT_LIMIT_LOW</a>
                                                 </li>
-                                                <li><a href="NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTRIBUTE_PULSE_CURRENT_LIMIT_RANGE">NIDCPOWER_ATTRIBUTE_PULSE_CURRENT_LIMIT_RANGE
+                                                <li><a href="NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTRIBUTE_PULSE_CURRENT_LIMIT_RANGE">NIDCPOWER_ATTRIBUTE_PULSE_CURRENT_LIMIT_RANGE</a>
+                                                </li>
                                         </ul>
                                 </details>
                                 <details>
