@@ -21,133 +21,342 @@
                 <details>
                         <summary><a href="NI-DAQMX-C-Function-Reference">NI-DAQmx</a></summary>
                         <blockquote>
-                                <details>
-                                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control">Task Configuration And Control</a></summary>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control">Task Configuration And Control</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxAddGlobalChansToTask">DAQmxAddGlobalChansToTask</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxClearTask">DAQmxClearTask</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxConfigureLogging">DAQmxConfigureLogging</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxCreateTask">DAQmxCreateTask</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxIsTaskDone">DAQmxIsTaskDone</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStartTask">DAQmxStartTask</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStartNewFile">DAQmxStartNewFile</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStopTask">DAQmxStopTask</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxWaitUntilTaskDone">DAQmxWaitUntilTaskDone</a></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#events">Events</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxAddGlobalChansToTask">DAQmxAddGlobalChansToTask</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxClearTask">DAQmxClearTask</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxConfigureLogging">DAQmxConfigureLogging</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxCreateTask">DAQmxCreateTask</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxIsTaskDone">DAQmxIsTaskDone</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStartTask">DAQmxStartTask</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStartNewFile">DAQmxStartNewFile</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStopTask">DAQmxStopTask</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxWaitUntilTaskDone">DAQmxWaitUntilTaskDone</a></li>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#events">Events</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterDoneEvent">DAQmxRegisterDoneEvent</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterEveryNSamplesEvent">DAQmxRegisterEveryNSamplesEvent</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterSignalEvent">DAQmxRegisterSignalEvent</a></li>
-                                                </ul></details></li>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#advanced">Advanced</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxGetNthTaskChannel">DAQmxGetNthTaskChannel</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxGetNthTaskDevice">DAQmxGetNthTaskDevice</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxTaskControl">DAQmxTaskControl</a></li>
-                                                </ul></details></li>
-                                        </ul>
-                                </details>
-                                <details>
-                                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation">Channel Configuration And Creation</a></summary>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterDoneEvent">DAQmxRegisterDoneEvent</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterEveryNSamplesEvent">DAQmxRegisterEveryNSamplesEvent</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterSignalEvent">DAQmxRegisterSignalEvent</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#advanced">Advanced</a></summary>
                                         <ul>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_input_channels">Create Analog Input Channels</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccelChan">DAQmxCreateAIAccelChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccel4WireDCVoltageChan">DAQmxCreateAIAccel4WireDCVoltageChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccelChargeChan">DAQmxCreateAIAccelChargeChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIBridgeChan">DAQmxCreateAIBridgeChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIChargeChan">DAQmxCreateAIChargeChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAICurrentChan">DAQmxCreateAICurrentChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAICurrentRMSChan">DAQmxCreateAICurrentRMSChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIForceBridgePolynomialChan">DAQmxCreateAIForceBridgePolynomialChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIForceBridgeTableChan">DAQmxCreateAIForceBridgeTableChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIForceBridgeTwoPointLinChan">DAQmxCreateAIForceBridgeTwoPointLinChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIForceIEPEChan">DAQmxCreateAIForceIEPEChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIFreqVoltageChan">DAQmxCreateAIFreqVoltageChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIMicrophoneChan">DAQmxCreateAIMicrophoneChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPressureBridgePolynomialChan">DAQmxCreateAIPressureBridgePolynomialChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPressureBridgeTableChan">DAQmxCreateAIPressureBridgeTableChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPressureBridgeTwoPointLinChan">DAQmxCreateAIPressureBridgeTwoPointLinChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIResistanceChan">DAQmxCreateAIResistanceChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIRosetteStrainGageChan">DAQmxCreateAIRosetteStrainGageChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIRTDChan">DAQmxCreateAIRTDChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIStrainGageChan">DAQmxCreateAIStrainGageChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAITempBuiltInSensorChan">DAQmxCreateAITempBuiltInSensorChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIThrmcplChan">DAQmxCreateAIThrmcplChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIThrmstrChanIex">DAQmxCreateAIThrmstrChanIex</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIThrmstrChanVex">DAQmxCreateAIThrmstrChanVex</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAITorqueBridgePolynomialChan">DAQmxCreateAITorqueBridgePolynomialChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAITorqueBridgeTableChan">DAQmxCreateAITorqueBridgeTableChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAITorqueBridgeTwoPointLinChan">DAQmxCreateAITorqueBridgeTwoPointLinChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIVelocityIEPEChan">DAQmxCreateAIVelocityIEPEChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIVoltageChan">DAQmxCreateAIVoltageChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIVoltageRMSChan">DAQmxCreateAIVoltageRMSChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIVoltageChanWithExcit">DAQmxCreateAIVoltageChanWithExcit</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosEddyCurrProxProbeChan">DAQmxCreateAIPosEddyCurrProxProbeChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosLVDTChan">DAQmxCreateAIPosLVDTChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosRVDTChan">DAQmxCreateAIPosRVDTChan</a></li>
-                                                </ul></details></li>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_teds_analog_input_channels">Create TEDS Analog Input Channels</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIAccelChan">DAQmxCreateTEDSAIAccelChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAICurrentChan">DAQmxCreateTEDSAICurrentChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIBridgeChan">DAQmxCreateTEDSAIBridgeChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIForceBridgeChan">DAQmxCreateTEDSAIForceBridgeChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIForceIEPEChan">DAQmxCreateTEDSAIForceIEPEChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIMicrophoneChan">DAQmxCreateTEDSAIMicrophoneChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIPressureBridgeChan">DAQmxCreateTEDSAIPressureBridgeChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIResistanceChan">DAQmxCreateTEDSAIResistanceChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIRTDChan">DAQmxCreateTEDSAIRTDChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIStrainGageChan">DAQmxCreateTEDSAIStrainGageChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIThrmcplChan">DAQmxCreateTEDSAIThrmcplChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIThrmstrChanIex">DAQmxCreateTEDSAIThrmstrChanIex</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIThrmstrChanVex">DAQmxCreateTEDSAIThrmstrChanVex</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAITorqueBridgeChan">DAQmxCreateTEDSAITorqueBridgeChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIVoltageChan">DAQmxCreateTEDSAIVoltageChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIVoltageChanWithExcit">DAQmxCreateTEDSAIVoltageChanWithExcit</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIPosLVDTChan">DAQmxCreateTEDSAIPosLVDTChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIPosRVDTChan">DAQmxCreateTEDSAIPosRVDTChan</a></li>
-                                                </ul></details></li>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_output_channel">Create Analog Output Channel</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOCurrentChan">DAQmxCreateAOCurrentChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOFuncGenChan">DAQmxCreateAOFuncGenChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOVoltageChan">DAQmxCreateAOVoltageChan</a></li>
-                                                </ul></details></li>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_digital_input_channels">Create Digital Input Channels</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateDIChan">DAQmxCreateDIChan</a></li>
-                                                </ul></details></li>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_digital_output_channels">Create Digital Output Channels</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateDOChan">DAQmxCreateDOChan</a></li>
-                                                </ul></details></li>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_counter_input_channels">Create Counter Input Channels</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIAngVelocityChan">DAQmxCreateCIAngVelocityChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCICountEdgesChan">DAQmxCreateCICountEdgesChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIDutyCycleChan">DAQmxCreateCIDutyCycleChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIFreqChan">DAQmxCreateCIFreqChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCILinVelocityChan">DAQmxCreateCILinVelocityChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPeriodChan">DAQmxCreateCIPeriodChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPulseChanFreq">DAQmxCreateCIPulseChanFreq</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPulseChanTicks">DAQmxCreateCIPulseChanTicks</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPulseChanTime">DAQmxCreateCIPulseChanTime</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPulseWidthChan">DAQmxCreateCIPulseWidthChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCISemiPeriodChan">DAQmxCreateCISemiPeriodChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCITwoEdgeSepChan">DAQmxCreateCITwoEdgeSepChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCILinEncoderChan">DAQmxCreateCILinEncoderChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIAngEncoderChan">DAQmxCreateCIAngEncoderChan</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIGPSTimestampChan">DAQmxCreateCIGPSTimestampChan</a></li>
-                                                </ul></details></li>
-                                                <li style="list-style-type: none;"><details style="margin-left: -14px"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_counter_output_channels">Create Counter Output Channels</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanFreq">DAQmxCreateCOPulseChanFreq</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanTicks">DAQmxCreateCOPulseChanTicks</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanTime">DAQmxCreateCOPulseChanTime</a></li>
-                                                </ul></details></li>
-                                        </ul>
-                                </details>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxGetNthTaskChannel">DAQmxGetNthTaskChannel</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxGetNthTaskDevice">DAQmxGetNthTaskDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxTaskControl">DAQmxTaskControl</a></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation">Channel Configuration And Creation</a></summary>
+                                <ul>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_input_channels">Create Analog Input Channels</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccelChan">DAQmxCreateAIAccelChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccel4WireDCVoltageChan">DAQmxCreateAIAccel4WireDCVoltageChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccelChargeChan">DAQmxCreateAIAccelChargeChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIBridgeChan">DAQmxCreateAIBridgeChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIChargeChan">DAQmxCreateAIChargeChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAICurrentChan">DAQmxCreateAICurrentChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAICurrentRMSChan">DAQmxCreateAICurrentRMSChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIForceBridgePolynomialChan">DAQmxCreateAIForceBridgePolynomialChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIForceBridgeTableChan">DAQmxCreateAIForceBridgeTableChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIForceBridgeTwoPointLinChan">DAQmxCreateAIForceBridgeTwoPointLinChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIForceIEPEChan">DAQmxCreateAIForceIEPEChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIFreqVoltageChan">DAQmxCreateAIFreqVoltageChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIMicrophoneChan">DAQmxCreateAIMicrophoneChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPressureBridgePolynomialChan">DAQmxCreateAIPressureBridgePolynomialChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPressureBridgeTableChan">DAQmxCreateAIPressureBridgeTableChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPressureBridgeTwoPointLinChan">DAQmxCreateAIPressureBridgeTwoPointLinChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIResistanceChan">DAQmxCreateAIResistanceChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIRosetteStrainGageChan">DAQmxCreateAIRosetteStrainGageChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIRTDChan">DAQmxCreateAIRTDChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIStrainGageChan">DAQmxCreateAIStrainGageChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAITempBuiltInSensorChan">DAQmxCreateAITempBuiltInSensorChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIThrmcplChan">DAQmxCreateAIThrmcplChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIThrmstrChanIex">DAQmxCreateAIThrmstrChanIex</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIThrmstrChanVex">DAQmxCreateAIThrmstrChanVex</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAITorqueBridgePolynomialChan">DAQmxCreateAITorqueBridgePolynomialChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAITorqueBridgeTableChan">DAQmxCreateAITorqueBridgeTableChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAITorqueBridgeTwoPointLinChan">DAQmxCreateAITorqueBridgeTwoPointLinChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIVelocityIEPEChan">DAQmxCreateAIVelocityIEPEChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIVoltageChan">DAQmxCreateAIVoltageChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIVoltageRMSChan">DAQmxCreateAIVoltageRMSChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIVoltageChanWithExcit">DAQmxCreateAIVoltageChanWithExcit</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosEddyCurrProxProbeChan">DAQmxCreateAIPosEddyCurrProxProbeChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosLVDTChan">DAQmxCreateAIPosLVDTChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIPosRVDTChan">DAQmxCreateAIPosRVDTChan</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_teds_analog_input_channels">Create TEDS Analog Input Channels</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIAccelChan">DAQmxCreateTEDSAIAccelChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAICurrentChan">DAQmxCreateTEDSAICurrentChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIBridgeChan">DAQmxCreateTEDSAIBridgeChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIForceBridgeChan">DAQmxCreateTEDSAIForceBridgeChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIForceIEPEChan">DAQmxCreateTEDSAIForceIEPEChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIMicrophoneChan">DAQmxCreateTEDSAIMicrophoneChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIPressureBridgeChan">DAQmxCreateTEDSAIPressureBridgeChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIResistanceChan">DAQmxCreateTEDSAIResistanceChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIRTDChan">DAQmxCreateTEDSAIRTDChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIStrainGageChan">DAQmxCreateTEDSAIStrainGageChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIThrmcplChan">DAQmxCreateTEDSAIThrmcplChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIThrmstrChanIex">DAQmxCreateTEDSAIThrmstrChanIex</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIThrmstrChanVex">DAQmxCreateTEDSAIThrmstrChanVex</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAITorqueBridgeChan">DAQmxCreateTEDSAITorqueBridgeChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIVoltageChan">DAQmxCreateTEDSAIVoltageChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIVoltageChanWithExcit">DAQmxCreateTEDSAIVoltageChanWithExcit</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIPosLVDTChan">DAQmxCreateTEDSAIPosLVDTChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateTEDSAIPosRVDTChan">DAQmxCreateTEDSAIPosRVDTChan</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_output_channel">Create Analog Output Channel</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOCurrentChan">DAQmxCreateAOCurrentChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOFuncGenChan">DAQmxCreateAOFuncGenChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAOVoltageChan">DAQmxCreateAOVoltageChan</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_digital_input_channels">Create Digital Input Channels</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateDIChan">DAQmxCreateDIChan</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_digital_output_channels">Create Digital Output Channels</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateDOChan">DAQmxCreateDOChan</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_counter_input_channels">Create Counter Input Channels</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIAngVelocityChan">DAQmxCreateCIAngVelocityChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCICountEdgesChan">DAQmxCreateCICountEdgesChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIDutyCycleChan">DAQmxCreateCIDutyCycleChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIFreqChan">DAQmxCreateCIFreqChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCILinVelocityChan">DAQmxCreateCILinVelocityChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPeriodChan">DAQmxCreateCIPeriodChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPulseChanFreq">DAQmxCreateCIPulseChanFreq</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPulseChanTicks">DAQmxCreateCIPulseChanTicks</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPulseChanTime">DAQmxCreateCIPulseChanTime</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIPulseWidthChan">DAQmxCreateCIPulseWidthChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCISemiPeriodChan">DAQmxCreateCISemiPeriodChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCITwoEdgeSepChan">DAQmxCreateCITwoEdgeSepChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCILinEncoderChan">DAQmxCreateCILinEncoderChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIAngEncoderChan">DAQmxCreateCIAngEncoderChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCIGPSTimestampChan">DAQmxCreateCIGPSTimestampChan</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_counter_output_channels">Create Counter Output Channels</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanFreq">DAQmxCreateCOPulseChanFreq</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanTicks">DAQmxCreateCOPulseChanTicks</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanTime">DAQmxCreateCOPulseChanTime</a></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing">Timing</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing#DAQmxCfgBurstHandshakingTimingExportClock">DAQmxCfgBurstHandshakingTimingExportClock</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing#DAQmxCfgBurstHandshakingTimingImportClock">DAQmxCfgBurstHandshakingTimingImportClock</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing#DAQmxCfgChangeDetectionTiming">DAQmxCfgChangeDetectionTiming</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing#DAQmxCfgHandshakingTiming">DAQmxCfgHandshakingTiming</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing#DAQmxCfgImplicitTiming">DAQmxCfgImplicitTiming</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing#DAQmxCfgPipelinedSampClkTiming">DAQmxCfgPipelinedSampClkTiming</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing#DAQmxCfgSampClkTiming">DAQmxCfgSampClkTiming</a></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering">Triggering</a></summary>
+                                <ul>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#start_trigger">Start Trigger</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgAnlgEdgeStartTrig">DAQmxCfgAnlgEdgeStartTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgAnlgMultiEdgeStartTrig">DAQmxCfgAnlgMultiEdgeStartTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgAnlgWindowStartTrig">DAQmxCfgAnlgWindowStartTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgDigEdgeStartTrig">DAQmxCfgDigEdgeStartTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgDigPatternStartTrig">DAQmxCfgDigPatternStartTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgTimeStartTrig">DAQmxCfgTimeStartTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxDisableStartTrig">DAQmxDisableStartTrig</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#reference_trigger">Reference Trigger</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgAnlgEdgeRefTrig">DAQmxCfgAnlgEdgeRefTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgAnlgMultiEdgeRefTrig">DAQmxCfgAnlgMultiEdgeRefTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgAnlgWindowRefTrig">DAQmxCfgAnlgWindowRefTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgDigEdgeRefTrig">DAQmxCfgDigEdgeRefTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgDigPatternRefTrig">DAQmxCfgDigPatternRefTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxDisableRefTrig">DAQmxDisableRefTrig</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#advanced_trigger">Advanced Trigger</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgDigEdgeAdvTrig">DAQmxCfgDigEdgeAdvTrig</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxDisableAdvTrig">DAQmxDisableAdvTrig</a></li>
+                                        </ul></details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxSendSoftwareTrigger">DAQmxSendSoftwareTrigger</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxWaitForValidTimestamp">DAQmxWaitForValidTimestamp</a></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions">Read Functions</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadAnalogF64">DAQmxReadAnalogF64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadAnalogScalarF64">DAQmxReadAnalogScalarF64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadBinaryI16">DAQmxReadBinaryI16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadBinaryI32">DAQmxReadBinaryI32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadBinaryU16">DAQmxReadBinaryU16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadBinaryU32">DAQmxReadBinaryU32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCounterF64">DAQmxReadCounterF64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCounterF64Ex">DAQmxReadCounterF64Ex</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCounterScalarF64">DAQmxReadCounterScalarF64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCounterScalarU32">DAQmxReadCounterScalarU32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCounterU32">DAQmxReadCounterU32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCounterU32Ex">DAQmxReadCounterU32Ex</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCtrFreq">DAQmxReadCtrFreq</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCtrFreqScalar">DAQmxReadCtrFreqScalar</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCtrTicks">DAQmxReadCtrTicks</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCtrTicksScalar">DAQmxReadCtrTicksScalar</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCtrTime">DAQmxReadCtrTime</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadCtrTimeScalar">DAQmxReadCtrTimeScalar</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadDigitalLines">DAQmxReadDigitalLines</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadDigitalScalarU32">DAQmxReadDigitalScalarU32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadDigitalU8">DAQmxReadDigitalU8</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadDigitalU16">DAQmxReadDigitalU16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadDigitalU32">DAQmxReadDigitalU32</a></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#advanced">Advanced</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxGetNthTaskReadChannel">DAQmxGetNthTaskReadChannel</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Functions#DAQmxReadRaw">DAQmxReadRaw</a></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions">Write Functions</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteAnalogF64">DAQmxWriteAnalogF64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteAnalogScalarF64">DAQmxWriteAnalogScalarF64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteBinaryI16">DAQmxWriteBinaryI16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteBinaryU16">DAQmxWriteBinaryU16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteCtrFreq">DAQmxWriteCtrFreq</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteCtrFreqScalar">DAQmxWriteCtrFreqScalar</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteCtrTicks">DAQmxWriteCtrTicks</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteCtrTicksScalar">DAQmxWriteCtrTicksScalar</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteCtrTime">DAQmxWriteCtrTime</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteCtrTimeScalar">DAQmxWriteCtrTimeScalar</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteDigitalLines">DAQmxWriteDigitalLines</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteDigitalScalarU32">DAQmxWriteDigitalScalarU32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteDigitalU8">DAQmxWriteDigitalU8</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteDigitalU16">DAQmxWriteDigitalU16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteDigitalU32">DAQmxWriteDigitalU32</a></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#advanced">Advanced</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Functions#DAQmxWriteRaw">DAQmxWriteRaw</a></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Hardware-Signals">Export Hardware Signals</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Hardware-Signals#DAQmxExportSignal">DAQmxExportSignal</a></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Configuration">Scale Configuration</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Configuration#DAQmxCalculateReversePolyCoeff">DAQmxCalculateReversePolyCoeff</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Configuration#DAQmxCreateLinScale">DAQmxCreateLinScale</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Configuration#DAQmxCreateMapScale">DAQmxCreateMapScale</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Configuration#DAQmxCreatePolynomialScale">DAQmxCreatePolynomialScale</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Configuration#DAQmxCreateTableScale">DAQmxCreateTableScale</a></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Internal-Buffer-Configuration">Internal Buffer Configuration</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Internal-Buffer-Configuration#DAQmxCfgInputBuffer">DAQmxCfgInputBuffer</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Internal-Buffer-Configuration#DAQmxCfgOutputBuffer">DAQmxCfgOutputBuffer</a></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced">Advanced</a></summary>
+                                <ul>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#real-time">Real-time</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxWaitForNextSampleClock">DAQmxWaitForNextSampleClock</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#signal_routing">Signal Routing</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxConnectTerms">DAQmxConnectTerms</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDisconnectTerms">DAQmxDisconnectTerms</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxTristateOutputTerm">DAQmxTristateOutputTerm</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#device_control">Device Control</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxResetDevice">DAQmxResetDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSelfTestDevice">DAQmxSelfTestDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCfgWatchdogAOExpirStates">DAQmxCfgWatchdogAOExpirStates</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCfgWatchdogCOExpirStates">DAQmxCfgWatchdogCOExpirStates</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCfgWatchdogDOExpirStates">DAQmxCfgWatchdogDOExpirStates</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxControlWatchdogTask">DAQmxControlWatchdogTask</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCreateWatchdogTimerTask">DAQmxCreateWatchdogTimerTask</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCreateWatchdogTimerTaskEx">DAQmxCreateWatchdogTimerTaskEx</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#calibration">Calibration</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxGetAIChanCalCalDate">DAQmxGetAIChanCalCalDate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxGetAIChanCalExpDate">DAQmxGetAIChanCalExpDate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSelfCal">DAQmxSelfCal</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSetAIChanCalCalDate">DAQmxSetAIChanCalCalDate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSetAIChanCalExpDate">DAQmxSetAIChanCalExpDate</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#storage">Storage</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDeleteSavedGlobalChan">DAQmxDeleteSavedGlobalChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDeleteSavedScale">DAQmxDeleteSavedScale</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDeleteSavedTask">DAQmxDeleteSavedTask</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSaveGlobalChan">DAQmxSaveGlobalChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSaveScale">DAQmxSaveScale</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSaveTask">DAQmxSaveTask</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#teds">TEDS</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxClearTEDS">DAQmxClearTEDS</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxConfigureTEDS">DAQmxConfigureTEDS</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxWriteToTEDSFromArray">DAQmxWriteToTEDSFromArray</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxWriteToTEDSFromFile">DAQmxWriteToTEDSFromFile</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#network_daq_functions">Network DAQ Functions</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxAddNetworkDevice">DAQmxAddNetworkDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDeleteNetworkDevice">DAQmxDeleteNetworkDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxReserveNetworkDevice">DAQmxReserveNetworkDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxUnreserveNetworkDevice">DAQmxUnreserveNetworkDevice</a></li>
+                                        </ul></details></li>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#cDAQ_sync_functions">cDAQ Sync Functions</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxAddCDAQSyncConnection">DAQmxAddCDAQSyncConnection</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxAreConfiguredCDAQSyncPortsDisconnected">DAQmxAreConfiguredCDAQSyncPortsDisconnected</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxAutoConfigureCDAQSyncConnections">DAQmxAutoConfigureCDAQSyncConnections</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxGetAutoConfiguredCDAQSyncConnections">DAQmxGetAutoConfiguredCDAQSyncConnections</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxGetDisconnectedCDAQSyncConnections">DAQmxGetDisconnectedCDAQSyncConnections</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxRemoveCDAQSyncConnection">DAQmxRemoveCDAQSyncConnection</a></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration">System Configuration</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration#DAQmxGetAnalogPowerUpStates">DAQmxGetAnalogPowerUpStates</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration#DAQmxGetDigitalLogicFamilyPowerUpState">DAQmxGetDigitalLogicFamilyPowerUpState</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration#DAQmxGetDigitalPowerUpStates">DAQmxGetDigitalPowerUpStates</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration#DAQmxGetDigitalPullUpPullDownStates">DAQmxGetDigitalPullUpPullDownStates</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration#DAQmxSetAnalogPowerUpStates">DAQmxSetAnalogPowerUpStates</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration#DAQmxSetDigitalLogicFamilyPowerUpState">DAQmxSetDigitalLogicFamilyPowerUpState</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration#DAQmxSetDigitalPowerUpStates">DAQmxSetDigitalPowerUpStates</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration#DAQmxSetDigitalPullUpPullDownStates">DAQmxSetDigitalPullUpPullDownStates</a></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling">Error Handling</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling#DAQmxGetErrorString">DAQmxGetErrorString</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling#DAQmxGetExtendedErrorInfo">DAQmxGetExtendedErrorInfo</a></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                                 </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
