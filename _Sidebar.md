@@ -272,68 +272,68 @@
                                 </ul>
                         </details>
                         <details>
-                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced">Advanced</a></summary>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions">Advanced Functions</a></summary>
                                 <ul>
-                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#real-time">Real-time</a></summary>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#real-time">Real-Time</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxWaitForNextSampleClock">DAQmxWaitForNextSampleClock</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxWaitForNextSampleClock">DAQmxWaitForNextSampleClock</a></li>
                                         </ul></details></li>
-                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#signal_routing">Signal Routing</a></summary>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#signal_routing">Signal Routing</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxConnectTerms">DAQmxConnectTerms</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDisconnectTerms">DAQmxDisconnectTerms</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxTristateOutputTerm">DAQmxTristateOutputTerm</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxConnectTerms">DAQmxConnectTerms</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxDisconnectTerms">DAQmxDisconnectTerms</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxTristateOutputTerm">DAQmxTristateOutputTerm</a></li>
                                         </ul></details></li>
-                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#device_control">Device Control</a></summary>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#device_control">Device Control</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxResetDevice">DAQmxResetDevice</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSelfTestDevice">DAQmxSelfTestDevice</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCfgWatchdogAOExpirStates">DAQmxCfgWatchdogAOExpirStates</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCfgWatchdogCOExpirStates">DAQmxCfgWatchdogCOExpirStates</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCfgWatchdogDOExpirStates">DAQmxCfgWatchdogDOExpirStates</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxControlWatchdogTask">DAQmxControlWatchdogTask</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCreateWatchdogTimerTask">DAQmxCreateWatchdogTimerTask</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxCreateWatchdogTimerTaskEx">DAQmxCreateWatchdogTimerTaskEx</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxResetDevice">DAQmxResetDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxSelfTestDevice">DAQmxSelfTestDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxCfgWatchdogAOExpirStates">DAQmxCfgWatchdogAOExpirStates</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxCfgWatchdogCOExpirStates">DAQmxCfgWatchdogCOExpirStates</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxCfgWatchdogDOExpirStates">DAQmxCfgWatchdogDOExpirStates</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxControlWatchdogTask">DAQmxControlWatchdogTask</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxCreateWatchdogTimerTask">DAQmxCreateWatchdogTimerTask</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxCreateWatchdogTimerTaskEx">DAQmxCreateWatchdogTimerTaskEx</a></li>
                                         </ul></details></li>
-                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#calibration">Calibration</a></summary>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#calibration">Calibration</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxGetAIChanCalCalDate">DAQmxGetAIChanCalCalDate</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxGetAIChanCalExpDate">DAQmxGetAIChanCalExpDate</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSelfCal">DAQmxSelfCal</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSetAIChanCalCalDate">DAQmxSetAIChanCalCalDate</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSetAIChanCalExpDate">DAQmxSetAIChanCalExpDate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxGetAIChanCalCalDate">DAQmxGetAIChanCalCalDate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxGetAIChanCalExpDate">DAQmxGetAIChanCalExpDate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxSelfCal">DAQmxSelfCal</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxSetAIChanCalCalDate">DAQmxSetAIChanCalCalDate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxSetAIChanCalExpDate">DAQmxSetAIChanCalExpDate</a></li>
                                         </ul></details></li>
-                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#storage">Storage</a></summary>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#storage">Storage</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDeleteSavedGlobalChan">DAQmxDeleteSavedGlobalChan</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDeleteSavedScale">DAQmxDeleteSavedScale</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDeleteSavedTask">DAQmxDeleteSavedTask</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSaveGlobalChan">DAQmxSaveGlobalChan</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSaveScale">DAQmxSaveScale</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxSaveTask">DAQmxSaveTask</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxDeleteSavedGlobalChan">DAQmxDeleteSavedGlobalChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxDeleteSavedScale">DAQmxDeleteSavedScale</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxDeleteSavedTask">DAQmxDeleteSavedTask</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxSaveGlobalChan">DAQmxSaveGlobalChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxSaveScale">DAQmxSaveScale</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxSaveTask">DAQmxSaveTask</a></li>
                                         </ul></details></li>
-                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#teds">TEDS</a></summary>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#teds">TEDS</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxClearTEDS">DAQmxClearTEDS</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxConfigureTEDS">DAQmxConfigureTEDS</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxWriteToTEDSFromArray">DAQmxWriteToTEDSFromArray</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxWriteToTEDSFromFile">DAQmxWriteToTEDSFromFile</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxClearTEDS">DAQmxClearTEDS</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxConfigureTEDS">DAQmxConfigureTEDS</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxWriteToTEDSFromArray">DAQmxWriteToTEDSFromArray</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxWriteToTEDSFromFile">DAQmxWriteToTEDSFromFile</a></li>
                                         </ul></details></li>
-                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#network_daq_functions">Network DAQ Functions</a></summary>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#network_daq_functions">Network DAQ Functions</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxAddNetworkDevice">DAQmxAddNetworkDevice</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxDeleteNetworkDevice">DAQmxDeleteNetworkDevice</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxReserveNetworkDevice">DAQmxReserveNetworkDevice</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxUnreserveNetworkDevice">DAQmxUnreserveNetworkDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxAddNetworkDevice">DAQmxAddNetworkDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxDeleteNetworkDevice">DAQmxDeleteNetworkDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxReserveNetworkDevice">DAQmxReserveNetworkDevice</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxUnreserveNetworkDevice">DAQmxUnreserveNetworkDevice</a></li>
                                         </ul></details></li>
-                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#cDAQ_sync_functions">cDAQ Sync Functions</a></summary>
+                                        <li style="list-style-type: none;"><details style="margin-left: -14px;"><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#cDAQ_sync_functions">CDAQ Sync Functions</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxAddCDAQSyncConnection">DAQmxAddCDAQSyncConnection</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxAreConfiguredCDAQSyncPortsDisconnected">DAQmxAreConfiguredCDAQSyncPortsDisconnected</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxAutoConfigureCDAQSyncConnections">DAQmxAutoConfigureCDAQSyncConnections</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxGetAutoConfiguredCDAQSyncConnections">DAQmxGetAutoConfiguredCDAQSyncConnections</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxGetDisconnectedCDAQSyncConnections">DAQmxGetDisconnectedCDAQSyncConnections</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced#DAQmxRemoveCDAQSyncConnection">DAQmxRemoveCDAQSyncConnection</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxAddCDAQSyncConnection">DAQmxAddCDAQSyncConnection</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxAreConfiguredCDAQSyncPortsDisconnected">DAQmxAreConfiguredCDAQSyncPortsDisconnected</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxAutoConfigureCDAQSyncConnections">DAQmxAutoConfigureCDAQSyncConnections</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxGetAutoConfiguredCDAQSyncConnections">DAQmxGetAutoConfiguredCDAQSyncConnections</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxGetDisconnectedCDAQSyncConnections">DAQmxGetDisconnectedCDAQSyncConnections</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxRemoveCDAQSyncConnection">DAQmxRemoveCDAQSyncConnection</a></li>
                                         </ul></details></li>
                                 </ul>
                         </details>

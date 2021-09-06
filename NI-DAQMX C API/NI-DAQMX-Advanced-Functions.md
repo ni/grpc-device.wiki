@@ -1,5 +1,5 @@
-# Advanced
-  - [**Real-time**](#real-time)
+# Advanced Functions
+  - [**Real-Time**](#real-time)
     - [**DAQmxWaitForNextSampleClock**](#DAQmxWaitForNextSampleClock)
   - [**Signal Routing**](#signal_routing)
     - [**DAQmxConnectTerms**](#DAQmxConnectTerms)
@@ -37,14 +37,14 @@
     - [**DAQmxDeleteNetworkDevice**](#DAQmxDeleteNetworkDevice)
     - [**DAQmxReserveNetworkDevice**](#DAQmxReserveNetworkDevice)
     - [**DAQmxUnreserveNetworkDevice**](#DAQmxUnreserveNetworkDevice)
-  - [**cDAQ Sync Functions**](#cDAQ_sync_functions)
+  - [**CDAQ Sync Functions**](#cDAQ_sync_functions)
     - [**DAQmxAddCDAQSyncConnection**](#DAQmxAddCDAQSyncConnection)
     - [**DAQmxAreConfiguredCDAQSyncPortsDisconnected**](#DAQmxAreConfiguredCDAQSyncPortsDisconnected)
     - [**DAQmxAutoConfigureCDAQSyncConnections**](#DAQmxAutoConfigureCDAQSyncConnections)
     - [**DAQmxGetAutoConfiguredCDAQSyncConnections**](#DAQmxGetAutoConfiguredCDAQSyncConnections)
     - [**DAQmxGetDisconnectedCDAQSyncConnections**](#DAQmxGetDisconnectedCDAQSyncConnections)
     - [**DAQmxRemoveCDAQSyncConnection**](#DAQmxRemoveCDAQSyncConnection)
-# Real-time
+# Real-Time
 
 # **DAQmxWaitForNextSampleClock**
 int32 DAQmxWaitForNextSampleClock (TaskHandle taskHandle, float64 timeout, bool32 \*isLate);
@@ -761,7 +761,7 @@ Unreserves or releases a Network DAQ device previously reserved by the host.
 | :- | :- | :- |
 |**status**|int32|The error code returned by the function in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.|
 
-# cDAQ Sync Functions
+# CDAQ Sync Functions
 
 # **DAQmxAddCDAQSyncConnection**
 int32 DAQmxAddCDAQSyncConnection(const char portList[]);
