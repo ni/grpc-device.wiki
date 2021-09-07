@@ -357,6 +357,47 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling#DAQmxGetExtendedErrorInfo">DAQmxGetExtendedErrorInfo</a></li>
                                 </ul>
                         </details>
+                                                <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes">Buffer Attributes</a></summary>
+                                <blockquote>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes#input">Input</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes#DAQmx_Buf_Input_BufSize">DAQmx_Buf_Input_BufSize</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes#DAQmx_Buf_Input_OnbrdBufSize">DAQmx_Buf_Input_OnbrdBufSize</a></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes#output">Output</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes#DAQmx_Buf_Output_BufSize">DAQmx_Buf_Output_BufSize</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes#DAQmx_Buf_Output_OnbrdBufSize">DAQmx_Buf_Output_OnbrdBufSize</a></li>
+                                        </ul></details>
+                                </blockquote>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes">Calibration Info Attributes</a></summary>
+                                <blockquote>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#self_calibration">Self Calibration</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_SelfCal_Supported">DAQmx_SelfCal_Supported</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_SelfCal_LastTemp">DAQmx_SelfCal_LastTemp</a></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#external_calibration">External Calibration</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_ExtCal_RecommendedInterval">DAQmx_ExtCal_RecommendedInterval</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_ExtCal_LastTemp">DAQmx_ExtCal_LastTemp</a></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#user-defined_information">User-Defined Information</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_Cal_UserDefinedInfo">DAQmx_Cal_UserDefinedInfo</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_Cal_UserDefinedInfo_MaxSize">DAQmx_Cal_UserDefinedInfo_MaxSize</a></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#more">More</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_Cal_DevTemp">DAQmx_Cal_DevTemp</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_Cal_AccConnectionCount">DAQmx_Cal_AccConnectionCount</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Calibration-Info-Attributes#DAQmx_Cal_RecommendedAccConnectionCountLimit">DAQmx_Cal_RecommendedAccConnectionCountLimit</a></li>
+                                        </ul></details>
+                                </blockquote>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
