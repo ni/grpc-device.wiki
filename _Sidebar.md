@@ -21,7 +21,7 @@
                 <details>
                         <summary><a href="NI-DAQMX-C-Function-Reference">NI-DAQmx</a></summary>
                         <blockquote>
-                        <details>
+<details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control">Task Configuration And Control</a></summary>
                                 <ul>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxAddGlobalChansToTask">DAQmxAddGlobalChansToTask</a></li>
@@ -49,6 +49,7 @@
                         </details>
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation">Channel Configuration And Creation</a></summary>
+                                <blockquote>
                                         <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#create_analog_input_channels">Create Analog Input Channels</a></summary>
                                         <ul>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateAIAccelChan">DAQmxCreateAIAccelChan</a></li>
@@ -145,6 +146,7 @@
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanTicks">DAQmxCreateCOPulseChanTicks</a></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Configuration-And-Creation#DAQmxCreateCOPulseChanTime">DAQmxCreateCOPulseChanTime</a></li>
                                         </ul></details>
+                                </blockquote>
                         </details>
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing">Timing</a></summary>
@@ -271,6 +273,7 @@
                         </details>
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions">Advanced Functions</a></summary>
+                                <blockquote>
                                         <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#real-time">Real-Time</a></summary>
                                         <ul>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxWaitForNextSampleClock">DAQmxWaitForNextSampleClock</a></li>
@@ -332,6 +335,7 @@
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxGetDisconnectedCDAQSyncConnections">DAQmxGetDisconnectedCDAQSyncConnections</a></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Advanced-Functions#DAQmxRemoveCDAQSyncConnection">DAQmxRemoveCDAQSyncConnection</a></li>
                                         </ul></details>
+                                </blockquote>
                         </details>
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Configuration">System Configuration</a></summary>
@@ -352,7 +356,7 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling#DAQmxGetErrorString">DAQmxGetErrorString</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling#DAQmxGetExtendedErrorInfo">DAQmxGetExtendedErrorInfo</a></li>
                                 </ul>
-                                        </details>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
