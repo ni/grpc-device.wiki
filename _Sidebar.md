@@ -398,6 +398,1289 @@
                                         </ul></details>
                                 </blockquote>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes">Channel Attributes</a></summary>
+                                <blockquote>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_input">Analog Input</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Max">DAQmx_AI_Max</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Min">DAQmx_AI_Min</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_CustomScaleName">DAQmx_AI_CustomScaleName</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_MeasType">DAQmx_AI_MeasType</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#input_voltage">Voltage</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Voltage_Units">DAQmx_AI_Voltage_Units</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Voltage_dBRef">DAQmx_AI_Voltage_dBRef</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#ac_rms_voltage">AC RMS Voltage</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Voltage_ACRMS_Units">DAQmx_AI_Voltage_ACRMS_Units</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#temperature">Temperature</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Temp_Units">DAQmx_AI_Temp_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#thermocouple">Thermocouple</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmcpl_Type">DAQmx_AI_Thrmcpl_Type</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmcpl_ScaleType">DAQmx_AI_Thrmcpl_ScaleType</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmcpl_CJCSrc">DAQmx_AI_Thrmcpl_CJCSrc</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmcpl_CJCVal">DAQmx_AI_Thrmcpl_CJCVal</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmcpl_CJCChan">DAQmx_AI_Thrmcpl_CJCChan</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#rtd">RTD</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RTD_Type">DAQmx_AI_RTD_Type</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RTD_R0">DAQmx_AI_RTD_R0</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#custom">Custom</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RTD_A">DAQmx_AI_RTD_A</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RTD_B">DAQmx_AI_RTD_B</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RTD_C">DAQmx_AI_RTD_C</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#thermistor">Thermistor</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmstr_A">DAQmx_AI_Thrmstr_A</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmstr_B">DAQmx_AI_Thrmstr_B</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmstr_C">DAQmx_AI_Thrmstr_C</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmstr_R1">DAQmx_AI_Thrmstr_R1</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#temperature_advanced">Advanced</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ForceReadFromChan">DAQmx_AI_ForceReadFromChan</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#input_current">Current</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Current_Units">DAQmx_AI_Current_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#ac_rms_current">AC RMS Current</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Current_ACRMS_Units">DAQmx_AI_Current_ACRMS_Units</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#strain">Strain</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Strain_Units">DAQmx_AI_Strain_Units</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_StrainGage_ForceReadFromChan">DAQmx_AI_StrainGage_ForceReadFromChan</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#strain_gage">Strain Gage</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_StrainGage_GageFactor">DAQmx_AI_StrainGage_GageFactor</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_StrainGage_PoissonRatio">DAQmx_AI_StrainGage_PoissonRatio</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_StrainGage_Cfg">DAQmx_AI_StrainGage_Cfg</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#rosette_strain_gage">Rosette Strain Gage</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RosetteStrainGage_RosetteType">DAQmx_AI_RosetteStrainGage_RosetteType</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RosetteStrainGage_Orientation">DAQmx_AI_RosetteStrainGage_Orientation</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RosetteStrainGage_StrainChans">DAQmx_AI_RosetteStrainGage_StrainChans</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RosetteStrainGage_RosetteMeasType">DAQmx_AI_RosetteStrainGage_RosetteMeasType</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#resistance">Resistance</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Resistance_Units">DAQmx_AI_Resistance_Units</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_input_frequency">Frequency</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Freq_Units">DAQmx_AI_Freq_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#frequency_voltage">Voltage</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Freq_ThreshVoltage">DAQmx_AI_Freq_ThreshVoltage</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Freq_Hyst">DAQmx_AI_Freq_Hyst</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_position">Position</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#lvdt">LVDT</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_LVDT_Units">DAQmx_AI_LVDT_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_LVDT_Sensitivity">DAQmx_AI_LVDT_Sensitivity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_LVDT_SensitivityUnits">DAQmx_AI_LVDT_SensitivityUnits</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#rvdt">RVDT</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RVDT_Units">DAQmx_AI_RVDT_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RVDT_Sensitivity">DAQmx_AI_RVDT_Sensitivity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RVDT_SensitivityUnits">DAQmx_AI_RVDT_SensitivityUnits</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#eddy_current_proximity_probe">Eddy Current Proximity Probe</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_EddyCurrentProxProbe_Units">DAQmx_AI_EddyCurrentProxProbe_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_EddyCurrentProxProbe_Sensitivity">DAQmx_AI_EddyCurrentProxProbe_Sensitivity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_EddyCurrentProxProbe_SensitivityUnits">DAQmx_AI_EddyCurrentProxProbe_SensitivityUnits</a></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#sound_pressure">Sound Pressure</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_SoundPressure_MaxSoundPressureLvl">DAQmx_AI_SoundPressure_MaxSoundPressureLvl</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_SoundPressure_Units">DAQmx_AI_SoundPressure_Units</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_SoundPressure_dBRef">DAQmx_AI_SoundPressure_dBRef</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#microphone">Microphone</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Microphone_Sensitivity">DAQmx_AI_Microphone_Sensitivity</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#acceleration">Acceleration</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Accel_Units">DAQmx_AI_Accel_Units</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Accel_dBRef">DAQmx_AI_Accel_dBRef</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#4_wire_dc_voltage">4 Wire Dc Voltage</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Accel_4WireDCVoltage_Sensitivity">DAQmx_AI_Accel_4WireDCVoltage_Sensitivity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Accel_4WireDCVoltage_SensitivityUnits">DAQmx_AI_Accel_4WireDCVoltage_SensitivityUnits</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#accelerometer">Accelerometer</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Accel_Sensitivity">DAQmx_AI_Accel_Sensitivity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Accel_SensitivityUnits">DAQmx_AI_Accel_SensitivityUnits</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#acceleration_charge">Charge</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Accel_Charge_Sensitivity">DAQmx_AI_Accel_Charge_Sensitivity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Accel_Charge_SensitivityUnits">DAQmx_AI_Accel_Charge_SensitivityUnits</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_velocity">Velocity</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Velocity_Units">DAQmx_AI_Velocity_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#velocity_iepe_sensor">IEPE Sensor</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Velocity_IEPESensor_dBRef">DAQmx_AI_Velocity_IEPESensor_dBRef</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Velocity_IEPESensor_Sensitivity">DAQmx_AI_Velocity_IEPESensor_Sensitivity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Velocity_IEPESensor_SensitivityUnits">DAQmx_AI_Velocity_IEPESensor_SensitivityUnits</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#force">Force</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Force_Units">DAQmx_AI_Force_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#force_iepe_sensor">IEPE Sensor</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Force_IEPESensor_Sensitivity">DAQmx_AI_Force_IEPESensor_Sensitivity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Force_IEPESensor_SensitivityUnits">DAQmx_AI_Force_IEPESensor_SensitivityUnits</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#pressure">Pressure</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Pressure_Units">DAQmx_AI_Pressure_Units</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#torque">Torque</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Torque_Units">DAQmx_AI_Torque_Units</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#bridge">Bridge</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_Units">DAQmx_AI_Bridge_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#scaling_parameters">Scaling Parameters</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ElectricalUnits">DAQmx_AI_Bridge_ElectricalUnits</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_PhysicalUnits">DAQmx_AI_Bridge_PhysicalUnits</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ScaleType">DAQmx_AI_Bridge_ScaleType</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two-point_linear">Two-Point Linear</a></summary>
+                                                                <blockquote>
+                                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two-point_linear_first">First</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_TwoPointLin_First_ElectricalVal">DAQmx_AI_Bridge_TwoPointLin_First_ElectricalVal</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_TwoPointLin_First_PhysicalVal">DAQmx_AI_Bridge_TwoPointLin_First_PhysicalVal</a></li>
+                                                                        </ul></details>
+                                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two-point_linear_second">Second</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_TwoPointLin_Second_ElectricalVal">DAQmx_AI_Bridge_TwoPointLin_Second_ElectricalVal</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_TwoPointLin_Second_PhysicalVal">DAQmx_AI_Bridge_TwoPointLin_Second_PhysicalVal</a></li>
+                                                                        </ul></details>
+                                                                </blockquote></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#bridge_table">Bridge Table</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_Table_ElectricalVals">DAQmx_AI_Bridge_Table_ElectricalVals</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_Table_PhysicalVals">DAQmx_AI_Bridge_Table_PhysicalVals</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#bridge_polynomial">Bridge Polynomial</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_Poly_ForwardCoeff">DAQmx_AI_Bridge_Poly_ForwardCoeff</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_Poly_ReverseCoeff">DAQmx_AI_Bridge_Poly_ReverseCoeff</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#charge">Charge</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Charge_Units">DAQmx_AI_Charge_Units</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#teds">TEDS</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Is_TEDS">DAQmx_AI_Is_TEDS</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_TEDS_Units">DAQmx_AI_TEDS_Units</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_input_general_properties">General Properties</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_input_configuration">Input Configuration</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Coupling">DAQmx_AI_Coupling</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Impedance">DAQmx_AI_Impedance</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_TermCfg">DAQmx_AI_TermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_InputSrc">DAQmx_AI_InputSrc</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#signal_conditioning">Signal Conditioning</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ResistanceCfg">DAQmx_AI_ResistanceCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_LeadWireResistance">DAQmx_AI_LeadWireResistance</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#signal_conditioning_bridge">Bridge</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_Cfg">DAQmx_AI_Bridge_Cfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_NomResistance">DAQmx_AI_Bridge_NomResistance</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_InitialVoltage">DAQmx_AI_Bridge_InitialVoltage</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_InitialRatio">DAQmx_AI_Bridge_InitialRatio</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#shunt_cal">Shunt Cal</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ShuntCal_Enable">DAQmx_AI_Bridge_ShuntCal_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ShuntCal_Select">DAQmx_AI_Bridge_ShuntCal_Select</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ShuntCal_ShuntCalASrc">DAQmx_AI_Bridge_ShuntCal_ShuntCalASrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ShuntCal_GainAdjust">DAQmx_AI_Bridge_ShuntCal_GainAdjust</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ShuntCal_ShuntCalAResistance">DAQmx_AI_Bridge_ShuntCal_ShuntCalAResistance</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ShuntCal_ShuntCalAActualResistance">DAQmx_AI_Bridge_ShuntCal_ShuntCalAActualResistance</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ShuntCal_ShuntCalBResistance">DAQmx_AI_Bridge_ShuntCal_ShuntCalBResistance</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_ShuntCal_ShuntCalBActualResistance">DAQmx_AI_Bridge_ShuntCal_ShuntCalBActualResistance</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#balance">Balance</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_Balance_CoarsePot">DAQmx_AI_Bridge_Balance_CoarsePot</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Bridge_Balance_FinePot">DAQmx_AI_Bridge_Balance_FinePot</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#current_shunt_resistor">Current Shunt Resistor</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_CurrentShunt_Loc">DAQmx_AI_CurrentShunt_Loc</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_CurrentShunt_Resistance">DAQmx_AI_CurrentShunt_Resistance</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#excitation">Excitation</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_Sense">DAQmx_AI_Excit_Sense</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_Src">DAQmx_AI_Excit_Src</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_Val">DAQmx_AI_Excit_Val</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#excitation_advanced">Advanced</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_UseForScaling">DAQmx_AI_Excit_UseForScaling</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_UseMultiplexed">DAQmx_AI_Excit_UseMultiplexed</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_ActualVal">DAQmx_AI_Excit_ActualVal</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_DCorAC">DAQmx_AI_Excit_DCorAC</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_VoltageOrCurrent">DAQmx_AI_Excit_VoltageOrCurrent</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Excit_IdleOutputBehavior">DAQmx_AI_Excit_IdleOutputBehavior</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#ac_excitation">AC Excitation</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ACExcit_Freq">DAQmx_AI_ACExcit_Freq</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ACExcit_SyncEnable">DAQmx_AI_ACExcit_SyncEnable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ACExcit_WireMode">DAQmx_AI_ACExcit_WireMode</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#sensor_power">Sensor Power</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_SensorPower_Voltage">DAQmx_AI_SensorPower_Voltage</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_SensorPower_Cfg">DAQmx_AI_SensorPower_Cfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_SensorPower_Type">DAQmx_AI_SensorPower_Type</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#signal_conditioning_thermocouple">Thermocouple</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_OpenThrmcplDetectEnable">DAQmx_AI_OpenThrmcplDetectEnable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Thrmcpl_LeadOffsetVoltage">DAQmx_AI_Thrmcpl_LeadOffsetVoltage</a></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Atten">DAQmx_AI_Atten</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ProbeAtten">DAQmx_AI_ProbeAtten</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#lowpass_filter">Filter</a></summary>
+                                                        <ul>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_filter">Analog Filter</a></summary>
+                                                                <blockquote>
+                                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_lowpass">Analog Lowpass</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Lowpass_Enable">DAQmx_AI_Lowpass_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Lowpass_CutoffFreq">DAQmx_AI_Lowpass_CutoffFreq</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#lowpass_advanced">Advanced</a></summary>
+                                                                                <blockquote>
+                                                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#switched_capacitor">Switched Capacitor</a></summary>
+                                                                                        <ul>
+                                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Lowpass_SwitchCap_ClkSrc">DAQmx_AI_Lowpass_SwitchCap_ClkSrc</a></li>
+                                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Lowpass_SwitchCap_ExtClkFreq">DAQmx_AI_Lowpass_SwitchCap_ExtClkFreq</a></li>
+                                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Lowpass_SwitchCap_ExtClkDiv">DAQmx_AI_Lowpass_SwitchCap_ExtClkDiv</a></li>
+                                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Lowpass_SwitchCap_OutClkDiv">DAQmx_AI_Lowpass_SwitchCap_OutClkDiv</a></li>
+                                                                                        </ul></details>
+                                                                                </blockquote></details></li>
+                                                                        </ul></details>
+                                                                </blockquote></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_input_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Enable">DAQmx_AI_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Type">DAQmx_AI_DigFltr_Type</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Response">DAQmx_AI_DigFltr_Response</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Order">DAQmx_AI_DigFltr_Order</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_lowpass">Digital Lowpass</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Lowpass_CutoffFreq">DAQmx_AI_DigFltr_Lowpass_CutoffFreq</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#highpass">Highpass</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Highpass_CutoffFreq">DAQmx_AI_DigFltr_Highpass_CutoffFreq</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#bandpass">Bandpass</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Bandpass_CenterFreq">DAQmx_AI_DigFltr_Bandpass_CenterFreq</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Bandpass_Width">DAQmx_AI_DigFltr_Bandpass_Width</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#notch">Notch</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Notch_CenterFreq">DAQmx_AI_DigFltr_Notch_CenterFreq</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Notch_Width">DAQmx_AI_DigFltr_Notch_Width</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_filter_advanced">Advanced</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DigFltr_Coeff">DAQmx_AI_DigFltr_Coeff</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Filter_Enable">DAQmx_AI_Filter_Enable</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Filter_Freq">DAQmx_AI_Filter_Freq</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Filter_Response">DAQmx_AI_Filter_Response</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Filter_Order">DAQmx_AI_Filter_Order</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_FilterDelay">DAQmx_AI_FilterDelay</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_FilterDelayUnits">DAQmx_AI_FilterDelayUnits</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RemoveFilterDelay">DAQmx_AI_RemoveFilterDelay</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_FilterDelayAdjustment">DAQmx_AI_FilterDelayAdjustment</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_AveragingWinSize">DAQmx_AI_AveragingWinSize</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digitizer/adc">Digitizer/adc</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ResolutionUnits">DAQmx_AI_ResolutionUnits</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Resolution">DAQmx_AI_Resolution</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RawSampSize">DAQmx_AI_RawSampSize</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RawSampJustification">DAQmx_AI_RawSampJustification</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ADCTimingMode">DAQmx_AI_ADCTimingMode</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ADCCustomTimingMode">DAQmx_AI_ADCCustomTimingMode</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#dither">Dither</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Dither_Enable">DAQmx_AI_Dither_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#channel_calibration">Channel Calibration</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_HasValidCalInfo">DAQmx_AI_ChanCal_HasValidCalInfo</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_EnableCal">DAQmx_AI_ChanCal_EnableCal</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_ApplyCalIfExp">DAQmx_AI_ChanCal_ApplyCalIfExp</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#calibration_scaling_parameters">Calibration Scaling Parameters</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_ScaleType">DAQmx_AI_ChanCal_ScaleType</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#table">Table</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_Table_PreScaledVals">DAQmx_AI_ChanCal_Table_PreScaledVals</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_Table_ScaledVals">DAQmx_AI_ChanCal_Table_ScaledVals</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#polynomial">Polynomial</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_Poly_ForwardCoeff">DAQmx_AI_ChanCal_Poly_ForwardCoeff</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_Poly_ReverseCoeff">DAQmx_AI_ChanCal_Poly_ReverseCoeff</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_OperatorName">DAQmx_AI_ChanCal_OperatorName</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_Desc">DAQmx_AI_ChanCal_Desc</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#verification">Verification</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_Verif_RefVals">DAQmx_AI_ChanCal_Verif_RefVals</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChanCal_Verif_AcqVals">DAQmx_AI_ChanCal_Verif_AcqVals</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#general_advanced">Advanced</a></summary>
+                                                        <ul>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#advanced_range">Range</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Rng_High">DAQmx_AI_Rng_High</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Rng_Low">DAQmx_AI_Rng_Low</a></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DCOffset">DAQmx_AI_DCOffset</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_Gain">DAQmx_AI_Gain</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_SampAndHold_Enable">DAQmx_AI_SampAndHold_Enable</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#high_accuracy_settings">High Accuracy Settings</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_AutoZeroMode">DAQmx_AI_AutoZeroMode</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#chop">Chop</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_ChopEnable">DAQmx_AI_ChopEnable</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_input_data_transfer_and_memory">Data Transfer And Memory</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DataXferMaxRate">DAQmx_AI_DataXferMaxRate</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DataXferMech">DAQmx_AI_DataXferMech</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DataXferReqCond">DAQmx_AI_DataXferReqCond</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DataXferCustomThreshold">DAQmx_AI_DataXferCustomThreshold</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_UsbXferReqSize">DAQmx_AI_UsbXferReqSize</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_UsbXferReqCount">DAQmx_AI_UsbXferReqCount</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_MemMapEnable">DAQmx_AI_MemMapEnable</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#compression">Compression</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_RawDataCompressionType">DAQmx_AI_RawDataCompressionType</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#lossy_lsb_removal">Lossy Lsb Removal</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_LossyLSBRemoval_CompressedSampSize">DAQmx_AI_LossyLSBRemoval_CompressedSampSize</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#input_device_scaling_coefficients">Device Scaling Coefficients</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_DevScalingCoeff">DAQmx_AI_DevScalingCoeff</a></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_EnhancedAliasRejectionEnable">DAQmx_AI_EnhancedAliasRejectionEnable</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_OpenChanDetectEnable">DAQmx_AI_OpenChanDetectEnable</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#input_limits_fault_detection">Input Limits Fault Detection</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_InputLimitsFaultDetect_UpperLimit">DAQmx_AI_InputLimitsFaultDetect_UpperLimit</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_InputLimitsFaultDetect_LowerLimit">DAQmx_AI_InputLimitsFaultDetect_LowerLimit</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_InputLimitsFaultDetectEnable">DAQmx_AI_InputLimitsFaultDetectEnable</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#power_supply_fault_detection">Power Supply Fault Detection</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_PowerSupplyFaultDetectEnable">DAQmx_AI_PowerSupplyFaultDetectEnable</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#overcurrent_detection">Overcurrent Detection</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AI_OvercurrentDetectEnable">DAQmx_AI_OvercurrentDetectEnable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_output">Analog Output</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_Max">DAQmx_AO_Max</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_Min">DAQmx_AO_Min</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_CustomScaleName">DAQmx_AO_CustomScaleName</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_OutputType">DAQmx_AO_OutputType</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#output_voltage">Voltage</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_Voltage_Units">DAQmx_AO_Voltage_Units</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_Voltage_CurrentLimit">DAQmx_AO_Voltage_CurrentLimit</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#output_current">Current</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_Current_Units">DAQmx_AO_Current_Units</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#function_generation">Function Generation</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FuncGen_Type">DAQmx_AO_FuncGen_Type</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FuncGen_Freq">DAQmx_AO_FuncGen_Freq</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FuncGen_Amplitude">DAQmx_AO_FuncGen_Amplitude</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FuncGen_Offset">DAQmx_AO_FuncGen_Offset</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#square">Square</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FuncGen_Square_DutyCycle">DAQmx_AO_FuncGen_Square_DutyCycle</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#modulation">Modulation</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FuncGen_ModulationType">DAQmx_AO_FuncGen_ModulationType</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FuncGen_FMDeviation">DAQmx_AO_FuncGen_FMDeviation</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_output_general_properties">General Properties</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#output_configuration">Output Configuration</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_OutputImpedance">DAQmx_AO_OutputImpedance</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_LoadImpedance">DAQmx_AO_LoadImpedance</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_IdleOutputBehavior">DAQmx_AO_IdleOutputBehavior</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_TermCfg">DAQmx_AO_TermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_Common_Mode_Offset">DAQmx_AO_Common_Mode_Offset</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#dac">Dac</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_ResolutionUnits">DAQmx_AO_ResolutionUnits</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_Resolution">DAQmx_AO_Resolution</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#range">Range</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Rng_High">DAQmx_AO_DAC_Rng_High</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Rng_Low">DAQmx_AO_DAC_Rng_Low</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#reference_voltage">Reference Voltage</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Ref_ConnToGnd">DAQmx_AO_DAC_Ref_ConnToGnd</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Ref_AllowConnToGnd">DAQmx_AO_DAC_Ref_AllowConnToGnd</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Ref_Src">DAQmx_AO_DAC_Ref_Src</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Ref_ExtSrc">DAQmx_AO_DAC_Ref_ExtSrc</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Ref_Val">DAQmx_AO_DAC_Ref_Val</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#offset_voltage">Offset Voltage</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Offset_Src">DAQmx_AO_DAC_Offset_Src</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Offset_ExtSrc">DAQmx_AO_DAC_Offset_ExtSrc</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DAC_Offset_Val">DAQmx_AO_DAC_Offset_Val</a></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_ReglitchEnable">DAQmx_AO_ReglitchEnable</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#output_filter">Filter</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FilterDelay">DAQmx_AO_FilterDelay</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FilterDelayUnits">DAQmx_AO_FilterDelayUnits</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_FilterDelayAdjustment">DAQmx_AO_FilterDelayAdjustment</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#output_advanced">Advanced</a></summary>
+                                                        <ul>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#gain">Gain</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_Gain">DAQmx_AO_Gain</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#analog_output_data_transfer_and_memory">Data Transfer And Memory</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_UseOnlyOnBrdMem">DAQmx_AO_UseOnlyOnBrdMem</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DataXferMech">DAQmx_AO_DataXferMech</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DataXferReqCond">DAQmx_AO_DataXferReqCond</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_UsbXferReqSize">DAQmx_AO_UsbXferReqSize</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_UsbXferReqCount">DAQmx_AO_UsbXferReqCount</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_MemMapEnable">DAQmx_AO_MemMapEnable</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#output_device_scaling_coefficients">Device Scaling Coefficients</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_DevScalingCoeff">DAQmx_AO_DevScalingCoeff</a></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_AO_EnhancedImageRejectionEnable">DAQmx_AO_EnhancedImageRejectionEnable</a></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_input">Digital Input</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_InvertLines">DAQmx_DI_InvertLines</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_NumLines">DAQmx_DI_NumLines</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_input_digital_filter">Digital Filter</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_DigFltr_Enable">DAQmx_DI_DigFltr_Enable</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_DigFltr_MinPulseWidth">DAQmx_DI_DigFltr_MinPulseWidth</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_DigFltr_EnableBusMode">DAQmx_DI_DigFltr_EnableBusMode</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_input_timebase">Timebase</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_DigFltr_TimebaseSrc">DAQmx_DI_DigFltr_TimebaseSrc</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_DigFltr_TimebaseRate">DAQmx_DI_DigFltr_TimebaseRate</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_input_digital_synchronization">Digital Synchronization</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_DigSync_Enable">DAQmx_DI_DigSync_Enable</a></li>
+                                                </ul></details></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_Tristate">DAQmx_DI_Tristate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_LogicFamily">DAQmx_DI_LogicFamily</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_input_general_properties">General Properties</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_input_advanced">Advanced</a></summary>
+                                                        <ul>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_input_data_transfer_and_memory">Data Transfer And Memory</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_DataXferMech">DAQmx_DI_DataXferMech</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_DataXferReqCond">DAQmx_DI_DataXferReqCond</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_UsbXferReqSize">DAQmx_DI_UsbXferReqSize</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_UsbXferReqCount">DAQmx_DI_UsbXferReqCount</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_MemMapEnable">DAQmx_DI_MemMapEnable</a></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DI_AcquireOn">DAQmx_DI_AcquireOn</a></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_output">Digital Output</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_OutputDriveType">DAQmx_DO_OutputDriveType</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_InvertLines">DAQmx_DO_InvertLines</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_NumLines">DAQmx_DO_NumLines</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_Tristate">DAQmx_DO_Tristate</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#line_states">Line States</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_LineStates_StartState">DAQmx_DO_LineStates_StartState</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_LineStates_PausedState">DAQmx_DO_LineStates_PausedState</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_LineStates_DoneState">DAQmx_DO_LineStates_DoneState</a></li>
+                                                </ul></details></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_LogicFamily">DAQmx_DO_LogicFamily</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#overcurrent">Overcurrent</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_Overcurrent_Limit">DAQmx_DO_Overcurrent_Limit</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_Overcurrent_AutoReenable">DAQmx_DO_Overcurrent_AutoReenable</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_Overcurrent_ReenablePeriod">DAQmx_DO_Overcurrent_ReenablePeriod</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_output_general_properties">General Properties</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_output_advanced">Advanced</a></summary>
+                                                        <ul>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_output_data_transfer_and_memory">Data Transfer And Memory</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_UseOnlyOnBrdMem">DAQmx_DO_UseOnlyOnBrdMem</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_DataXferMech">DAQmx_DO_DataXferMech</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_DataXferReqCond">DAQmx_DO_DataXferReqCond</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_UsbXferReqSize">DAQmx_DO_UsbXferReqSize</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_UsbXferReqCount">DAQmx_DO_UsbXferReqCount</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_MemMapEnable">DAQmx_DO_MemMapEnable</a></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_DO_GenerateOn">DAQmx_DO_GenerateOn</a></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input">Counter Input</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Max">DAQmx_CI_Max</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Min">DAQmx_CI_Min</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CustomScaleName">DAQmx_CI_CustomScaleName</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_MeasType">DAQmx_CI_MeasType</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_frequency">Frequency</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_Units">DAQmx_CI_Freq_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_frequency_input">Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_Term">DAQmx_CI_Freq_Term</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_TermCfg">DAQmx_CI_Freq_TermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_LogicLvlBehavior">DAQmx_CI_Freq_LogicLvlBehavior</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_ThreshVoltage">DAQmx_CI_Freq_ThreshVoltage</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_Hyst">DAQmx_CI_Freq_Hyst</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_frequency_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_DigFltr_Enable">DAQmx_CI_Freq_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_DigFltr_MinPulseWidth">DAQmx_CI_Freq_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_frequency_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_DigFltr_TimebaseSrc">DAQmx_CI_Freq_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_DigFltr_TimebaseRate">DAQmx_CI_Freq_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_frequency_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_DigSync_Enable">DAQmx_CI_Freq_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_StartingEdge">DAQmx_CI_Freq_StartingEdge</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#frequency_measurements_specifications">Measurement Specifications</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_MeasMeth">DAQmx_CI_Freq_MeasMeth</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_EnableAveraging">DAQmx_CI_Freq_EnableAveraging</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#high_frequency">High Frequency</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_MeasTime">DAQmx_CI_Freq_MeasTime</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#frequency_large_range">Large Range</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Freq_Div">DAQmx_CI_Freq_Div</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#period">Period</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_Units">DAQmx_CI_Period_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_period_input">Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_Term">DAQmx_CI_Period_Term</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_TermCfg">DAQmx_CI_Period_TermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_LogicLvlBehavior">DAQmx_CI_Period_LogicLvlBehavior</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_ThreshVoltage">DAQmx_CI_Period_ThreshVoltage</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_Hyst">DAQmx_CI_Period_Hyst</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_period_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_DigFltr_Enable">DAQmx_CI_Period_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_DigFltr_MinPulseWidth">DAQmx_CI_Period_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_period_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_DigFltr_TimebaseSrc">DAQmx_CI_Period_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_DigFltr_TimebaseRate">DAQmx_CI_Period_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_period_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_DigSync_Enable">DAQmx_CI_Period_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_StartingEdge">DAQmx_CI_Period_StartingEdge</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#period_measurements_specifications">Measurement Specifications</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_MeasMeth">DAQmx_CI_Period_MeasMeth</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_EnableAveraging">DAQmx_CI_Period_EnableAveraging</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#period_high_frequency">High Frequency</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_MeasTime">DAQmx_CI_Period_MeasTime</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#period_large_range">Large Range</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Period_Div">DAQmx_CI_Period_Div</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#count_edges">Count Edges</a></summary>
+                                                <ul>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_count_edges_input">Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Term">DAQmx_CI_CountEdges_Term</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_TermCfg">DAQmx_CI_CountEdges_TermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_LogicLvlBehavior">DAQmx_CI_CountEdges_LogicLvlBehavior</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_ThreshVoltage">DAQmx_CI_CountEdges_ThreshVoltage</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Hyst">DAQmx_CI_CountEdges_Hyst</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_edges_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_DigFltr_Enable">DAQmx_CI_CountEdges_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_DigFltr_MinPulseWidth">DAQmx_CI_CountEdges_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_edges_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_DigFltr_TimebaseSrc">DAQmx_CI_CountEdges_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_DigFltr_TimebaseRate">DAQmx_CI_CountEdges_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_edges_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_DigSync_Enable">DAQmx_CI_CountEdges_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#count_direction">Count Direction</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Dir">DAQmx_CI_CountEdges_Dir</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_count_direction_input">Input</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_DirTerm">DAQmx_CI_CountEdges_DirTerm</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_TermCfg">DAQmx_CI_CountEdges_CountDir_TermCfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_LogicLvlBehavior">DAQmx_CI_CountEdges_CountDir_LogicLvlBehavior</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_ThreshVoltage">DAQmx_CI_CountEdges_CountDir_ThreshVoltage</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_Hyst">DAQmx_CI_CountEdges_CountDir_Hyst</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_direction_digital_filter">Digital Filter</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_DigFltr_Enable">DAQmx_CI_CountEdges_CountDir_DigFltr_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_DigFltr_MinPulseWidth">DAQmx_CI_CountEdges_CountDir_DigFltr_MinPulseWidth</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_direction_timebase">Timebase</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_DigFltr_TimebaseSrc">DAQmx_CI_CountEdges_CountDir_DigFltr_TimebaseSrc</a></li>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_DigFltr_TimebaseRate">DAQmx_CI_CountEdges_CountDir_DigFltr_TimebaseRate</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_direction_digital_synchronization">Digital Synchronization</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountDir_DigSync_Enable">DAQmx_CI_CountEdges_CountDir_DigSync_Enable</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_InitialCnt">DAQmx_CI_CountEdges_InitialCnt</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_ActiveEdge">DAQmx_CI_CountEdges_ActiveEdge</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#count_reset">Count Reset</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_Enable">DAQmx_CI_CountEdges_CountReset_Enable</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_ResetCount">DAQmx_CI_CountEdges_CountReset_ResetCount</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_count_reset_input">Input</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_Term">DAQmx_CI_CountEdges_CountReset_Term</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_TermCfg">DAQmx_CI_CountEdges_CountReset_TermCfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_LogicLvlBehavior">DAQmx_CI_CountEdges_CountReset_LogicLvlBehavior</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_ThreshVoltage">DAQmx_CI_CountEdges_CountReset_ThreshVoltage</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_Hyst">DAQmx_CI_CountEdges_CountReset_Hyst</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_reset_digital_filter">Digital Filter</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_DigFltr_Enable">DAQmx_CI_CountEdges_CountReset_DigFltr_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_DigFltr_MinPulseWidth">DAQmx_CI_CountEdges_CountReset_DigFltr_MinPulseWidth</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_reset_timebase">Timebase</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_DigFltr_TimebaseSrc">DAQmx_CI_CountEdges_CountReset_DigFltr_TimebaseSrc</a></li>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_DigFltr_TimebaseRate">DAQmx_CI_CountEdges_CountReset_DigFltr_TimebaseRate</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_count_reset_digital_synchronization">Digital Synchronization</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_DigSync_Enable">DAQmx_CI_CountEdges_CountReset_DigSync_Enable</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_CountReset_ActiveEdge">DAQmx_CI_CountEdges_CountReset_ActiveEdge</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#gate">Gate</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_Enable">DAQmx_CI_CountEdges_Gate_Enable</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_gate_input">Input</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_Term">DAQmx_CI_CountEdges_Gate_Term</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_TermCfg">DAQmx_CI_CountEdges_Gate_TermCfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_LogicLvlBehavior">DAQmx_CI_CountEdges_Gate_LogicLvlBehavior</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_ThreshVoltage">DAQmx_CI_CountEdges_Gate_ThreshVoltage</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_Hyst">DAQmx_CI_CountEdges_Gate_Hyst</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_gate_digital_filter">Digital Filter</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_DigFltrEnable">DAQmx_CI_CountEdges_Gate_DigFltrEnable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_DigFltrMinPulseWidth">DAQmx_CI_CountEdges_Gate_DigFltrMinPulseWidth</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_gate_timebase">Timebase</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_DigFltrTimebaseSrc">DAQmx_CI_CountEdges_Gate_DigFltrTimebaseSrc</a></li>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_Gate_DigFltrTimebaseRate">DAQmx_CI_CountEdges_Gate_DigFltrTimebaseRate</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CountEdges_GateWhen">DAQmx_CI_CountEdges_GateWhen</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#duty_cycle">Duty Cycle</a></summary>
+                                                <ul>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_duty_cycle_input">Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DutyCycle_Term">DAQmx_CI_DutyCycle_Term</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DutyCycle_TermCfg">DAQmx_CI_DutyCycle_TermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DutyCycle_LogicLvlBehavior">DAQmx_CI_DutyCycle_LogicLvlBehavior</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_duty_cycle_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DutyCycle_DigFltr_Enable">DAQmx_CI_DutyCycle_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DutyCycle_DigFltr_MinPulseWidth">DAQmx_CI_DutyCycle_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_duty_cycle_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DutyCycle_DigFltr_TimebaseSrc">DAQmx_CI_DutyCycle_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DutyCycle_DigFltr_TimebaseRate">DAQmx_CI_DutyCycle_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DutyCycle_StartingEdge">DAQmx_CI_DutyCycle_StartingEdge</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_position">Position</a></summary>
+                                                <ul>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_position_angular_encoder">Angular Encoder</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_AngEncoder_Units">DAQmx_CI_AngEncoder_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_AngEncoder_PulsesPerRev">DAQmx_CI_AngEncoder_PulsesPerRev</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_AngEncoder_InitialAngle">DAQmx_CI_AngEncoder_InitialAngle</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_position_linear_encoder">Linear Encoder</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_LinEncoder_Units">DAQmx_CI_LinEncoder_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_LinEncoder_DistPerPulse">DAQmx_CI_LinEncoder_DistPerPulse</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_LinEncoder_InitialPos">DAQmx_CI_LinEncoder_InitialPos</a></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_DecodingType">DAQmx_CI_Encoder_DecodingType</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_position_a_input">A Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_AInputTerm">DAQmx_CI_Encoder_AInputTerm</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_AInputTermCfg">DAQmx_CI_Encoder_AInputTermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_AInputLogicLvlBehavior">DAQmx_CI_Encoder_AInputLogicLvlBehavior</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_a_input_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_AInput_DigFltr_Enable">DAQmx_CI_Encoder_AInput_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_AInput_DigFltr_MinPulseWidth">DAQmx_CI_Encoder_AInput_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_a_input_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_AInput_DigFltr_TimebaseSrc">DAQmx_CI_Encoder_AInput_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_AInput_DigFltr_TimebaseRate">DAQmx_CI_Encoder_AInput_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_a_input_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_AInput_DigSync_Enable">DAQmx_CI_Encoder_AInput_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_position_b_input">B Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_BInputTerm">DAQmx_CI_Encoder_BInputTerm</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_BInputTermCfg">DAQmx_CI_Encoder_BInputTermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_BInputLogicLvlBehavior">DAQmx_CI_Encoder_BInputLogicLvlBehavior</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_b_input_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_BInput_DigFltr_Enable">DAQmx_CI_Encoder_BInput_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_BInput_DigFltr_MinPulseWidth">DAQmx_CI_Encoder_BInput_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_b_input_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_BInput_DigFltr_TimebaseSrc">DAQmx_CI_Encoder_BInput_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_BInput_DigFltr_TimebaseRate">DAQmx_CI_Encoder_BInput_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_b_input_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_BInput_DigSync_Enable">DAQmx_CI_Encoder_BInput_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#z_input">Z Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZInputTerm">DAQmx_CI_Encoder_ZInputTerm</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZInputTermCfg">DAQmx_CI_Encoder_ZInputTermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZInputLogicLvlBehavior">DAQmx_CI_Encoder_ZInputLogicLvlBehavior</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_z_input_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZInput_DigFltr_Enable">DAQmx_CI_Encoder_ZInput_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZInput_DigFltr_MinPulseWidth">DAQmx_CI_Encoder_ZInput_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_z_input_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZInput_DigFltr_TimebaseSrc">DAQmx_CI_Encoder_ZInput_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZInput_DigFltr_TimebaseRate">DAQmx_CI_Encoder_ZInput_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_z_input_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZInput_DigSync_Enable">DAQmx_CI_Encoder_ZInput_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZIndexEnable">DAQmx_CI_Encoder_ZIndexEnable</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZIndexVal">DAQmx_CI_Encoder_ZIndexVal</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Encoder_ZIndexPhase">DAQmx_CI_Encoder_ZIndexPhase</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#pulse_width">Pulse Width</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_Units">DAQmx_CI_PulseWidth_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_pulse_width_input">Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_Term">DAQmx_CI_PulseWidth_Term</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_TermCfg">DAQmx_CI_PulseWidth_TermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_LogicLvlBehavior">DAQmx_CI_PulseWidth_LogicLvlBehavior</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_width_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_DigFltr_Enable">DAQmx_CI_PulseWidth_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_DigFltr_MinPulseWidth">DAQmx_CI_PulseWidth_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_width_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_DigFltr_TimebaseSrc">DAQmx_CI_PulseWidth_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_DigFltr_TimebaseRate">DAQmx_CI_PulseWidth_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_width_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_DigSync_Enable">DAQmx_CI_PulseWidth_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_PulseWidth_StartingEdge">DAQmx_CI_PulseWidth_StartingEdge</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#timestamp">Timestamp</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Timestamp_Units">DAQmx_CI_Timestamp_Units</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Timestamp_InitialSeconds">DAQmx_CI_Timestamp_InitialSeconds</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#gps">Gps</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_GPS_SyncMethod">DAQmx_CI_GPS_SyncMethod</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_GPS_SyncSrc">DAQmx_CI_GPS_SyncSrc</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_velocity">Velocity</a></summary>
+                                                <ul>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_velocity_angular_encoder">Angular Encoder</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_AngEncoder_Units">DAQmx_CI_Velocity_AngEncoder_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_AngEncoder_PulsesPerRev">DAQmx_CI_Velocity_AngEncoder_PulsesPerRev</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_velocity_linear_encoder">Linear Encoder</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_LinEncoder_Units">DAQmx_CI_Velocity_LinEncoder_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_LinEncoder_DistPerPulse">DAQmx_CI_Velocity_LinEncoder_DistPerPulse</a></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_DecodingType">DAQmx_CI_Velocity_Encoder_DecodingType</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_velocity_a_input">A Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_AInputTerm">DAQmx_CI_Velocity_Encoder_AInputTerm</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_AInputTermCfg">DAQmx_CI_Velocity_Encoder_AInputTermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_AInputLogicLvlBehavior">DAQmx_CI_Velocity_Encoder_AInputLogicLvlBehavior</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#a_input_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_AInputDigFltr_Enable">DAQmx_CI_Velocity_Encoder_AInputDigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_AInputDigFltr_MinPulseWidth">DAQmx_CI_Velocity_Encoder_AInputDigFltr_MinPulseWidth</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_AInputDigFltr_TimebaseSrc">DAQmx_CI_Velocity_Encoder_AInputDigFltr_TimebaseSrc</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_AInputDigFltr_TimebaseRate">DAQmx_CI_Velocity_Encoder_AInputDigFltr_TimebaseRate</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_velocity_b_input">B Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_BInputTerm">DAQmx_CI_Velocity_Encoder_BInputTerm</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_BInputTermCfg">DAQmx_CI_Velocity_Encoder_BInputTermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_BInputLogicLvlBehavior">DAQmx_CI_Velocity_Encoder_BInputLogicLvlBehavior</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#b_input_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_BInputDigFltr_Enable">DAQmx_CI_Velocity_Encoder_BInputDigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_BInputDigFltr_MinPulseWidth">DAQmx_CI_Velocity_Encoder_BInputDigFltr_MinPulseWidth</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_BInputDigFltr_TimebaseSrc">DAQmx_CI_Velocity_Encoder_BInputDigFltr_TimebaseSrc</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Encoder_BInputDigFltr_TimebaseRate">DAQmx_CI_Velocity_Encoder_BInputDigFltr_TimebaseRate</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#velocity_advanced">Advanced</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_MeasTime">DAQmx_CI_Velocity_MeasTime</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Velocity_Div">DAQmx_CI_Velocity_Div</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation">Two Edge Separation</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_Units">DAQmx_CI_TwoEdgeSep_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_first">First</a></summary>
+                                                        <ul>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_first_input">Input</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_FirstTerm">DAQmx_CI_TwoEdgeSep_FirstTerm</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_FirstTermCfg">DAQmx_CI_TwoEdgeSep_FirstTermCfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_FirstLogicLvlBehavior">DAQmx_CI_TwoEdgeSep_FirstLogicLvlBehavior</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_first_digital_filter">Digital Filter</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_First_DigFltr_Enable">DAQmx_CI_TwoEdgeSep_First_DigFltr_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_First_DigFltr_MinPulseWidth">DAQmx_CI_TwoEdgeSep_First_DigFltr_MinPulseWidth</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_first_timebase">Timebase</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_First_DigFltr_TimebaseSrc">DAQmx_CI_TwoEdgeSep_First_DigFltr_TimebaseSrc</a></li>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_First_DigFltr_TimebaseRate">DAQmx_CI_TwoEdgeSep_First_DigFltr_TimebaseRate</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_first_synchronization">Digital Synchronization</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_First_DigSync_Enable">DAQmx_CI_TwoEdgeSep_First_DigSync_Enable</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_FirstEdge">DAQmx_CI_TwoEdgeSep_FirstEdge</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_second">Second</a></summary>
+                                                        <ul>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_second_input">Input</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_SecondTerm">DAQmx_CI_TwoEdgeSep_SecondTerm</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_SecondTermCfg">DAQmx_CI_TwoEdgeSep_SecondTermCfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_SecondLogicLvlBehavior">DAQmx_CI_TwoEdgeSep_SecondLogicLvlBehavior</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_second_digital_filter">Digital Filter</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_Second_DigFltr_Enable">DAQmx_CI_TwoEdgeSep_Second_DigFltr_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_Second_DigFltr_MinPulseWidth">DAQmx_CI_TwoEdgeSep_Second_DigFltr_MinPulseWidth</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_second_timebase">Timebase</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_Second_DigFltr_TimebaseSrc">DAQmx_CI_TwoEdgeSep_Second_DigFltr_TimebaseSrc</a></li>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_Second_DigFltr_TimebaseRate">DAQmx_CI_TwoEdgeSep_Second_DigFltr_TimebaseRate</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#two_edge_separation_second_synchronization">Digital Synchronization</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_Second_DigSync_Enable">DAQmx_CI_TwoEdgeSep_Second_DigSync_Enable</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TwoEdgeSep_SecondEdge">DAQmx_CI_TwoEdgeSep_SecondEdge</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#semi-period">Semi-Period</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_Units">DAQmx_CI_SemiPeriod_Units</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#semi-period_input">Input</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_Term">DAQmx_CI_SemiPeriod_Term</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_TermCfg">DAQmx_CI_SemiPeriod_TermCfg</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_LogicLvlBehavior">DAQmx_CI_SemiPeriod_LogicLvlBehavior</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#semi-period_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_DigFltr_Enable">DAQmx_CI_SemiPeriod_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_DigFltr_MinPulseWidth">DAQmx_CI_SemiPeriod_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#semi-period_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_DigFltr_TimebaseSrc">DAQmx_CI_SemiPeriod_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_DigFltr_TimebaseRate">DAQmx_CI_SemiPeriod_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#semi-period_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_DigSync_Enable">DAQmx_CI_SemiPeriod_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SemiPeriod_StartingEdge">DAQmx_CI_SemiPeriod_StartingEdge</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse">Pulse</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#input_pulse_frequency">Frequency</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_Units">DAQmx_CI_Pulse_Freq_Units</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_frequency_input">Input</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_Term">DAQmx_CI_Pulse_Freq_Term</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_TermCfg">DAQmx_CI_Pulse_Freq_TermCfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_LogicLvlBehavior">DAQmx_CI_Pulse_Freq_LogicLvlBehavior</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_frequency_digital_filter">Digital Filter</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_DigFltr_Enable">DAQmx_CI_Pulse_Freq_DigFltr_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_DigFltr_MinPulseWidth">DAQmx_CI_Pulse_Freq_DigFltr_MinPulseWidth</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_frequency_timebase">Timebase</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_DigFltr_TimebaseSrc">DAQmx_CI_Pulse_Freq_DigFltr_TimebaseSrc</a></li>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_DigFltr_TimebaseRate">DAQmx_CI_Pulse_Freq_DigFltr_TimebaseRate</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_frequency_digital_synchronization">Digital Synchronization</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_DigSync_Enable">DAQmx_CI_Pulse_Freq_DigSync_Enable</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Freq_Start_Edge">DAQmx_CI_Pulse_Freq_Start_Edge</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_time">Time</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_Units">DAQmx_CI_Pulse_Time_Units</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_time_input">Input</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_Term">DAQmx_CI_Pulse_Time_Term</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_TermCfg">DAQmx_CI_Pulse_Time_TermCfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_LogicLvlBehavior">DAQmx_CI_Pulse_Time_LogicLvlBehavior</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_time_digital_filter">Digital Filter</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_DigFltr_Enable">DAQmx_CI_Pulse_Time_DigFltr_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_DigFltr_MinPulseWidth">DAQmx_CI_Pulse_Time_DigFltr_MinPulseWidth</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_time_timebase">Timebase</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_DigFltr_TimebaseSrc">DAQmx_CI_Pulse_Time_DigFltr_TimebaseSrc</a></li>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_DigFltr_TimebaseRate">DAQmx_CI_Pulse_Time_DigFltr_TimebaseRate</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_time_digital_synchronization">Digital Synchronization</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_DigSync_Enable">DAQmx_CI_Pulse_Time_DigSync_Enable</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Time_StartEdge">DAQmx_CI_Pulse_Time_StartEdge</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#input_pulse_ticks">Ticks</a></summary>
+                                                        <ul>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_ticks_input">Input</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_Term">DAQmx_CI_Pulse_Ticks_Term</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_TermCfg">DAQmx_CI_Pulse_Ticks_TermCfg</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_LogicLvlBehavior">DAQmx_CI_Pulse_Ticks_LogicLvlBehavior</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_ticks_digital_filter">Digital Filter</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_DigFltr_Enable">DAQmx_CI_Pulse_Ticks_DigFltr_Enable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_DigFltr_MinPulseWidth">DAQmx_CI_Pulse_Ticks_DigFltr_MinPulseWidth</a></li>
+                                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_ticks_timebase">Timebase</a></summary>
+                                                                                <ul>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_DigFltr_TimebaseSrc">DAQmx_CI_Pulse_Ticks_DigFltr_TimebaseSrc</a></li>
+                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_DigFltr_TimebaseRate">DAQmx_CI_Pulse_Ticks_DigFltr_TimebaseRate</a></li>
+                                                                                </ul></details></li>
+                                                                        </ul></details></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_pulse_ticks_digital_synchronization">Digital Synchronization</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_DigSync_Enable">DAQmx_CI_Pulse_Ticks_DigSync_Enable</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Pulse_Ticks_StartEdge">DAQmx_CI_Pulse_Ticks_StartEdge</a></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_general_properties">General Properties</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_timebase">Counter Input Timebase</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebaseSrc">DAQmx_CI_CtrTimebaseSrc</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebaseRate">DAQmx_CI_CtrTimebaseRate</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebaseActiveEdge">DAQmx_CI_CtrTimebaseActiveEdge</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebase_DigFltr_Enable">DAQmx_CI_CtrTimebase_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebase_DigFltr_MinPulseWidth">DAQmx_CI_CtrTimebase_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_counter_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebase_DigFltr_TimebaseSrc">DAQmx_CI_CtrTimebase_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebase_DigFltr_TimebaseRate">DAQmx_CI_CtrTimebase_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_counter_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebase_DigSync_Enable">DAQmx_CI_CtrTimebase_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_configuration">Input Configuration</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_ThreshVoltage">DAQmx_CI_ThreshVoltage</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_filter">Filter</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Filter_Enable">DAQmx_CI_Filter_Enable</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Filter_Freq">DAQmx_CI_Filter_Freq</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Filter_Response">DAQmx_CI_Filter_Response</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Filter_Order">DAQmx_CI_Filter_Order</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_FilterDelay">DAQmx_CI_FilterDelay</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_FilterDelayUnits">DAQmx_CI_FilterDelayUnits</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_more">More</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Count">DAQmx_CI_Count</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_OutputState">DAQmx_CI_OutputState</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_TCReached">DAQmx_CI_TCReached</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_CtrTimebaseMasterTimebaseDiv">DAQmx_CI_CtrTimebaseMasterTimebaseDiv</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SampClkOverrunBehavior">DAQmx_CI_SampClkOverrunBehavior</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_SampClkOverrunSentinelVal">DAQmx_CI_SampClkOverrunSentinelVal</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_advanced">Advanced</a></summary>
+                                                                <ul>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_input_data_transfer_and_memory">Data Transfer And Memory</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DataXferMech">DAQmx_CI_DataXferMech</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DataXferReqCond">DAQmx_CI_DataXferReqCond</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_UsbXferReqSize">DAQmx_CI_UsbXferReqSize</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_UsbXferReqCount">DAQmx_CI_UsbXferReqCount</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_MemMapEnable">DAQmx_CI_MemMapEnable</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_NumPossiblyInvalidSamps">DAQmx_CI_NumPossiblyInvalidSamps</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_DupCountPrevent">DAQmx_CI_DupCountPrevent</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_Prescaler">DAQmx_CI_Prescaler</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CI_MaxMeasPeriod">DAQmx_CI_MaxMeasPeriod</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output">Counter Output</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_OutputType">DAQmx_CO_OutputType</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_pulse">Pulse</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_IdleState">DAQmx_CO_Pulse_IdleState</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_Term">DAQmx_CO_Pulse_Term</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_pulse_time">Time</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_Time_Units">DAQmx_CO_Pulse_Time_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_HighTime">DAQmx_CO_Pulse_HighTime</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_LowTime">DAQmx_CO_Pulse_LowTime</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_Time_InitialDelay">DAQmx_CO_Pulse_Time_InitialDelay</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#output_pulse_frequency">Frequency</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_DutyCyc">DAQmx_CO_Pulse_DutyCyc</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_Freq_Units">DAQmx_CO_Pulse_Freq_Units</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_Freq">DAQmx_CO_Pulse_Freq</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_Freq_InitialDelay">DAQmx_CO_Pulse_Freq_InitialDelay</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#output_pulse_ticks">Ticks</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_HighTicks">DAQmx_CO_Pulse_HighTicks</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_LowTicks">DAQmx_CO_Pulse_LowTicks</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Pulse_Ticks_InitialDelay">DAQmx_CO_Pulse_Ticks_InitialDelay</a></li>
+                                                        </ul></details></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_general_properties">General Properties</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_timebase">Counter Output Timebase</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebaseSrc">DAQmx_CO_CtrTimebaseSrc</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebaseRate">DAQmx_CO_CtrTimebaseRate</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebaseActiveEdge">DAQmx_CO_CtrTimebaseActiveEdge</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_digital_filter">Digital Filter</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebase_DigFltr_Enable">DAQmx_CO_CtrTimebase_DigFltr_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebase_DigFltr_MinPulseWidth">DAQmx_CO_CtrTimebase_DigFltr_MinPulseWidth</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_counter_timebase">Timebase</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebase_DigFltr_TimebaseSrc">DAQmx_CO_CtrTimebase_DigFltr_TimebaseSrc</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebase_DigFltr_TimebaseRate">DAQmx_CO_CtrTimebase_DigFltr_TimebaseRate</a></li>
+                                                                        </ul></details></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_counter_digital_synchronization">Digital Synchronization</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebase_DigSync_Enable">DAQmx_CO_CtrTimebase_DigSync_Enable</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_more">More</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Count">DAQmx_CO_Count</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_OutputState">DAQmx_CO_OutputState</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_AutoIncrCnt">DAQmx_CO_AutoIncrCnt</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_CtrTimebaseMasterTimebaseDiv">DAQmx_CO_CtrTimebaseMasterTimebaseDiv</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_PulseDone">DAQmx_CO_PulseDone</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_EnableInitialDelayOnRetrigger">DAQmx_CO_EnableInitialDelayOnRetrigger</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_advanced">Advanced</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_ConstrainedGenMode">DAQmx_CO_ConstrainedGenMode</a></li>
+                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#counter_output_data_transfer_and_memory">Data Transfer And Memory</a></summary>
+                                                                        <ul>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_UseOnlyOnBrdMem">DAQmx_CO_UseOnlyOnBrdMem</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_DataXferMech">DAQmx_CO_DataXferMech</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_DataXferReqCond">DAQmx_CO_DataXferReqCond</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_UsbXferReqSize">DAQmx_CO_UsbXferReqSize</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_UsbXferReqCount">DAQmx_CO_UsbXferReqCount</a></li>
+                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_MemMapEnable">DAQmx_CO_MemMapEnable</a></li>
+                                                                        </ul></details></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_Prescaler">DAQmx_CO_Prescaler</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_CO_RdyForNewVal">DAQmx_CO_RdyForNewVal</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#general_properties">General Properties</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_ChanType">DAQmx_ChanType</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_PhysicalChanName">DAQmx_PhysicalChanName</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_ChanDescr">DAQmx_ChanDescr</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_ChanIsGlobal">DAQmx_ChanIsGlobal</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#DAQmx_Chan_SyncUnlockBehavior">DAQmx_Chan_SyncUnlockBehavior</a></li>
+                                        </ul></details>
+                                </blockquote>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
