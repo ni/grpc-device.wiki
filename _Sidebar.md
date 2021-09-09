@@ -721,6 +721,121 @@
                                         </ul></details>
                                 </blockquote>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes">Read Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_RelativeTo">DAQmx_Read_RelativeTo</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_Offset">DAQmx_Read_Offset</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_ChannelsToRead">DAQmx_Read_ChannelsToRead</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_ReadAllAvailSamp">DAQmx_Read_ReadAllAvailSamp</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_AutoStart">DAQmx_Read_AutoStart</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OverWrite">DAQmx_Read_OverWrite</a></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#logging">Logging</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_FilePath">DAQmx_Logging_FilePath</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_Mode">DAQmx_Logging_Mode</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#tdms">Tdms</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_TDMS_GroupName">DAQmx_Logging_TDMS_GroupName</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_TDMS_Operation">DAQmx_Logging_TDMS_Operation</a></li>
+                                                </ul></details></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_Pause">DAQmx_Logging_Pause</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_SampsPerFile">DAQmx_Logging_SampsPerFile</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_FileWriteSize">DAQmx_Logging_FileWriteSize</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_FilePreallocationSize">DAQmx_Logging_FilePreallocationSize</a></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#status">Status</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_CurrReadPos">DAQmx_Read_CurrReadPos</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_AvailSampPerChan">DAQmx_Read_AvailSampPerChan</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_TotalSampPerChanAcquired">DAQmx_Read_TotalSampPerChanAcquired</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#common_mode_range_error">Common Mode Range Error</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_CommonModeRangeErrorChansExist">DAQmx_Read_CommonModeRangeErrorChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_CommonModeRangeErrorChans">DAQmx_Read_CommonModeRangeErrorChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#excitation_fault">Excitation Fault</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_ExcitFaultChansExist">DAQmx_Read_ExcitFaultChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_ExcitFaultChans">DAQmx_Read_ExcitFaultChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#overcurrent">Overcurrent</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OvercurrentChansExist">DAQmx_Read_OvercurrentChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OvercurrentChans">DAQmx_Read_OvercurrentChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#overtemperature">Overtemperature</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OvertemperatureChansExist">DAQmx_Read_OvertemperatureChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OvertemperatureChans">DAQmx_Read_OvertemperatureChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#open_channels">Open Channels</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OpenChansExist">DAQmx_Read_OpenChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OpenChans">DAQmx_Read_OpenChans</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OpenChansDetails">DAQmx_Read_OpenChansDetails</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#open_current_loop">Open Current Loop</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OpenCurrentLoopChansExist">DAQmx_Read_OpenCurrentLoopChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OpenCurrentLoopChans">DAQmx_Read_OpenCurrentLoopChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#open_thermocouple">Open Thermocouple</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OpenThrmcplChansExist">DAQmx_Read_OpenThrmcplChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OpenThrmcplChans">DAQmx_Read_OpenThrmcplChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#overload">Overload</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OverloadedChansExist">DAQmx_Read_OverloadedChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_OverloadedChans">DAQmx_Read_OverloadedChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#input_limits_fault">Input Limits Fault</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_InputLimitsFaultChansExist">DAQmx_Read_InputLimitsFaultChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_InputLimitsFaultChans">DAQmx_Read_InputLimitsFaultChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#phase-locked_loop">Phase-Locked Loop</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_PLL_UnlockedChansExist">DAQmx_Read_PLL_UnlockedChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_PLL_UnlockedChans">DAQmx_Read_PLL_UnlockedChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#power_supply_fault">Power Supply Fault</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_PowerSupplyFaultChansExist">DAQmx_Read_PowerSupplyFaultChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_PowerSupplyFaultChans">DAQmx_Read_PowerSupplyFaultChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#synchronization">Synchronization</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_Sync_UnlockedChansExist">DAQmx_Read_Sync_UnlockedChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_Sync_UnlockedChans">DAQmx_Read_Sync_UnlockedChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#accessory">Accessory</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_AccessoryInsertionOrRemovalDetected">DAQmx_Read_AccessoryInsertionOrRemovalDetected</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_DevsWithInsertedOrRemovedAccessories">DAQmx_Read_DevsWithInsertedOrRemovedAccessories</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#status_advanced">Advanced</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#changedetection">Changedetection</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_ChangeDetect_HasOverflowed">DAQmx_Read_ChangeDetect_HasOverflowed</a></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#advanced">Advanced</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_RawDataWidth">DAQmx_Read_RawDataWidth</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_NumChans">DAQmx_Read_NumChans</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#digital_input">Digital Input</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_DigitalLines_BytesPerChan">DAQmx_Read_DigitalLines_BytesPerChan</a></li>
+                                                </ul></details></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_WaitMode">DAQmx_Read_WaitMode</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_SleepTime">DAQmx_Read_SleepTime</a></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
