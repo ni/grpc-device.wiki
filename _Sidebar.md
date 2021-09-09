@@ -896,6 +896,20 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes#DAQmx_Task_Complete">DAQmx_Task_Complete</a></li>
                                 </ul>
                         </details>
+                                                <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes">Timing Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#sample_quantity">Sample Quantity</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#DAQmx_SampTimingType">DAQmx_SampTimingType</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#sample_clock">Sample Clock</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#handshake">Handshake</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#change_detection">Change Detection</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#on_demand">On Demand</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#implicit">Implicit</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#more">More</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#advanced">Advanced</a></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
