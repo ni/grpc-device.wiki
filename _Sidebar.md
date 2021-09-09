@@ -401,6 +401,7 @@
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes">Channel Attributes</a></summary>
                                 <blockquote>
+                                <ul>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Analog-Input">Analog Input</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Analog-Output">Analog Output</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Digital-Input">Digital Input</a></li>
@@ -408,252 +409,22 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Counter-Input">Counter Input</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Counter-Output">Counter Output</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#general_properties">General Properties</li>
+                                </ul>
                                 </blockquote>
                         </details>
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes">Device Attributes</a></summary>
                                 <ul>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_IsSimulated">DAQmx_Dev_IsSimulated</a></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#identification">Identification</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_ProductCategory">DAQmx_Dev_ProductCategory</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_ProductType">DAQmx_Dev_ProductType</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_ProductNum">DAQmx_Dev_ProductNum</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_SerialNum">DAQmx_Dev_SerialNum</a></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#accessory">Accessory</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_Accessory_ProductTypes">DAQmx_Dev_Accessory_ProductTypes</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_Accessory_ProductNums">DAQmx_Dev_Accessory_ProductNums</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_Accessory_SerialNums">DAQmx_Dev_Accessory_SerialNums</a></li>
-                                                </ul></details></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Carrier_SerialNum">DAQmx_Carrier_SerialNum</a></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#fielddaq">Fielddaq</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_FieldDAQ_DevName">DAQmx_FieldDAQ_DevName</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_FieldDAQ_BankDevNames">DAQmx_FieldDAQ_BankDevNames</a></li>
-                                                </ul></details></li>
-                                        </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#chassis">Chassis</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_Chassis_ModuleDevNames">DAQmx_Dev_Chassis_ModuleDevNames</a></li>
-                                        </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#triggering">Triggering</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AnlgTrigSupported">DAQmx_Dev_AnlgTrigSupported</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DigTrigSupported">DAQmx_Dev_DigTrigSupported</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_TimeTrigSupported">DAQmx_Dev_TimeTrigSupported</a></li>
-                                        </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#i/o_type">I/O Type</a></summary>
-                                        <blockquote>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_input">Analog Input</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_PhysicalChans">DAQmx_Dev_AI_PhysicalChans</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_SupportedMeasTypes">DAQmx_Dev_AI_SupportedMeasTypes</a></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_input_timing">Timing</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_MaxSingleChanRate">DAQmx_Dev_AI_MaxSingleChanRate</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_MaxMultiChanRate">DAQmx_Dev_AI_MaxMultiChanRate</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_MinRate">DAQmx_Dev_AI_MinRate</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_SimultaneousSamplingSupported">DAQmx_Dev_AI_SimultaneousSamplingSupported</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_NumSampTimingEngines">DAQmx_Dev_AI_NumSampTimingEngines</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_SampModes">DAQmx_Dev_AI_SampModes</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_NumSyncPulseSrcs">DAQmx_Dev_AI_NumSyncPulseSrcs</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_input_trigger">Trigger</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_TrigUsage">DAQmx_Dev_AI_TrigUsage</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_input_voltage">Voltage</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_VoltageRngs">DAQmx_Dev_AI_VoltageRngs</a></li>
-                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#voltage_internal_excitation">Internal Excitation</a></summary>
-                                                                <ul>
-                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_VoltageIntExcitDiscreteVals">DAQmx_Dev_AI_VoltageIntExcitDiscreteVals</a></li>
-                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_VoltageIntExcitRangeVals">DAQmx_Dev_AI_VoltageIntExcitRangeVals</a></li>
-                                                                </ul></details></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#charge">Charge</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_ChargeRngs">DAQmx_Dev_AI_ChargeRngs</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_input_current">Current</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_CurrentRngs">DAQmx_Dev_AI_CurrentRngs</a></li>
-                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#current_internal_excitation">Internal Excitation</a></summary>
-                                                                <ul>
-                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_CurrentIntExcitDiscreteVals">DAQmx_Dev_AI_CurrentIntExcitDiscreteVals</a></li>
-                                                                </ul></details></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#bridge">Bridge</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_BridgeRngs">DAQmx_Dev_AI_BridgeRngs</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#resistance">Resistance</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_ResistanceRngs">DAQmx_Dev_AI_ResistanceRngs</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#frequency">Frequency</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_FreqRngs">DAQmx_Dev_AI_FreqRngs</a></li>
-                                                        </ul></details></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_Gains">DAQmx_Dev_AI_Gains</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_Couplings">DAQmx_Dev_AI_Couplings</a></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#filter">Filter</a></summary>
-                                                        <blockquote>
-                                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_low_pass">Analog Low Pass</a></summary>
-                                                                <blockquote>
-                                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_cutoff_frequency">Cutoff Frequency</a></summary>
-                                                                        <ul>
-                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_LowpassCutoffFreqDiscreteVals">DAQmx_Dev_AI_LowpassCutoffFreqDiscreteVals</a></li>
-                                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_LowpassCutoffFreqRangeVals">DAQmx_Dev_AI_LowpassCutoffFreqRangeVals</a></li>
-                                                                        </ul></details>
-                                                                </blockquote></details>
-                                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#digital_filter">Digital Filter</a></summary>
-                                                                <ul>
-                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_AI_DigFltr_Types">DAQmx_AI_DigFltr_Types</a></li>
-                                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#low_pass">Low Pass</a></summary>
-                                                                        <blockquote>
-                                                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#digital_cutoff_frequency">Cutoff Frequency</a></summary>
-                                                                                <ul>
-                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_DigFltr_LowpassCutoffFreqDiscreteVals">DAQmx_Dev_AI_DigFltr_LowpassCutoffFreqDiscreteVals</a></li>
-                                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_DigFltr_LowpassCutoffFreqRangeVals">DAQmx_Dev_AI_DigFltr_LowpassCutoffFreqRangeVals</a></li>
-                                                                                </ul></details>
-                                                                        </blockquote></details></li>
-                                                                </ul></details>
-                                                        </blockquote></details></li>
-                                                </ul></details>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_output">Analog Output</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_PhysicalChans">DAQmx_Dev_AO_PhysicalChans</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_SupportedOutputTypes">DAQmx_Dev_AO_SupportedOutputTypes</a></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_output_timing">Timing</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_MaxRate">DAQmx_Dev_AO_MaxRate</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_MinRate">DAQmx_Dev_AO_MinRate</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_SampClkSupported">DAQmx_Dev_AO_SampClkSupported</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_NumSampTimingEngines">DAQmx_Dev_AO_NumSampTimingEngines</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_SampModes">DAQmx_Dev_AO_SampModes</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_NumSyncPulseSrcs">DAQmx_Dev_AO_NumSyncPulseSrcs</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_output_trigger">Trigger</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_TrigUsage">DAQmx_Dev_AO_TrigUsage</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_output_voltage">Voltage</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_VoltageRngs">DAQmx_Dev_AO_VoltageRngs</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_output_current">Current</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_CurrentRngs">DAQmx_Dev_AO_CurrentRngs</a></li>
-                                                        </ul></details></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AO_Gains">DAQmx_Dev_AO_Gains</a></li>
-                                                </ul></details>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#digital_input">Digital Input</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DI_Lines">DAQmx_Dev_DI_Lines</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DI_Ports">DAQmx_Dev_DI_Ports</a></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#digital_input_timing">Timing</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DI_MaxRate">DAQmx_Dev_DI_MaxRate</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DI_NumSampTimingEngines">DAQmx_Dev_DI_NumSampTimingEngines</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#digital_input_trigger">Trigger</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DI_TrigUsage">DAQmx_Dev_DI_TrigUsage</a></li>
-                                                        </ul></details></li>
-                                                </ul></details>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#digital_output">Digital Output</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DO_Lines">DAQmx_Dev_DO_Lines</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DO_Ports">DAQmx_Dev_DO_Ports</a></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#digital_output_timing">Timing</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DO_MaxRate">DAQmx_Dev_DO_MaxRate</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DO_NumSampTimingEngines">DAQmx_Dev_DO_NumSampTimingEngines</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#digital_output_trigger">Trigger</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DO_TrigUsage">DAQmx_Dev_DO_TrigUsage</a></li>
-                                                        </ul></details></li>
-                                                </ul></details>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#counter_input">Counter Input</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CI_PhysicalChans">DAQmx_Dev_CI_PhysicalChans</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CI_SupportedMeasTypes">DAQmx_Dev_CI_SupportedMeasTypes</a></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#counter_input_trigger">Trigger</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CI_TrigUsage">DAQmx_Dev_CI_TrigUsage</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#counter_input_timing">Timing</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CI_SampClkSupported">DAQmx_Dev_CI_SampClkSupported</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CI_SampModes">DAQmx_Dev_CI_SampModes</a></li>
-                                                        </ul></details></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CI_MaxSize">DAQmx_Dev_CI_MaxSize</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CI_MaxTimebase">DAQmx_Dev_CI_MaxTimebase</a></li>
-                                                </ul></details>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#counter_output">Counter Output</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CO_PhysicalChans">DAQmx_Dev_CO_PhysicalChans</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CO_SupportedOutputTypes">DAQmx_Dev_CO_SupportedOutputTypes</a></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#counter_output_timing">Timing</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CO_SampClkSupported">DAQmx_Dev_CO_SampClkSupported</a></li>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CO_SampModes">DAQmx_Dev_CO_SampModes</a></li>
-                                                        </ul></details></li>
-                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#counter_output_trigger">Trigger</a></summary>
-                                                        <ul>
-                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CO_TrigUsage">DAQmx_Dev_CO_TrigUsage</a></li>
-                                                        </ul></details></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CO_MaxSize">DAQmx_Dev_CO_MaxSize</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CO_MaxTimebase">DAQmx_Dev_CO_MaxTimebase</a></li>
-                                                </ul></details>
-                                        </blockquote></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#teds">TEDS</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_TEDS_HWTEDSSupported">DAQmx_Dev_TEDS_HWTEDSSupported</a></li>
-                                        </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#bus">Bus</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_NumDMAChans">DAQmx_Dev_NumDMAChans</a></li>
-                                        </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#location">Location</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_BusType">DAQmx_Dev_BusType</a></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#pci">Pci</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_PCI_BusNum">DAQmx_Dev_PCI_BusNum</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_PCI_DevNum">DAQmx_Dev_PCI_DevNum</a></li>
-                                                </ul></details></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#pxi">Pxi</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_PXI_ChassisNum">DAQmx_Dev_PXI_ChassisNum</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_PXI_SlotNum">DAQmx_Dev_PXI_SlotNum</a></li>
-                                                </ul></details></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#compactdaq">Compactdaq</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CompactDAQ_ChassisDevName">DAQmx_Dev_CompactDAQ_ChassisDevName</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CompactDAQ_SlotNum">DAQmx_Dev_CompactDAQ_SlotNum</a></li>
-                                                </ul></details></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#compactrio">Compactrio</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CompactRIO_ChassisDevName">DAQmx_Dev_CompactRIO_ChassisDevName</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_CompactRIO_SlotNum">DAQmx_Dev_CompactRIO_SlotNum</a></li>
-                                                </ul></details></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#tcp/ip">Tcp/ip</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_TCPIP_Hostname">DAQmx_Dev_TCPIP_Hostname</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_TCPIP_EthernetIP">DAQmx_Dev_TCPIP_EthernetIP</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_TCPIP_WirelessIP">DAQmx_Dev_TCPIP_WirelessIP</a></li>
-                                                </ul></details></li>
-                                        </ul></details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#identification">Identification</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#chassis">Chassis</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#triggering">Triggering</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#i/o_type">I/O Type</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#teds">TEDS</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#bus">Bus</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#location">Location</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_Terminals">DAQmx_Dev_Terminals</a></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#time">Time</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_NumTimeTrigs">DAQmx_Dev_NumTimeTrigs</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_NumTimestampEngines">DAQmx_Dev_NumTimestampEngines</a></li>
-                                        </ul></details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#time">Time</a></li>
                                 </ul>
                         </details>
                         <details>
