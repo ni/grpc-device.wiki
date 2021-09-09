@@ -400,7 +400,7 @@
                         </details>
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes">Channel Attributes</a></summary>
-				<ul>
+                                <blockquote>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Analog-Input">Analog Input</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Analog-Output">Analog Output</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Digital-Input">Digital Input</a></li>
@@ -408,7 +408,7 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Counter-Input">Counter Input</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Counter-Output">Counter Output</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#general_properties">General Properties</li>
-				</ul>
+                                </blockquote>
                         </details>
                                 </blockquote>
                         </details>
