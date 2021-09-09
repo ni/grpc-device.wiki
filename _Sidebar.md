@@ -398,6 +398,18 @@
                                         </ul></details>
                                 </blockquote>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes">Channel Attributes</a></summary>
+				<ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Analog-Input">Analog Input</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Analog-Output">Analog Output</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Digital-Input">Digital Input</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Digital-Output">Digital Output</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Counter-Input">Counter Input</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Counter-Output">Counter Output</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes#general_properties">General Properties</li>
+				</ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
