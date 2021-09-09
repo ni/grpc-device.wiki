@@ -1299,3 +1299,7 @@
       - [DAQmx\_Exported\_SyncPulseEvent\_OutputTerm](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_SyncPulseEvent_OutputTerm)
     - [Watchdog Timer Expired Event](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#watchdog_timer_expired_event)
       - [DAQmx\_Exported\_WatchdogExpiredEvent\_OutputTerm](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_WatchdogExpiredEvent_OutputTerm)
+- [Persisted Channel Attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes)
+  - [DAQmx\_PersistedChan\_Author](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes#DAQmx_PersistedChan_Author)
+  - [DAQmx\_PersistedChan\_AllowInteractiveEditing](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes#DAQmx_PersistedChan_AllowInteractiveEditing)
+  - [DAQmx\_PersistedChan\_AllowInteractiveDeletion](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes#DAQmx_PersistedChan_AllowInteractiveDeletion)

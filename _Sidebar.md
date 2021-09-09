@@ -828,6 +828,14 @@
                                         </blockquote></details>
                                 </blockquote>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes">Persisted Channel Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes#DAQmx_PersistedChan_Author">DAQmx_PersistedChan_Author</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes#DAQmx_PersistedChan_AllowInteractiveEditing">DAQmx_PersistedChan_AllowInteractiveEditing</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes#DAQmx_PersistedChan_AllowInteractiveDeletion">DAQmx_PersistedChan_AllowInteractiveDeletion</a></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
