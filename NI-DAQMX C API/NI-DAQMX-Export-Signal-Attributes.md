@@ -1,6 +1,6 @@
 # Export Signal Attributes
   - [**Clocks**](#clocks)
-    - [**Ai Convert Clock**](#ai_convert_clock)
+    - [**AI Convert Clock**](#ai_convert_clock)
       - [**DAQmx\_Exported\_AIConvClk\_OutputTerm**](#DAQmx_Exported_AIConvClk_OutputTerm)
       - [**Pulse**](#ai_convert_clock_pulse)
         - [**DAQmx\_Exported\_AIConvClk\_Pulse\_Polarity**](#DAQmx_Exported_AIConvClk_Pulse_Polarity)
@@ -44,7 +44,7 @@
       - [**Pulse**](#advance_complete_pulse)
         - [**DAQmx\_Exported\_AdvCmpltEvent\_Pulse\_Polarity**](#DAQmx_Exported_AdvCmpltEvent_Pulse_Polarity)
         - [**DAQmx\_Exported\_AdvCmpltEvent\_Pulse\_Width**](#DAQmx_Exported_AdvCmpltEvent_Pulse_Width)
-    - [**Ai Hold Complete Event**](#ai_hold_complete_event)
+    - [**AI Hold Complete Event**](#ai_hold_complete_event)
       - [**DAQmx\_Exported\_AIHoldCmpltEvent\_OutputTerm**](#DAQmx_Exported_AIHoldCmpltEvent_OutputTerm)
       - [**Pulse**](#ai_hold_complete_pulse)
         - [**DAQmx\_Exported\_AIHoldCmpltEvent\_PulsePolarity**](#DAQmx_Exported_AIHoldCmpltEvent_PulsePolarity)
@@ -90,7 +90,7 @@
       - [**DAQmx\_Exported\_WatchdogExpiredEvent\_OutputTerm**](#DAQmx_Exported_WatchdogExpiredEvent_OutputTerm)
 # Clocks
 
-# Ai Convert Clock
+# AI Convert Clock
 
 # **DAQmx\_Exported\_AIConvClk\_OutputTerm**
 
@@ -102,7 +102,7 @@ You can get/set/reset this attribute using:
 `  `DAQmxGetExportedSignalAttribute
 `  `DAQmxSetExportedSignalAttribute
 `  `DAQmxResetExportedSignalAttribute
-# Ai Convert Clock Pulse
+# AI Convert Clock Pulse
 
 # **DAQmx\_Exported\_AIConvClk\_Pulse\_Polarity**
 
@@ -421,7 +421,7 @@ You can get/set/reset this attribute using:
 `  `DAQmxGetExportedSignalAttribute
 `  `DAQmxSetExportedSignalAttribute
 `  `DAQmxResetExportedSignalAttribute
-# Ai Hold Complete Event
+# AI Hold Complete Event
 
 # **DAQmx\_Exported\_AIHoldCmpltEvent\_OutputTerm**
 
@@ -433,7 +433,7 @@ You can get/set/reset this attribute using:
 `  `DAQmxGetExportedSignalAttribute
 `  `DAQmxSetExportedSignalAttribute
 `  `DAQmxResetExportedSignalAttribute
-# Ai Hold Complete Pulse
+# AI Hold Complete Pulse
 
 # **DAQmx\_Exported\_AIHoldCmpltEvent\_PulsePolarity**
 

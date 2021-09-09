@@ -430,7 +430,7 @@
                                 <blockquote>
                                         <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#clocks">Clocks</a></summary>
                                         <blockquote>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_convert_clock">Ai Convert Clock</a></summary>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_convert_clock">AI Convert Clock</a></summary>
                                                 <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AIConvClk_OutputTerm">DAQmx_Exported_AIConvClk_OutputTerm</a></li>
                                                         <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_convert_clock_pulse">Pulse</a></summary>
@@ -514,7 +514,7 @@
                                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvCmpltEvent_Pulse_Width">DAQmx_Exported_AdvCmpltEvent_Pulse_Width</a></li>
                                                         </ul></details></li>
                                                 </ul></details>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_hold_complete_event">Ai Hold Complete Event</a></summary>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_hold_complete_event">AI Hold Complete Event</a></summary>
                                                 <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AIHoldCmpltEvent_OutputTerm">DAQmx_Exported_AIHoldCmpltEvent_OutputTerm</a></li>
                                                         <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_hold_complete_pulse">Pulse</a></summary>
