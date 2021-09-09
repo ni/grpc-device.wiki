@@ -896,7 +896,7 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes#DAQmx_Task_Complete">DAQmx_Task_Complete</a></li>
                                 </ul>
                         </details>
-                                                <details>
+                        <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes">Timing Attributes</a></summary>
                                 <ul>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#sample_quantity">Sample Quantity</a></li>
@@ -908,6 +908,15 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#implicit">Implicit</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#more">More</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Timing-Attributes#advanced">Advanced</a></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Trigger-Attributes">Trigger Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Trigger-Attributes#start">Start</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Trigger-Attributes#reference">Reference</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Trigger-Attributes#more">More</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Trigger-Attributes#advanced">Advanced</a></li>
                                 </ul>
                         </details>
                                 </blockquote>
