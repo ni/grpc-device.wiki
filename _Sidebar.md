@@ -656,6 +656,178 @@
                                         </ul></details></li>
                                 </ul>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes">Export Signal Attributes</a></summary>
+                                <blockquote>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#clocks">Clocks</a></summary>
+                                        <blockquote>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_convert_clock">Ai Convert Clock</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AIConvClk_OutputTerm">DAQmx_Exported_AIConvClk_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_convert_clock_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AIConvClk_Pulse_Polarity">DAQmx_Exported_AIConvClk_Pulse_Polarity</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#10mhz_reference_clock">10mhz Reference Clock</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_10MHzRefClk_OutputTerm">DAQmx_Exported_10MHzRefClk_OutputTerm</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#20mhz_timebase">20mhz Timebase</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_20MHzTimebase_OutputTerm">DAQmx_Exported_20MHzTimebase_OutputTerm</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#sample_clock">Sample Clock</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_SampClk_OutputBehavior">DAQmx_Exported_SampClk_OutputBehavior</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_SampClk_OutputTerm">DAQmx_Exported_SampClk_OutputTerm</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_SampClk_DelayOffset">DAQmx_Exported_SampClk_DelayOffset</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#sample_clock_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_SampClk_Pulse_Polarity">DAQmx_Exported_SampClk_Pulse_Polarity</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#sample_clock_timebase">Sample Clock Timebase</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_SampClkTimebase_OutputTerm">DAQmx_Exported_SampClkTimebase_OutputTerm</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#divided_sample_clock_timebase">Divided Sample Clock Timebase</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_DividedSampClkTimebase_OutputTerm">DAQmx_Exported_DividedSampClkTimebase_OutputTerm</a></li>
+                                                </ul></details>
+                                        </blockquote></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#triggers">Triggers</a></summary>
+                                        <blockquote>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#advance_trigger">Advance Trigger</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvTrig_OutputTerm">DAQmx_Exported_AdvTrig_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#advance_trigger_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvTrig_Pulse_Polarity">DAQmx_Exported_AdvTrig_Pulse_Polarity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvTrig_Pulse_WidthUnits">DAQmx_Exported_AdvTrig_Pulse_WidthUnits</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvTrig_Pulse_Width">DAQmx_Exported_AdvTrig_Pulse_Width</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#pause_trigger">Pause Trigger</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_PauseTrig_OutputTerm">DAQmx_Exported_PauseTrig_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#pause_trigger_level">Level</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_PauseTrig_Lvl_ActiveLvl">DAQmx_Exported_PauseTrig_Lvl_ActiveLvl</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#reference_trigger">Reference Trigger</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_RefTrig_OutputTerm">DAQmx_Exported_RefTrig_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#reference_trigger_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_RefTrig_Pulse_Polarity">DAQmx_Exported_RefTrig_Pulse_Polarity</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#start_trigger">Start Trigger</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_StartTrig_OutputTerm">DAQmx_Exported_StartTrig_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#start_trigger_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_StartTrig_Pulse_Polarity">DAQmx_Exported_StartTrig_Pulse_Polarity</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                        </blockquote></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#events">Events</a></summary>
+                                        <blockquote>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#advance_complete_event">Advance Complete Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvCmpltEvent_OutputTerm">DAQmx_Exported_AdvCmpltEvent_OutputTerm</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvCmpltEvent_Delay">DAQmx_Exported_AdvCmpltEvent_Delay</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#advance_complete_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvCmpltEvent_Pulse_Polarity">DAQmx_Exported_AdvCmpltEvent_Pulse_Polarity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AdvCmpltEvent_Pulse_Width">DAQmx_Exported_AdvCmpltEvent_Pulse_Width</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_hold_complete_event">Ai Hold Complete Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AIHoldCmpltEvent_OutputTerm">DAQmx_Exported_AIHoldCmpltEvent_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ai_hold_complete_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_AIHoldCmpltEvent_PulsePolarity">DAQmx_Exported_AIHoldCmpltEvent_PulsePolarity</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#change_detection_event">Change Detection Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_ChangeDetectEvent_OutputTerm">DAQmx_Exported_ChangeDetectEvent_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#change_detection_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_ChangeDetectEvent_Pulse_Polarity">DAQmx_Exported_ChangeDetectEvent_Pulse_Polarity</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#counter_output_event">Counter Output Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_CtrOutEvent_OutputTerm">DAQmx_Exported_CtrOutEvent_OutputTerm</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_CtrOutEvent_OutputBehavior">DAQmx_Exported_CtrOutEvent_OutputBehavior</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#counter_output_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_CtrOutEvent_Pulse_Polarity">DAQmx_Exported_CtrOutEvent_Pulse_Polarity</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#toggle">Toggle</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_CtrOutEvent_Toggle_IdleState">DAQmx_Exported_CtrOutEvent_Toggle_IdleState</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#handshake_event">Handshake Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_HshkEvent_OutputTerm">DAQmx_Exported_HshkEvent_OutputTerm</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_HshkEvent_OutputBehavior">DAQmx_Exported_HshkEvent_OutputBehavior</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_HshkEvent_Delay">DAQmx_Exported_HshkEvent_Delay</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#interlocked">Interlocked</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_HshkEvent_Interlocked_AssertedLvl">DAQmx_Exported_HshkEvent_Interlocked_AssertedLvl</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_HshkEvent_Interlocked_AssertOnStart">DAQmx_Exported_HshkEvent_Interlocked_AssertOnStart</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_HshkEvent_Interlocked_DeassertDelay">DAQmx_Exported_HshkEvent_Interlocked_DeassertDelay</a></li>
+                                                        </ul></details></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#handshake_event_pulse">Pulse</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_HshkEvent_Pulse_Polarity">DAQmx_Exported_HshkEvent_Pulse_Polarity</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_HshkEvent_Pulse_Width">DAQmx_Exported_HshkEvent_Pulse_Width</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ready_for_transfer_event">Ready For Transfer Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_RdyForXferEvent_OutputTerm">DAQmx_Exported_RdyForXferEvent_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ready_for_transfer_level">Level</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_RdyForXferEvent_Lvl_ActiveLvl">DAQmx_Exported_RdyForXferEvent_Lvl_ActiveLvl</a></li>
+                                                        </ul></details></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_RdyForXferEvent_DeassertCond">DAQmx_Exported_RdyForXferEvent_DeassertCond</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_RdyForXferEvent_DeassertCondCustomThreshold">DAQmx_Exported_RdyForXferEvent_DeassertCondCustomThreshold</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#data_active_event">Data Active Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_DataActiveEvent_OutputTerm">DAQmx_Exported_DataActiveEvent_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#data_active_level">Level</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_DataActiveEvent_Lvl_ActiveLvl">DAQmx_Exported_DataActiveEvent_Lvl_ActiveLvl</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ready_for_start_event">Ready For Start Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_RdyForStartEvent_OutputTerm">DAQmx_Exported_RdyForStartEvent_OutputTerm</a></li>
+                                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#ready_for_start_level">Level</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_RdyForStartEvent_Lvl_ActiveLvl">DAQmx_Exported_RdyForStartEvent_Lvl_ActiveLvl</a></li>
+                                                        </ul></details></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#synchronization_pulse_event">Synchronization Pulse Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_SyncPulseEvent_OutputTerm">DAQmx_Exported_SyncPulseEvent_OutputTerm</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#watchdog_timer_expired_event">Watchdog Timer Expired Event</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Export-Signal-Attributes#DAQmx_Exported_WatchdogExpiredEvent_OutputTerm">DAQmx_Exported_WatchdogExpiredEvent_OutputTerm</a></li>
+                                                </ul></details>
+                                        </blockquote></details>
+                                </blockquote>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
