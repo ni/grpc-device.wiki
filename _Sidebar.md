@@ -836,6 +836,22 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Channel-Attributes#DAQmx_PersistedChan_AllowInteractiveDeletion">DAQmx_PersistedChan_AllowInteractiveDeletion</a></li>
                                 </ul>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Scale-Attributes">Persisted Scale Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Scale-Attributes#DAQmx_PersistedScale_Author">DAQmx_PersistedScale_Author</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Scale-Attributes#DAQmx_PersistedScale_AllowInteractiveEditing">DAQmx_PersistedScale_AllowInteractiveEditing</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Scale-Attributes#DAQmx_PersistedScale_AllowInteractiveDeletion">DAQmx_PersistedScale_AllowInteractiveDeletion</a></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Task-Attributes">Persisted Task Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Task-Attributes#DAQmx_PersistedTask_Author">DAQmx_PersistedTask_Author</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Task-Attributes#DAQmx_PersistedTask_AllowInteractiveEditing">DAQmx_PersistedTask_AllowInteractiveEditing</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Task-Attributes#DAQmx_PersistedTask_AllowInteractiveDeletion">DAQmx_PersistedTask_AllowInteractiveDeletion</a></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
