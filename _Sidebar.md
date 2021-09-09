@@ -852,6 +852,106 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Persisted-Task-Attributes#DAQmx_PersistedTask_AllowInteractiveDeletion">DAQmx_PersistedTask_AllowInteractiveDeletion</a></li>
                                 </ul>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes">Physical Channel Attributes</a></summary>
+                                <blockquote>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#analog_input">Analog Input</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_SupportedMeasTypes">DAQmx_PhysicalChan_AI_SupportedMeasTypes</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#input_configuration">Input Configuration</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_TermCfgs">DAQmx_PhysicalChan_AI_TermCfgs</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_InputSrcs">DAQmx_PhysicalChan_AI_InputSrcs</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#signal_conditioning">Signal Conditioning</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#sensor_power">Sensor Power</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_SensorPower_Types">DAQmx_PhysicalChan_AI_SensorPower_Types</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_SensorPower_VoltageRangeVals">DAQmx_PhysicalChan_AI_SensorPower_VoltageRangeVals</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#power_control">Power Control</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_PowerControl_Voltage">DAQmx_PhysicalChan_AI_PowerControl_Voltage</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_PowerControl_Enable">DAQmx_PhysicalChan_AI_PowerControl_Enable</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_PowerControl_Type">DAQmx_PhysicalChan_AI_PowerControl_Type</a></li>
+                                                                </ul></details></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#status">Status</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_SensorPower_OpenChan">DAQmx_PhysicalChan_AI_SensorPower_OpenChan</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AI_SensorPower_Overcurrent">DAQmx_PhysicalChan_AI_SensorPower_Overcurrent</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#analog_output">Analog Output</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AO_SupportedOutputTypes">DAQmx_PhysicalChan_AO_SupportedOutputTypes</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AO_SupportedPowerUpOutputTypes">DAQmx_PhysicalChan_AO_SupportedPowerUpOutputTypes</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#output_configuration">Output Configuration</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AO_TermCfgs">DAQmx_PhysicalChan_AO_TermCfgs</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#advanced">Advanced</a></summary>
+                                                <blockquote>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#manual_control">Manual Control</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AO_ManualControlEnable">DAQmx_PhysicalChan_AO_ManualControlEnable</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AO_ManualControl_ShortDetected">DAQmx_PhysicalChan_AO_ManualControl_ShortDetected</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AO_ManualControlAmplitude">DAQmx_PhysicalChan_AO_ManualControlAmplitude</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_AO_ManualControlFreq">DAQmx_PhysicalChan_AO_ManualControlFreq</a></li>
+                                                        </ul></details>
+                                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#power_amplifier">Power Amplifier</a></summary>
+                                                        <ul>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_AO_PowerAmp_ChannelEnable">DAQmx_AO_PowerAmp_ChannelEnable</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_AO_PowerAmp_ScalingCoeff">DAQmx_AO_PowerAmp_ScalingCoeff</a></li>
+                                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_AO_PowerAmp_Overcurrent">DAQmx_AO_PowerAmp_Overcurrent</a></li>
+                                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#calibration">Calibration</a></summary>
+                                                                <ul>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_AO_PowerAmp_Gain">DAQmx_AO_PowerAmp_Gain</a></li>
+                                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_AO_PowerAmp_Offset">DAQmx_AO_PowerAmp_Offset</a></li>
+                                                                </ul></details></li>
+                                                        </ul></details>
+                                                </blockquote></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#digital_input">Digital Input</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_DI_PortWidth">DAQmx_PhysicalChan_DI_PortWidth</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#input_timing">Timing</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_DI_SampClkSupported">DAQmx_PhysicalChan_DI_SampClkSupported</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_DI_SampModes">DAQmx_PhysicalChan_DI_SampModes</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_DI_ChangeDetectSupported">DAQmx_PhysicalChan_DI_ChangeDetectSupported</a></li>
+                                                </ul></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#digital_output">Digital Output</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_DO_PortWidth">DAQmx_PhysicalChan_DO_PortWidth</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#output_timing">Timing</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_DO_SampClkSupported">DAQmx_PhysicalChan_DO_SampClkSupported</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_DO_SampModes">DAQmx_PhysicalChan_DO_SampModes</a></li>
+                                                </ul></details></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#counter_input">Counter Input</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_CI_SupportedMeasTypes">DAQmx_PhysicalChan_CI_SupportedMeasTypes</a></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#counter_output">Counter Output</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_CO_SupportedOutputTypes">DAQmx_PhysicalChan_CO_SupportedOutputTypes</a></li>
+                                        </ul></details>
+                                        <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#teds">TEDS</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_TEDS_MfgID">DAQmx_PhysicalChan_TEDS_MfgID</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_TEDS_ModelNum">DAQmx_PhysicalChan_TEDS_ModelNum</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_TEDS_SerialNum">DAQmx_PhysicalChan_TEDS_SerialNum</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_TEDS_VersionNum">DAQmx_PhysicalChan_TEDS_VersionNum</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_TEDS_VersionLetter">DAQmx_PhysicalChan_TEDS_VersionLetter</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_TEDS_BitStream">DAQmx_PhysicalChan_TEDS_BitStream</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Physical-Channel-Attributes#DAQmx_PhysicalChan_TEDS_TemplateIDs">DAQmx_PhysicalChan_TEDS_TemplateIDs</a></li>
+                                        </ul></details>
+                                </blockquote>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
