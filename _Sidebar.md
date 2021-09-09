@@ -734,7 +734,7 @@
                                         <ul>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_FilePath">DAQmx_Logging_FilePath</a></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_Mode">DAQmx_Logging_Mode</a></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#tdms">Tdms</a></summary>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#tdms">TDMS</a></summary>
                                                 <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_TDMS_GroupName">DAQmx_Logging_TDMS_GroupName</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Logging_TDMS_Operation">DAQmx_Logging_TDMS_Operation</a></li>
@@ -833,6 +833,37 @@
                                                 </ul></details></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_WaitMode">DAQmx_Read_WaitMode</a></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Read-Attributes#DAQmx_Read_SleepTime">DAQmx_Read_SleepTime</a></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes">Scale Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Descr">DAQmx_Scale_Descr</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_ScaledUnits">DAQmx_Scale_ScaledUnits</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_PreScaledUnits">DAQmx_Scale_PreScaledUnits</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Type">DAQmx_Scale_Type</a></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#linear">Linear</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Lin_Slope">DAQmx_Scale_Lin_Slope</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Lin_YIntercept">DAQmx_Scale_Lin_YIntercept</a></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#map">Map</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Map_ScaledMax">DAQmx_Scale_Map_ScaledMax</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Map_PreScaledMax">DAQmx_Scale_Map_PreScaledMax</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Map_ScaledMin">DAQmx_Scale_Map_ScaledMin</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Map_PreScaledMin">DAQmx_Scale_Map_PreScaledMin</a></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#polynomial">Polynomial</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Poly_ForwardCoeff">DAQmx_Scale_Poly_ForwardCoeff</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Poly_ReverseCoeff">DAQmx_Scale_Poly_ReverseCoeff</a></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#table">Table</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Table_ScaledVals">DAQmx_Scale_Table_ScaledVals</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Scale-Attributes#DAQmx_Scale_Table_PreScaledVals">DAQmx_Scale_Table_PreScaledVals</a></li>
                                         </ul></details></li>
                                 </ul>
                         </details>
