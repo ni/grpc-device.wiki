@@ -867,6 +867,24 @@
                                         </ul></details></li>
                                 </ul>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes">System Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#DAQmx_Sys_GlobalChans">DAQmx_Sys_GlobalChans</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#DAQmx_Sys_Scales">DAQmx_Sys_Scales</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#DAQmx_Sys_Tasks">DAQmx_Sys_Tasks</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#DAQmx_Sys_DevNames">DAQmx_Sys_DevNames</a></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#system">System</a></summary>
+                                        <blockquote>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#ni-daq_version">NI-DAQ Version</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#DAQmx_Sys_NIDAQMajorVersion">DAQmx_Sys_NIDAQMajorVersion</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#DAQmx_Sys_NIDAQMinorVersion">DAQmx_Sys_NIDAQMinorVersion</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-System-Attributes#DAQmx_Sys_NIDAQUpdateVersion">DAQmx_Sys_NIDAQUpdateVersion</a></li>
+                                                </ul></details>
+                                        </blockquote></details></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
