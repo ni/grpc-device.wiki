@@ -885,6 +885,17 @@
                                         </blockquote></details></li>
                                 </ul>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes">Task Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes#DAQmx_Task_Name">DAQmx_Task_Name</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes#DAQmx_Task_Channels">DAQmx_Task_Channels</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes#DAQmx_Task_NumChans">DAQmx_Task_NumChans</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes#DAQmx_Task_Devices">DAQmx_Task_Devices</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes#DAQmx_Task_NumDevices">DAQmx_Task_NumDevices</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Attributes#DAQmx_Task_Complete">DAQmx_Task_Complete</a></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
