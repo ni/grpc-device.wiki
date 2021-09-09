@@ -443,7 +443,7 @@
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DigTrigSupported">DAQmx_Dev_DigTrigSupported</a></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_TimeTrigSupported">DAQmx_Dev_TimeTrigSupported</a></li>
                                         </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#i/o_type">I/o Type</a></summary>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#i/o_type">I/O Type</a></summary>
                                         <blockquote>
                                                 <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_input">Analog Input</a></summary>
                                                 <ul>

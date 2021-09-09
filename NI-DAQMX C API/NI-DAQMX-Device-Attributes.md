@@ -19,7 +19,7 @@
     - [**DAQmx\_Dev\_AnlgTrigSupported**](#DAQmx_Dev_AnlgTrigSupported)
     - [**DAQmx\_Dev\_DigTrigSupported**](#DAQmx_Dev_DigTrigSupported)
     - [**DAQmx\_Dev\_TimeTrigSupported**](#DAQmx_Dev_TimeTrigSupported)
-  - [**I/o Type**](#i/o_type)
+  - [**I/O Type**](#i/o_type)
     - [**Analog Input**](#analog_input)
       - [**DAQmx\_Dev\_AI\_PhysicalChans**](#DAQmx_Dev_AI_PhysicalChans)
       - [**DAQmx\_Dev\_AI\_SupportedMeasTypes**](#DAQmx_Dev_AI_SupportedMeasTypes)
@@ -314,7 +314,7 @@ You can get this attribute using:
 
 You can get this attribute using: 
 `  `DAQmxGetDeviceAttribute
-# I/o Type
+# I/O Type
 
 # Analog Input
 

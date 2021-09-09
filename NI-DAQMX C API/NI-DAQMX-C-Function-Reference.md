@@ -1086,7 +1086,7 @@
     - [DAQmx\_Dev\_AnlgTrigSupported](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AnlgTrigSupported)
     - [DAQmx\_Dev\_DigTrigSupported](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_DigTrigSupported)
     - [DAQmx\_Dev\_TimeTrigSupported](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_TimeTrigSupported)
-  - [I/o Type](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#i/o_type)
+  - [I/O Type](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#i/o_type)
     - [Analog Input](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#analog_input)
       - [DAQmx\_Dev\_AI\_PhysicalChans](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_PhysicalChans)
       - [DAQmx\_Dev\_AI\_SupportedMeasTypes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Device-Attributes#DAQmx_Dev_AI_SupportedMeasTypes)
