@@ -21,7 +21,14 @@
                 <details>
                         <summary><a href="NI-DAQMX-C-Function-Reference">NI-DAQmx</a></summary>
                         <blockquote>
-<details>
+                        <details>
+                                <summary>General Documentation</summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes">Getting and Setting Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Using-Callback-Functions">Using Callback Functions</a></li>
+                                </ul>
+                        </details>
+                        <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control">Task Configuration And Control</a></summary>
                                 <ul>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxAddGlobalChansToTask">DAQmxAddGlobalChansToTask</a></li>
@@ -356,9 +363,6 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling#DAQmxGetErrorString">DAQmxGetErrorString</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling#DAQmxGetExtendedErrorInfo">DAQmxGetExtendedErrorInfo</a></li>
                                 </ul>
-                        </details>
-                        <details>
-                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes">Getting and Setting Attributes</a></summary>
                         </details>
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes">Buffer Attributes</a></summary>

@@ -1,4 +1,10 @@
 ## C API Functions
+
+General documentation:
+- [Getting and Setting Attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes)
+- [Using Callback Functions](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Using-Callback-Functions)
+
+Functions and attributes:
 - [Task Configuration And Control](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control)
   - [DAQmxAddGlobalChansToTask](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxAddGlobalChansToTask)
   - [DAQmxClearTask](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxClearTask)
