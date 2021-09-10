@@ -357,7 +357,11 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Error-Handling#DAQmxGetExtendedErrorInfo">DAQmxGetExtendedErrorInfo</a></li>
                                 </ul>
                         </details>
-                                                <details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/
+                                NI-DAQMX-Getting-And-Setting-Attributes">Getting and Setting Attributes</a></summary>
+                        </details>
+                        <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes">Buffer Attributes</a></summary>
                                 <blockquote>
                                         <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes#input">Input</a></summary>
