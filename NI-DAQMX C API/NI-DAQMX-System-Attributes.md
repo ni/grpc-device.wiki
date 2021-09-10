@@ -1,4 +1,7 @@
 # System Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_Sys\_GlobalChans**](#DAQmx_Sys_GlobalChans)
   - [**DAQmx\_Sys\_Scales**](#DAQmx_Sys_Scales)
   - [**DAQmx\_Sys\_Tasks**](#DAQmx_Sys_Tasks)

@@ -1,5 +1,7 @@
 # Channel Attributes - Counter Output
 
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_CO\_OutputType**](#DAQmx_CO_OutputType)
   - [**Pulse**](#counter_output_pulse)
     - [**DAQmx\_CO\_Pulse\_IdleState**](#DAQmx_CO_Pulse_IdleState)

@@ -1,4 +1,7 @@
 # Write Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_Write\_RelativeTo**](#DAQmx_Write_RelativeTo)
   - [**DAQmx\_Write\_Offset**](#DAQmx_Write_Offset)
   - [**DAQmx\_Write\_RegenMode**](#DAQmx_Write_RegenMode)

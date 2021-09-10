@@ -1,4 +1,7 @@
 # Channel Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**Analog Input**](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Analog-Input)
   - [**Analog Output**](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Analog-Output)
   - [**Digital Input**](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Channel-Attributes-Digital-Input)

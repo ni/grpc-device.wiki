@@ -1,4 +1,7 @@
 # Device Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_Dev\_IsSimulated**](#DAQmx_Dev_IsSimulated)
   - [**Identification**](#identification)
     - [**DAQmx\_Dev\_ProductCategory**](#DAQmx_Dev_ProductCategory)

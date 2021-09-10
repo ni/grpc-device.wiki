@@ -1,4 +1,7 @@
 # Channel Attributes - Counter Input
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_CI\_Max**](#DAQmx_CI_Max)
   - [**DAQmx\_CI\_Min**](#DAQmx_CI_Min)
   - [**DAQmx\_CI\_CustomScaleName**](#DAQmx_CI_CustomScaleName)

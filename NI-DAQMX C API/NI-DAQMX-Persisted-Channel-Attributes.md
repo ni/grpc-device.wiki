@@ -1,4 +1,7 @@
 # Persisted Channel Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_PersistedChan\_Author**](#DAQmx_PersistedChan_Author)
   - [**DAQmx\_PersistedChan\_AllowInteractiveEditing**](#DAQmx_PersistedChan_AllowInteractiveEditing)
   - [**DAQmx\_PersistedChan\_AllowInteractiveDeletion**](#DAQmx_PersistedChan_AllowInteractiveDeletion)

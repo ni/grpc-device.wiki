@@ -1,4 +1,7 @@
 # Channel Attributes - Analog Input
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_AI\_Max**](#DAQmx_AI_Max)
   - [**DAQmx\_AI\_Min**](#DAQmx_AI_Min)
   - [**DAQmx\_AI\_CustomScaleName**](#DAQmx_AI_CustomScaleName)

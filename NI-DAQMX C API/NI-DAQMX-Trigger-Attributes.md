@@ -1,4 +1,7 @@
 # Trigger Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**Start**](#start)
     - [**DAQmx\_StartTrig\_Type**](#DAQmx_StartTrig_Type)
     - [**DAQmx\_StartTrig\_Term**](#DAQmx_StartTrig_Term)

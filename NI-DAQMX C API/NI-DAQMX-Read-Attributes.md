@@ -1,4 +1,7 @@
 # Read Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_Read\_RelativeTo**](#DAQmx_Read_RelativeTo)
   - [**DAQmx\_Read\_Offset**](#DAQmx_Read_Offset)
   - [**DAQmx\_Read\_ChannelsToRead**](#DAQmx_Read_ChannelsToRead)

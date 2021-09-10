@@ -1,4 +1,7 @@
 # Channel Attributes - Digital Input
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_DI\_InvertLines**](#DAQmx_DI_InvertLines)
   - [**DAQmx\_DI\_NumLines**](#DAQmx_DI_NumLines)
   - [**Digital Filter**](#digital_input_digital_filter)

@@ -1,4 +1,7 @@
 # Timing Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**Sample Quantity**](#sample_quantity)
     - [**DAQmx\_SampQuant\_SampMode**](#DAQmx_SampQuant_SampMode)
     - [**DAQmx\_SampQuant\_SampPerChan**](#DAQmx_SampQuant_SampPerChan)

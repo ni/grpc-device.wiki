@@ -1,4 +1,7 @@
 # Persisted Task Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_PersistedTask\_Author**](#DAQmx_PersistedTask_Author)
   - [**DAQmx\_PersistedTask\_AllowInteractiveEditing**](#DAQmx_PersistedTask_AllowInteractiveEditing)
   - [**DAQmx\_PersistedTask\_AllowInteractiveDeletion**](#DAQmx_PersistedTask_AllowInteractiveDeletion)

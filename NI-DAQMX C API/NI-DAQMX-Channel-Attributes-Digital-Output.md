@@ -1,4 +1,7 @@
 # Channel Attributes - Digital Output
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_DO\_OutputDriveType**](#DAQmx_DO_OutputDriveType)
   - [**DAQmx\_DO\_InvertLines**](#DAQmx_DO_InvertLines)
   - [**DAQmx\_DO\_NumLines**](#DAQmx_DO_NumLines)

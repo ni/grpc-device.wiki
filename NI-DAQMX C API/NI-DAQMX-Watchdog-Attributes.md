@@ -1,4 +1,7 @@
 # Watchdog Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_Watchdog\_Timeout**](#DAQmx_Watchdog_Timeout)
   - [**Expiration Trigger**](#expiration_trigger)
     - [**DAQmx\_WatchdogExpirTrig\_Type**](#DAQmx_WatchdogExpirTrig_Type)

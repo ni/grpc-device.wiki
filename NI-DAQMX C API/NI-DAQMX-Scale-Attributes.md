@@ -1,4 +1,7 @@
 # Scale Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_Scale\_Descr**](#DAQmx_Scale_Descr)
   - [**DAQmx\_Scale\_ScaledUnits**](#DAQmx_Scale_ScaledUnits)
   - [**DAQmx\_Scale\_PreScaledUnits**](#DAQmx_Scale_PreScaledUnits)

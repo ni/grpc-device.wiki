@@ -1,4 +1,7 @@
 # Physical Channel Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**Analog Input**](#analog_input)
     - [**DAQmx\_PhysicalChan\_AI\_SupportedMeasTypes**](#DAQmx_PhysicalChan_AI_SupportedMeasTypes)
     - [**Input Configuration**](#input_configuration)

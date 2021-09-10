@@ -1,4 +1,7 @@
 # Task Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_Task\_Name**](#DAQmx_Task_Name)
   - [**DAQmx\_Task\_Channels**](#DAQmx_Task_Channels)
   - [**DAQmx\_Task\_NumChans**](#DAQmx_Task_NumChans)

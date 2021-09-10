@@ -1,4 +1,7 @@
 # Persisted Scale Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**DAQmx\_PersistedScale\_Author**](#DAQmx_PersistedScale_Author)
   - [**DAQmx\_PersistedScale\_AllowInteractiveEditing**](#DAQmx_PersistedScale_AllowInteractiveEditing)
   - [**DAQmx\_PersistedScale\_AllowInteractiveDeletion**](#DAQmx_PersistedScale_AllowInteractiveDeletion)

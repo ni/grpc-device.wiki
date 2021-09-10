@@ -1,4 +1,7 @@
 # Export Signal Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**Clocks**](#clocks)
     - [**AI Convert Clock**](#ai_convert_clock)
       - [**DAQmx\_Exported\_AIConvClk\_OutputTerm**](#DAQmx_Exported_AIConvClk_OutputTerm)
