@@ -755,6 +755,42 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Trigger-Attributes#advanced">Advanced</a></li>
                                 </ul>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes">Watchdog Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_Watchdog_Timeout">DAQmx_Watchdog_Timeout</a></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#expiration_trigger">Expiration Trigger</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_WatchdogExpirTrig_Type">DAQmx_WatchdogExpirTrig_Type</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_WatchdogExpirTrig_TrigOnNetworkConnLoss">DAQmx_WatchdogExpirTrig_TrigOnNetworkConnLoss</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#digital_edge">Digital Edge</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_DigEdge_WatchdogExpirTrig_Src">DAQmx_DigEdge_WatchdogExpirTrig_Src</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_DigEdge_WatchdogExpirTrig_Edge">DAQmx_DigEdge_WatchdogExpirTrig_Edge</a></li>
+                                                </ul></details></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#expiration_states">Expiration States</a></summary>
+                                        <blockquote>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#digital_output">Digital Output</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_Watchdog_DO_ExpirState">DAQmx_Watchdog_DO_ExpirState</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#analog_output">Analog Output</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_Watchdog_AO_OutputType">DAQmx_Watchdog_AO_OutputType</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_Watchdog_AO_ExpirState">DAQmx_Watchdog_AO_ExpirState</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#counter_output">Counter Output</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_Watchdog_CO_ExpirState">DAQmx_Watchdog_CO_ExpirState</a></li>
+                                                </ul></details>
+                                        </blockquote></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#status">Status</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Watchdog-Attributes#DAQmx_Watchdog_HasExpired">DAQmx_Watchdog_HasExpired</a></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
