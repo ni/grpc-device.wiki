@@ -1,4 +1,7 @@
 # Buffer Attributes
+
+See [how to get and set attributes](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes).
+
   - [**Input**](#input)
     - [**DAQmx\_Buf\_Input\_BufSize**](#DAQmx_Buf_Input_BufSize)
     - [**DAQmx\_Buf\_Input\_OnbrdBufSize**](#DAQmx_Buf_Input_OnbrdBufSize)
