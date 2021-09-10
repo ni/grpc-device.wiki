@@ -358,7 +358,7 @@
                                 </ul>
                         </details>
                         <details>
-                                <summary><a href="https://github.com/ni/grpc-device/wiki/ NI-DAQMX-Getting-And-Setting-Attributes">Getting and Setting Attributes</a></summary>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes">Getting and Setting Attributes</a></summary>
                         </details>
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Buffer-Attributes">Buffer Attributes</a></summary>
