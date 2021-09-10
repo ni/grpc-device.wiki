@@ -791,6 +791,71 @@
                                         </ul></details></li>
                                 </ul>
                         </details>
+                        <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes">Write Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_RelativeTo">DAQmx_Write_RelativeTo</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_Offset">DAQmx_Write_Offset</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_RegenMode">DAQmx_Write_RegenMode</a></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#status">Status</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_CurrWritePos">DAQmx_Write_CurrWritePos</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#overcurrent">Overcurrent</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_OvercurrentChansExist">DAQmx_Write_OvercurrentChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_OvercurrentChans">DAQmx_Write_OvercurrentChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#overtemperature">Overtemperature</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_OvertemperatureChansExist">DAQmx_Write_OvertemperatureChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_OvertemperatureChans">DAQmx_Write_OvertemperatureChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#external_overvoltage">External Overvoltage</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_ExternalOvervoltageChansExist">DAQmx_Write_ExternalOvervoltageChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_ExternalOvervoltageChans">DAQmx_Write_ExternalOvervoltageChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#overload">Overload</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_OverloadedChansExist">DAQmx_Write_OverloadedChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_OverloadedChans">DAQmx_Write_OverloadedChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#open_current_loop">Open Current Loop</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_OpenCurrentLoopChansExist">DAQmx_Write_OpenCurrentLoopChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_OpenCurrentLoopChans">DAQmx_Write_OpenCurrentLoopChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#power_supply_fault">Power Supply Fault</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_PowerSupplyFaultChansExist">DAQmx_Write_PowerSupplyFaultChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_PowerSupplyFaultChans">DAQmx_Write_PowerSupplyFaultChans</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#synchronization">Synchronization</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_Sync_UnlockedChansExist">DAQmx_Write_Sync_UnlockedChansExist</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_Sync_UnlockedChans">DAQmx_Write_Sync_UnlockedChans</a></li>
+                                                </ul></details></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_SpaceAvail">DAQmx_Write_SpaceAvail</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_TotalSampPerChanGenerated">DAQmx_Write_TotalSampPerChanGenerated</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#accessory">Accessory</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_AccessoryInsertionOrRemovalDetected">DAQmx_Write_AccessoryInsertionOrRemovalDetected</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_DevsWithInsertedOrRemovedAccessories">DAQmx_Write_DevsWithInsertedOrRemovedAccessories</a></li>
+                                                </ul></details></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#advanced">Advanced</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_RawDataWidth">DAQmx_Write_RawDataWidth</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_NumChans">DAQmx_Write_NumChans</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_WaitMode">DAQmx_Write_WaitMode</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_SleepTime">DAQmx_Write_SleepTime</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#digital_output">Digital Output</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_DigitalLines_BytesPerChan">DAQmx_Write_DigitalLines_BytesPerChan</a></li>
+                                                </ul></details></li>
+                                        </ul></details></li>
+                                </ul>
+                        </details>
                                 </blockquote>
                         </details>
                                                 <!--  --------------NI-DC POWER details block------------------- -->
