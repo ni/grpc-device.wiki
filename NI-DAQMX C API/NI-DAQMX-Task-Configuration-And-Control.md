@@ -213,6 +213,7 @@ Waits for the measurement or generation to complete. Use this function to ensure
 
 # **DAQmxRegisterDoneEvent**
 > Note: see [Using Callback Functions](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Using-Callback-Functions) for an example of how to use this through gRPC.
+
 int32 DAQmxRegisterDoneEvent (TaskHandle taskHandle, uInt32 options, DAQmxDoneEventCallbackPtr callbackFunction, void \*callbackData);
 ## **Purpose**
 Registers a callback function to receive an event when a task stops due to an error or when a finite acquisition task or finite generation task completes execution. A Done event does not occur when a task is stopped explicitly, such as by calling [DAQmxStopTask](#chmtopic9).
@@ -247,6 +248,7 @@ Registers a callback function to receive an event when a task stops due to an er
 
 # **DAQmxRegisterEveryNSamplesEvent**
 > Note: see [Using Callback Functions](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Using-Callback-Functions) for an example of how to use this through gRPC.
+
 int32 DAQmxRegisterEveryNSamplesEvent (TaskHandle taskHandle, int32 everyNsamplesEventType, uInt32 nSamples, uInt32 options, DAQmxEveryNSamplesEventCallbackPtr callbackFunction, void \*callbackData);
 ## **Purpose**
 Registers a callback function to receive an event when the specified number of samples is written from the device to the buffer or from the buffer to the device. This function only works with devices that support buffered tasks.
@@ -292,6 +294,7 @@ When you stop a task explicitly any pending events are discarded. For example, i
 
 # **DAQmxRegisterSignalEvent**
 > Note: see [Using Callback Functions](https://github.com/ni/grpc-device/wiki/NI-DAQMX-Using-Callback-Functions) for an example of how to use this through gRPC.
+
 int32 DAQmxRegisterSignalEvent (TaskHandle taskHandle, int32 signalID, uInt32 options, DAQmxSignalEventCallbackPtr callbackFunction, void \*callbackData);
 ## **Purpose**
 Registers a callback function to receive an event when the specified hardware event occurs.
