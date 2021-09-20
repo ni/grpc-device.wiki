@@ -22,8 +22,9 @@
                         <summary><a href="NI-DAQMX-C-Function-Reference">NI-DAQmx</a></summary>
                         <blockquote>
                         <details>
-                                <summary>General Documentation</summary>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-gRPC-API-Differences-From-C-API">gRPC API Differences From C API</a></summary>
                                 <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Array-Size-Parameters">Array Size Parameters</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Getting-And-Setting-Attributes">Getting and Setting Attributes</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Using-Callback-Functions">Using Callback Functions</a></li>
                                 </ul>
