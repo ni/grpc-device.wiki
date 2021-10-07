@@ -1,3 +1,8 @@
+## Caution
+
+`grpc-device` allows clients direct access to NI driver APIs. This allows the client to control connected hardware and, in some cases,
+allows unsafe operations and access to the underlying system. Always ensure that your `grpc-device` server is secure.
+
 ## Introduction
 
 The gRPC server supports both server-side TLS and mutual TLS. Security configuration is accomplished by setting the `server_cert`, `server_key` and `root_cert` values in the server's configuration file. The server expects the certificate files specified in the configuration file to exist in a `certs` folder that is located in the same directory as the configuration file being used by the server.
