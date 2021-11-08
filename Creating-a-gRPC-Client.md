@@ -128,4 +128,7 @@ channel = grpc.insecure_channel(
 )
 ```
 
+
+For C# see [MaxReceiveMessageSize](https://docs.microsoft.com/en-us/aspnet/core/grpc/configuration?view=aspnetcore-6.0).
+
 Depending on your application/driver, it may be possible to acquire data in smaller chunks.
