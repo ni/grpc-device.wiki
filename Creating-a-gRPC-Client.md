@@ -110,3 +110,22 @@ For example, If you want to set the fetch API timeout to 10 milliseconds, since 
 `NiDCPowerReal64AttributeValues` enum contains values for NI-DCPower attributes of **Real64** type.
 
      **NOTE:** No enums are available for `GetAttribute` APIs.
+
+# Troubleshooting
+
+## "Received message larger than max (15999943 vs. 4194304)"
+
+gRPC has a default limit on max message size. This size can be configured in the client.
+
+For an insecure python client, with unlimited message size:
+```python
+channel = grpc.insecure_channel(
+    f"{server_address}:{server_port}",
+    options=[
+        ("grpc.max_send_message_length", -1),
+        ("grpc.max_receive_message_length", -1),
+    ],
+)
+```
+
+Depending on your application/driver, it may be possible to acquire data in smaller chunks.
