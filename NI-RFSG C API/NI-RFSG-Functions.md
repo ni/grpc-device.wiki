@@ -1,8 +1,8 @@
 # Functions
   - [**niRFSG\_init**](#niRFSG_init)
   - [**niRFSG\_ConfigureRF**](#niRFSG_ConfigureRF)
-  - [**Generation Configuration**](#generation_configuration)
-    - [**Configure Waveform**](#configure_waveform)
+  - [**Generation Configuration**](#generation-configuration)
+    - [**Configure Waveform**](#configure-waveform)
       - [**niRFSG\_ConfigureGenerationMode**](#niRFSG_ConfigureGenerationMode)
       - [**niRFSG\_WriteArbWaveform**](#niRFSG_WriteArbWaveform)
       - [**niRFSG\_WriteArbWaveformF32**](#niRFSG_WriteArbWaveformF32)
@@ -19,26 +19,26 @@
       - [**niRFSG\_ConfigureSignalBandwidth**](#niRFSG_ConfigureSignalBandwidth)
       - [**niRFSG\_SetArbWaveformNextWritePosition**](#niRFSG_SetArbWaveformNextWritePosition)
       - [**niRFSG\_ConfigurePowerLevelType**](#niRFSG_ConfigurePowerLevelType)
-      - [**Burst Location**](#burst_location)
+      - [**Burst Location**](#burst-location)
         - [**niRFSG\_SetWaveformBurstStartLocations**](#niRFSG_SetWaveformBurstStartLocations)
         - [**niRFSG\_SetWaveformBurstStopLocations**](#niRFSG_SetWaveformBurstStopLocations)
         - [**niRFSG\_GetWaveformBurstStartLocations**](#niRFSG_GetWaveformBurstStartLocations)
         - [**niRFSG\_GetWaveformBurstStopLocations**](#niRFSG_GetWaveformBurstStopLocations)
-      - [**Marker Event**](#marker_event)
+      - [**Marker Event**](#marker-event)
         - [**niRFSG\_SetWaveformMarkerEventLocations**](#niRFSG_SetWaveformMarkerEventLocations)
         - [**niRFSG\_GetWaveformMarkerEventLocations**](#niRFSG_GetWaveformMarkerEventLocations)
-    - [**Configure List**](#configure_list)
+    - [**Configure List**](#configure-list)
       - [**niRFSG\_CreateConfigurationList**](#niRFSG_CreateConfigurationList)
       - [**niRFSG\_CreateConfigurationListStep**](#niRFSG_CreateConfigurationListStep)
       - [**niRFSG\_CheckIfConfigurationListExists**](#niRFSG_CheckIfConfigurationListExists)
       - [**niRFSG\_DeleteConfigurationList**](#niRFSG_DeleteConfigurationList)
-    - [**Configure Trigger**](#configure_trigger)
-      - [**Start Trigger**](#start_trigger)
+    - [**Configure Trigger**](#configure-trigger)
+      - [**Start Trigger**](#start-trigger)
         - [**niRFSG\_ConfigureSoftwareStartTrigger**](#niRFSG_ConfigureSoftwareStartTrigger)
         - [**niRFSG\_ConfigureDigitalEdgeStartTrigger**](#niRFSG_ConfigureDigitalEdgeStartTrigger)
         - [**niRFSG\_ConfigureP2PEndpointFullnessStartTrigger**](#niRFSG_ConfigureP2PEndpointFullnessStartTrigger)
         - [**niRFSG\_DisableStartTrigger**](#niRFSG_DisableStartTrigger)
-      - [**Script Trigger**](#script_trigger)
+      - [**Script Trigger**](#script-trigger)
         - [**niRFSG\_ConfigureSoftwareScriptTrigger**](#niRFSG_ConfigureSoftwareScriptTrigger)
         - [**niRFSG\_ConfigureDigitalEdgeScriptTrigger**](#niRFSG_ConfigureDigitalEdgeScriptTrigger)
         - [**niRFSG\_ConfigureDigitalLevelScriptTrigger**](#niRFSG_ConfigureDigitalLevelScriptTrigger)
@@ -47,11 +47,11 @@
       - [**niRFSG\_ConfigureDigitalEdgeConfigurationListStepTrigger**](#niRFSG_ConfigureDigitalEdgeConfigurationListStepTrigger)
       - [**niRFSG\_DisableConfigurationListStepTrigger**](#niRFSG_DisableConfigurationListStepTrigger)
       - [**niRFSG\_GetTerminalName**](#niRFSG_GetTerminalName)
-    - [**Configure Clock**](#configure_clock)
+    - [**Configure Clock**](#configure-clock)
       - [**niRFSG\_ConfigureRefClock**](#niRFSG_ConfigureRefClock)
       - [**niRFSG\_ConfigurePXIChassisClk10**](#niRFSG_ConfigurePXIChassisClk10)
       - [**niRFSG\_ExportSignal**](#niRFSG_ExportSignal)
-    - [**De-Embedding**](#de-embedding)
+    - [**De Embedding**](#de-embedding)
       - [**niRFSG\_CreateDeembeddingSparameterTableS2PFile**](#niRFSG_CreateDeembeddingSparameterTableS2PFile)
       - [**niRFSG\_CreateDeembeddingSparameterTableArray**](#niRFSG_CreateDeembeddingSparameterTableArray)
       - [**niRFSG\_DeleteDeembeddingTable**](#niRFSG_DeleteDeembeddingTable)
@@ -60,7 +60,7 @@
       - [**niRFSG\_ConfigureDeembeddingTableInterpolationLinear**](#niRFSG_ConfigureDeembeddingTableInterpolationLinear)
       - [**niRFSG\_ConfigureDeembeddingTableInterpolationSpline**](#niRFSG_ConfigureDeembeddingTableInterpolationSpline)
       - [**niRFSG\_GetDeembeddingSparameters**](#niRFSG_GetDeembeddingSparameters)
-    - [**Peer-To-Peer (P2P)**](#peer-to-peer_(P2P))
+    - [**Peer To Peer (P2P)**](#peer-to-peer-(P2P))
       - [**niRFSG\_GetStreamEndpointHandle**](#niRFSG_GetStreamEndpointHandle)
       - [**niRFSG\_WriteP2PEndpointI16**](#niRFSG_WriteP2PEndpointI16)
     - [**Scripting**](#scripting)
@@ -68,22 +68,22 @@
       - [**niRFSG\_WriteScript**](#niRFSG_WriteScript)
     - [**niRFSG\_ConfigureOutputEnabled**](#niRFSG_ConfigureOutputEnabled)
     - [**niRFSG\_ConfigureIQEnabled**](#niRFSG_ConfigureIQEnabled)
-    - [**Set/Get/Check Attribute**](#setgetcheck_attribute)
-      - [**Set Attribute**](#set_attribute)
+    - [**Set/Get/Check Attribute**](#set/get/check-attribute)
+      - [**Set Attribute**](#set-attribute)
         - [**niRFSG\_SetAttributeViInt32**](#niRFSG_SetAttributeViInt32)
         - [**niRFSG\_SetAttributeViInt64**](#niRFSG_SetAttributeViInt64)
         - [**niRFSG\_SetAttributeViReal64**](#niRFSG_SetAttributeViReal64)
         - [**niRFSG\_SetAttributeViString**](#niRFSG_SetAttributeViString)
         - [**niRFSG\_SetAttributeViBoolean**](#niRFSG_SetAttributeViBoolean)
         - [**niRFSG\_SetAttributeViSession**](#niRFSG_SetAttributeViSession)
-      - [**Get Attribute**](#get_attribute)
+      - [**Get Attribute**](#get-attribute)
         - [**niRFSG\_GetAttributeViInt32**](#niRFSG_GetAttributeViInt32)
         - [**niRFSG\_GetAttributeViInt64**](#niRFSG_GetAttributeViInt64)
         - [**niRFSG\_GetAttributeViReal64**](#niRFSG_GetAttributeViReal64)
         - [**niRFSG\_GetAttributeViString**](#niRFSG_GetAttributeViString)
         - [**niRFSG\_GetAttributeViBoolean**](#niRFSG_GetAttributeViBoolean)
         - [**niRFSG\_GetAttributeViSession**](#niRFSG_GetAttributeViSession)
-      - [**Check Attribute**](#check_attribute)
+      - [**Check Attribute**](#check-attribute)
         - [**niRFSG\_CheckAttributeViInt32**](#niRFSG_CheckAttributeViInt32)
         - [**niRFSG\_CheckAttributeViInt64**](#niRFSG_CheckAttributeViInt64)
         - [**niRFSG\_CheckAttributeViReal64**](#niRFSG_CheckAttributeViReal64)
@@ -112,7 +112,7 @@
     - [**niRFSG\_QueryArbWaveformCapabilities**](#niRFSG_QueryArbWaveformCapabilities)
     - [**niRFSG\_PerformThermalCorrection**](#niRFSG_PerformThermalCorrection)
     - [**niRFSG\_Disable**](#niRFSG_Disable)
-    - [**Error Info**](#error_info)
+    - [**Error Info**](#error-info)
       - [**niRFSG\_error\_query**](#niRFSG_error_query)
       - [**niRFSG\_error\_message**](#niRFSG_error_message)
       - [**niRFSG\_GetError**](#niRFSG_GetError)
@@ -1916,7 +1916,7 @@ PXI Trigger Lines
 | :- | :- | :- |
 ||||
 
-# De-Embedding
+# De Embedding
 
 # **niRFSG\_CreateDeembeddingSparameterTableS2PFile**
 ViStatus niRFSG\_CreateDeembeddingSparameterTableS2PFile (ViSession vi, ViConstString port, ViConstString tableName, ViConstString s2pFilePath, ViInt32 sparameterOrientation);
@@ -2209,7 +2209,7 @@ If you want to call this function just to get the required buffer size, you can 
 | :- | :- | :- |
 ||||
 
-# Peer-To-Peer (P2P)
+# Peer To Peer (P2P)
 
 # **niRFSG\_GetStreamEndpointHandle**
 ## **C Function Prototype**
@@ -2449,7 +2449,7 @@ Upon device initialization, or calling the [niRFSG_reset](javascript:LaunchMerge
 | :- | :- | :- |
 ||||
 
-# Setgetcheck Attribute
+# Set/get/check Attribute
 
 # Set Attribute
 

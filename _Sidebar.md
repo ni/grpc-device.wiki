@@ -3314,7 +3314,7 @@
                                 <ul>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_init">niRFSG_init</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_ConfigureRF">niRFSG_ConfigureRF</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#generation_configuration">Generation Configuration</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#generation-configuration">Generation Configuration</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_Initiate">niRFSG_Initiate</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_CheckGenerationStatus">niRFSG_CheckGenerationStatus</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_Abort">niRFSG_Abort</a></li>
