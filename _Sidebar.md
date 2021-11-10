@@ -3305,6 +3305,25 @@
                                 </details>
                         </blockquote>
                 </details>
+                <!--  --------------NI-RFSG details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFSG-C-Function-Reference">NI-RFSG</a></summary>
+                        <blockquote>
+                                <details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions">Functions</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_init">niRFSG_init</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_ConfigureRF">niRFSG_ConfigureRF</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#generation_configuration">Generation Configuration</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_Initiate">niRFSG_Initiate</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_CheckGenerationStatus">niRFSG_CheckGenerationStatus</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_Abort">niRFSG_Abort</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_close">niRFSG_close</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#utility">Utility</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#calibration">Calibration</a></li>
+                                </ul>
+                        </blockquote>
+                </details>
                 <!--  --------------NI-SCOPE details block------------------- -->
                 <details>
                         <summary><a href="NI-SCOPE-C-Function-Reference">NI-SCOPE</a></summary>
