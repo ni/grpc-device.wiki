@@ -3329,7 +3329,30 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Calibration-Functions">Calibration Functions</a></li>
                                 </ul>
                         </blockquote>
-                </details>
+                        <blockquote>
+                                <details>
+                                <summary>Attributes</summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Arb-Attributes">Arb Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Clock-Attributes">Clock Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Configuration-List-Attributes">Configuration List Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-De-Embedding-Attributes">De-embedding Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Device-Characteristics-Attributes">Device Characteristics Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Device-Specific-Attributes">Device Specific Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Events-Attributes">Events Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-External-Calibration-Attributes">External Calibration Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Inherent-IVI-Attributes-Attributes">Inherent IVI Attributes Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-IQ-Impairment-Attributes">IQ Impairment Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Load-Configurations-Attributes">Load Configurations Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Modulation-Attributes">Modulation Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Obsolete-Attributes">Obsolete Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Peer-To-Peer-Attributes">Peer To Peer Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-RF-Attributes">RF Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Self-Calibration-Attributes">Self Calibration Attributes</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Triggers-Attributes">Triggers Attributes</a></li>
+                                </ul>
+                        </blockquote>
+                 </details>
                 <!--  --------------NI-SCOPE details block------------------- -->
                 <details>
                         <summary><a href="NI-SCOPE-C-Function-Reference">NI-SCOPE</a></summary>
