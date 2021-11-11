@@ -3305,6 +3305,35 @@
                                 </details>
                         </blockquote>
                 </details>
+                <!--  --------------NI-RFSA details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFSA-C-Function-Reference">NI-RFSA</a></summary>
+                        <blockquote>
+                                <details>
+                                <summary>Functions</summary>
+                                <ul>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFSA-General-Functions">General Functions</a></summary>
+                                        <blockquote>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSA-General-Functions#niRFSA_init">niRFSA_init</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSA-General-Functions#niRFSA_InitWithOptions">niRFSA_InitWithOptions</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSA-General-Functions#niRFSA_close">niRFSA_close</a></li>
+                                        </ul>
+                                        </blockquote>
+                                        </details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions">Configuration Functions</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSA-Acquisition-Functions">Acquisition Functions</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSA-Utility-Functions">Utility Functions</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSA-Calibration-Functions">Calibration Functions</a></li>
+                                </ul>
+                        </blockquote>
+                        <blockquote>
+                                <details>
+                                <summary>Attributes</summary>
+                                <ul>
+                                </ul>
+                        </blockquote>
+                </details>
                 <!--  --------------NI-RFSG details block------------------- -->
                 <details>
                         <summary><a href="NI-RFSG-C-Function-Reference">NI-RFSG</a></summary>
@@ -3352,7 +3381,7 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Triggers-Attributes">Triggers Attributes</a></li>
                                 </ul>
                         </blockquote>
-                 </details>
+                </details>
                 <!--  --------------NI-SCOPE details block------------------- -->
                 <details>
                         <summary><a href="NI-SCOPE-C-Function-Reference">NI-SCOPE</a></summary>
