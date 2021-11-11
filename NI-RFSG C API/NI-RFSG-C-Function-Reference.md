@@ -1,4 +1,4 @@
-- [Functions](https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions)
+- Functions
   - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions)
     - [niRFSG\_init](https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions#niRFSG_init)
     - [niRFSG\_ConfigureRF](https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions#niRFSG_ConfigureRF)
@@ -128,7 +128,7 @@
     - [niRFSG\_GetSelfCalibrationDateAndTime](https://github.com/ni/grpc-device/wiki/NI-RFSG-Calibration-Functions#niRFSG_GetSelfCalibrationDateAndTime)
     - [niRFSG\_GetSelfCalibrationTemperature](https://github.com/ni/grpc-device/wiki/NI-RFSG-Calibration-Functions#niRFSG_GetSelfCalibrationTemperature)
     - [niRFSG\_GetExternalCalibrationLastDateAndTime](https://github.com/ni/grpc-device/wiki/NI-RFSG-Calibration-Functions#niRFSG_GetExternalCalibrationLastDateAndTime)
-- [Attributes](https://github.com/ni/grpc-device/wiki/NI-RFSG-Attributes)
+- Attributes
   - [Arb Attributes](https://github.com/ni/grpc-device/wiki/NI-RFSG-Arb-Attributes)
     - [Advanced](https://github.com/ni/grpc-device/wiki/NI-RFSG-Arb-Attributes#arb-advanced)
       - [NIRFSG\_ATTR\_COMPENSATE\_FOR\_FILTER\_GROUP\_DELAY](https://github.com/ni/grpc-device/wiki/NI-RFSG-Arb-Attributes#NIRFSG_ATTR_COMPENSATE_FOR_FILTER_GROUP_DELAY)
