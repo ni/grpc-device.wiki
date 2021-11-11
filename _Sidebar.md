@@ -3326,7 +3326,7 @@
                                         </details></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration">Generation Configuration</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Utility-Functions">Utility Functions</a></li>
-                                        <li>><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Calibration-Functions">Calibration Functions</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Calibration-Functions">Calibration Functions</a></li>
                                 </ul>
                         </blockquote>
                 </details>
