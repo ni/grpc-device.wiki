@@ -48,7 +48,7 @@
     - [**niRFSG\_ConfigureRefClock**](#niRFSG_ConfigureRefClock)
     - [**niRFSG\_ConfigurePXIChassisClk10**](#niRFSG_ConfigurePXIChassisClk10)
     - [**niRFSG\_ExportSignal**](#niRFSG_ExportSignal)
-  - [**De Embedding**](#de-embedding)
+  - [**De-embedding**](#de-embedding)
     - [**niRFSG\_CreateDeembeddingSparameterTableS2PFile**](#niRFSG_CreateDeembeddingSparameterTableS2PFile)
     - [**niRFSG\_CreateDeembeddingSparameterTableArray**](#niRFSG_CreateDeembeddingSparameterTableArray)
     - [**niRFSG\_DeleteDeembeddingTable**](#niRFSG_DeleteDeembeddingTable)
@@ -1687,7 +1687,7 @@ PXI Trigger Lines
 
 | :- | :- | :- |
 
-# De Embedding
+# De-embedding
 
 # **niRFSG\_CreateDeembeddingSparameterTableS2PFile**
 ViStatus niRFSG\_CreateDeembeddingSparameterTableS2PFile (ViSession vi, ViConstString port, ViConstString tableName, ViConstString s2pFilePath, ViInt32 sparameterOrientation);
