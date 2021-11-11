@@ -19,34 +19,44 @@ NI-RFSG Instrument Driver Programming Flow
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |resourceName|ViRsrc|Specifies the resource name of the device to initialize. <br><br>For NI-DAQmx devices, the syntax is the device name specified in MAX. Typical default names for NI-DAQmx devices in MAX are Dev2 or PXISlot2. You can rename an NI-DAQmx device in MAX.<br><br>You can also specify the name of an IVI logical name configured with the IVI Configuration utility. Refer to the *IVI* topic of the *Measurement & Automation Explorer Help* for more information. |
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  NI-RFSG device names are not case-sensitive. However, all IVI names, such as logical names, are case-sensitive. If you use an IVI logical name, make sure the name is identical to the name shown in the IVI Configuration Utility.|
+| :- | :- |
 
+| :- | :- | :- |
 |idQuery|ViBoolean|Specifies whether you want NI-RFSG to perform an ID query.<br><br>**Defined Values**: |
 
 |VI\_TRUE (1)|Perform ID query.|
+| :- | :- |
 |VI\_FALSE (0)|Do not perform ID query.|
 
+| :- | :- | :- |
 |reset|ViBoolean|Specifies whether you want to reset the NI-RFSG device during the initialization procedure.<br><br>**Defined Values**:|
 
 |VI\_TRUE (1)|Reset device.|
+| :- | :- |
 |VI\_FALSE (0)|Do not reset device.|
 
+| :- | :- | :- |
 |*Output*|||
 |Name|Type|Description|
 |vi|ViSession\*|Returns a ViSession handle that you use to identify the NI-RFSG device in all subsequent NI-RFSG function calls. |
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_ConfigureRF**
 ## **C Function Prototype**
@@ -62,6 +72,7 @@ NI-RFSG Instrument Driver Programming Flow
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 |frequency|ViReal64|Specifies the frequency of the generated RF signal, in hertz. For arbitrary waveform generation, this parameter specifies the center frequency of the signal.<br><br>**Units**: hertz (Hz)|
@@ -69,13 +80,16 @@ NI-RFSG Instrument Driver Programming Flow
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_Initiate**
 ## **C Function Prototype**
@@ -91,18 +105,22 @@ NI-RFSG Instrument Driver Programming Flow
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_CheckGenerationStatus**
 ## **C Function Prototype**
@@ -120,6 +138,7 @@ Stopping Pear-to-Peer Generation
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 |*Output*|||
@@ -127,18 +146,23 @@ Stopping Pear-to-Peer Generation
 |isDone|ViBoolean\*|Returns information about the completion of signal generation. <br><br>**Defined Values**: |
 
 |VI\_TRUE|Signal generation is complete.|
+| :- | :- |
 |VI\_FALSE|Signal generation is occurring.|
 
+| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_Abort**
 ## **C Function Prototype**
@@ -154,18 +178,22 @@ NI-RFSG Programming State Model
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_close**
 ## **C Function Prototype**
@@ -174,6 +202,7 @@ ViStatus niRFSG\_close (ViSession vi);
 Aborts any signal generation in progress and destroys the instrument driver session.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  After calling this function, you cannot use NI-RFSG again until you call the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_Init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function.|
+| :- | :- |
 **Supported Devices**: PXI-5610, PXIe-5611, PXIe-5644/5645/5646, PXI/PXIe-5650/5651/5652, PXIe-5653/5654/5654 with PXIe-5696, PXI-5670/5671, PXIe-5672/5673/5673E, PXIe-5820/5830/5831/5832/5840/5841
 
 **Related Topics**
@@ -184,16 +213,20 @@ NI-RFSG Programming State Model
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 

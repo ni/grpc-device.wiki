@@ -8,6 +8,7 @@
 # **NIRFSG\_ATTR\_IQ\_IMPAIRMENT\_ENABLED**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150069|ViBoolean|R/W|None|None|
 ## **Description**
 Enables or disables I/Q impairment. The [NIRFSG_ATTR_IQ_I_OFFSET](#chmtopic253), [NIRFSG_ATTR_IQ_Q_OFFSET](#chmtopic256), [NIRFSG_ATTR_IQ_GAIN_IMBALANCE](#chmtopic252), and [NIRFSG_ATTR_IQ_SKEW](#chmtopic254) attributes are ignored when the NIRFSG\_ATTR\_IQ\_IMPAIRMENT\_ENABLED attribute is disabled.
@@ -15,6 +16,7 @@ Enables or disables I/Q impairment. The [NIRFSG_ATTR_IQ_I_OFFSET](#chmtopic253),
 **Defined Values:**
 
 |VI\_TRUE|I/Q impairment is enabled.|
+| :- | :- |
 |VI\_FALSE|I/Q impairment is disabled.|
 **Default Value:** VI\_TRUE
 
@@ -22,6 +24,7 @@ Enables or disables I/Q impairment. The [NIRFSG_ATTR_IQ_I_OFFSET](#chmtopic253),
 # **NIRFSG\_ATTR\_IQ\_GAIN\_IMBALANCE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150072|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the gain imbalance of the I/Q modulator (I versus Q).
@@ -46,6 +49,7 @@ Spurious Performance
 # **NIRFSG\_ATTR\_IQ\_I\_OFFSET**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150070|ViReal64|R/W|None|None|
 ## **Description**
 When using a National Instruments AWG module or vector signal transceiver (VST), this attribute specifies the I-signal DC offset. Units are either percent (%) or volts (V), depending on the [NIRFSG_ATTR_IQ_OFFSET_UNITS](#chmtopic255) attribute setting.
@@ -62,6 +66,7 @@ Impairment Calibration
 # **NIRFSG\_ATTR\_IQ\_SKEW**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150073|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the adjustment of the phase angle between the I and Q vectors. If the skew is zero, the phase angle is 90 degrees. 
@@ -80,6 +85,7 @@ Impairment Calibration
 # **NIRFSG\_ATTR\_IQ\_OFFSET\_UNITS**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150081|ViInt32|R/W|None|None|
 ## **Description**
 Specifies the units of the [NIRFSG_ATTR_IQ_I_OFFSET](#chmtopic253) attribute and [NIRFSG_ATTR_IQ_Q_OFFSET](#chmtopic256) attribute. Offset units are either percent or volts.
@@ -95,11 +101,13 @@ or equivalently
 If the NIRFSG\_ATTR\_IQ\_I\_OFFSET attribute is set to 100%, NIRFSG\_ATTR\_IQ\_Q\_OFFSET attribute is set to 0%, and [NIRFSG_ATTR_POWER_LEVEL](#chmtopic324) attribute set to 0 dBm, the desired RF signal is at 0 dBm and the carrier leakage is also at 0 dBm.
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For any devices except PXIe-5820, if the NIRFSG\_ATTR\_IQ\_OFFSET\_UNITS attribute is set to NIRFSG\_VAL\_VOLTS, a 0.1 I offset results in a 0.1 V offset in the output. For PXIe-5820 devices, 0.1 I offset results in a 10% offset in the output.|
+| :- | :- |
 The AWG or VST peak power level changes when settings change in other attributes such as the NIRFSG\_ATTR\_POWER\_LEVEL, [NIRFSG_ATTR_FREQUENCY](#chmtopic308), [NIRFSG_ATTR_IQ_SKEW](#chmtopic254), [NIRFSG_ATTR_IQ_GAIN_IMBALANCE](#chmtopic252), [NIRFSG_ATTR_ATTENUATOR_HOLD_ENABLED](#chmtopic302), and [NIRFSG_ATTR_ARB_PRE_FILTER_GAIN](#chmtopic136) attributes. When the NIRFSG\_ATTR\_IQ\_OFFSET\_UNITS attribute is set to NIRFSG\_VAL\_PERCENT, the actual AWG or VST offset changes as the AWG or VST peak power level changes to satisfy the preceding equations. These changes are useful if you are intentionally adding carrier leakage to test the tolerance of a receiver. When the NIRFSG\_ATTR\_IQ\_OFFSET\_UNITS attribute is set to NIRFSG\_VAL\_PERCENT, the carrier leakage, in dBc, remains at a consistent level.
 
 If you are trying to eliminate residual carrier leakage due to calibration inaccuracies or drift, set the NIRFSG\_ATTR\_IQ\_OFFSET\_UNITS attribute to NIRFSG\_VAL\_VOLTS. Offset correction voltage is applied to the I/Q modulator or VST, regardless of changes to the AWG or VST peak power level.
 
 |NIRFSG\_VAL\_PERCENT|Specifies the NIRFSG\_ATTR\_IQ\_I\_OFFSET and NIRFSG\_ATTR\_IQ\_Q\_OFFSET attribute units as percent.|
+| :- | :- |
 |NIRFSG\_VAL\_VOLTS|Specifies the NIRFSG\_ATTR\_IQ\_I\_OFFSET and NIRFSG\_ATTR\_IQ\_Q\_OFFSET attribute units as volts.|
 **Default Value**: NIRFSG\_VAL\_PERCENT
 
@@ -107,6 +115,7 @@ If you are trying to eliminate residual carrier leakage due to calibration inacc
 # **NIRFSG\_ATTR\_IQ\_Q\_OFFSET**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150071|ViReal64|R/W|None|None|
 ## **Description**
 When using a National Instruments AWG module or VST device, this attribute specifies the Q-signal DC offset. Units are either percent (%) or volts (V), depending on the [NIRFSG_ATTR_IQ_OFFSET_UNITS](#chmtopic255) attribute setting.

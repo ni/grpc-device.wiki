@@ -20,6 +20,7 @@
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- | :- |
 |1150129|ViString|R/W|N/A|None|None|
 ## **Description**
 Specifies the destination terminal for exporting the Configuration Settled event. To set this attribute, the NI-RFSG device must be in the Configuration state.
@@ -27,6 +28,7 @@ Specifies the destination terminal for exporting the Configuration Settled event
 **Defined Values**:
 
 |NIRFSG\_VAL\_DO\_NOT\_EXPORT\_STR|The signal is not exported.|
+| :- | :- |
 |NIRFSG\_VAL\_PXI\_TRIG0\_STR|PXI trigger line 0.|
 |NIRFSG\_VAL\_PXI\_TRIG1\_STR|PXI trigger line 1.|
 |NIRFSG\_VAL\_PXI\_TRIG2\_STR|PXI trigger line 2.|
@@ -50,6 +52,7 @@ PXI Trigger Lines
 # **NIRFSG\_ATTR\_CONFIGURATION\_SETTLED\_EVENT\_TERMINAL\_NAME**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150194|ViString|RO|None|None|
 ## **Description**
 Returns the name of the fully qualified signal name as a string.
@@ -73,6 +76,7 @@ Syntax for Terminal Names
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- | :- |
 |1150063|ViString|R/W|N/A|None|[niRFSG_ExportSignal](#chmtopic45)|
 ## **Description**
 Specifies the destination terminal for exporting the Done event. To set this attribute, the NI-RFSG device must be in the Configuration state.
@@ -80,6 +84,7 @@ Specifies the destination terminal for exporting the Done event. To set this att
 **Defined Values**:
 
 |NIRFSG\_VAL\_DO\_NOT\_EXPORT\_STR|The signal is not exported.|
+| :- | :- |
 |NIRFSG\_VAL\_PFI0\_STR|The signal is exported to the PFI 0 connector. For the PXIe-5841 with PXIe-5655, the signal is exported to the PXIe-5841 PFI 0.|
 |NIRFSG\_VAL\_PFI1\_STR|The signal is exported to the PFI 1 connector.|
 |NIRFSG\_VAL\_PFI4\_STR|The signal is exported to the PFI 4 connector.|
@@ -106,6 +111,7 @@ PXI Trigger Lines
 # **NIRFSG\_ATTR\_DONE\_EVENT\_TERMINAL\_NAME**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150113|ViString|RO|None|[niRFSG_GetTerminalName](#chmtopic42)|
 ## **Description**
 Returns the name of the fully qualified signal name as a string.
@@ -130,6 +136,7 @@ Syntax for Terminal Names
 # **NIRFSG\_ATTR\_MARKER\_EVENT\_OUTPUT\_BEHAVIOR**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150206|ViInt32|R/W|None|None|
 ## **Description**
 Specifies the output behavior for the Marker Event. To set this attribute, the NI-RFSG device must be in the Configuration state.
@@ -137,6 +144,7 @@ Specifies the output behavior for the Marker Event. To set this attribute, the N
 **Defined Values:**
 
 |NIRFSG\_VAL\_PULSE|Specifies the Marker Event output behavior as pulse. |
+| :- | :- |
 |NIRFSG\_VAL\_TOGGLE|Specifies the Marker Event output behavior as toggle. |
 **Default Value:** NIRFSG\_VAL\_PULSE
 
@@ -149,6 +157,7 @@ Marker Events
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- | :- |
 |1150064|ViString|R/W|N/A|None|[niRFSG_ExportSignal](#chmtopic45)|
 ## **Description**
 Specifies the destination terminal for exporting the Marker Event. To set this attribute, the NI-RFSG device must be in the Configuration state.
@@ -156,6 +165,7 @@ Specifies the destination terminal for exporting the Marker Event. To set this a
 **Defined Values**:
 
 |NIRFSG\_VAL\_DO\_NOT\_EXPORT\_STR|The signal is not exported.|
+| :- | :- |
 |NIRFSG\_VAL\_PFI0\_STR|The signal is exported to the PFI 0 connector. For the PXIe-5841 with PXIe-5655, the signal is exported to the PXIe-5841 PFI 0.|
 |NIRFSG\_VAL\_PFI1\_STR|The signal is exported to the PFI 1 connector.|
 |NIRFSG\_VAL\_PFI4\_STR|The signal is exported to the PFI 4 connector.|
@@ -182,6 +192,7 @@ PXI Trigger Lines
 # **NIRFSG\_ATTR\_MARKER\_EVENT\_PULSE\_WIDTH\_UNITS**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150208|ViInt32|R/W|None|None|
 ## **Description**
 Specifies the pulse width units for the Marker Event. This attribute is valid only when the [NIRFSG_ATTR_MARKER_EVENT_OUTPUT_BEHAVIOR](#chmtopic220) attribute is set to NIRFSG\_VAL\_PULSE.
@@ -191,6 +202,7 @@ To set this attribute, the NI-RFSG device must be in the Configuration state.
 **Defined Values:**
 
 |NIRFSG\_VAL\_SECONDS|Specifies the Marker Event pulse width units as seconds. |
+| :- | :- |
 |NIRFSG\_VAL\_SAMPLE\_CLOCK\_PERIODS|Specifies the Marker Event pulse width units as Sample Clock periods. |
 **Default Value:** NIRFSG\_VAL\_SECONDS
 
@@ -202,6 +214,7 @@ Marker Events
 # **NIRFSG\_ATTR\_MARKER\_EVENT\_PULSE\_WIDTH**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150207|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the pulse width value for the Marker Event. Use the [NIRFSG_ATTR_MARKER_EVENT_PULSE_WIDTH_UNITS](#chmtopic222) attribute to set the units for the pulse width value. This attribute is valid only when the [NIRFSG_ATTR_MARKER_EVENT_OUTPUT_BEHAVIOR](#chmtopic220) attribute is set to NIRFSG\_VAL\_PULSE.
@@ -218,6 +231,7 @@ Marker Events
 # **NIRFSG\_ATTR\_MARKER\_EVENT\_TERMINAL\_NAME**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150115|ViString|RO|None|[niRFSG_GetTerminalName](#chmtopic42)|
 ## **Description**
 Returns the name of the fully qualified signal name as a string.
@@ -242,6 +256,7 @@ Syntax for Terminal Names
 # **NIRFSG\_ATTR\_MARKER\_EVENT\_TOGGLE\_INITIAL\_STATE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150209|ViInt32|R/W|None|None|
 ## **Description**
 Specifies the initial state for the Marker Event when the [NIRFSG_ATTR_MARKER_EVENT_OUTPUT_BEHAVIOR](#chmtopic220) attribute is set to NIRFSG\_VAL\_TOGGLE.
@@ -251,6 +266,7 @@ To set this attribute, the NI-RFSG device must be in the Configuration state.
 **Defined Values:**
 
 |NIRFSG\_VAL\_DIGITAL\_LOW|Specifies the initial state of the Marker Event toggle behavior as digital low. |
+| :- | :- |
 |NIRFSG\_VAL\_DIGITAL\_HIGH|Specifies the initial state of the Marker Event toggle behavior as digital high. |
 **Default Value:** NIRFSG\_VAL\_DIGITAL\_LOW
 
@@ -263,6 +279,7 @@ Marker Events
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- | :- |
 |1150065|ViString|R/W|N/A|None|[niRFSG_ExportSignal](#chmtopic45)|
 ## **Description**
 Specifies the destination terminal for exporting the Started event. To set this attribute, the NI-RFSG device must be in the Configuration state.
@@ -270,6 +287,7 @@ Specifies the destination terminal for exporting the Started event. To set this 
 **Defined Values**:
 
 |NIRFSG\_VAL\_DO\_NOT\_EXPORT\_STR|The signal is not exported.|
+| :- | :- |
 |NIRFSG\_VAL\_PFI0\_STR|The signal is exported to the PFI 0 connector. For the PXIe-5841 with PXIe-5655, the signal is exported to the PXIe-5841 PFI 0.|
 |NIRFSG\_VAL\_PFI1\_STR|The signal is exported to the PFI 1 connector.|
 |NIRFSG\_VAL\_PFI4\_STR|The signal is exported to the PFI 4 connector.|
@@ -294,6 +312,7 @@ PXI Trigger Lines
 # **NIRFSG\_ATTR\_STARTED\_EVENT\_TERMINAL\_NAME**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150112|ViString|RO|None|[niRFSG_GetTerminalName](#chmtopic42)|
 ## **Description**
 Returns the name of the fully qualified signal name as a string.
@@ -318,11 +337,13 @@ Syntax for Terminal Names
 # **NIRFSG\_ATTR\_TIMER\_EVENT\_INTERVAL**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150100|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the time before the timer emits an event after the task is started and specifies the time interval between Timer events after the first event.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5820/5840/5841, this attribute must be set for the timer to start. If you do not set this attribute, the timer is disabled.|
+| :- | :- |
 **Units**: seconds (s)
 
 **Default Value:** 0

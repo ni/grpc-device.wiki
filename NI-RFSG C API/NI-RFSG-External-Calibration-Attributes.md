@@ -4,6 +4,7 @@
 # **NIRFSG\_ATTR\_EXTERNAL\_CALIBRATION\_TEMPERATURE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150077|ViReal64|R/W|None|None|
 ## **Description**
 Returns the temperature of the device at the time of the last external calibration.
@@ -14,6 +15,7 @@ Returns the temperature of the device at the time of the last external calibrati
 # **NIRFSG\_ATTR\_EXTERNAL\_CALIBRATION\_RECOMMENDED\_INTERVAL**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150076|ViInt32|R/W|None|None|
 ## **Description**
 Returns the recommended interval between each external calibration of the device.

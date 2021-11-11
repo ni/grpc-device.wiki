@@ -29,6 +29,7 @@
 # **NIRFSG\_ATTR\_LOGICAL\_NAME**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050305|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains the logical name you specified when opening the current IVI session. You can pass a logical name to the [niRFSG_init](#chmtopic3) function or the [niRFSG_InitWithOptions](#chmtopic83) function. The IVI Configuration Utility must contain an entry for the logical name. The logical name entry refers to a driver session section in the IVI Configuration file. The driver session section specifies a physical device and initial user options.
@@ -37,6 +38,7 @@ Returns a string that contains the logical name you specified when opening the c
 # **NIRFSG\_ATTR\_IO\_RESOURCE\_DESCRIPTOR**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050304|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains the resource name NI-RFSG uses to identify the physical device. If you initialize NI-RFSG with a logical name, this attribute contains the resource name that corresponds to the entry in the IVI Configuration Utility. If you initialize NI-RFSG with the resource name, this attribute contains that value.
@@ -45,6 +47,7 @@ Returns a string that contains the resource name NI-RFSG uses to identify the ph
 # **NIRFSG\_ATTR\_DRIVER\_SETUP**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050007|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains the initial values for attributes that are specific to NI-RFSG.
@@ -69,6 +72,7 @@ Driver Setup Options—Refer to this topic for more information about configurin
 # **NIRFSG\_ATTR\_GROUP\_CAPABILITIES**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050401|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains a comma-separated list of class-extension groups that NI-RFSG implements.
@@ -77,6 +81,7 @@ Returns a string that contains a comma-separated list of class-extension groups 
 # **NIRFSG\_ATTR\_SUPPORTED\_INSTRUMENT\_MODELS**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050327|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains a model code of the NI-RFSG device. For drivers that support more than one device, this attribute contains a comma-separated list of supported devices.
@@ -87,6 +92,7 @@ Returns a string that contains a model code of the NI-RFSG device. For drivers t
 # **NIRFSG\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050515|ViInt32|RO|None|None|
 ## **Description**
 Returns the major version number of the class specification with which NI-RFSG is compliant.
@@ -95,6 +101,7 @@ Returns the major version number of the class specification with which NI-RFSG i
 # **NIRFSG\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050516|ViInt32|RO|None|None|
 ## **Description**
 Returns the minor version number of the class specification with which NI-RFSG is compliant.
@@ -103,6 +110,7 @@ Returns the minor version number of the class specification with which NI-RFSG i
 # **NIRFSG\_ATTR\_SPECIFIC\_DRIVER\_DESCRIPTION**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050514|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains a brief description of NI-RFSG. This attribute returns **National Instruments RF Signal Generator Instrument Driver**.
@@ -111,6 +119,7 @@ Returns a string that contains a brief description of NI-RFSG. This attribute re
 # **NIRFSG\_ATTR\_SPECIFIC\_DRIVER\_PREFIX**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050302|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains the prefix for NI-RFSG. The name of each user-callable function in NI-RFSG starts with this prefix. This attribute returns **niRFSG**.
@@ -119,6 +128,7 @@ Returns a string that contains the prefix for NI-RFSG. The name of each user-cal
 # **NIRFSG\_ATTR\_SPECIFIC\_DRIVER\_VENDOR**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050513|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains the name of the vendor that supplies NI-RFSG. This attribute returns **National Instruments**.
@@ -127,6 +137,7 @@ Returns a string that contains the name of the vendor that supplies NI-RFSG. Thi
 # **NIRFSG\_ATTR\_SPECIFIC\_DRIVER\_REVISION**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050551|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains additional version information about NI-RFSG. For example, NI-RFSG can return **Driver: NI-RFSG 14.5.0, Compiler: MSVC 9.00, Components: IVI Engine 4.00, VISA-Spec 4.00** as the value of this attribute.
@@ -137,6 +148,7 @@ Returns a string that contains additional version information about NI-RFSG. For
 # **NIRFSG\_ATTR\_INSTRUMENT\_FIRMWARE\_REVISION**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050510|ViString|RO|None|[niRFSG_revision_query](#chmtopic95)|
 ## **Description**
 Returns a string that contains the firmware revision information for the NI-RFSG device you are currently using.
@@ -145,6 +157,7 @@ Returns a string that contains the firmware revision information for the NI-RFSG
 # **NIRFSG\_ATTR\_INSTRUMENT\_MANUFACTURER**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050511|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains the name of the manufacturer of the NI-RFSG device you are currently using.
@@ -153,6 +166,7 @@ Returns a string that contains the name of the manufacturer of the NI-RFSG devic
 # **NIRFSG\_ATTR\_INSTRUMENT\_MODEL**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050512|ViString|RO|None|None|
 ## **Description**
 Returns a string that contains the model number or name of the NI-RFSG device that you are currently using. For drivers that support more than one device, this attribute returns a comma-separated list of supported devices.
@@ -163,6 +177,7 @@ Returns a string that contains the model number or name of the NI-RFSG device th
 # **NIRFSG\_ATTR\_CACHE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050004|ViBoolean|R/W|None|None|
 ## **Description**
 Specifies whether to cache the value of attributes. When caching is enabled, NI-RFSG tracks the current NI-RFSG device settings and avoids sending redundant commands to the device. NI-RFSG can always cache or never cache particular attributes, regardless of the setting of this attribute. Call the [niRFSG_InitWithOptions](#chmtopic83) function to override the default value.
@@ -170,6 +185,7 @@ Specifies whether to cache the value of attributes. When caching is enabled, NI-
 **Defined Values:**
 
 |VI\_TRUE|Enables caching.|
+| :- | :- |
 |VI\_FALSE|Disables caching.|
 **Default Value:** VI\_TRUE
 
@@ -177,6 +193,7 @@ Specifies whether to cache the value of attributes. When caching is enabled, NI-
 # **NIRFSG\_ATTR\_INTERCHANGE\_CHECK**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050021|ViBoolean|R/W|None|None|
 ## **Description**
 Specifies whether to perform interchangeability checking and retrieve interchangeability warnings.
@@ -184,14 +201,17 @@ Specifies whether to perform interchangeability checking and retrieve interchang
 **Defined Values:**
 
 |VI\_TRUE|Interchange check is enabled. |
+| :- | :- |
 |VI\_FALSE|Interchange check is disabled. |
 **Default Value:** VI\_FALSE
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Enabling interchangeability check is not supported.|
+| :- | :- |
 **Supported Devices:** PXI-5610, PXIe-5611, PXI/PXIe-5650/5651/5652, PXIe-5653/5654/5654 with PXIe-5696, PXI-5670/5671, PXIe-5672/5673/5673E, PXIe-5820/5830/5831/5832/5840/5841
 # **NIRFSG\_ATTR\_QUERY\_INSTRUMENT\_STATUS**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050003|ViBoolean|R/W|None|None|
 ## **Description**
 Specifies whether NI-RFSG queries the NI-RFSG device status after each operation. Querying the device status is useful for debugging. After you validate your program, set this attribute to VI\_FALSE to disable status checking and maximize performance.
@@ -201,6 +221,7 @@ NI-RFSG can choose to ignore status checking for particular attributes, regardle
 **Defined Values:**
 
 |VI\_TRUE|NI-RFSG queries the instrument status after each operation.|
+| :- | :- |
 |VI\_FALSE|NI-RFSG does not query the instrument status.|
 **Default Value:** VI\_FALSE
 
@@ -208,6 +229,7 @@ NI-RFSG can choose to ignore status checking for particular attributes, regardle
 # **NIRFSG\_ATTR\_RANGE\_CHECK**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050002|ViBoolean|R/W|None|None|
 ## **Description**
 Specifies whether to validate attribute values and function parameters. Range checking parameters is very useful for debugging. After you validate your program, set this attribute to VI\_FALSE to disable range checking and maximize performance. NI-RFSG can choose to ignore range checking for particular attributes, regardless of the setting of this attribute. Use the [niRFSG_InitWithOptions](#chmtopic83) function to override the default value.
@@ -215,6 +237,7 @@ Specifies whether to validate attribute values and function parameters. Range ch
 **Defined Values:**
 
 |VI\_TRUE|Enable range checking.|
+| :- | :- |
 |VI\_FALSE|Disable range checking.|
 **Default Value:** VI\_TRUE
 
@@ -222,6 +245,7 @@ Specifies whether to validate attribute values and function parameters. Range ch
 # **NIRFSG\_ATTR\_RECORD\_COERCIONS**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050006|ViBoolean|R/W|None|None|
 ## **Description**
 Specifies whether the IVI engine keeps a list of the value coercions it makes for integer and real type attributes.
@@ -229,14 +253,17 @@ Specifies whether the IVI engine keeps a list of the value coercions it makes fo
 **Defined Values:**
 
 |VI\_TRUE|The IVI engine keeps a list of coercions.|
+| :- | :- |
 |VI\_FALSE|The IVI engine does not keep a list of coercions.|
 **Default Value:** VI\_FALSE
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Enabling record value coercions is not supported.|
+| :- | :- |
 **Supported Devices:** PXI-5610, PXIe-5611, PXI/PXIe-5650/5651/5652, PXIe-5653/5654/5654 with PXIe-5696, PXI-5670/5671, PXIe-5672/5673/5673E, PXIe-5820/5830/5831/5832/5840/5841
 # **NIRFSG\_ATTR\_SIMULATE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1050005|ViBoolean|R0|None|None|
 ## **Description**
 Returns whether NI-RFSG simulates I/O operations. This attribute is useful for debugging applications without using hardware. After a session is opened, you cannot change the simulation state. Use the [niRFSG_InitWithOptions](#chmtopic83) function to enable simulation.
@@ -244,5 +271,6 @@ Returns whether NI-RFSG simulates I/O operations. This attribute is useful for d
 **Defined Values:**
 
 |VI\_TRUE|Simulation is enabled.|
+| :- | :- |
 |VI\_FALSE|Simulation is disabled.|
 **Supported Devices:** PXI-5610, PXIe-5611, PXIe-5644/5645/5646, PXI/PXIe-5650/5651/5652, PXIe-5653/5654/5654 with PXIe-5696, PXI-5670/5671, PXIe-5672/5673/5673E, PXIe-5820/5830/5831/5832/5840/5841

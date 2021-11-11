@@ -15,18 +15,22 @@ Clears the data obtained from the [niRFSG_SelfCalibrateRange](javascript:LaunchM
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_SelfCal**
 ## **C Function Prototype**
@@ -35,24 +39,29 @@ ViStatus niRFSG\_SelfCal (ViSession vi);
 Performs an internal self-calibration on the device and associated modules that support self-calibration. If the calibration is successful, new calibration data and constants are stored in the onboard nonvolatile memory of the module.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  If there is an existing NI-RFSA session open for the same PXIe-5820/5830/5831/5832/5840/5841 while this function runs, it may remain open but cannot be used for operations that access the hardware, for example niRFSA\_Commit or niRFSA\_Initiate. |
+| :- | :- |
 The PXIe-5841 maintains separate self-calibration data for both the PXIe-5841 standalone and when associated with the PXIe-5655. Use this function once for each intended configuration.
 
 **Supported Devices**: PXI-5610, PXIe-5653, PXI-5670/5671, PXIe-5672/5673/5673E, PXIe-5820/5830/5831/5832/5840/5841
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_SelfCalibrateRange**
 ## **C Function Prototype**
@@ -65,21 +74,26 @@ Self-calibration range data is valid until you restart the system or call the [n
 NI recommends that no external signals are present on the RF In or IQ In ports during the calibration.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  This function does not update self-calibration date and temperature.|
+| :- | :- |
 For best results, NI recommends that you perform self-calibration without omitting any steps. However, if certain aspects of performance are less important for your application, you can omit certain steps for faster calibration.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  If there is an existing NI-RFSA session open for the same PXIe-5644/5645/5646, it may remain open but cannot be used while this function runs. |
+| :- | :- |
 
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  If there is an existing NI-RFSA session open for the same PXIe-5820/5830/5831/5832/5840/5841 while this function runs, it may remain open but cannot be used for operations that access the hardware, for example niRFSA\_Commit or niRFSA\_Initiate. |
+| :- | :- |
 **Supported Devices**: PXIe-5644/5645/5646, PXIe-5820/5830/5831/5832/5840/5841
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 |stepsToOmit|ViInt64|<p>Specifies which calibration steps to skip during the self-calibration process. The default value is an empty array, which indicates that no calibration steps are omitted. </p><p>**Defined Values:**</p>|
 
 |NIRFSG\_VAL\_SELF\_CAL\_OMIT\_NONE|No calibration steps are omitted.|
+| :- | :- |
 |NIRFSG\_VAL\_SELF\_CAL\_LO\_SELF\_CAL|Omits the LO Self Cal step. If you omit this step, the power level of the LO is not adjusted.|
 |NIRFSG\_VAL\_SELF\_CAL\_POWER\_LEVEL\_ACCURACY|Omits the Power Level Accuracy step. If you omit this step, the power level accuracy of the device is not adjusted.|
 |NIRFSG\_VAL\_SELF\_CAL\_RESIDUAL\_LO\_POWER|Omits the Residual LO Power step. If you omit this step, the Residual LO Power performance is not adjusted.|
@@ -87,6 +101,7 @@ For best results, NI recommends that you perform self-calibration without omitti
 |NIRFSG\_VAL\_SELF\_CAL\_SYNTHESIZER\_ALIGNMENT|Omits the Voltage Controlled Oscillator (VCO) Alignment step. If you omit this step, the LO PLL is not adjusted.|
 
 |||<p><br></p><p>**Default Value**: NIRFSG\_VAL\_SELF\_CAL\_OMIT\_NONE</p>|
+| :- | :- | :- |
 |minFrequency|ViReal64|Specifies the minimum frequency to calibrate.|
 |maxFrequency|ViReal64|Specifies the maximum frequency to calibrate.|
 |minPowerLevel|ViReal64|Specifies the minimum power level to calibrate.|
@@ -94,13 +109,16 @@ For best results, NI recommends that you perform self-calibration without omitti
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_GetSelfCalibrationDateAndTime**
 ## **C Function Prototype**
@@ -112,6 +130,7 @@ Returns the date and time of the last successful self-calibration. The time retu
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 |Module|ViInt32\*|Specifies from which stand-alone module to retrieve the last successful self-calibration date and time.|
@@ -126,13 +145,16 @@ Returns the date and time of the last successful self-calibration. The time retu
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_GetSelfCalibrationTemperature**
 ## **C Function Prototype**
@@ -144,28 +166,34 @@ Returns the temperature, in degrees Celsius, of the device at the last successfu
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 |Module|ViInt32|<p>Specifies from which stand-alone module to retrieve the last successful self-calibration temperature. </p><p>**Defined Values:**</p>|
 
 |NIRFSG\_VAL\_PRIMARY\_MODULE|The stand-alone device or the main module in a multi-module device.|
+| :- | :- |
 |NIRFSG\_VAL\_AWG|The AWG associated with the primary module.|
 |NIRFSG\_VAL\_LO|The LO associated with the primary module.|
 
 |||<p></p><p>**Default Value**: NIRFSG\_VAL\_PRIMARY\_MODULE</p>|
+| :- | :- | :- |
 |*Output*|||
 |Name|Type|Description|
 |temperature|ViReal64\*|Returns the temperature, in degrees Celsius, of the device at the last successful self-calibration.|
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 
 # **niRFSG\_GetExternalCalibrationLastDateAndTime**
 ## **C Function Prototype**
@@ -177,6 +205,7 @@ Returns the date and time of the last successful external calibration. The time 
 ## **Parameters**
 
 |*Input*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. The ViSession handle is obtained from the [niRFSG_init](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_init.html'\)) function or the [niRFSG_InitWithOptions](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_InitWithOptions.html'\)) function and identifies a particular instrument session.|
 |*Output*|||
@@ -190,11 +219,14 @@ Returns the date and time of the last successful external calibration. The time 
 ## **Return Value**
 
 |Name|Type|Description|
+| :- | :- | :- |
 |status|ViStatus|<p>Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an instrument driver function to determine if an error occurred. </p><p>To obtain a text description of the error code, call the [niRFSG_GetError](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','cviniRFSG_GetError.html'\)) function.</p><p>The general meaning of the status code is as follows:</p>|
 
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+| :- | :- | :- |
 

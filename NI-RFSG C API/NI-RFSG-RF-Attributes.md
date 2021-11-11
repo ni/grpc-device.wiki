@@ -45,6 +45,7 @@
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- | :- |
 |1150185|ViInt32|R/W|N/A|None|None|
 ## **Description**
 Specifies the amplification path to use. The low harmonic path provides greater second and third harmonic spurious response, and the high power path provides higher output power. 
@@ -52,9 +53,11 @@ Specifies the amplification path to use. The low harmonic path provides greater 
 NI-RFSG automatically sets the value of this attribute based on power and frequency settings. Setting this attribute overrides the value chosen by NI-RFSG.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Resetting this attribute reverts back to the default unset behavior.|
+| :- | :- |
 **Defined Values:**
 
 |NIRFSG\_VAL\_HIGH\_POWER|Sets the amplification path to use the high power path. |
+| :- | :- |
 |NIRFSG\_VAL\_LOW\_HARMONIC|Sets the amplification path to use the low harmonic path. |
 **Default Value:** NIRFSG\_VAL\_LOW\_HARMONIC
 
@@ -66,14 +69,17 @@ Low Harmonic Path Versus High Power Path
 # **NIRFSG\_ATTR\_CORRECTION\_TEMPERATURE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150104|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the temperature, in degrees Celsius, to use for adjusting the device settings to correct for temperature changes. If you set this attribute, NI-RFSG uses the value you specify and therefore no longer uses the actual device temperature as the correction temperature. If you do not set this attribute, NI-RFSG checks the current device temperature in the Committed state and automatically sets the value of this attribute.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Resetting this attribute reverts back to the default unset behavior.|
+| :- | :- |
 
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Use this attribute only when your application requires the same settings to be used every time, regardless of the temperature variation. In these cases, it is best to ensure that the temperature does not vary too much.|
+| :- | :- |
 PXIe-5820/5830/5831/5832/5840/5841: This attribute is read only.
 
 **Units**: Degrees Celsius
@@ -83,6 +89,7 @@ PXIe-5820/5830/5831/5832/5840/5841: This attribute is read only.
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- | :- |
 |1150190|ViInt32|R/W|N/A|None|None|
 ## **Description**
 Specifies the pulse modulation mode to use. 
@@ -90,6 +97,7 @@ Specifies the pulse modulation mode to use.
 **Defined Values:**
 
 |NIRFSG\_VAL\_OPTIMAL\_MATCH|Provides for a more optimal power output match for the device during the off cycle of the pulse mode operation. |
+| :- | :- |
 |NIRFSG\_VAL\_HIGH\_ISOLATION|Allows for the best on/off power ratio of the pulsed signal. |
 **Default Value:** NIRFSG\_VAL\_HIGH\_ISOLATION
 
@@ -97,6 +105,7 @@ Specifies the pulse modulation mode to use.
 # **NIRFSG\_ATTR\_REF\_PLL\_BANDWIDTH**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150133|ViInt32|R/W|None|None|
 ## **Description**
 Configures the loop bandwidth of the reference PLL.
@@ -104,6 +113,7 @@ Configures the loop bandwidth of the reference PLL.
 **Defined Values:**
 
 |NIRFSG\_VAL\_NARROW|Uses the narrowest loop bandwidth setting for the PLL. Setting this attribute to NIRFSG\_VAL\_NARROW allows the PXIe-5653 to lock to a reference with worse phase noise than the PXIe-5653 and utilize the better phase noise of the PXIe-5653.|
+| :- | :- |
 |NIRFSG\_VAL\_MEDIUM|Uses the medium loop bandwidth setting for the PLL.|
 |NIRFSG\_VAL\_WIDE|Uses the widest loop bandwidth setting for the PLL. Setting this attribute to NIRFSG\_VAL\_WIDE on the PXIe-5653 allows the reference PLL to lock to a better reference with better phase noise than the PXIe-5653 and utilize the better phase noise of the reference.|
 **Default Value:** NIRFSG\_VAL\_NARROW
@@ -117,6 +127,7 @@ Phase-Locked Loop Bandwidth
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**High Level Functions**|
+| :- | :- | :- |
 |ViReal64|R/W|None|
 ## **Description**
 Specifies the expected thermal operating range of the instrument from the self-calibration temperature, in degrees Celsius, returned from the [NIRFSG_ATTR_DEVICE_TEMPERATURE](#chmtopic180) attribute.
@@ -136,6 +147,7 @@ For example, if this property is set to 5.0, and the device is self-calibrated a
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**High Level Functions**|
+| :- | :- | :- |
 |ViReal64|R/W|None|
 ## **Description**
 Specifies the temperature change, in degrees Celsius, that is required before NI-RFSG recalculates the thermal correction settings when entering the Generation state.
@@ -152,14 +164,17 @@ PXIe-5840/5841: 1.0
 # **NIRFSG\_ATTR\_YIG\_MAIN\_COIL\_DRIVE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150118|ViBoolean|R/W|None|None|
 ## **Description**
 Adjusts the dynamics of the current driving the YIG main coil.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Setting this attribute to NIRFSG\_VAL\_FAST on the PXIe-5653 allows the frequency to settle significantly faster for some frequency transitions at the expense of increased phase noise.|
+| :- | :- |
 **Defined Values:**
 
 |NIRFSG\_VAL\_SLOW|Adjusts the YIG main coil for an underdamped response.|
+| :- | :- |
 |NIRFSG\_VAL\_FAST|Adjusts the YIG main coil for an overdamped response.|
 **Default Value:** NIRFSG\_VAL\_SLOW
 
@@ -167,6 +182,7 @@ Adjusts the dynamics of the current driving the YIG main coil.
 # **NIRFSG\_ATTR\_ALC\_CONTROL**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150179|ViInt32|R/W|None|None|
 ## **Description**
 Enables or disables the automatic leveling control (ALC). 
@@ -178,6 +194,7 @@ PXIe-5654: NIRFSG\_VAL\_DISABLE is the only supported value for this device. The
 **Defined Values:**
 
 |NIRFSG\_VAL\_DISABLE|Disables ALC.|
+| :- | :- |
 |NIRFSG\_VAL\_ENABLE|Enables the ALC.|
 **Default Value:**
 
@@ -197,6 +214,7 @@ Power Search
 # **NIRFSG\_ATTR\_ALLOW\_OUT\_OF\_SPECIFICATION\_USER\_SETTINGS**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150014|ViInt32|R/W|None|None|
 ## **Description**
 Enables or disables warnings or errors when you set the frequency, power, and bandwidth values beyond the limits of the NI-RFSG device specifications. When you enable the NIRFSG\_ATTR\_ALLOW\_OUT\_OF\_SPECIFICATION\_USER\_SETTINGS attribute, the driver does not report out-of-specification warnings or errors.
@@ -204,9 +222,11 @@ Enables or disables warnings or errors when you set the frequency, power, and ba
 To set this attribute, the NI-RFSG device must be in the Configuration state.
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Accuracy cannot be guaranteed outside of device specifications, and results may vary by module.|
+| :- | :- |
 **Defined Values:**
 
 |NIRFSG\_VAL\_DISABLED|Disables out-of-specification user settings.|
+| :- | :- |
 |NIRFSG\_VAL\_ENABLE|Enables out-of-specification user settings.|
 **Default Value:** NIRFSG\_VAL\_DISABLED
 
@@ -214,6 +234,7 @@ To set this attribute, the NI-RFSG device must be in the Configuration state.
 # **NIRFSG\_ATTR\_AMPLITUDE\_SETTLING**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150137|ViReal64|R/W|None|None|
 ## **Description**
 Configures the amplitude settling accuracy in decibels. NI-RFSG waits until the RF power settles within the specified accuracy level after calling the [niRFSG_Initiate](#chmtopic79) function or [niRFSG_WaitUntilSettled](#chmtopic85) function or prior to advancing to next step if using RF list mode.
@@ -252,6 +273,7 @@ Amplitude Settling Times
 # **NIRFSG\_ATTR\_ATTENUATOR\_HOLD\_ENABLED**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150009|ViBoolean|R/W|None|None|
 ## **Description**
 Specifies whether attenuator hold is enabled. While this attribute is set to VI\_TRUE, changing the power level causes NI-RFSG to scale the digital data sent to the AWG instead of adjusting the attenuators. Changing power levels in this manner allows the device to increase or decrease the power level in more accurate increments, but it may affect signal-to-noise ratios (noise density). 
@@ -265,9 +287,11 @@ Setting the NIRFSG\_ATTR\_ATTENUATOR\_HOLD\_ENABLED attribute to VI\_TRUE limits
 To set this attribute, the NI-RFSG device must be in the Configuration state.
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  The frequency cannot be changed on the PXI-5670/5671 or PXIe-5672 while this attribute is set to VI\_TRUE.|
+| :- | :- |
 **Defined Values:**
 
 |VI\_TRUE|Enables attenuator hold.|
+| :- | :- |
 |VI\_FALSE|Disables attenuator hold.|
 **Default Value:** VI\_FALSE
 
@@ -281,6 +305,7 @@ Settling Times
 # **NIRFSG\_ATTR\_ATTENUATOR\_HOLD\_MAX\_POWER**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150010|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the maximum power level of the RF output signal when the [NIRFSG_ATTR_ATTENUATOR_HOLD_ENABLED](#chmtopic302) attribute is set to VI\_TRUE.
@@ -308,11 +333,13 @@ Settling Times
 # **NIRFSG\_ATTR\_ATTENUATOR\_SETTING**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150173|ViReal64|RW|None|None|
 ## **Description**
 Specifies the level of attenuation in the attenuator path. Setting this attribute overrides the value chosen by NI-RFSG. Not all power levels are achievable if you set this attribute. 
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Resetting this attribute reverts back to the default unset behavior.|
+| :- | :- |
 **Units**: dB
 
 **Valid Values**: 0 dB to 110 dB in steps of 10
@@ -321,6 +348,7 @@ Specifies the level of attenuation in the attenuator path. Setting this attribut
 # **NIRFSG\_ATTR\_AUTO\_POWER\_SEARCH**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150196|ViInt32|R/W|None|None|
 ## **Description**
 Enables or disables automatic power search. When this attribute is enabled, a power search performs after the device is initiated, after output power is enabled, or when the frequency or power level changes while the device is generating. When this attribute is disabled, NI-RFSG does not perform a power search unless you call the [niRFSG_PerformPowerSearch](#chmtopic93) function.
@@ -332,6 +360,7 @@ PXIe-5654: NIRFSG\_VAL\_DISABLE is the only supported value for this device.
 **Defined Values:**
 
 |NIRFSG\_VAL\_DISABLE|Disables automatic power search.|
+| :- | :- |
 |NIRFSG\_VAL\_ENABLE|Enables automatic power search.|
 **Default Value:**
 
@@ -347,6 +376,7 @@ Power Search
 # **NIRFSG\_ATTR\_AUTOMATIC\_THERMAL\_CORRECTION**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150008|ViInt32|R/W|None|None|
 ## **Description**
 Enables or disables automatic thermal correction. When this attribute is enabled, changes to settings cause NI-RFSG to check whether the device temperature has changed and adjusts the settings as needed. When this attribute is disabled, you must explicitly call the [niRFSG_PerformThermalCorrection](#chmtopic97) function to adjust the device for temperature changes. 
@@ -354,6 +384,7 @@ Enables or disables automatic thermal correction. When this attribute is enabled
 **Defined Values:**
 
 |NIRFSG\_VAL\_ENABLE|Automatic thermal correction is enabled.|
+| :- | :- |
 |NIRFSG\_VAL\_DISABLED|Automatic thermal correction is disabled.|
 **Default Value:** NIRFSG\_VAL\_ENABLE
 
@@ -367,6 +398,7 @@ Settling Times
 # **NIRFSG\_ATTR\_EXTERNAL\_GAIN**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150085|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the external amplification or attenuation, if any, between the RF signal generator and the device under test.
@@ -374,9 +406,11 @@ Specifies the external amplification or attenuation, if any, between the RF sign
 Positive values for this attribute represent amplification, and negative values for this attribute represent attenuation.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Setting this attribute adjusts the actual device output power to compensate for any amplification or attenuation between the RF signal generator and the device under test.|
+| :- | :- |
 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5645, this attribute is ignored if you are using the I/Q ports.|
+| :- | :- |
 **Valid Values:** -INF dB to +INF dB
 
 **Default Value:** 0 dB
@@ -385,6 +419,7 @@ Positive values for this attribute represent amplification, and negative values 
 # **NIRFSG\_ATTR\_FREQUENCY**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1250001|ViReal64|R/W|None|[niRFSG_ConfigureRF](#chmtopic4)|
 ## **Description**
 Specifies the frequency of the generated RF signal. For arbitrary waveform generation, this attribute specifies the center frequency of the signal.
@@ -392,6 +427,7 @@ Specifies the frequency of the generated RF signal. For arbitrary waveform gener
 The PXI-5670/5671, PXIe-5672, and PXIe-5820 must be in the Configuration state to use this attribute. However, the PXIe-5644/5645/5646, PXI/PXIe-5650/5651/5652, PXIe-5653/5654/5654 with PXIe-5696, PXIe-5673/5673E, and PXIe-5830/5831/5832/5840/5841 can be in the Configuration or the Generation state to use this attribute.
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5645, this attribute is ignored if you are using the I/Q ports.|
+| :- | :- |
 **Units**: hertz (Hz)
 
 **Defined Values**:
@@ -417,6 +453,7 @@ NI-RFSG Instrument Driver Programming Flow
 # **NIRFSG\_ATTR\_FREQUENCY\_SETTLING**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150083|ViInt32|R/W|None|None|
 ## **Description**
 Specifies the frequency settling time. Interpretation of this value depends on the [NIRFSG_ATTR_FREQUENCY_SETTLING_UNITS](#chmtopic310) attribute.
@@ -426,6 +463,7 @@ Specifies the frequency settling time. Interpretation of this value depends on t
 The valid values for this attribute depend on the NIRFSG\_ATTR\_FREQUENCY\_SETTLING\_UNITS attribute.
 
 |**Device**|**NIRFSG\_ATTR\_FREQUENCY\_SETTLING\_UNITS Attribute Value**|||
+| :-: | :-: | :- | :- |
 ||**NIRFSG\_VAL\_TIME\_AFTER\_LOCK**|**NIRFSG\_VAL\_TIME\_AFTER\_IO**|**NIRFSG\_VAL\_PPM2**|
 |PXIe-5644/5645/5646, PXI/PXIe-5650/5651/5652, PXIe-5673/5673E|2 microseconds1 to 80 milliseconds, resolution of approximately 2 microseconds|0 microseconds to 80 milliseconds,<br>resolution of 1 microsecond|1.0, 0.1, 0.01|
 |PXIe-5653|||1.0, 0.1, 0.01, 0.001|
@@ -446,16 +484,19 @@ Events
 # **NIRFSG\_ATTR\_FREQUENCY\_SETTLING\_UNITS**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150082|ViInt32|R/W|None|None|
 ## **Description**
 Specifies the interpretation of the value passed to the [NIRFSG_ATTR_FREQUENCY_SETTLING](#chmtopic309) attribute.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note** If you set this attribute to NIRFSG\_VAL\_TIME\_AFTER\_IO, the definition of settled for the Configuration Settled event changes.|
+| :- | :- |
 PXIe-5650/5651/5652/5653, PXIe-5673E: When the [NIRFSG_ATTR_ACTIVE_CONFIGURATION_LIST](#chmtopic170) attribute is set to a valid list name, the NIRFSG\_ATTR\_FREQUENCY\_SETTLING\_UNITS attribute supports only NIRFSG\_VAL\_TIME\_AFTER\_IO as a valid value.
 
 PXIe-5654/5654 with PXIe-5696: The NIRFSG\_ATTR\_FREQUENCY\_SETTLING\_UNITS attribute supports only NIRFSG\_VAL\_TIME\_AFTER\_IO and NIRFSG\_VAL\_PPM as valid values.
 
 |NIRFSG\_VAL\_TIME\_AFTER\_LOCK|Specifies the time to wait after the frequency PLL locks.|
+| :- | :- |
 |NIRFSG\_VAL\_TIME\_AFTER\_IO|Specifies the time to wait after all writes occur to change the frequency.|
 |NIRFSG\_VAL\_PPM|Specifies the minimum frequency accuracy when settling completes. Units are in parts per million (PPM or 1E-6). |
 **Supported Devices:** PXIe-5644/5645/5646, PXI/PXIe-5650/5651/5652, PXIe-5653/5654/5654 with PXIe-5696, PXIe-5673/5673E, PXIe-5830/5831/5832/5840/5841
@@ -468,6 +509,7 @@ Events
 # **NIRFSG\_ATTR\_FREQUENCY\_TOLERANCE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150006|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the allowable frequency error introduced during the software upconversion process. NI-RFSG may introduce a frequency error up to the specified amount to optimize computational speed and onboard memory usage while upconverting phase-continuous signals. 
@@ -489,11 +531,13 @@ Phase Continuity
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150199|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the frequency of the LO source. 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note** This attribute is read/write if you are using an external LO. Otherwise, this attribute is read-only.|
+| :- | :- |
 To use this attribute for the PXIe-5830/5831/5832, you must use the channelName parameter of the niRFSG_SetAttributeViReal64 function to specify the name of the channel you are configuring. You can configure the LO1 and LO2 channels by using lo1 or lo2 as the channel string, or set the channel string to lo1,lo2 to configure both channels. For all other devices, the the only valid value for the channel string is "" (empty string).
 
 **Supported Devices**: PXIe-5644/5645/5646, PXIe-5820/5830/5831/5832/5840/5841
@@ -506,14 +550,17 @@ PXIe-5831/5832 Frequency and Bandwidth Configuration
 # **NIRFSG\_ATTR\_LO\_IN\_POWER**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150067|ViReal64|RO|None|None|
 ## **Description**
 Specifies the power level of the signal at the LO IN front panel connector.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  This attribute is read/write if you are using an external LO. Otherwise, this attribute is read-only.|
+| :- | :- |
 
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5644/5645/5646, this attribute is always read-only.|
+| :- | :- |
 To use this attribute for the PXIe-5830/5831/5832, you must use the channelName parameter of the niRFSG_SetAttributeViReal64 function to specify the name of the channel you are configuring. You can configure the LO1 and LO2 channels by using lo1 or lo2 as the channel string, or set the channel string to lo1,lo2 to configure both channels. For all other devices, the the only valid value for the channel string is "" (empty string).
 
 **Units**: dBm
@@ -526,6 +573,7 @@ LO OUT
 # **NIRFSG\_ATTR\_LO\_OUT\_ENABLED**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150013|ViBoolean|R/W|None|None|
 ## **Description**
 Specifies whether the local oscillator signal is present at the LO OUT front panel connector. The local oscillator signal remains at the LO OUT front panel connector until this attribute is set to VI\_FALSE, even if the [NIRFSG_ATTR_OUTPUT_ENABLED](#chmtopic319) attribute is set to VI\_FALSE, the [niRFSG_Abort](#chmtopic81) function is called, or the NI-RFSG session is closed. 
@@ -535,6 +583,7 @@ To use this attribute for the PXIe-5830/5831/5832, you must use the channelName 
 **Defined Values:**
 
 |VI\_TRUE|The local oscillator signal is present at the LO OUT front panel connector.|
+| :- | :- |
 |VI\_FALSE|The local oscillator signal is not present at the LO OUT front panel connector.|
 **Default Value:** VI\_FALSE
 
@@ -546,11 +595,13 @@ LO OUT
 # **NIRFSG\_ATTR\_LO\_OUT\_POWER**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150066|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the power level of the signal at the LO OUT front panel connector.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5644/5645/5646 and PXIe-5673/5673E, this attribute is always read-only.|
+| :- | :- |
 To use this attribute for the PXIe-5830/5831/5832, you must use the channelName parameter of the niRFSG_SetAttributeViReal64 function to specify the name of the channel you are configuring. You can configure the LO1 and LO2 channels by using lo1 or lo2 as the channel string, or set the channel string to lo1,lo2 to configure both channels. For all other devices, the the only valid value for the channel string is "" (empty string).
 
 **Units**: dBm
@@ -564,6 +615,7 @@ LO OUT
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**High Level Functions**|
+| :- | :- | :- |
 |ViInt32|R/W|None|
 ## **Description**
 Specifies whether to enable the RF IN LO OUT terminal on the PXIe-5840/5841.
@@ -576,6 +628,7 @@ When this attribute is enabled, if the [NIRFSG_ATTR_LO_SOURCE](#chmtopic203) att
 
 
 |NIRFSG\_VAL\_DISABLE|The RF In local oscillator signal is not present at the front panel LO OUT connector.|
+| :- | :- |
 |NIRFSG\_VAL\_ENABLE|The RF In local oscillator signal is present at the front panel LO OUT connector.|
 |NIRFSG\_VAL\_UNSPECIFIED|The RF IN local oscillator signal may or may not be present at the front panel LO OUT connector, because NI-RFSA may be controlling it.|
 **Default Value:** NIRFSA\_VAL\_UNSPECIFIED
@@ -585,6 +638,7 @@ When this attribute is enabled, if the [NIRFSG_ATTR_LO_SOURCE](#chmtopic203) att
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**High Level Functions**|
+| :- | :- | :- |
 |ViInt32|R/W|None|
 ## **Description**
 Specifies whether to allow NI-RFSA to control the NI-RFSG LO out export.
@@ -595,6 +649,7 @@ Set this attribute to NIRFSG\_VAL\_ENABLE to allow NI-RFSA to control the LO out
 
 
 |NIRFSG\_VAL\_DISABLE|Do not allow NI-RFSA to control the NI-RFSG local oscillator export.|
+| :- | :- |
 |NIRFSG\_VAL\_ENABLE|Allow NI-RFSA to control the NI-RFSG local oscillator export.|
 **Default Value:** NIRFSG\_VAL\_DISABLE
 
@@ -603,16 +658,19 @@ Set this attribute to NIRFSG\_VAL\_ENABLE to allow NI-RFSA to control the LO out
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- | :- |
 |1150027|ViInt32|R/W|N/A|None|None|
 ## **Description**
 Configures the loop bandwidth of the tuning PLLs. This attribute is ignored on the PXI-5610, PXI-5670/5671, and PXIe-5672 for signal bandwidths greater than or equal to 10 MHz. This attribute is ignored on the PXI/PXIe-5650/5651/5652 for RF frequencies less than 50 MHz. 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Setting this attribute to NIRFSG\_VAL\_WIDE on the PXIe-5644/5645/5646, PXI/PXIe-5650/5651/5652, or the PXIe-<br>5673/5673E allows the frequency to settle significantly faster at the expense of increased phase noise. Setting this attribute to NIRFSG\_VAL\_MEDIUM is not a valid option on the PXI/PXIe-5650/5651/5652 or PXIe-5673/5673E. NIRFSG\_VAL\_MEDIUM is the only supported value for the PXIe-5840/5841.|
+| :- | :- |
 To use this attribute for the PXIe-5830/5831/5832, you must use the channelName parameter of the niRFSG_SetAttributeViInt32 function to specify the name of the channel you are configuring. You can configure the LO1 and LO2 channels by using lo1 or lo2 as the channel string, or set the channel string to lo1,lo2 to configure both channels. For all other devices, the the only valid value for the channel string is "" (empty string).
 
 **Defined Values:**
 
 |NIRFSG\_VAL\_NARROW|Uses the narrowest loop bandwidth setting for the PLL. |
+| :- | :- |
 |NIRFSG\_VAL\_MEDIUM|Uses the medium loop bandwidth setting for the PLL. |
 |NIRFSG\_VAL\_WIDE|Uses the widest loop bandwidth setting for the PLL. |
 **Default Value:**
@@ -633,20 +691,25 @@ Sinusoidal Tone Versus Modulation Operation
 # **NIRFSG\_ATTR\_OUTPUT\_ENABLED**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1250004|ViBoolean|R/W|None|[niRFSG_ConfigureOutputEnabled](#chmtopic58)|
 ## **Description**
 Specifies whether signal output is enabled. Setting the NIRFSG\_ATTR\_OUTPUT\_ENABLED attribute to VI\_FALSE while in the Generation state stops signal output, although generation continues internally. For the PXI-5610, PXIe-5611, PXIe-5644/5645/5646, PXI/PXIe-5650/5651/5652, PXIe-5653, PXI-5670/5671, and PXIe-5672/5673/5673E, setting the NIRFSG\_ATTR\_OUTPUT\_ENABLED attribute while in the Committed state does not transition the device to the Configuration state, but output changes immediately.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5653, this attribute controls only the LO1 terminal.|
+| :- | :- |
 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5645, this attribute is ignored if you are using the I/Q ports.|
+| :- | :- |
 
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**   When the [NIRFSG_ATTR_ACTIVE_CONFIGURATION_LIST](#chmtopic170) attribute is set to a valid list name, setting the NIRFSG\_ATTR\_OUTPUT\_ENABLED attribute transitions the device to the Configuration state.|
+| :- | :- |
 **Defined Values:**
 
 |VI\_TRUE|Enables signal output.|
+| :- | :- |
 |VI\_FALSE|Disables signal output.|
 **Default Value:** VI\_TRUE
 
@@ -660,28 +723,34 @@ NI-RFSG Instrument Driver Programming Flow
 # **NIRFSG\_ATTR\_PEAK\_ENVELOPE\_POWER**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150011|ViReal64|RO|None|None|
 ## **Description**
 Returns the maximum instantaneous power of the RF output signal.
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  This attribute is valid only when the [NIRFSG_ATTR_POWER_LEVEL_TYPE](#chmtopic325) attribute is set to NIRFSG\_VAL\_AVERAGE\_POWER.|
+| :- | :- |
 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  The [NIRFSG_ATTR_ARB_DIGITAL_GAIN](#chmtopic115) attribute is not included in the calculation of the NIRFSG\_ATTR\_PEAK\_ENVELOPE\_POWER attribute.|
+| :- | :- |
 **Units**: dBm
 
 **Supported Devices:** PXIe-5644/5645/5646, PXI-5670/5671, PXIe-5672/5673/5673E, PXIe-5820/5830/5831/5832/5840/5841 
 # **NIRFSG\_ATTR\_PEAK\_POWER\_ADJUSTMENT**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150132|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the adjustment for the [NIRFSG_ATTR_POWER_LEVEL](#chmtopic324) attribute. This attribute is valid only when you set the [NIRFSG_ATTR_POWER_LEVEL_TYPE](#chmtopic325) attribute to NIRFSG\_VAL\_PEAK\_POWER. The value of the NIRFSG\_ATTR\_PEAK\_POWER\_ADJUSTMENT attribute adds to the NIRFSG\_ATTR\_POWER\_LEVEL attribute. The NIRFSG\_ATTR\_PEAK\_POWER\_ADJUSTMENT attribute typically specifies the peak-to-average power ratio (PAPR) of a waveform. If the PAPR is specified, the specified power level becomes the average power level of the waveform, even if the NIRFSG\_ATTR\_POWER\_LEVEL\_TYPE attribute is set to NIRFSG\_VAL\_PEAK\_POWER.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5673/5673E only, use this attribute to associate a peak power adjustment with a waveform.|
+| :- | :- |
 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5645, this attribute is ignored if you are using the I/Q ports.|
+| :- | :- |
 **Supported Devices:** PXIe-5644/5645/5646, PXIe-5673/5673E, PXIe-5830/5831/5832/5840/5841 
 
 **Related Topics**
@@ -690,6 +759,7 @@ Assigning Properties or Attributes to a Waveform—Refer to this topic for more 
 # **NIRFSG\_ATTR\_PEAK\_POWER\_ADJUSTMENT\_INHERITANCE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150141|ViInt32|R/W|None|None|
 ## **Description**
 Determines the inheritance behavior of the NIRFSG\_ATTR\_PEAK\_POWER\_ADJUSTMENT attribute when a script inherits values from specified waveforms.
@@ -697,6 +767,7 @@ Determines the inheritance behavior of the NIRFSG\_ATTR\_PEAK\_POWER\_ADJUSTMENT
 **Defined Values:**
 
 |NIRFSG\_VAL\_EXACT\_MATCH|Errors out if different values are detected in the script.|
+| :- | :- |
 |NIRFSG\_VAL\_MINIMUM|Uses the minimum value found in the script.|
 **Default Value:** NIRFSG\_VAL\_EXACT\_MATCH
 
@@ -708,6 +779,7 @@ Assigning Properties or Attributes to a Waveform
 # **NIRFSG\_ATTR\_PHASE\_OFFSET**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150024|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the phase of the RF output signal. Use this attribute to align the phase of the RF output with the phase of the RF output of another device, as long as the two devices are phase-coherent.
@@ -724,6 +796,7 @@ Phase Synchronization and Phase Coherency
 # **NIRFSG\_ATTR\_POWER\_LEVEL**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1250002|ViReal64|R/W|None|[niRFSG_ConfigureRF](#chmtopic4)|
 ## **Description**
 Specifies either the average power level or peak power level of the generated RF signal, depending on the [NIRFSG_ATTR_POWER_LEVEL_TYPE](#chmtopic325) attribute setting.
@@ -733,9 +806,11 @@ The PXI-5670/5671 and PXIe-5672 must be in the Configuration state to use this a
 Refer to the specifications document for your device for allowable power level settings.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5653, this attribute is read-only.|
+| :- | :- |
 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXIe-5645, this attribute is ignored if you are using the I/Q ports.|
+| :- | :- |
 **Units**: dBm
 
 **Default Values:**
@@ -756,6 +831,7 @@ PXIe-5830/5831/5832/5840/5841: -174
 # **NIRFSG\_ATTR\_POWER\_LEVEL\_TYPE**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150043|ViInt32|R/W|None|[niRFSG_ConfigurePowerLevelType](#chmtopic20)|
 ## **Description**
 Specifies how NI-RFSG interprets the value of the [NIRFSG_ATTR_POWER_LEVEL](#chmtopic324) attribute. The NIRFSG\_ATTR\_POWER\_LEVEL\_TYPE attribute also affects how waveforms are scaled.
@@ -763,6 +839,7 @@ Specifies how NI-RFSG interprets the value of the [NIRFSG_ATTR_POWER_LEVEL](#chm
 **Defined Values:**
 
 |NIRFSG\_VAL\_AVERAGE\_POWER|Indicates the desired power averaged in time. The driver maximizes the dynamic range by scaling the I/Q waveform so that its peak magnitude is equal to one. If your write more than one waveform, NI-RFSG scales each waveform without preserving the power level ratio between the waveforms. This value is not valid for the PXIe-5820. |
+| :- | :- |
 |NIRFSG\_VAL\_PEAK\_POWER|Indicates the maximum power level of the RF signal averaged over one period of the RF carrier frequency (the peak envelope power). This setting requires that the magnitude of the I/Q waveform must always be less than or equal to one. When using peak power, the power level of the RF signal matches the specified power level at moments when the magnitude of the I/Q waveform equals one. If you write more than one waveform, the relative scaling between waveforms is preserved. In peak power mode, waveforms are scaled according to the [NIRFSG_ATTR_ARB_WAVEFORM_SOFTWARE_SCALING_FACTOR](#chmtopic143) attribute. You can use the [NIRFSG_ATTR_PEAK_POWER_ADJUSTMENT](#chmtopic321) attribute in conjunction with the NIRFSG\_ATTR\_POWER\_LEVEL attribute when the NIRFSG\_ATTR\_POWER\_LEVEL\_TYPE attribute is set to NIRFSG\_VAL\_PEAK\_POWER. |
 PXI-5670/5671: While in Script generation mode, if this attribute is set to NIRFSG\_VAL\_AVERAGE\_POWER, NI-RFSG scales each waveform so that all waveforms have the same average power. The average power level of each waveform matches the value set with the NIRFSG\_ATTR\_POWER\_LEVEL attribute. You can disable this scaling operation by setting the NIRFSG\_ATTR\_POWER\_LEVEL\_TYPE attribute to NIRFSG\_VAL\_PEAK\_POWER.
 
@@ -792,6 +869,7 @@ Optimizing for Low Power Generation
 # **NIRFSG\_ATTR\_PULSE\_MODULATION\_ENABLED**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1250051|ViBoolean|R/W|None|None|
 ## **Description**
 Enables or disables pulse modulation.
@@ -803,6 +881,7 @@ PXIe-5673/5673E: If this attribute is enabled and the signal at the PLS MOD fro
 **Defined Values:**
 
 |VI\_TRUE|Enables pulse modulation.|
+| :- | :- |
 |VI\_FALSE|Disables pulse modulation.|
 **Default Value:** VI\_FALSE
 
@@ -817,6 +896,7 @@ Pulse Modulation
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1150248|ViInt32|R/W|None|None|
 ## **Description**
 Specifies whether to allow NI-RFSG to select the upconverter frequency offset. You can either set an offset yourself or let NI-RFSG select one for you.
@@ -830,10 +910,12 @@ To allow NI-RFSG to automatically select the upconverter frequency offset, set t
 When you set an offset yourself or do not use an offset, the reference frequency for gain is near the upconverter center frequency, and NIRFSG\_UPCONVERTER\_FREQUENCY\_OFFSET\_MODE returns NIRFSG\_VAL\_USER\_DEFINED. When NI-RFSG automatically sets an offset, the reference frequency for gain is near the [RF frequency](#chmtopic308), and NIRFSG\_UPCONVERTER\_FREQUENCY\_OFFSET\_MODE returns NIRFSG\_VAL\_ENABLED.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Below 120 MHz, the PXIe-5841 does not use an LO and NIRFSG\_VAL\_ENABLED is unavailable. Refer to the *PXIe-5841 Automatic Frequency Offset* topic for more information about using an automatic offset with an external LO.|
+| :- | :- |
 **Defined Values:**
 
 
 |NIRFSG\_VAL\_ENABLE|NI-RFSG places the upconverter center frequency outside of the signal bandwidth if the NIRFSG\_ATTR\_SIGNAL\_BANDWIDTH attribute has been set and can be avoided. NI-RFSG returns an error if the NIRFSG\_ATTR\_SIGNAL\_BANDWIDTH attribute has not been set, or if the signal bandwidth is too large.|
+| :- | :- |
 |NIRFSG\_VAL\_AUTO|NI-RFSG places the upconverter center frequency outside of the signal bandwidth if the NIRFSG\_ATTR\_SIGNAL\_BANDWIDTH attribute has been set and can be avoided.|
 |NIRFSG\_VAL\_USER\_DEFINED|NI-RFSG uses the offset that you specified with the NIRFSG\_ATTR\_UPCONVERTER\_FREQUENCY\_OFFSET or NIRFSG\_ATTR\_UPCONVERTER\_CENTER\_FREQUENCY attributes.|
 **Default Value:** NIRFSG\_VAL\_AUTO
@@ -850,6 +932,7 @@ PXIe-5841 Automatic Frequency Offset
 # **NIRFSG\_ATTR\_UPCONVERTER\_CENTER\_FREQUENCY**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1154098|ViReal64|R/W|None|None|
 ## **Description**
 Indicates the center frequency of the passband containing the upconverted RF signal. Writing a value to this attribute while using the PXIe-5644/5645/5646, PXIe-5672/5673/5673E, or PXIe-5820/5840/5841 device enables in-band retuning. In-band retuning increases the speed of frequency sweeps by reducing the amount of upconverter retunes.
@@ -857,24 +940,30 @@ Indicates the center frequency of the passband containing the upconverted RF sig
 **Units**: hertz (Hz)
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note** This attribute is read/write on the PXI-5610, PXIe-5611, PXIe-5644/5645/5646, PXIe-5672/5673/5673E, and PXIe-5820/5830/5831/5832/5840/5841, and is read-only on the PXI-5670/5671.|
+| :- | :- |
 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note** Resetting this attribute disables in-band retuning, however, for the PXIe-5820, in-band retuning is always enabled.|
+| :- | :- |
 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note** For the PXIe-5820, the only valid value for this attribute is 0.|
+| :- | :- |
 
 
 |![](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note** Setting this attribute while the PXIe-5644/5645/5646, PXIe-5673/5673E, or PXIe-5820/5830/5831/5832/5840/5841 device is generating has no effect until a dynamic attribute is set.|
+| :- | :- |
 **Supported Devices:** PXI-5610, PXIe-5611, PXIe-5644/5645/5646, PXI-5670/5671, PXIe-5672/5673/5673E, PXIe-5820/5830/5831/5832/5840/5841
 # **NIRFSG\_ATTR\_UPCONVERTER\_GAIN**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Coercion**|**High Level Functions**|
+| :- | :- | :- | :- | :- |
 |1154097|ViReal64|R/W|None|None|
 ## **Description**
 Specifies the gain the upconverter applies to the signal.
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  This attribute is read/write on the PXI-5610 and PXIe-5611 and is read-only on the PXIe-5644/5645/5646, PXI-5670/5671, PXIe-5672/5673/5673E, and PXIe-5820/5830/5831/5832/5840/5841.|
+| :- | :- |
 **Units**: dB
 
 **Supported Devices:** PXI-5610, PXIe-5611, PXIe-5644/5645/5646, PXI-5670/5671, PXIe-5672/5673/5673E, PXIe-5820/5830/5831/5832/5840/5841

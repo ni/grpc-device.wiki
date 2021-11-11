@@ -1,4 +1,4 @@
-# De-embedding Attributes
+# De Embedding Attributes
   - [**NIRFSG\_ATTR\_DEEMBEDDING\_TYPE**](#NIRFSG_ATTR_DEEMBEDDING_TYPE)
   - [**NIRFSG\_ATTR\_DEEMBEDDING\_SELECTED\_TABLE**](#NIRFSG_ATTR_DEEMBEDDING_SELECTED_TABLE)
   - [**NIRFSG\_ATTR\_DEEMBEDDING\_GAIN**](#NIRFSG_ATTR_DEEMBEDDING_GAIN)
@@ -6,6 +6,7 @@
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**High Level Functions**|
+| :- | :- | :- |
 |ViInt32|R/W|None|
 ## **Description**
 Specifies the type of de-embedding to apply to measurements on the specified port.
@@ -19,6 +20,7 @@ PXIe-5831/5832: NIRFSA\_VAL\_DEEMBEDDING\_TYPE\_VECTOR is only supported for TRX
 **Defined Values:**
 
 |NIRFSG\_VAL\_DEEMBEDDING\_TYPE\_NONE (3900)|De-embedding is not applied to the measurement.|
+| :- | :- |
 |NIRFSG\_VAL\_DEEMBEDDING\_TYPE\_SCALAR (3901)|De-embeds the measurement using only the gain term.|
 |NIRFSG\_VAL\_DEEMBEDDING\_TYPE\_VECTOR (3902)|De-embeds the measurement using the gain term and the reflection term.|
 **Default Value**: NIRFSG\_VAL\_DEEMBEDDING\_TYPE\_SCALAR
@@ -32,6 +34,7 @@ PXIe-5831/5832: NIRFSA\_VAL\_DEEMBEDDING\_TYPE\_VECTOR is only supported for TRX
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**High Level Functions**|
+| :- | :- | :- |
 |ViString|R/W|None|
 ## **Description**
 Selects the de-embedding table to apply to the measurements on the specified port.
@@ -47,6 +50,7 @@ Use the niRFSG_CreateDeembeddingSparameterTableArray function to create tables.
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**High Level Functions**|
+| :- | :- | :- |
 |ViReal64|RO|None|
 ## **Description**
 Returns the de-embedding gain applied to compensate for the mismatch on the specified port. If de-embedding is enabled, NI-RFSG uses the returned compensation gain to remove the effects of the external network between the instrument and the DUT.
