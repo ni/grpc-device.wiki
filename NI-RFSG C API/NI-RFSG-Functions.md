@@ -963,7 +963,6 @@ Using RF List Mode
 |configurationListAttributes|const ViAttr[]|Specifies the attributes that you intend to change between configuration list steps. Calling the niRFSG\_CreateConfigurationList function allocates space for each of the configuration list attributes. When you use an NI-RFSG Set attribute function to set one of the attributes in the configuration list, that attribute is set for one of the configuration list steps. Use the NIRFSG_ATTR_ACTIVE_CONFIGURATION_LIST_STEP attribute to specify which configuration list step to configure.<br><br>You can include the following attributes in your configuration list based on your device:|
 
 |**Attribute**|**PXIe5644/5646**|**PXIe5645**|**PXIe5650/5651/5652**|**PXIe5653**|**PXIe5654**|**PXIe5654/5654 with PXIe5696**|**PXIe5673E**|**PXIe5820**|**PXIe5830/5831/5832**|**PXIe5840/5841**|
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |NIRFSG_ATTR_ALC_CONTROL||||||✓|||||
 |NIRFSG_ATTR_AMP_PATH||||||✓|||||
 |NIRFSG_ATTR_AMPLITUDE_SETTLING|||||✓|✓||✓|✓|✓|
@@ -2975,7 +2974,6 @@ Simulating an NI RF Signal Generator
 |optionString|ViConstString|Specifies the initial value of certain attributes for the session. The following table lists the attributes and the name you pass in this parameter to identify the attribute.|
 
 |**Name**|**Attribute Name**|
-| :-: | :-: |
 |RangeCheck|[NIRFSG_ATTR_RANGE_CHECK](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','NIRFSG_ATTR_RANGE_CHECK.html'\))|
 |QueryInstrStatus|[NIRFSG_ATTR_QUERY_INSTRUMENT_STATUS](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','NIRFSG_ATTR_QUERY_INSTRUMENT_STATUS.html'\))|
 |Cache|[NIRFSG_ATTR_CACHE](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','NIRFSG_ATTR_CACHE.html'\))|
@@ -3080,7 +3078,6 @@ Device Warm-Up
 |selfTestResult|ViInt16\*|This parameter contains the value returned from the NI-RFSG device self test.|
 
 |**Self-Test Code**|**Description**|
-| :-: | :-: |
 |0|Self test passed|
 |1|Self test failed|
 
