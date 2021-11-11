@@ -35,7 +35,7 @@
     - [**niRFSA\_ConfigureRefClock**](#niRFSA_ConfigureRefClock)
     - [**niRFSA\_ConfigurePXIChassisClk10**](#niRFSA_ConfigurePXIChassisClk10)
     - [**niRFSA\_ExportSignal**](#niRFSA_ExportSignal)
-  - [**De Embedding**](#de-embedding)
+  - [**De-embedding**](#de-embedding)
     - [**niRFSA\_CreateDeembeddingSparameterTableS2PFile**](#niRFSA_CreateDeembeddingSparameterTableS2PFile)
     - [**niRFSA\_CreateDeembeddingSparameterTableArray**](#niRFSA_CreateDeembeddingSparameterTableArray)
     - [**niRFSA\_DeleteDeembeddingTable**](#niRFSA_DeleteDeembeddingTable)
@@ -1307,7 +1307,7 @@ You can also tristate all PFI lines by setting the **resetDevice** parameter in 
 
 | :- | :- | :- |
 
-# De Embedding
+# De-embedding
 
 # **niRFSA\_CreateDeembeddingSparameterTableS2PFile**
 ViStatus niRFSA\_CreateDeembeddingSparameterTableS2PFile (ViSession vi, ViConstString port, ViConstString tableName, ViConstString s2pFilePath, ViInt32 sparameterOrientation);

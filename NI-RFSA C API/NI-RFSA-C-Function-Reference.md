@@ -39,7 +39,7 @@
     - [niRFSA\_ConfigureRefClock](https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions#niRFSA_ConfigureRefClock)
     - [niRFSA\_ConfigurePXIChassisClk10](https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions#niRFSA_ConfigurePXIChassisClk10)
     - [niRFSA\_ExportSignal](https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions#niRFSA_ExportSignal)
-  - [De Embedding](https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions#de-embedding)
+  - [De-embedding](https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions#de-embedding)
     - [niRFSA\_CreateDeembeddingSparameterTableS2PFile](https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions#niRFSA_CreateDeembeddingSparameterTableS2PFile)
     - [niRFSA\_CreateDeembeddingSparameterTableArray](https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions#niRFSA_CreateDeembeddingSparameterTableArray)
     - [niRFSA\_DeleteDeembeddingTable](https://github.com/ni/grpc-device/wiki/NI-RFSA-Configuration-Functions#niRFSA_DeleteDeembeddingTable)
