@@ -3310,17 +3310,23 @@
                         <summary><a href="NI-RFSG-C-Function-Reference">NI-RFSG</a></summary>
                         <blockquote>
                                 <details>
-                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions">Functions</a></summary>
+                                <summary>Functions</summary>
                                 <ul>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_init">niRFSG_init</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_ConfigureRF">niRFSG_ConfigureRF</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#generation-configuration">Generation Configuration</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_Initiate">niRFSG_Initiate</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_CheckGenerationStatus">niRFSG_CheckGenerationStatus</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_Abort">niRFSG_Abort</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#niRFSG_close">niRFSG_close</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#utility">Utility</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Functions#calibration">Calibration</a></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions">General Functions</a></summary>
+                                        <blockquote>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions#niRFSG_init">niRFSG_init</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions#niRFSG_ConfigureRF">niRFSG_ConfigureRF</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions#niRFSG_Initiate">niRFSG_Initiate</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions#niRFSG_CheckGenerationStatus">niRFSG_CheckGenerationStatus</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions#niRFSG_Abort">niRFSG_Abort</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-General-Functions#niRFSG_close">niRFSG_close</a></li>
+                                        </ul>
+                                        </blockquote>
+                                        </details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration">Generation Configuration</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Utility-Functions">Utility Functions</a></li>
+                                        <li>><a href="https://github.com/ni/grpc-device/wiki/NI-RFSG-Calibration-Functions">Calibration Functions</a></li>
                                 </ul>
                         </blockquote>
                 </details>
