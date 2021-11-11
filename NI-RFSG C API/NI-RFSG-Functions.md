@@ -146,19 +146,16 @@ NI-RFSG Instrument Driver Programming Flow
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  NI-RFSG device names are not case-sensitive. However, all IVI names, such as logical names, are case-sensitive. If you use an IVI logical name, make sure the name is identical to the name shown in the IVI Configuration Utility.|
 
-||||
 |idQuery|ViBoolean|Specifies whether you want NI-RFSG to perform an ID query.<br><br>**Defined Values**: |
 
 |VI\_TRUE (1)|Perform ID query.|
 |VI\_FALSE (0)|Do not perform ID query.|
 
-||||
 |reset|ViBoolean|Specifies whether you want to reset the NI-RFSG device during the initialization procedure.<br><br>**Defined Values**:|
 
 |VI\_TRUE (1)|Reset device.|
 |VI\_FALSE (0)|Do not reset device.|
 
-||||
 |*Output*|||
 |Name|Type|Description|
 |vi|ViSession\*|Returns a ViSession handle that you use to identify the NI-RFSG device in all subsequent NI-RFSG function calls. |
@@ -172,8 +169,6 @@ NI-RFSG Instrument Driver Programming Flow
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureRF**
 ## **C Function Prototype**
@@ -203,8 +198,6 @@ NI-RFSG Instrument Driver Programming Flow
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Generation Configuration
 
@@ -238,11 +231,9 @@ Scripting Instructions—Refer to this topic for more information about VST rest
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  For the PXI/PXIe-5650/5651/5652, PXIe-5653/5654/5654 with PXIe-5696, only NIRFSG\_VAL\_CW is supported.|
 
-|||<br>|
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  If you are using an RF vector signal transceiver (VST) device, some script instructions may not be supported.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -253,8 +244,6 @@ Scripting Instructions—Refer to this topic for more information about VST rest
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_WriteArbWaveform**
 ## **C Function Prototype**
@@ -290,8 +279,6 @@ Assigning Properties or Attributes to a Waveform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_WriteArbWaveformF32**
 ## **C Function Prototype**
@@ -327,8 +314,6 @@ Assigning Properties or Attributes to a Waveform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_WriteArbWaveformComplexF64**
 ## **C Function Prototype**
@@ -363,8 +348,6 @@ Assigning Properties or Attributes to a Waveform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_WriteArbWaveformComplexF32**
 ## **C Function Prototype**
@@ -399,8 +382,6 @@ Assigning Properties or Attributes to a Waveform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_WriteArbWaveformComplexI16**
 ## **C Function Prototype**
@@ -434,8 +415,6 @@ Assigning Properties or Attributes to a Waveform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CheckIfWaveformExists**
 ## **C Function Prototype**
@@ -457,7 +436,6 @@ Returns whether the waveform that you specify as **waveformName** exists.
 |VI\_TRUE|The waveform exists.|
 |VI\_FALSE|The waveform does not exist.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -468,8 +446,6 @@ Returns whether the waveform that you specify as **waveformName** exists.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ReadAndDownloadWaveformFromFileTDMS**
 ## **C Function Prototype**
@@ -511,8 +487,6 @@ If RF blanking marker locations are present in the file but burst locations are 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SelectArbWaveform**
 ## **C Function Prototype**
@@ -541,8 +515,6 @@ Assigning Properties or Attributes to a Waveform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ClearArbWaveform**
 ## **C Function Prototype**
@@ -567,8 +539,6 @@ Deletes a specified waveform from the pool of currently defined waveforms. The N
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ClearAllArbWaveforms**
 ## **C Function Prototype**
@@ -592,8 +562,6 @@ Deletes all currently defined waveforms and scripts. The NI-RFSG device must be 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureDigitalModulationUserDefinedWaveform**
 ## **C Function Prototype**
@@ -619,8 +587,6 @@ Specifies the message signal used for digital modulation when the [NIRFSG_ATTR_D
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_AllocateArbWaveform**
 ## **C Function Prototype**
@@ -652,8 +618,6 @@ Streaming Waveform Data
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureSignalBandwidth**
 ## **C Function Prototype**
@@ -681,8 +645,6 @@ NI-RFSG defines *signal bandwidth* as twice the maximum baseband signal deviatio
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SetArbWaveformNextWritePosition**
 ## **C Function Prototype**
@@ -703,7 +665,6 @@ Configures the start position to use for writing a waveform before calling the [
 |NIRFSG\_VAL\_START\_OF\_WAVEFORM|The reference position is relative to the start of the waveform.|
 |NIRFSG\_VAL\_CURRENT\_POSITION|The reference position is relative to the current position.|
 
-||||
 |offset|ViInt32|Specifies the offset from the **relative to** parameter at which to start loading the data into the waveform.|
 ## **Return Value**
 
@@ -715,8 +676,6 @@ Configures the start position to use for writing a waveform before calling the [
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigurePowerLevelType**
 ## **C Function Prototype**
@@ -741,7 +700,6 @@ Optimizing for Low Power Generation
 |**Average Power** (default)|Indicates the desired power averaged in time. The driver maximizes the dynamic range by scaling the I/Q waveform so that its peak magnitude is equal to one. If you write more than one waveform, NI-RFSG scales each waveform without preserving the power level ratio between the waveforms. This value is not valid for the PXIe-5820. |
 |**Peak Power**|Indicates the maximum power level of the RF signal averaged over one period of the RF carrier frequency (the peak envelope power). This setting requires the magnitude of the I/Q waveform to be less than or equal to one. When using peak power, the power level of the RF signal matches the specified power level at moments when the magnitude of the I/Q waveform equals one. If you write more than one waveform, the relative scaling between waveforms is preserved. In peak power mode, waveforms are scaled according to the [NIRFSG_ATTR_ARB_WAVEFORM_SOFTWARE_SCALING_FACTOR ](javascript:LaunchMergedHelp\('RFSG.chm','CVIRFSG.chm','NIRFSG_ATTR_ARB_WAVEFORM_SOFTWARE_SCALING_FACTOR.html'\))attribute. |
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -752,8 +710,6 @@ Optimizing for Low Power Generation
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Burst Location
 
@@ -782,8 +738,6 @@ Configures the burst start locations of waveform that you specify in the **locat
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SetWaveformBurstStopLocations**
 ## **C Function Prototype**
@@ -810,8 +764,6 @@ Configures the burst stop locations of waveform that you specify in the **locati
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetWaveformBurstStartLocations**
 ## **C Function Prototype**
@@ -841,8 +793,6 @@ Returns the burst start locations of the waveform stored in the NI-RFSG session.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetWaveformBurstStopLocations**
 ## **C Function Prototype**
@@ -872,8 +822,6 @@ Returns the burst stop locations of the waveform stored in the NI-RFSG session.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Marker Event
 
@@ -902,8 +850,6 @@ Configures the marker locations associated with waveform and marker in the NI-RF
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetWaveformMarkerEventLocations**
 ## **C Function Prototype**
@@ -935,8 +881,6 @@ Returns the marker locations associated with the waveform and the marker stored 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Configure List
 
@@ -986,9 +930,7 @@ Using RF List Mode
 |NIRFSG_ATTR_TIMER_EVENT_INTERVAL|✓|✓|✓||✓|✓|✓|✓|✓|✓|
 |NIRFSG_ATTR_UPCONVERTER_CENTER_FREQUENCY|✓|✓|||||✓|||✓|
 |NIRFSG_ATTR_UPCONVERTER_CENTER_FREQUENCY_OFFSET||||||||||✓|
-||||||||||||
 
-||||
 |setAsActiveList|ViBoolean|Sets this list as the NIRFSG\_ATTR\_ACTIVE\_CONFIGURATION\_LIST attribute when this parameter is enabled. NI recommends that you set this parameter to VI\_TRUE when creating the list.|
 ## **Return Value**
 
@@ -1000,8 +942,6 @@ Using RF List Mode
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CreateConfigurationListStep**
 ## **C Function Prototype**
@@ -1032,8 +972,6 @@ Using RF List Mode
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CheckIfConfigurationListExists**
 ## **C Function Prototype**
@@ -1055,7 +993,6 @@ Returns whether the configuration list that you specify as **listName** exists.
 |VI\_TRUE|The configuration list exists.|
 |VI\_FALSE|The configuration list does not exist.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1066,8 +1003,6 @@ Returns whether the configuration list that you specify as **listName** exists.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_DeleteConfigurationList**
 ## **C Function Prototype**
@@ -1096,8 +1031,6 @@ RF List Mode
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Configure Trigger
 
@@ -1131,8 +1064,6 @@ Trigger Types
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureDigitalEdgeStartTrigger**
 ## **C Function Prototype**
@@ -1165,8 +1096,6 @@ Digital Edge Trigger
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureP2PEndpointFullnessStartTrigger**
 ## **C Function Prototype**
@@ -1196,8 +1125,6 @@ Start Trigger
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_DisableStartTrigger**
 ## **C Function Prototype**
@@ -1225,8 +1152,6 @@ Start Trigger
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Script Trigger
 
@@ -1259,8 +1184,6 @@ Trigger Types
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureDigitalEdgeScriptTrigger**
 ## **Specific Function**
@@ -1294,8 +1217,6 @@ Digital Edge Trigger
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureDigitalLevelScriptTrigger**
 ## **C Function Prototype**
@@ -1328,8 +1249,6 @@ Digital Level Trigger
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_DisableScriptTrigger**
 ## **Specific Function**
@@ -1359,8 +1278,6 @@ Script Trigger
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SendSoftwareEdgeTrigger**
 ## **C Function Prototype**
@@ -1403,8 +1320,6 @@ Triggers
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureDigitalEdgeConfigurationListStepTrigger**
 ## **C Function Prototype**
@@ -1436,8 +1351,6 @@ Using RF List Mode
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_DisableConfigurationListStepTrigger**
 ## **C Function Prototype**
@@ -1467,8 +1380,6 @@ Using RF List Mode
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetTerminalName**
 ## **C Function Prototype**
@@ -1501,7 +1412,6 @@ Syntax for Terminal Names
 |NIRFSG\_VAL\_CONFIGURATION\_LIST\_STEP\_TRIGGER|Queries the Configuration List Step Trigger.|
 |NIRFSG\_VAL\_CONFIGURATION\_SETTLED\_EVENT|Queries the Configuration Settled Event.|
 
-||||
 |signalIdentifier|ViConstString|Specifies which instance of the selected signal to query. This parameter is necessary when you set the **signal** parameter to NIRFSG\_VAL\_SCRIPT\_TRIGGER or NIRFSG\_VAL\_MARKER\_EVENT. Otherwise, set the **signalIdentifier** parameter to "" (empty string).<br><br>**Defined Values**: |
 
 |NIRFSG\_VAL\_SCRIPT\_TRIGGER0|Specifies Script Trigger 0.|
@@ -1514,7 +1424,6 @@ Syntax for Terminal Names
 |NIRFSG\_VAL\_MARKER\_EVENT3|Specifies Marker 3.|
 |"" (empty string)|Does not specify a signal identifier.|
 
-||||
 |bufferSize|ViInt32|Pass the number of bytes in the ViChar buffer you specify for the **terminalName** parameter. <br><br>If you pass 0, you can pass VI\_NULL for the **terminalName** parameter.|
 |*Output*|||
 |Name|Type|Description|
@@ -1529,7 +1438,6 @@ Syntax for Terminal Names
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
 
 # Configure Clock
 
@@ -1566,7 +1474,6 @@ PXIe-5673E Timing Configurations
 |NIRFSG\_VAL\_REF\_IN\_2\_STR||
 |NIRFSG\_VAL\_PXI\_CLK\_MASTER\_STR|This value is valid on only the PXIe-5831 with PXIe-5653 and PXIe-5832 with PXIe-5653. <br><br>**PXIe-5831 with PXIe-5653—**NI-RFSG configures the PXIe-5653 to export the Reference clock and configures the PXIe-5820 and PXIe-3622 to use PXI\_Clk as the Reference Clock source. Connect the PXIe-5653 REF OUT (10 MHz) connector to the PXI chassis REF IN connector. <br><br>**PXIe-5832 with PXIe-5653—**NI-RFSG configures the PXIe-5653 to export the Reference clock and configures the PXIe-5820 and PXIe-3623 to use PXI\_Clk as the Reference Clock source. Connect the PXIe-5653 REF OUT (10 MHz) connector to the PXI chassis REF IN connector. |
 
-||||
 |refClockRate|ViReal64|Specifies the Reference Clock rate, in hertz (Hz), of the signal present at the REF IN or CLK IN connector. The default value is NIRFSG\_VAL\_AUTO, which allows NI-RFSG to use the default Reference Clock rate for the device or automatically detect the Reference Clock rate, if supported. This parameter is only valid when the **refClockSource** parameter is set to NIRFSG\_VAL\_CLK\_IN\_STR, NIRFSG\_VAL\_REF\_IN\_STR, or NIRFSG\_VAL\_REF\_IN\_2\_STR. Refer to the [NIRFSG_ATTR_REF_CLOCK_RATE](javascript:LaunchMergedHelp\('RFSG.chm', 'CVIrfsg.chm', 'NIRFSG_ATTR_REF_CLOCK_RATE.html'\)) attribute for possible values.|
 ## **Return Value**
 
@@ -1578,8 +1485,6 @@ PXIe-5673E Timing Configurations
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigurePXIChassisClk10**
 ## **C Function Prototype**
@@ -1610,8 +1515,6 @@ System Reference Clock
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ExportSignal**
 ## **C Function Prototype**
@@ -1648,7 +1551,6 @@ PXI Trigger Lines
 |NIRFSG\_VAL\_CONFIGURATION\_LIST\_STEP\_TRIGGER|Exports a Configuration List Step Trigger.|
 |NIRFSG\_VAL\_CONFIGURATION\_SETTLED\_EVENT|Exports a Configuration Settled Event.|
 
-||||
 |signalIdentifier|ViConstString|Specifies which instance of the selected signal to export. This parameter is useful when you set the **signal** parameter to NIRFSG\_VAL\_SCRIPT\_TRIGGER or NIRFSG\_VAL\_MARKER\_EVENT. Otherwise, set the **signalIdentifier** parameter to "" (empty string).<br><br>**Defined Values**: |
 
 |NIRFSG\_VAL\_SCRIPT\_TRIGGER0|Specifies Script Trigger 0.|
@@ -1661,7 +1563,6 @@ PXI Trigger Lines
 |NIRFSG\_VAL\_MARKER\_EVENT3|Specifies Marker 3.|
 |"" (empty string)|None (no signal to export)|
 
-||||
 |outputTerminal|ViConstString|Specifies the terminal where the signal is exported. You can choose not to export any signal. For the PXIe-5841 with PXIe-5655, the signal is exported to the terminal on the PXIe-5841. <br><br>**Defined Values**: |
 
 |NIRFSG\_VAL\_DO\_NOT\_EXPORT\_STR|Does not export a signal.|
@@ -1683,7 +1584,6 @@ PXI Trigger Lines
 |NIRFSG\_VAL\_PXIE\_DSTARC\_STR|Exports a signal to the PXIe DStar C trigger line terminal. This value is valid on only the PXIe-5820/5830/5831/5832/5840/5841.|
 |NIRFSG\_VAL\_TRIG\_OUT\_STR|Exports a signal to the TRIG IN/OUT terminal.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1694,8 +1594,6 @@ PXI Trigger Lines
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # De Embedding
 
@@ -1726,7 +1624,6 @@ S-parameters
 |NIRFSG\_VAL\_PORT1\_TOWARDS\_DUT (3800)|Port 1 of the S2P is oriented towards the DUT port.|
 |NIRFSG\_VAL\_PORT2\_TOWARDS\_DUT (3801)|Port 2 of the S2P is oriented towards the DUT port.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1737,8 +1634,6 @@ S-parameters
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CreateDeembeddingSparameterTableArray**
 ViStatus niRFSG\_CreateDeembeddingSparameterTableArray (ViSession vi, ViConstString port, ViConstString tableName, const ViReal64 frequencies[], ViInt32 frequenciesSize, const NIComplexNumber sparameterTable[], ViInt32 sparameterTableSize, ViInt32 numberOfPorts, ViInt32 sparameterOrientation);
@@ -1771,7 +1666,6 @@ S-parameters
 |NIRFSG\_VAL\_PORT1\_TOWARDS\_DUT (3800)|Port 1 of the S2P is oriented towards the DUT port.|
 |NIRFSG\_VAL\_PORT2\_TOWARDS\_DUT (3801)|Port 2 of the S2P is oriented towards the DUT port.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1782,8 +1676,6 @@ S-parameters
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_DeleteDeembeddingTable**
 ViStatus niRFSG\_DeleteDeembeddingTable (ViSession vi, ViConstString port, ViInt32 numberOfListAttributes, ViConstString tableName);
@@ -1808,8 +1700,6 @@ Deletes the selected de-embedding table for a given port.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_DeleteAllDeembeddingTables**
 ViStatus niRFSG\_DeleteAllDeembeddingTables (ViSession vi);
@@ -1832,8 +1722,6 @@ Deletes all configured de-embedding tables for the session.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureDeembeddingTableInterpolationNearest**
 ViStatus niRFSG\_ConfigureDeembeddingTableInterpolationNearest (ViSession vi, ViConstString port, ViConstString tableName);
@@ -1858,8 +1746,6 @@ Selects the nearest interpolation method. NI-RFSG uses the parameters of the tab
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureDeembeddingTableInterpolationLinear**
 ViStatus niRFSG\_ConfigureDeembeddingTableInterpolationLinear (ViSession vi, ViConstString port, ViConstString tableName, ViInt32 format);
@@ -1880,7 +1766,6 @@ Selects the linear interpolation method. If the carrier frequency does not match
 |NIRFSG\_VAL\_LINEAR\_INTERPOLATION\_FORMAT\_MAGNITUDE\_AND\_PHASE (4001)|Results in a linear interpolation of the magnitude and a separate linear interpolation of the phase.|
 |NIRFSG\_VAL\_LINEAR\_INTERPOLATION\_FORMAT\_MAGNITUDE\_DB\_AND\_PHASE (4002)|Results in a linear interpolation of the magnitude, in decibels, and a separate linear interpolation of the phase.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1891,8 +1776,6 @@ Selects the linear interpolation method. If the carrier frequency does not match
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureDeembeddingTableInterpolationSpline**
 ViStatus niRFSG\_ConfigureDeembeddingTableInterpolationSpline (ViSession vi, ViConstString port, ViConstString tableName);
@@ -1917,8 +1800,6 @@ Selects the spline interpolation method. If the carrier frequency does not match
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetDeembeddingSparameters**
 ViStatus niRFSG\_GetDeembeddingSparameters (ViSession vi, NIComplexNumber \*sparameters, ViInt32 sparametersArraySize, ViInt32 \*numberOfSparametersReturned, ViInt32 \*numberOfPorts);
@@ -1949,8 +1830,6 @@ If you want to call this function just to get the required buffer size, you can 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Peer To Peer (P2P)
 
@@ -1986,8 +1865,6 @@ Configuring Flow Control
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_WriteP2PEndpointI16**
 ## **C Function Prototype**
@@ -2024,8 +1901,6 @@ Reconfiguring a Stream
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Scripting
 
@@ -2049,7 +1924,6 @@ Returns whether the script that you specify as **scriptName** exists.
 |VI\_TRUE|The script exists.|
 |VI\_FALSE|The script does not exist.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2060,8 +1934,6 @@ Returns whether the script that you specify as **scriptName** exists.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_WriteScript**
 ## **C Function Prototype**
@@ -2093,8 +1965,6 @@ Common Scripting Use Cases
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureOutputEnabled**
 ## **C Function Prototype**
@@ -2127,8 +1997,6 @@ RF List Mode
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ConfigureIQEnabled**
 ## **C Function Prototype**
@@ -2148,7 +2016,6 @@ Upon device initialization, or calling the [niRFSG_reset](javascript:LaunchMerge
 |VI\_TRUE|Enables IQ (vector) modulation (arbitrary waveform generation)|
 |VI\_FALSE|Disables IQ (vector) modulation (sine wave generation)|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2159,8 +2026,6 @@ Upon device initialization, or calling the [niRFSG_reset](javascript:LaunchMerge
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Set/get/check Attribute
 
@@ -2191,7 +2056,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some values may not be valid. The allowed values depend on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2202,8 +2066,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SetAttributeViInt64**
 ## **C Function Prototype**
@@ -2230,7 +2092,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some values may not be valid. The allowed values depend on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2241,8 +2102,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SetAttributeViReal64**
 ## **C Function Prototype**
@@ -2269,7 +2128,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some values may not be valid. The allowed values depend on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2280,8 +2138,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SetAttributeViString**
 ## **C Function Prototype**
@@ -2308,7 +2164,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some values may not be valid. The allowed values depend on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2319,8 +2174,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SetAttributeViBoolean**
 ## **C Function Prototype**
@@ -2347,7 +2200,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some values may not be valid. The allowed values depend on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2358,8 +2210,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SetAttributeViSession**
 ## **C Function Prototype**
@@ -2386,7 +2236,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some values may not be valid. The allowed values depend on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2397,8 +2246,6 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Get Attribute
 
@@ -2432,8 +2279,6 @@ Use this low-level function to get the values of inherent IVI attributes, class-
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetAttributeViInt64**
 ## **C Function Prototype**
@@ -2465,8 +2310,6 @@ You can use this low-level function to get the values of inherent IVI attributes
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetAttributeViReal64**
 ## **C Function Prototype**
@@ -2498,8 +2341,6 @@ Use this low-level function to get the values of inherent IVI attributes, class-
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetAttributeViString**
 ## **C Function Prototype**
@@ -2561,8 +2402,6 @@ Use this low-level function to get the values of inherent IVI attributes, class-
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetAttributeViSession**
 ## **C Function Prototype**
@@ -2594,8 +2433,6 @@ Use this low-level function to get the values of inherent IVI attributes, class-
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Check Attribute
 
@@ -2615,7 +2452,6 @@ Checks the validity of a value you specify for a ViInt32 attribute.
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some of the values might not be valid depending on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2626,8 +2462,6 @@ Checks the validity of a value you specify for a ViInt32 attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CheckAttributeViInt64**
 ## **C Function Prototype**
@@ -2645,7 +2479,6 @@ Checks the validity of a value you specify for a ViInt64 attribute.
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some of the values might not be valid depending on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2656,8 +2489,6 @@ Checks the validity of a value you specify for a ViInt64 attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CheckAttributeViReal64**
 ## **C Function Prototype**
@@ -2675,7 +2506,6 @@ Checks the validity of a value you specify for a ViReal64 attribute.
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some of the values might not be valid depending on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2686,8 +2516,6 @@ Checks the validity of a value you specify for a ViReal64 attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CheckAttributeViString**
 ## **C Function Prototype**
@@ -2705,7 +2533,6 @@ Checks the validity of a value you specify for a ViString attribute.
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some of the values might not be valid depending on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2716,8 +2543,6 @@ Checks the validity of a value you specify for a ViString attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CheckAttributeViBoolean**
 ## **C Function Prototype**
@@ -2735,7 +2560,6 @@ Checks the validity of a value you specify for a ViBoolean attribute.
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some of the values might not be valid depending on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2746,8 +2570,6 @@ Checks the validity of a value you specify for a ViBoolean attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CheckAttributeViSession**
 ## **C Function Prototype**
@@ -2765,7 +2587,6 @@ Checks the validity of a value you specify for a ViSession attribute.
 
 |![ ](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  Some of the values might not be valid depending on the current settings of the instrument session.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2776,8 +2597,6 @@ Checks the validity of a value you specify for a ViSession attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ResetAttribute**
 ## **C Function Prototype**
@@ -2803,8 +2622,6 @@ Resets the attribute to its default value.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_Initiate**
 ## **C Function Prototype**
@@ -2832,8 +2649,6 @@ NI-RFSG Instrument Driver Programming Flow
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_CheckGenerationStatus**
 ## **C Function Prototype**
@@ -2860,7 +2675,6 @@ Stopping Pear-to-Peer Generation
 |VI\_TRUE|Signal generation is complete.|
 |VI\_FALSE|Signal generation is occurring.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -2871,8 +2685,6 @@ Stopping Pear-to-Peer Generation
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_Abort**
 ## **C Function Prototype**
@@ -2900,8 +2712,6 @@ NI-RFSG Programming State Model
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_close**
 ## **C Function Prototype**
@@ -2932,8 +2742,6 @@ NI-RFSG Programming State Model
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Utility
 
@@ -2958,19 +2766,16 @@ Simulating an NI RF Signal Generator
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  NI-RFSG device names are not case-sensitive. However, all IVI names, such as logical names, are case-sensitive. If you use an IVI logical name, make sure the name is identical to the name shown in the IVI Configuration Utility.|
 
-||||
 |idQuery|ViBoolean|Specifies whether you want NI-RFSG to perform an ID query.<br><br>**Defined Values**: |
 
 |VI\_TRUE (1)|Perform ID query.|
 |VI\_FALSE (0)|Do not perform ID query.|
 
-||||
 |reset|ViBoolean|Specifies whether you want to reset the NI-RFSG device during the initialization procedure.<br><br>**Defined Values**:|
 
 |VI\_TRUE (1)|Reset device.|
 |VI\_FALSE (0)|Do not reset device.|
 
-||||
 |optionString|ViConstString|Specifies the initial value of certain attributes for the session. The following table lists the attributes and the name you pass in this parameter to identify the attribute.|
 
 |**Name**|**Attribute Name**|
@@ -2995,8 +2800,6 @@ Simulating an NI RF Signal Generator
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_Commit**
 ## **C Function Prototype**
@@ -3024,8 +2827,6 @@ NI-RFSG Programming State Model
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_WaitUntilSettled**
 ## **C Function Prototype**
@@ -3052,8 +2853,6 @@ You can also call this function after calling the [niRFSG_Commit](javascript:Lau
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_self\_test**
 ## **C Function Prototype**
@@ -3081,7 +2880,6 @@ Device Warm-Up
 |0|Self test passed|
 |1|Self test failed|
 
-|||<br>|
 |selfTestMessage|ViChar[]|Returns the self-test response string from the NI-RFSG device. For an explanation of the string contents, refer to the **status** parameter of this function.<br><br>You must pass a ViChar array with at least 256 bytes.|
 ## **Return Value**
 
@@ -3093,8 +2891,6 @@ Device Warm-Up
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_reset**
 ## **C Function Prototype**
@@ -3123,8 +2919,6 @@ To avoid resetting routes on the PXIe-5644/5645/5646 and PXIe-5820/5830/5831/583
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ResetWithDefaults**
 ## **C Function Prototype**
@@ -3148,8 +2942,6 @@ Performs a software reset of the device, returning it to the default state and a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ResetWithOptions**
 ## **C Function Prototype**
@@ -3183,11 +2975,9 @@ Events
 |NIRFSG\_VAL\_RESET\_WITH\_OPTIONS\_ROUTES|Omits the routing reset step. Routing is preserved after a reset. However, routing related properties are reset to default, and routing is released if the default properties are committed after a reset.|
 |NIRFSG\_VAL\_RESET\_WITH\_OPTIONS\_DEEMBEDDING\_TABLES|Omits deleting de-embedding tables. This step is valid only for the PXIe-5830/5831/5832/5840.|
 
-||||
 
 |![Note](Aspose.Words.f64c409b-e43e-449e-924e-6094cc6b89d4.001.png)|**Note**  NIRFSG\_VAL\_RESET\_WITH\_OPTIONS\_ROUTES is not supported in external calibration or alignment sessions.|
 
-||||
 ## **Return Value**
 
 |Name|Type|Description|
@@ -3198,8 +2988,6 @@ Events
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ResetDevice**
 ## **C Function Prototype**
@@ -3239,8 +3027,6 @@ Thermal Shutdown
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SaveConfigurationsToFile**
 ## **C Function Prototype**
@@ -3266,8 +3052,6 @@ Saves the configurations of the session to the specified file.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_LoadConfigurationsFromFile**
 ## **C Function Prototype**
@@ -3293,8 +3077,6 @@ Loads the configurations from the specified file to the NI-RFSG driver session. 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_PerformPowerSearch**
 ## **C Function Prototype**
@@ -3323,8 +3105,6 @@ Power Search
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetChannelName**
 ## **C Function Prototype**
@@ -3353,8 +3133,6 @@ Returns the channel string that is in the channel table at an index you specify.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_revision\_query**
 ## **C Function Prototype**
@@ -3382,8 +3160,6 @@ Returns the revision numbers of the NI-RFSG driver and the instrument firmware.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_QueryArbWaveformCapabilities**
 ## **C Function Prototype**
@@ -3413,8 +3189,6 @@ Queries and returns the waveform capabilities of the NI-RFSG device. These capab
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_PerformThermalCorrection**
 ## **C Function Prototype**
@@ -3446,8 +3220,6 @@ Impairment Calibration
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_Disable**
 ## **C Function Prototype**
@@ -3471,8 +3243,6 @@ Places the instrument in a quiescent state where it has minimal or no impact on 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Error Info
 
@@ -3502,8 +3272,6 @@ Reads an error code and an error message from the instrument error queue.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_error\_message**
 ## **C Function Prototype**
@@ -3531,8 +3299,6 @@ Converts an error code returned by an NI-RFSG function into a user-readable stri
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetError**
 ## **C Function Prototype**
@@ -3562,8 +3328,6 @@ Retrieves and then clears the IVI error information for the session or the curre
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_ClearError**
 ## **C Function Prototype**
@@ -3590,8 +3354,6 @@ The IVI Engine also maintains this error information separately for each thread.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Locking
 
@@ -3629,8 +3391,6 @@ You can safely make nested calls to the niRFSG\_LockSession function within the 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_UnlockSession**
 ## **C Function Prototype**
@@ -3657,8 +3417,6 @@ Releases a lock obtained on an NI-RFSG device session by calling the [niRFSG_Loc
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # Calibration
 
@@ -3684,8 +3442,6 @@ Clears the data obtained from the [niRFSG_SelfCalibrateRange](javascript:LaunchM
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SelfCal**
 ## **C Function Prototype**
@@ -3712,8 +3468,6 @@ The PXIe-5841 maintains separate self-calibration data for both the PXIe-5841 st
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_SelfCalibrateRange**
 ## **C Function Prototype**
@@ -3762,8 +3516,6 @@ For best results, NI recommends that you perform self-calibration without omitti
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetSelfCalibrationDateAndTime**
 ## **C Function Prototype**
@@ -3796,8 +3548,6 @@ Returns the date and time of the last successful self-calibration. The time retu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetSelfCalibrationTemperature**
 ## **C Function Prototype**
@@ -3831,8 +3581,6 @@ Returns the temperature, in degrees Celsius, of the device at the last successfu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
 # **niRFSG\_GetExternalCalibrationLastDateAndTime**
 ## **C Function Prototype**
@@ -3864,6 +3612,4 @@ Returns the date and time of the last successful external calibration. The time 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-||||
 
