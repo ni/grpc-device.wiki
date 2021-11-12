@@ -41,18 +41,8 @@
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStartNewFile">DAQmxStartNewFile</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxStopTask">DAQmxStopTask</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxWaitUntilTaskDone">DAQmxWaitUntilTaskDone</a></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#events">Events</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterDoneEvent">DAQmxRegisterDoneEvent</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterEveryNSamplesEvent">DAQmxRegisterEveryNSamplesEvent</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxRegisterSignalEvent">DAQmxRegisterSignalEvent</a></li>
-                                        </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#advanced">Advanced</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxGetNthTaskChannel">DAQmxGetNthTaskChannel</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxGetNthTaskDevice">DAQmxGetNthTaskDevice</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#DAQmxTaskControl">DAQmxTaskControl</a></li>
-                                        </ul></details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#events">Events</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Task-Configuration-And-Control#advanced">Advanced</a></li>
                                 </ul>
                         </details>
                         <details>
@@ -190,11 +180,7 @@
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgDigPatternRefTrig">DAQmxCfgDigPatternRefTrig</a></li>
                                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxDisableRefTrig">DAQmxDisableRefTrig</a></li>
                                         </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#advanced_trigger">Advanced Trigger</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxCfgDigEdgeAdvTrig">DAQmxCfgDigEdgeAdvTrig</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxDisableAdvTrig">DAQmxDisableAdvTrig</a></li>
-                                        </ul></details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#advanced_trigger">Advanced Trigger</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxSendSoftwareTrigger">DAQmxSendSoftwareTrigger</a></li>
                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Triggering#DAQmxWaitForValidTimestamp">DAQmxWaitForValidTimestamp</a></li>
                                 </ul>
@@ -843,17 +829,7 @@
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_DevsWithInsertedOrRemovedAccessories">DAQmx_Write_DevsWithInsertedOrRemovedAccessories</a></li>
                                                 </ul></details></li>
                                         </ul></details></li>
-                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#advanced">Advanced</a></summary>
-                                        <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_RawDataWidth">DAQmx_Write_RawDataWidth</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_NumChans">DAQmx_Write_NumChans</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_WaitMode">DAQmx_Write_WaitMode</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_SleepTime">DAQmx_Write_SleepTime</a></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#digital_output">Digital Output</a></summary>
-                                                <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#DAQmx_Write_DigitalLines_BytesPerChan">DAQmx_Write_DigitalLines_BytesPerChan</a></li>
-                                                </ul></details></li>
-                                        </ul></details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-DAQMX-Write-Attributes#advanced">Advanced</a></li>
                                 </ul>
                         </details>
                                 </blockquote>
