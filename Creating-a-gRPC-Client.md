@@ -37,26 +37,22 @@ Refer to this [video](https://www.youtube.com/watch?v=nI6i1hjKUt8) or the below 
 
    a. **Standard compiler:**
    ```
-   > python -m grpc_tools.protoc -I="..\..\proto" --python_out=. --grpc_python_out=. session.proto
-   > python -m grpc_tools.protoc -I="..\..\proto" --python_out=. --grpc_python_out=. niscope.proto
+   > python -m grpc_tools.protoc -I="..\..\proto" --python_out=. --grpc_python_out=. session.proto nidevice.proto niscope.proto
    ```
 
-   Output for NI-SCOPE will be `session_pb2.py`, `session_pb2_grpc.py`, `niscope_pb2.py`, and `niscope_pb2_grpc.py`.
+   Output for NI-SCOPE will be `session_pb2.py`, `session_pb2_grpc.py`, `nidevice_pb2.py`, `nidevice_pb2_grpc.py`,`niscope_pb2.py`, and `niscope_pb2_grpc.py`.
 
    b. **Better Protobuf compiler:**
    ```
    >  mkdir nidevice
    >  cd nidevice
-   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. session.proto
-   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. niscope.proto
+   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. session.proto nidevice.proto niscope.proto
    ```
    
-   Output for NI-SCOPE will be `__init__.py`, `niscope_pb2_grpc.py`, `session_pb2_grpc.py`, and a `grpc` folder.
+   Output for NI-SCOPE will be `__init__.py`, `niscope_pb2_grpc.py`, `nidevice_pb2_grpc.py`, `session_pb2_grpc.py`, and a `grpc` folder.
 
-   In the example above each command is executed from the folder containing the referenced `.proto` file. The directory containing the proto file being 
-   used as well as path(s) to any imports must be specified using the `-I` flag. The examples above demonstrate generation on Windows but you can adjust 
-   the path delimiters as needed for the platform being used. The driver `.proto` files reference the `session.proto` file and therefore the path to that 
-  file must also be specified, if in separate directory.
+   The directory containing the proto file being used as well as path(s) to any imports must be specified using the `-I` flag. 
+   The examples above demonstrate generation on Windows but you can adjust the path delimiters as needed for the platform being used. 
 
 4. Copy the output files (and folder) from the Step 3 to the folder containing the python client.
 
