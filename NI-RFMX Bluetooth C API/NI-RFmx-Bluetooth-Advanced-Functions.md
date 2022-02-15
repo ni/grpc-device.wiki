@@ -11,19 +11,19 @@
 # **RFmxBT\_AbortMeasurements**
 int32 \_\_stdcall RFmxBT\_AbortMeasurements (niRFmxInstrHandle instrumentHandle, char selectorString[]);
 ## **Purpose**
-Stops acquisition and measurements associated with signal instance that you specify in the **selectorString** parameter, which were previously initiated by the [RFmxBT_Initiate](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_Initiate.html'\)) or measurement read functions. Calling this function is optional, unless you want to stop a measurement before it is complete. This function executes even if there is an incoming error.
+Stops acquisition and measurements associated with signal instance that you specify in the **selectorString** parameter, which were previously initiated by the RFmxBT_Initiate or measurement read functions. Calling this function is optional, unless you want to stop a measurement before it is complete. This function executes even if there is an incoming error.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the [RFmxBT_BuildSignalString](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_BuildSignalString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -55,7 +55,7 @@ Performs the enabled measurements on the I/Q complex waveform that you specify i
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -76,7 +76,7 @@ When using the Analysis-Only mode in RFmxBT, the RFmx driver ignores the RFmx ha
 | :- | :- | :- |
 |Name|Type|Description|
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
-|selectorString|char[]|>Specifies a selector string comprising of the signal name and result name. The result name can either be specified through this input or the **resultName** parameter. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name in this input, either the result name specified by **resultName** parameter or the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxBT_BuildSignalString](javascript:LaunchMergedHelp\('RFmxBT.chm', 'RFmxBTcvi.chm', 'cviRFmxBT_BuildSignalString.html'\)) function to build the selector string.|
+|selectorString|char[]|>Specifies a selector string comprising of the signal name and result name. The result name can either be specified through this input or the **resultName** parameter. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name in this input, either the result name specified by **resultName** parameter or the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |resultName|char[]|Specifies the name to be associated with measurement results. Provide a unique name, such as "r1" to enable fetching of multiple measurement results and traces. This input accepts the result name with or without the "result::" prefix. <br>Example:<br>"result::r1"<br>"r1"|
 |x0|float64|Specifies the start time of the input Y array. This value is expressed in seconds. |
 |dx|float64|Specifies the time interval between the samples in the input Y array. This value is expressed in seconds. The reciprocal of dx indicates the I/Q rate of the input signal. |
@@ -89,7 +89,7 @@ When using the Analysis-Only mode in RFmxBT, the RFmx driver ignores the RFmx ha
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -114,7 +114,7 @@ Creates a new instance of a signal.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -140,7 +140,7 @@ Creates a new instance of a signal by copying all the attribute values from an e
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -165,7 +165,7 @@ Deletes an instance of a signal that you specify in the **signalName** parameter
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -185,7 +185,7 @@ Returns all the named result names of the signal that you specify in the **selec
 | :- | :- | :- |
 |Name|Type|Description|
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the [RFmxBT_BuildSignalString](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_BuildSignalString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |resultNamesBufferSize|int32|Specifies the size of the **resultNames** array. Set the **resultNamesBufferSize** parameter to 0 to get the size of the **resultNames** array in the return value.|
 |*Output*|||
 |Name|Type|Description|
@@ -196,7 +196,7 @@ Returns all the named result names of the signal that you specify in the **selec
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -216,12 +216,12 @@ Clears a result instance specified by the result name in the **selectorString** 
 | :- | :- | :- |
 |Name|Type|Description|
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxBT_BuildSignalString](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_BuildSignalString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -241,12 +241,12 @@ Clears all results for the signal that you specify in the **selectorString** par
 | :- | :- | :- |
 |Name|Type|Description|
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the [RFmxBT_BuildSignalString](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_BuildSignalString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxBT_GetError](javascript:LaunchMergedHelp\('rfmxbt.chm', 'rfmxbtcvi.chm', 'cviRFmxBT_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
