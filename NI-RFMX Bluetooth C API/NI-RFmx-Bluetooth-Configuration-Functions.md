@@ -60,8 +60,6 @@ Configures the RF attributes of the signal specified by the selector string.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # **RFmxBT\_CfgFrequency**
 int32 \_\_stdcall RFmxBT\_CfgFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 centerFrequency);
 ## **Purpose**
@@ -86,8 +84,6 @@ Configures the expected carrier frequency of the RF signal to acquire. The signa
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # **RFmxBT\_CfgReferenceLevel**
 int32 \_\_stdcall RFmxBT\_CfgReferenceLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 referenceLevel);
 ## **Purpose**
@@ -111,8 +107,6 @@ Configures the reference level which represents the maximum expected power of an
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
 # **RFmxBT\_AutoLevel**
 int32 \_\_stdcall RFmxBT\_AutoLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurementInterval, float64\* referenceLevel);
@@ -148,8 +142,6 @@ When using PXIe 5663, PXIe 5665, or PXIe 5668R device, NI recommends that you se
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # **RFmxBT\_AutoDetectSignal**
 int32 \_\_stdcall RFmxBT\_AutoDetectSignal (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout);
 ## **Purpose**
@@ -174,8 +166,6 @@ Detects the Bluetooth packet and returns the detected packet type, data rate, an
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # **RFmxBT\_CfgExternalAttenuation**
 int32 \_\_stdcall RFmxBT\_CfgExternalAttenuation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 externalAttenuation);
 ## **Purpose**
@@ -199,8 +189,6 @@ Configures the attenuation of a switch (or cable) connected to the RF IN connect
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
 # Frequency Range Configure
 
@@ -227,8 +215,6 @@ Configures the span for the FrequencyRange measurement.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
 # **RFmxBT\_FrequencyRangeCfgAveraging**
 int32 \_\_stdcall RFmxBT\_FrequencyRangeCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount);
@@ -261,8 +247,6 @@ Configures averaging for the FrequencyRange measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # Trigger
 
 # **RFmxBT\_DisableTrigger**
@@ -287,8 +271,6 @@ Configures the device to not wait for a trigger to mark a reference point within
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
 # **RFmxBT\_CfgDigitalEdgeTrigger**
 int32 \_\_stdcall RFmxBT\_CfgDigitalEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], char digitalEdgeSource[], int32 digitalEdge, float64 triggerDelay, int32 enableTrigger);
@@ -340,8 +322,6 @@ Configures the device to wait for a digital edge trigger and then marks a refere
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # **RFmxBT\_CfgIQPowerEdgeTrigger**
 int32 \_\_stdcall RFmxBT\_CfgIQPowerEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], char IQPowerEdgeSource[], int32 IQPowerEdgeSlope, float64 IQPowerEdgeLevel, float64 triggerDelay, int32 triggerMinQuietTimeMode, float64 triggerMinQuietTimeDuration, int32 IQPowerEdgeLevelType, int32 enableTrigger);
 ## **Purpose**
@@ -392,8 +372,6 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # **RFmxBT\_CfgSoftwareEdgeTrigger**
 int32 \_\_stdcall RFmxBT\_CfgSoftwareEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 triggerDelay, int32 enableTrigger);
 ## **Purpose**
@@ -418,8 +396,6 @@ Configures the device to wait for a software trigger and then marks a reference 
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
 # **RFmxBT\_SendSoftwareEdgeTrigger**
 int32 \_\_stdcall RFmxBT\_SendSoftwareEdgeTrigger (niRFmxInstrHandle instrumentHandle);
@@ -447,7 +423,6 @@ This function returns an error in the following situations:
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_CfgPacketType**
 int32 \_\_stdcall RFmxBT\_CfgPacketType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 packetType);
@@ -494,7 +469,6 @@ Configures the type of Bluetooth packet to be measured.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_CfgDataRate**
 int32 \_\_stdcall RFmxBT\_CfgDataRate (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 dataRate);
@@ -520,7 +494,6 @@ Configures the data rate of the low energy (LE) packet to be measured.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_CfgPayloadBitPattern**
 int32 \_\_stdcall RFmxBT\_CfgPayloadBitPattern (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 payloadBitPattern);
@@ -565,8 +538,6 @@ Configures the bit pattern present in theÂ payloadÂ of the packet.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # **RFmxBT\_CfgPayloadLength**
 int32 \_\_stdcall RFmxBT\_CfgPayloadLength (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 payloadLengthMode, int32 payloadLength);
 ## **Purpose**
@@ -598,8 +569,6 @@ Configures the **payloadLengthMode** and RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUT
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
-
 # **RFmxBT\_CfgChannelNumber**
 int32 \_\_stdcall RFmxBT\_CfgChannelNumber (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 channelNumber);
 ## **Purpose**
@@ -624,7 +593,6 @@ Configures the RF channel number of the signal generated by the device under tes
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_CfgLEDirectionFinding**
 int32 \_\_stdcall RFmxBT\_CfgLEDirectionFinding (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 directionFindingMode, float64 CTELength, float64 CTESlotDuration);
@@ -659,7 +627,6 @@ Configures the mode of direction finding, length of the constant tone extension 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_CfgFrequencyChannelNumber**
 int32 \_\_stdcall RFmxBT\_CfgFrequencyChannelNumber (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 standard, int32 channelNumber);
@@ -685,8 +652,6 @@ Configures the expected carrier frequency of the RF signal to be acquired using 
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
 # Modacc Configure
 
@@ -721,7 +686,6 @@ Configures averaging for the ModAcc measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccCfgBurstSynchronizationType**
 int32 \_\_stdcall RFmxBT\_ModAccCfgBurstSynchronizationType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 burstSynchronizationType);
@@ -753,8 +717,6 @@ Configures the burst synchronization type for ModAcc measurement.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
 # ACP Configure
 
@@ -789,7 +751,6 @@ Configures averaging for the adjacent channel power (ACP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPCfgBurstSynchronizationType**
 int32 \_\_stdcall RFmxBT\_ACPCfgBurstSynchronizationType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 burstSynchronizationType);
@@ -822,7 +783,6 @@ Configures the type of synchronization used for detecting the start of the packe
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPCfgOffsetChannelMode**
 int32 \_\_stdcall RFmxBT\_ACPCfgOffsetChannelMode (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 offsetChannelMode);
@@ -854,7 +814,6 @@ Configures the offset channels used for the adjacent channel power (ACP) measure
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPCfgNumberOfOffsets**
 int32 \_\_stdcall RFmxBT\_ACPCfgNumberOfOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfOffsets);
@@ -879,8 +838,6 @@ Configures the number of offsets for the adjacent channel power (ACP) measuremen
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
 # Twenty dB Bandwidth Configure
 
@@ -915,7 +872,6 @@ Configures averaging for the 20dBBandwidth measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # TXP Configure
 
@@ -950,7 +906,6 @@ Configures averaging for the transmit power (TXP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_TXPCfgBurstSynchronizationType**
 int32 \_\_stdcall RFmxBT\_TXPCfgBurstSynchronizationType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 burstSynchronizationType);
@@ -982,6 +937,4 @@ Configures the type of synchronization used for detecting the start of the packe
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
 
