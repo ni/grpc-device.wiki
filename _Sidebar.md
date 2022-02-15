@@ -4546,5 +4546,463 @@
                                 </details>
                         </blockquote>
                 </details>
+                <!--  --------------NI-RFmx Bluetooth details block------------------- -->
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions">General Functions</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_Initialize">RFmxBT_Initialize</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_SelectMeasurements">RFmxBT_SelectMeasurements</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_Initiate">RFmxBT_Initiate</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_Close">RFmxBT_Close</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_GetError">RFmxBT_GetError</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_GetErrorString">RFmxBT_GetErrorString</a></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions">Configuration Functions</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgRF">RFmxBT_CfgRF</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgFrequency">RFmxBT_CfgFrequency</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgReferenceLevel">RFmxBT_CfgReferenceLevel</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_AutoLevel">RFmxBT_AutoLevel</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_AutoDetectSignal">RFmxBT_AutoDetectSignal</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgExternalAttenuation">RFmxBT_CfgExternalAttenuation</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#frequency-range-configure">Frequency Range</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_FrequencyRangeCfgSpan">RFmxBT_FrequencyRangeCfgSpan</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_FrequencyRangeCfgAveraging">RFmxBT_FrequencyRangeCfgAveraging</a></li>
+                                </ul></details></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#trigger">Trigger</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_DisableTrigger">RFmxBT_DisableTrigger</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgDigitalEdgeTrigger">RFmxBT_CfgDigitalEdgeTrigger</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgIQPowerEdgeTrigger">RFmxBT_CfgIQPowerEdgeTrigger</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgSoftwareEdgeTrigger">RFmxBT_CfgSoftwareEdgeTrigger</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_SendSoftwareEdgeTrigger">RFmxBT_SendSoftwareEdgeTrigger</a></li>
+                                </ul></details></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgPacketType">RFmxBT_CfgPacketType</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgDataRate">RFmxBT_CfgDataRate</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgPayloadBitPattern">RFmxBT_CfgPayloadBitPattern</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgPayloadLength">RFmxBT_CfgPayloadLength</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgChannelNumber">RFmxBT_CfgChannelNumber</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgLEDirectionFinding">RFmxBT_CfgLEDirectionFinding</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_CfgFrequencyChannelNumber">RFmxBT_CfgFrequencyChannelNumber</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#modacc-configure">Modacc</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_ModAccCfgAveraging">RFmxBT_ModAccCfgAveraging</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_ModAccCfgBurstSynchronizationType">RFmxBT_ModAccCfgBurstSynchronizationType</a></li>
+                                </ul></details></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#acp-configure">ACP</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_ACPCfgAveraging">RFmxBT_ACPCfgAveraging</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_ACPCfgBurstSynchronizationType">RFmxBT_ACPCfgBurstSynchronizationType</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_ACPCfgOffsetChannelMode">RFmxBT_ACPCfgOffsetChannelMode</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_ACPCfgNumberOfOffsets">RFmxBT_ACPCfgNumberOfOffsets</a></li>
+                                </ul></details></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#twenty-db-bandwidth-configure">Twenty Db Bandwidth</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_20dBBandwidthCfgAveraging">RFmxBT_20dBBandwidthCfgAveraging</a></li>
+                                </ul></details></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#txp-configure">TXP</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_TXPCfgAveraging">RFmxBT_TXPCfgAveraging</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_TXPCfgBurstSynchronizationType">RFmxBT_TXPCfgBurstSynchronizationType</a></li>
+                                </ul></details></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></summary>
+                        <blockquote>
+                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#set-attributes">Set Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeString">RFmxBT_SetAttributeString</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeI8">RFmxBT_SetAttributeI8</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeU8">RFmxBT_SetAttributeU8</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeI16">RFmxBT_SetAttributeI16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeU16">RFmxBT_SetAttributeU16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeI32">RFmxBT_SetAttributeI32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeU32">RFmxBT_SetAttributeU32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeI64">RFmxBT_SetAttributeI64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeF64">RFmxBT_SetAttributeF64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeF32">RFmxBT_SetAttributeF32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeI8Array">RFmxBT_SetAttributeI8Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeI32Array">RFmxBT_SetAttributeI32Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeI64Array">RFmxBT_SetAttributeI64Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeU8Array">RFmxBT_SetAttributeU8Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeU32Array">RFmxBT_SetAttributeU32Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeU64Array">RFmxBT_SetAttributeU64Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeF32Array">RFmxBT_SetAttributeF32Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeF64Array">RFmxBT_SetAttributeF64Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeNIComplexSingleArray">RFmxBT_SetAttributeNIComplexSingleArray</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_SetAttributeNIComplexDoubleArray">RFmxBT_SetAttributeNIComplexDoubleArray</a></li>
+                                </ul></details>
+                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#get-attributes">Get Attributes</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeString">RFmxBT_GetAttributeString</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeI8">RFmxBT_GetAttributeI8</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeU8">RFmxBT_GetAttributeU8</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeI16">RFmxBT_GetAttributeI16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeU16">RFmxBT_GetAttributeU16</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeI32">RFmxBT_GetAttributeI32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeU32">RFmxBT_GetAttributeU32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeI64">RFmxBT_GetAttributeI64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeF64">RFmxBT_GetAttributeF64</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeF32">RFmxBT_GetAttributeF32</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeI8Array">RFmxBT_GetAttributeI8Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeI32Array">RFmxBT_GetAttributeI32Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeI64Array">RFmxBT_GetAttributeI64Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeU8Array">RFmxBT_GetAttributeU8Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeU32Array">RFmxBT_GetAttributeU32Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeU64Array">RFmxBT_GetAttributeU64Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeF32Array">RFmxBT_GetAttributeF32Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeF64Array">RFmxBT_GetAttributeF64Array</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeNIComplexSingleArray">RFmxBT_GetAttributeNIComplexSingleArray</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Set-And-Get-Attribute-Functions#RFmxBT_GetAttributeNIComplexDoubleArray">RFmxBT_GetAttributeNIComplexDoubleArray</a></li>
+                                </ul></details>
+                        </blockquote>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions">Fetch Results Functions</a></summary>
+                        <blockquote>
+                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#modacc-fetch-results">Modacc</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDf1">RFmxBT_ModAccFetchDf1</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDf1maxTrace">RFmxBT_ModAccFetchDf1maxTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchFrequencyTrace">RFmxBT_ModAccFetchFrequencyTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDf2">RFmxBT_ModAccFetchDf2</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDf2maxTrace">RFmxBT_ModAccFetchDf2maxTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchFrequencyErrorBR">RFmxBT_ModAccFetchFrequencyErrorBR</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchFrequencyErrorTraceBR">RFmxBT_ModAccFetchFrequencyErrorTraceBR</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchFrequencyErrorEDR">RFmxBT_ModAccFetchFrequencyErrorEDR</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchFrequencyErrorWiPlusW0TraceEDR">RFmxBT_ModAccFetchFrequencyErrorWiPlusW0TraceEDR</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchFrequencyErrorLE">RFmxBT_ModAccFetchFrequencyErrorLE</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchFrequencyErrorTraceLE">RFmxBT_ModAccFetchFrequencyErrorTraceLE</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDEVM">RFmxBT_ModAccFetchDEVM</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchRMSDEVMTrace">RFmxBT_ModAccFetchRMSDEVMTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDEVMPerSymbolTrace">RFmxBT_ModAccFetchDEVMPerSymbolTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDemodulatedBitTrace">RFmxBT_ModAccFetchDemodulatedBitTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchConstellationTrace">RFmxBT_ModAccFetchConstellationTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchConstellationTraceSplit">RFmxBT_ModAccFetchConstellationTraceSplit</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDEVMMagnitudeError">RFmxBT_ModAccFetchDEVMMagnitudeError</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ModAccFetchDEVMPhaseError">RFmxBT_ModAccFetchDEVMPhaseError</a></li>
+                                </ul></details>
+                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#acp-fetch-results">ACP</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchMeasurementStatus">RFmxBT_ACPFetchMeasurementStatus</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchReferenceChannelPower">RFmxBT_ACPFetchReferenceChannelPower</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchOffsetMeasurement">RFmxBT_ACPFetchOffsetMeasurement</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchOffsetMeasurementArray">RFmxBT_ACPFetchOffsetMeasurementArray</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchSpectrum">RFmxBT_ACPFetchSpectrum</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchAbsolutePowerTrace">RFmxBT_ACPFetchAbsolutePowerTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchMaskTrace">RFmxBT_ACPFetchMaskTrace</a></li>
+                                </ul></details>
+                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#twenty-db-bandwidth-fetch-results">Twenty Db Bandwidth</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_20dBBandwidthFetchMeasurement">RFmxBT_20dBBandwidthFetchMeasurement</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_20dBBandwidthFetchSpectrum">RFmxBT_20dBBandwidthFetchSpectrum</a></li>
+                                </ul></details>
+                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#txp-fetch-results">TXP</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_TXPFetchPowers">RFmxBT_TXPFetchPowers</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_TXPFetchEDRPowers">RFmxBT_TXPFetchEDRPowers</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_TXPFetchPowerTrace">RFmxBT_TXPFetchPowerTrace</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_TXPFetchLECTEReferencePeriodPowers">RFmxBT_TXPFetchLECTEReferencePeriodPowers</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_TXPFetchLECTETransmitSlotPowers">RFmxBT_TXPFetchLECTETransmitSlotPowers</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_TXPFetchLECTETransmitSlotPowersArray">RFmxBT_TXPFetchLECTETransmitSlotPowersArray</a></li>
+                                </ul></details>
+                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#frequency-range-fetch-results">Frequency Range</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_FrequencyRangeFetchMeasurement">RFmxBT_FrequencyRangeFetchMeasurement</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_FrequencyRangeFetchSpectrum">RFmxBT_FrequencyRangeFetchSpectrum</a></li>
+                                </ul></details>
+                        </blockquote>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Utility-Functions">Utility Functions</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Utility-Functions#RFmxBT_Commit">RFmxBT_Commit</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Utility-Functions#RFmxBT_ResetToDefault">RFmxBT_ResetToDefault</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Utility-Functions#RFmxBT_WaitForAcquisitionComplete">RFmxBT_WaitForAcquisitionComplete</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Utility-Functions#RFmxBT_WaitForMeasurementComplete">RFmxBT_WaitForMeasurementComplete</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Utility-Functions#RFmxBT_CheckMeasurementStatus">RFmxBT_CheckMeasurementStatus</a></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Build-String-Functions">Build String Functions</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Build-String-Functions#RFmxBT_BuildSignalString">RFmxBT_BuildSignalString</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Build-String-Functions#RFmxBT_BuildOffsetString">RFmxBT_BuildOffsetString</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Build-String-Functions#RFmxBT_BuildSlotString">RFmxBT_BuildSlotString</a></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions">Advanced Functions</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_AbortMeasurements">RFmxBT_AbortMeasurements</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_AnalyzeIQ1Waveform">RFmxBT_AnalyzeIQ1Waveform</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_AnalyzeIQ1WaveformSplit">RFmxBT_AnalyzeIQ1WaveformSplit</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_CreateSignalConfiguration">RFmxBT_CreateSignalConfiguration</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_CloneSignalConfiguration">RFmxBT_CloneSignalConfiguration</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_DeleteSignalConfiguration">RFmxBT_DeleteSignalConfiguration</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_GetAllNamedResultNames">RFmxBT_GetAllNamedResultNames</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_ClearNamedResult">RFmxBT_ClearNamedResult</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_ClearAllNamedResults">RFmxBT_ClearAllNamedResults</a></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes">General Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_SELECTED_PORTS">RFMXBT_ATTR_SELECTED_PORTS</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_CENTER_FREQUENCY">RFMXBT_ATTR_CENTER_FREQUENCY</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_REFERENCE_LEVEL">RFMXBT_ATTR_REFERENCE_LEVEL</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_EXTERNAL_ATTENUATION">RFMXBT_ATTR_EXTERNAL_ATTENUATION</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_REFERENCE_LEVEL_HEADROOM">RFMXBT_ATTR_REFERENCE_LEVEL_HEADROOM</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_CHANNEL_NUMBER">RFMXBT_ATTR_CHANNEL_NUMBER</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_RESULT_FETCH_TIMEOUT">RFMXBT_ATTR_RESULT_FETCH_TIMEOUT</a></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes">Trigger Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_TRIGGER_TYPE">RFMXBT_ATTR_TRIGGER_TYPE</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#digital-edge">Digital Edge</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_DIGITAL_EDGE_TRIGGER_SOURCE">RFMXBT_ATTR_DIGITAL_EDGE_TRIGGER_SOURCE</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_DIGITAL_EDGE_TRIGGER_EDGE">RFMXBT_ATTR_DIGITAL_EDGE_TRIGGER_EDGE</a></li>
+                                </ul></details></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#iq-power-edge">IQ Power Edge</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_IQ_POWER_EDGE_TRIGGER_SOURCE">RFMXBT_ATTR_IQ_POWER_EDGE_TRIGGER_SOURCE</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_IQ_POWER_EDGE_TRIGGER_LEVEL">RFMXBT_ATTR_IQ_POWER_EDGE_TRIGGER_LEVEL</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_IQ_POWER_EDGE_TRIGGER_LEVEL_TYPE">RFMXBT_ATTR_IQ_POWER_EDGE_TRIGGER_LEVEL_TYPE</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_IQ_POWER_EDGE_TRIGGER_SLOPE">RFMXBT_ATTR_IQ_POWER_EDGE_TRIGGER_SLOPE</a></li>
+                                </ul></details></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_TRIGGER_DELAY">RFMXBT_ATTR_TRIGGER_DELAY</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#minimum-quiet-time">Minimum Quiet Time</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_TRIGGER_MINIMUM_QUIET_TIME_MODE">RFMXBT_ATTR_TRIGGER_MINIMUM_QUIET_TIME_MODE</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Trigger-Attributes#RFMXBT_ATTR_TRIGGER_MINIMUM_QUIET_TIME_DURATION">RFMXBT_ATTR_TRIGGER_MINIMUM_QUIET_TIME_DURATION</a></li>
+                                </ul></details></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes">Packet Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_PACKET_TYPE">RFMXBT_ATTR_PACKET_TYPE</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_DATA_RATE">RFMXBT_ATTR_DATA_RATE</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#bd-address">BD Address</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_BD_ADDRESS_LAP">RFMXBT_ATTR_BD_ADDRESS_LAP</a></li>
+                                </ul></details></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_ACCESS_ADDRESS">RFMXBT_ATTR_ACCESS_ADDRESS</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_PAYLOAD_BIT_PATTERN">RFMXBT_ATTR_PAYLOAD_BIT_PATTERN</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_PAYLOAD_LENGTH_MODE">RFMXBT_ATTR_PAYLOAD_LENGTH_MODE</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_PAYLOAD_LENGTH">RFMXBT_ATTR_PAYLOAD_LENGTH</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#direction-finding">Direction Finding</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_DIRECTION_FINDING_MODE">RFMXBT_ATTR_DIRECTION_FINDING_MODE</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_CTE_LENGTH">RFMXBT_ATTR_CTE_LENGTH</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_CTE_SLOT_DURATION">RFMXBT_ATTR_CTE_SLOT_DURATION</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Packet-Attributes#RFMXBT_ATTR_CTE_NUMBER_OF_TRANSMIT_SLOTS">RFMXBT_ATTR_CTE_NUMBER_OF_TRANSMIT_SLOTS</a></li>
+                                </ul></details></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Auto-Detect-Signal-Attributes">Auto Detect Signal Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Auto-Detect-Signal-Attributes#RFMXBT_ATTR_DETECTED_PACKET_TYPE">RFMXBT_ATTR_DETECTED_PACKET_TYPE</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Auto-Detect-Signal-Attributes#RFMXBT_ATTR_DETECTED_DATA_RATE">RFMXBT_ATTR_DETECTED_DATA_RATE</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Auto-Detect-Signal-Attributes#RFMXBT_ATTR_DETECTED_PAYLOAD_LENGTH">RFMXBT_ATTR_DETECTED_PAYLOAD_LENGTH</a></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes">Modacc Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_MEASUREMENT_ENABLED">RFMXBT_ATTR_MODACC_MEASUREMENT_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_BURST_SYNCHRONIZATION_TYPE">RFMXBT_ATTR_MODACC_BURST_SYNCHRONIZATION_TYPE</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#modacc-edr">Edr</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_IQ_ORIGIN_OFFSET_CORRECTION_ENABLED">RFMXBT_ATTR_MODACC_IQ_ORIGIN_OFFSET_CORRECTION_ENABLED</a></li>
+                                </ul></details></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#modacc-averaging">Averaging</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_AVERAGING_ENABLED">RFMXBT_ATTR_MODACC_AVERAGING_ENABLED</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_AVERAGING_COUNT">RFMXBT_ATTR_MODACC_AVERAGING_COUNT</a></li>
+                                </ul></details></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_ALL_TRACES_ENABLED">RFMXBT_ATTR_MODACC_ALL_TRACES_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_NUMBER_OF_ANALYSIS_THREADS">RFMXBT_ATTR_MODACC_NUMBER_OF_ANALYSIS_THREADS</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#modacc-results">Results</a></summary>
+                                <ul>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#df1">Df1</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_DF1AVG_MEAN">RFMXBT_ATTR_MODACC_RESULTS_DF1AVG_MEAN</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_DF1AVG_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_DF1AVG_MAXIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_DF1AVG_MINIMUM">RFMXBT_ATTR_MODACC_RESULTS_DF1AVG_MINIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PEAK_DF1MAX_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_PEAK_DF1MAX_MAXIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_MINIMUM_DF1MAX_MINIMUM">RFMXBT_ATTR_MODACC_RESULTS_MINIMUM_DF1MAX_MINIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PERCENTAGE_OF_SYMBOLS_ABOVE_DF1MAX_THRESHOLD">RFMXBT_ATTR_MODACC_RESULTS_PERCENTAGE_OF_SYMBOLS_ABOVE_DF1MAX_THRESHOLD</a></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#df2">Df2</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_DF2AVG_MEAN">RFMXBT_ATTR_MODACC_RESULTS_DF2AVG_MEAN</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_DF2AVG_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_DF2AVG_MAXIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_DF2AVG_MINIMUM">RFMXBT_ATTR_MODACC_RESULTS_DF2AVG_MINIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PEAK_DF2MAX_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_PEAK_DF2MAX_MAXIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_MINIMUM_DF2MAX_MINIMUM">RFMXBT_ATTR_MODACC_RESULTS_MINIMUM_DF2MAX_MINIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PERCENTAGE_OF_SYMBOLS_ABOVE_DF2MAX_THRESHOLD">RFMXBT_ATTR_MODACC_RESULTS_PERCENTAGE_OF_SYMBOLS_ABOVE_DF2MAX_THRESHOLD</a></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#frequency-error">Frequency Error</a></summary>
+                                        <blockquote>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#br">Br</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_BR_INITIAL_FREQUENCY_ERROR_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_BR_INITIAL_FREQUENCY_ERROR_MAXIMUM</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_BR_PEAK_FREQUENCY_DRIFT_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_BR_PEAK_FREQUENCY_DRIFT_MAXIMUM</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_BR_PEAK_FREQUENCY_DRIFT_RATE_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_BR_PEAK_FREQUENCY_DRIFT_RATE_MAXIMUM</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#modacc-frequency-error-edr">Edr</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_EDR_HEADER_FREQUENCY_ERROR_WI_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_EDR_HEADER_FREQUENCY_ERROR_WI_MAXIMUM</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_EDR_PEAK_FREQUENCY_ERROR_WI_PLUS_W0_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_EDR_PEAK_FREQUENCY_ERROR_WI_PLUS_W0_MAXIMUM</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_EDR_PEAK_FREQUENCY_ERROR_W0_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_EDR_PEAK_FREQUENCY_ERROR_W0_MAXIMUM</a></li>
+                                                </ul></details>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#le">LE</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_LE_PEAK_FREQUENCY_ERROR_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_LE_PEAK_FREQUENCY_ERROR_MAXIMUM</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_LE_INITIAL_FREQUENCY_DRIFT_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_LE_INITIAL_FREQUENCY_DRIFT_MAXIMUM</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_LE_PEAK_FREQUENCY_DRIFT_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_LE_PEAK_FREQUENCY_DRIFT_MAXIMUM</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_LE_PEAK_FREQUENCY_DRIFT_RATE_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_LE_PEAK_FREQUENCY_DRIFT_RATE_MAXIMUM</a></li>
+                                                </ul></details>
+                                        </blockquote></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#devm">DEVM</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PEAK_RMS_DEVM_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_PEAK_RMS_DEVM_MAXIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_RMS_DEVM_MEAN">RFMXBT_ATTR_MODACC_RESULTS_RMS_DEVM_MEAN</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PEAK_DEVM_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_PEAK_DEVM_MAXIMUM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_99_PERCENT_DEVM">RFMXBT_ATTR_MODACC_RESULTS_99_PERCENT_DEVM</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PERCENTAGE_OF_SYMBOLS_BELOW_99_PERCENT_DEVM_LIMIT">RFMXBT_ATTR_MODACC_RESULTS_PERCENTAGE_OF_SYMBOLS_BELOW_99_PERCENT_DEVM_LIMIT</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#magnitude-error">Magnitude Error</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_AVERAGE_RMS_MAGNITUDE_ERROR_MEAN">RFMXBT_ATTR_MODACC_RESULTS_AVERAGE_RMS_MAGNITUDE_ERROR_MEAN</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PEAK_RMS_MAGNITUDE_ERROR_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_PEAK_RMS_MAGNITUDE_ERROR_MAXIMUM</a></li>
+                                                </ul></details></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#phase-error">Phase Error</a></summary>
+                                                <ul>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_AVERAGE_RMS_PHASE_ERROR_MEAN">RFMXBT_ATTR_MODACC_RESULTS_AVERAGE_RMS_PHASE_ERROR_MEAN</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_PEAK_RMS_PHASE_ERROR_MAXIMUM">RFMXBT_ATTR_MODACC_RESULTS_PEAK_RMS_PHASE_ERROR_MAXIMUM</a></li>
+                                                </ul></details></li>
+                                        </ul></details></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Modacc-Attributes#RFMXBT_ATTR_MODACC_RESULTS_IQ_ORIGIN_OFFSET_MEAN">RFMXBT_ATTR_MODACC_RESULTS_IQ_ORIGIN_OFFSET_MEAN</a></li>
+                                </ul></details></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes">ACP Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_MEASUREMENT_ENABLED">RFMXBT_ATTR_ACP_MEASUREMENT_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_OFFSET_CHANNEL_MODE">RFMXBT_ATTR_ACP_OFFSET_CHANNEL_MODE</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_NUMBER_OF_OFFSETS">RFMXBT_ATTR_ACP_NUMBER_OF_OFFSETS</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_OFFSET_FREQUENCY">RFMXBT_ATTR_ACP_OFFSET_FREQUENCY</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_BURST_SYNCHRONIZATION_TYPE">RFMXBT_ATTR_ACP_BURST_SYNCHRONIZATION_TYPE</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#acp-averaging">Averaging</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_AVERAGING_ENABLED">RFMXBT_ATTR_ACP_AVERAGING_ENABLED</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_AVERAGING_COUNT">RFMXBT_ATTR_ACP_AVERAGING_COUNT</a></li>
+                                </ul></details></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_ALL_TRACES_ENABLED">RFMXBT_ATTR_ACP_ALL_TRACES_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_NUMBER_OF_ANALYSIS_THREADS">RFMXBT_ATTR_ACP_NUMBER_OF_ANALYSIS_THREADS</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#acp-results">Results</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_RESULTS_MEASUREMENT_STATUS">RFMXBT_ATTR_ACP_RESULTS_MEASUREMENT_STATUS</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_RESULTS_REFERENCE_CHANNEL_POWER">RFMXBT_ATTR_ACP_RESULTS_REFERENCE_CHANNEL_POWER</a></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#lower-offset">Lower Offset</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_RESULTS_LOWER_OFFSET_ABSOLUTE_POWER">RFMXBT_ATTR_ACP_RESULTS_LOWER_OFFSET_ABSOLUTE_POWER</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_RESULTS_LOWER_OFFSET_RELATIVE_POWER">RFMXBT_ATTR_ACP_RESULTS_LOWER_OFFSET_RELATIVE_POWER</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_RESULTS_LOWER_OFFSET_MARGIN">RFMXBT_ATTR_ACP_RESULTS_LOWER_OFFSET_MARGIN</a></li>
+                                        </ul></details></li>
+                                        <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#upper-offset">Upper Offset</a></summary>
+                                        <ul>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_RESULTS_UPPER_OFFSET_ABSOLUTE_POWER">RFMXBT_ATTR_ACP_RESULTS_UPPER_OFFSET_ABSOLUTE_POWER</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_RESULTS_UPPER_OFFSET_RELATIVE_POWER">RFMXBT_ATTR_ACP_RESULTS_UPPER_OFFSET_RELATIVE_POWER</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-ACP-Attributes#RFMXBT_ATTR_ACP_RESULTS_UPPER_OFFSET_MARGIN">RFMXBT_ATTR_ACP_RESULTS_UPPER_OFFSET_MARGIN</a></li>
+                                        </ul></details></li>
+                                </ul></details></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes">Twenty Db Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_MEASUREMENT_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_MEASUREMENT_ENABLED</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#twenty-db-averaging">Averaging</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_ENABLED</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_COUNT">RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_COUNT</a></li>
+                                </ul></details></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_ALL_TRACES_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_ALL_TRACES_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_NUMBER_OF_ANALYSIS_THREADS">RFMXBT_ATTR_20DB_BANDWIDTH_NUMBER_OF_ANALYSIS_THREADS</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#twenty-db-results">Results</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_PEAK_POWER">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_PEAK_POWER</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_BANDWIDTH">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_BANDWIDTH</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_HIGH_FREQUENCY">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_HIGH_FREQUENCY</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_LOW_FREQUENCY">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_LOW_FREQUENCY</a></li>
+                                </ul></details></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes">Frequency Range Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#RFMXBT_ATTR_FREQUENCY_RANGE_MEASUREMENT_ENABLED">RFMXBT_ATTR_FREQUENCY_RANGE_MEASUREMENT_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#RFMXBT_ATTR_FREQUENCY_RANGE_SPAN">RFMXBT_ATTR_FREQUENCY_RANGE_SPAN</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#frequency-range-averaging">Averaging</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#RFMXBT_ATTR_FREQUENCY_RANGE_AVERAGING_ENABLED">RFMXBT_ATTR_FREQUENCY_RANGE_AVERAGING_ENABLED</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#RFMXBT_ATTR_FREQUENCY_RANGE_AVERAGING_COUNT">RFMXBT_ATTR_FREQUENCY_RANGE_AVERAGING_COUNT</a></li>
+                                </ul></details></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#RFMXBT_ATTR_FREQUENCY_RANGE_ALL_TRACES_ENABLED">RFMXBT_ATTR_FREQUENCY_RANGE_ALL_TRACES_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#RFMXBT_ATTR_FREQUENCY_RANGE_NUMBER_OF_ANALYSIS_THREADS">RFMXBT_ATTR_FREQUENCY_RANGE_NUMBER_OF_ANALYSIS_THREADS</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#frequency-range-results">Results</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#RFMXBT_ATTR_FREQUENCY_RANGE_RESULTS_HIGH_FREQUENCY">RFMXBT_ATTR_FREQUENCY_RANGE_RESULTS_HIGH_FREQUENCY</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Frequency-Range-Attributes#RFMXBT_ATTR_FREQUENCY_RANGE_RESULTS_LOW_FREQUENCY">RFMXBT_ATTR_FREQUENCY_RANGE_RESULTS_LOW_FREQUENCY</a></li>
+                                </ul></details></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes">TXP Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_MEASUREMENT_ENABLED">RFMXBT_ATTR_TXP_MEASUREMENT_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_BURST_SYNCHRONIZATION_TYPE">RFMXBT_ATTR_TXP_BURST_SYNCHRONIZATION_TYPE</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#txp-averaging">Averaging</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_AVERAGING_ENABLED">RFMXBT_ATTR_TXP_AVERAGING_ENABLED</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_AVERAGING_COUNT">RFMXBT_ATTR_TXP_AVERAGING_COUNT</a></li>
+                                </ul></details></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_ALL_TRACES_ENABLED">RFMXBT_ATTR_TXP_ALL_TRACES_ENABLED</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_NUMBER_OF_ANALYSIS_THREADS">RFMXBT_ATTR_TXP_NUMBER_OF_ANALYSIS_THREADS</a></li>
+                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#txp-results">Results</a></summary>
+                                <ul>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_AVERAGE_POWER_MEAN">RFMXBT_ATTR_TXP_RESULTS_AVERAGE_POWER_MEAN</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_AVERAGE_POWER_MAXIMUM">RFMXBT_ATTR_TXP_RESULTS_AVERAGE_POWER_MAXIMUM</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_AVERAGE_POWER_MINIMUM">RFMXBT_ATTR_TXP_RESULTS_AVERAGE_POWER_MINIMUM</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_PEAK_POWER_MAXIMUM">RFMXBT_ATTR_TXP_RESULTS_PEAK_POWER_MAXIMUM</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_PEAK_TO_AVERAGE_POWER_RATIO_MAXIMUM">RFMXBT_ATTR_TXP_RESULTS_PEAK_TO_AVERAGE_POWER_RATIO_MAXIMUM</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_EDR_GFSK_AVERAGE_POWER_MEAN">RFMXBT_ATTR_TXP_RESULTS_EDR_GFSK_AVERAGE_POWER_MEAN</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_EDR_DPSK_AVERAGE_POWER_MEAN">RFMXBT_ATTR_TXP_RESULTS_EDR_DPSK_AVERAGE_POWER_MEAN</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_EDR_DPSK_GFSK_AVERAGE_POWER_RATIO_MEAN">RFMXBT_ATTR_TXP_RESULTS_EDR_DPSK_GFSK_AVERAGE_POWER_RATIO_MEAN</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_LE_CTE_REFERENCE_PERIOD_AVERAGE_POWER_MEAN">RFMXBT_ATTR_TXP_RESULTS_LE_CTE_REFERENCE_PERIOD_AVERAGE_POWER_MEAN</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_LE_CTE_REFERENCE_PERIOD_PEAK_ABSOLUTE_POWER_DEVIATION_MAXIMUM">RFMXBT_ATTR_TXP_RESULTS_LE_CTE_REFERENCE_PERIOD_PEAK_ABSOLUTE_POWER_DEVIATION_MAXIMUM</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_LE_CTE_TRANSMIT_SLOT_AVERAGE_POWER_MEAN">RFMXBT_ATTR_TXP_RESULTS_LE_CTE_TRANSMIT_SLOT_AVERAGE_POWER_MEAN</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-TXP-Attributes#RFMXBT_ATTR_TXP_RESULTS_LE_CTE_TRANSMIT_SLOT_PEAK_ABSOLUTE_POWER_DEVIATION_MAXIMUM">RFMXBT_ATTR_TXP_RESULTS_LE_CTE_TRANSMIT_SLOT_PEAK_ABSOLUTE_POWER_DEVIATION_MAXIMUM</a></li>
+                                </ul></details></li>
+                        </ul>
+                </details>
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Attributes">Advanced Attributes</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Attributes#RFMXBT_ATTR_LIMITED_CONFIGURATION_CHANGE">RFMXBT_ATTR_LIMITED_CONFIGURATION_CHANGE</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Attributes#RFMXBT_ATTR_AUTO_LEVEL_INITIAL_REFERENCE_LEVEL">RFMXBT_ATTR_AUTO_LEVEL_INITIAL_REFERENCE_LEVEL</a></li>
+                        </ul>
+                </details>
         </blockquote>
 </details>
