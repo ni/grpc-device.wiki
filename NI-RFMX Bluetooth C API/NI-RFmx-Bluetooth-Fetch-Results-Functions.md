@@ -27,7 +27,7 @@
     - [**RFmxBT\_ACPFetchSpectrum**](#RFmxBT_ACPFetchSpectrum)
     - [**RFmxBT\_ACPFetchAbsolutePowerTrace**](#RFmxBT_ACPFetchAbsolutePowerTrace)
     - [**RFmxBT\_ACPFetchMaskTrace**](#RFmxBT_ACPFetchMaskTrace)
-  - [**Twenty Db Bandwidth**](#twenty-db-bandwidth-fetch-results)
+  - [**Twenty dB Bandwidth**](#twenty-dB-bandwidth-fetch-results)
     - [**RFmxBT\_20dBBandwidthFetchMeasurement**](#RFmxBT_20dBBandwidthFetchMeasurement)
     - [**RFmxBT\_20dBBandwidthFetchSpectrum**](#RFmxBT_20dBBandwidthFetchSpectrum)
   - [**TXP**](#txp-fetch-results)
@@ -867,7 +867,7 @@ Fetches the limit with exception mask and limit without exception mask traces fo
 
 | :- | :- | :- |
 
-# Twenty Db Bandwidth Fetch Results
+# Twenty dB Bandwidth Fetch Results
 
 # **RFmxBT\_20dBBandwidthFetchMeasurement**
 int32 \_\_stdcall RFmxBT\_20dBBandwidthFetchMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* peakPower, float64\* bandwidth, float64\* highFrequency, float64\* lowFrequency);

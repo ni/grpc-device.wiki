@@ -1,11 +1,11 @@
-# Twenty Db Attributes
+# Twenty dB Attributes
   - [**RFMXBT\_ATTR\_20DB\_BANDWIDTH\_MEASUREMENT\_ENABLED**](#RFMXBT_ATTR_20DB_BANDWIDTH_MEASUREMENT_ENABLED)
-  - [**Averaging**](#twenty-db-averaging)
+  - [**Averaging**](#twenty-dB-averaging)
     - [**RFMXBT\_ATTR\_20DB\_BANDWIDTH\_AVERAGING\_ENABLED**](#RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_ENABLED)
     - [**RFMXBT\_ATTR\_20DB\_BANDWIDTH\_AVERAGING\_COUNT**](#RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_COUNT)
   - [**RFMXBT\_ATTR\_20DB\_BANDWIDTH\_ALL\_TRACES\_ENABLED**](#RFMXBT_ATTR_20DB_BANDWIDTH_ALL_TRACES_ENABLED)
   - [**RFMXBT\_ATTR\_20DB\_BANDWIDTH\_NUMBER\_OF\_ANALYSIS\_THREADS**](#RFMXBT_ATTR_20DB_BANDWIDTH_NUMBER_OF_ANALYSIS_THREADS)
-  - [**Results**](#twenty-db-results)
+  - [**Results**](#twenty-dB-results)
     - [**RFMXBT\_ATTR\_20DB\_BANDWIDTH\_RESULTS\_PEAK\_POWER**](#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_PEAK_POWER)
     - [**RFMXBT\_ATTR\_20DB\_BANDWIDTH\_RESULTS\_BANDWIDTH**](#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_BANDWIDTH)
     - [**RFMXBT\_ATTR\_20DB\_BANDWIDTH\_RESULTS\_HIGH\_FREQUENCY**](#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_HIGH_FREQUENCY)
@@ -18,7 +18,7 @@
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies whether to enable the 20dBBandwidth measurement specified in section 4.5.5 of the Bluetooth Test Specification v5.1.0. The measurement uses a span of 3 MHz internally. This measurement is valid only for basic rate (BR) packets.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_FALSE.<br><br>Get Function: RFmxBT\_20dBBandwidthGetMeasurementEnabled<br>Set Function: RFmxBT\_20dBBandwidthSetMeasurementEnabled|
 
-# Twenty Db Averaging
+# Twenty dB Averaging
 
 # **RFMXBT\_ATTR\_20DB\_BANDWIDTH\_AVERAGING\_ENABLED**
 
@@ -59,7 +59,7 @@
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies the maximum number of threads used for parallelism for the 20dB bandwidth measurement. <br><br>The number of threads can range from 1 to the number of physical cores. The number of threads you set may not be used in calculations. The actual number of threads used depends on the problem size, system resources, data availability, and other considerations.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is 1.<br><br>Get Function: RFmxBT\_20dBBandwidthGetNumberOfAnalysisThreads<br>Set Function: RFmxBT\_20dBBandwidthSetNumberOfAnalysisThreads|
 
-# Twenty Db Results
+# Twenty dB Results
 
 # **RFMXBT\_ATTR\_20DB\_BANDWIDTH\_RESULTS\_PEAK\_POWER**
 

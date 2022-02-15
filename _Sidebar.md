@@ -3329,7 +3329,7 @@
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_ACPCfgOffsetChannelMode">RFmxBT_ACPCfgOffsetChannelMode</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_ACPCfgNumberOfOffsets">RFmxBT_ACPCfgNumberOfOffsets</a></li>
                                                 </ul></details></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#twenty-db-bandwidth-configure">Twenty Db Bandwidth</a></summary>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#twenty-dB-bandwidth-configure">Twenty dB Bandwidth</a></summary>
                                                 <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Configuration-Functions#RFmxBT_20dBBandwidthCfgAveraging">RFmxBT_20dBBandwidthCfgAveraging</a></li>
                                                 </ul></details></li>
@@ -3426,7 +3426,7 @@
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchAbsolutePowerTrace">RFmxBT_ACPFetchAbsolutePowerTrace</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_ACPFetchMaskTrace">RFmxBT_ACPFetchMaskTrace</a></li>
                                                 </ul></details>
-                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#twenty-db-bandwidth-fetch-results">Twenty Db Bandwidth</a></summary>
+                                                <details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#twenty-dB-bandwidth-fetch-results">Twenty dB Bandwidth</a></summary>
                                                 <ul>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_20dBBandwidthFetchMeasurement">RFmxBT_20dBBandwidthFetchMeasurement</a></li>
                                                         <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Fetch-Results-Functions#RFmxBT_20dBBandwidthFetchSpectrum">RFmxBT_20dBBandwidthFetchSpectrum</a></li>
@@ -3660,22 +3660,22 @@
                                         </ul>
                                 </details>
                                 <details>
-                                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes">Twenty Db Attributes</a></summary>
+                                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes">Twenty dB Attributes</a></summary>
                                         <ul>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_MEASUREMENT_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_MEASUREMENT_ENABLED</a></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#twenty-db-averaging">Averaging</a></summary>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_MEASUREMENT_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_MEASUREMENT_ENABLED</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#twenty-dB-averaging">Averaging</a></summary>
                                                 <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_ENABLED</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_COUNT">RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_COUNT</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_ENABLED</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_COUNT">RFMXBT_ATTR_20DB_BANDWIDTH_AVERAGING_COUNT</a></li>
                                                 </ul></details></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_ALL_TRACES_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_ALL_TRACES_ENABLED</a></li>
-                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_NUMBER_OF_ANALYSIS_THREADS">RFMXBT_ATTR_20DB_BANDWIDTH_NUMBER_OF_ANALYSIS_THREADS</a></li>
-                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#twenty-db-results">Results</a></summary>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_ALL_TRACES_ENABLED">RFMXBT_ATTR_20DB_BANDWIDTH_ALL_TRACES_ENABLED</a></li>
+                                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_NUMBER_OF_ANALYSIS_THREADS">RFMXBT_ATTR_20DB_BANDWIDTH_NUMBER_OF_ANALYSIS_THREADS</a></li>
+                                                <li><details><summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#twenty-dB-results">Results</a></summary>
                                                 <ul>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_PEAK_POWER">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_PEAK_POWER</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_BANDWIDTH">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_BANDWIDTH</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_HIGH_FREQUENCY">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_HIGH_FREQUENCY</a></li>
-                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-Db-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_LOW_FREQUENCY">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_LOW_FREQUENCY</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_PEAK_POWER">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_PEAK_POWER</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_BANDWIDTH">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_BANDWIDTH</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_HIGH_FREQUENCY">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_HIGH_FREQUENCY</a></li>
+                                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Twenty-dB-Attributes#RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_LOW_FREQUENCY">RFMXBT_ATTR_20DB_BANDWIDTH_RESULTS_LOW_FREQUENCY</a></li>
                                                 </ul></details></li>
                                         </ul>
                                 </details>

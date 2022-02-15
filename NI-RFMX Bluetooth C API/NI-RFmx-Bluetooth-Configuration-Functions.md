@@ -29,7 +29,7 @@
     - [**RFmxBT\_ACPCfgBurstSynchronizationType**](#RFmxBT_ACPCfgBurstSynchronizationType)
     - [**RFmxBT\_ACPCfgOffsetChannelMode**](#RFmxBT_ACPCfgOffsetChannelMode)
     - [**RFmxBT\_ACPCfgNumberOfOffsets**](#RFmxBT_ACPCfgNumberOfOffsets)
-  - [**Twenty Db Bandwidth**](#twenty-db-bandwidth-configure)
+  - [**Twenty dB Bandwidth**](#twenty-dB-bandwidth-configure)
     - [**RFmxBT\_20dBBandwidthCfgAveraging**](#RFmxBT_20dBBandwidthCfgAveraging)
   - [**TXP**](#txp-configure)
     - [**RFmxBT\_TXPCfgAveraging**](#RFmxBT_TXPCfgAveraging)
@@ -882,7 +882,7 @@ Configures the number of offsets for the adjacent channel power (ACP) measuremen
 
 | :- | :- | :- |
 
-# Twenty Db Bandwidth Configure
+# Twenty dB Bandwidth Configure
 
 # **RFmxBT\_20dBBandwidthCfgAveraging**
 int32 \_\_stdcall RFmxBT\_20dBBandwidthCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount);
