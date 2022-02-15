@@ -8,6 +8,9 @@
   - [**Frequency Range**](#frequency-range-configure)
     - [**RFmxBT\_FrequencyRangeCfgSpan**](#RFmxBT_FrequencyRangeCfgSpan)
     - [**RFmxBT\_FrequencyRangeCfgAveraging**](#RFmxBT_FrequencyRangeCfgAveraging)
+
+
+
   - [**Trigger**](#trigger)
     - [**RFmxBT\_DisableTrigger**](#RFmxBT_DisableTrigger)
     - [**RFmxBT\_CfgDigitalEdgeTrigger**](#RFmxBT_CfgDigitalEdgeTrigger)
@@ -233,8 +236,10 @@ Configures averaging for the FrequencyRange measurement.
 | :- | :- |
 |RFMXBT\_VAL\_FREQUENCY\_RANGE\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the **averagingCount** parameter as the number of acquisitions over which the FrequencyRange measurement is averaged.|
 
+||||
 | :- | :- | :- |
 |averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXBT\_VAL\_FREQUENCY\_RANGE\_AVERAGING\_ENABLED\_TRUE. |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -300,6 +305,7 @@ Configures the device to wait for a digital edge trigger and then marks a refere
 |RFMXBT\_VAL\_PXIE\_DSTARB\_STR (PXI\_STAR) |The trigger is received on the PXIe DStar B trigger line. |
 |RFMXBT\_VAL\_TIMER\_EVENT\_STR (PXI\_STAR) |The trigger is received from the timer event.|
 
+||||
 | :- | :- | :- |
 |digitalEdge|int32|Specifies the trigger edge to detect. |
 
@@ -307,6 +313,7 @@ Configures the device to wait for a digital edge trigger and then marks a refere
 | :- | :- |
 |RFMXBT\_VAL\_DIGITAL\_EDGE\_FALLING\_EDGE (1) |The trigger asserts on the falling edge of the signal.|
 
+||||
 | :- | :- | :- |
 |triggerDelay|float64|Specifies the trigger delay time, in seconds. |
 |enableTrigger|int32|Specifies whether to enable the trigger. |
@@ -341,6 +348,7 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 | :- | :- |
 |RFMXBT\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE (1) |The trigger asserts when the signal power is falling.|
 
+||||
 | :- | :- | :- |
 |IQPowerEdgeLevel|float64|Specifies the power level at which the device triggers. This value is expressed in dB when you set the **IQPowerEdgeLevelType** parameter to RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_RELATIVE; and is expressed in dBm when you set the **IQPowerEdgeLevelType** parameter to RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE. The device asserts the trigger when the signal exceeds the level specified by the value of this parameter, taking into consideration the specified slope. The default of this attribute is hardware dependent. |
 |triggerDelay|float64|Specifies the trigger delay time, in seconds. |
@@ -350,6 +358,7 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 | :- | :- |
 |RFMXBT\_VAL\_TRIGGER\_MINIMUM\_QUIET\_TIME\_MODE\_AUTO (1)|The measurement computes the minimum quiet time used for triggering. |
 
+||||
 | :- | :- | :- |
 |triggerMinQuietTimeDuration|float64|Specifies the duration, in seconds, for which the signal must be quiet before the signal analyzer arms the I/Q Power Edge trigger. If you set the **IQPowerEdgeSlope** parameter to RFMXBT\_VAL\_IQ\_POWER\_EDGE\_RISING\_SLOPE, the signal is quiet when it is below the trigger level. If you set the **IQPowerEdgeSlope** parameter to RFMXBT\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE, the signal is quiet when it is above the trigger level. |
 |IQPowerEdgeLevelType|int32|Specifies the reference for the **IQPowerEdgeLevel** parameter. |
@@ -358,6 +367,7 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 | :- | :- |
 |RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE (1) |The **IQPowerEdgeLevel** parameter specifies the absolute power.|
 
+||||
 | :- | :- | :- |
 |enableTrigger|int32|Specifies whether to enable the trigger. |
 ## **Return Value**
@@ -555,6 +565,7 @@ Configures the **payloadLengthMode** and RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUT
 | :- | :- |
 |RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO (1) |Enables the standard defined maximum payload length for the selected packet type. If this parameter is set to Auto, the maximum standard defined payload length for the selected packet type is chosen. For LE, the maximum payload length that a device under test(DUT) can generate varies from 37 to 255 bytes. When you set the payload length mode for the LE packet type to **auto**, RFmx chooses 37 bytes as the payload length.|
 
+||||
 | :- | :- | :- |
 |payloadLength|int32|Specifies the payload length of the signal in bytes. The parameter is applicable only when you set the **payloadLengthMode** parameter to RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_MANUAL. This parameter returns the payload length used for measurement if you set the Payload Length Mode parameter to RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO. |
 ## **Return Value**
@@ -612,6 +623,7 @@ Configures the mode of direction finding, length of the constant tone extension 
 |RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_ARRIVAL (1)|Specifies the LE packets uses the angle of arrival method of direction finding.|
 |RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_DEPARTURE (2)|Specifies the LE packet uses angle of departure method of direction finding. |
 
+||||
 | :- | :- | :- |
 |CTELength|float64|Specifies the length of the constant tone extension (CTE) field in the generated signal. This value is expressed in seconds. This parameter is applicable only when you set the Direction Finding Mode parameter to either RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_ARRIVAL or RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_DEPARTURE. The default value is 160 microseconds.|
 |CTESlotDuration|float64|Specifies the length of the switching slots and transmit slots in the constant tone extension field in the generated signal.|
