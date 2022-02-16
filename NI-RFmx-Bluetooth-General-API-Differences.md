@@ -1,4 +1,4 @@
-# NI-RFmx Bluetooth Miscellaneous API Differences
+# NI-RFmx Bluetooth General API Differences
 
 The following is a list of general differences between the NI-RFmx C API and the gRPC API provided by grpc-device. These differences all affect multiple functions in the API.
 
