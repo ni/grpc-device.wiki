@@ -1,3 +1,9 @@
+## C API Functions
+
+gRPC API differences from C API:
+- [Array Size Parameters](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Array-Size-Parameters)
+
+Functions and attributes:
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions)
   - [RFmxBT\_Initialize](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_Initialize)
   - [RFmxBT\_SelectMeasurements](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_SelectMeasurements)
