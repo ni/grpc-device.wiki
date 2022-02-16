@@ -2,6 +2,7 @@
 
 gRPC API differences from C API:
 - [Array Size Parameters](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Array-Size-Parameters)
+- ['20dB' versus 'TwentydB' Function Names](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-'20dB'-versus-'TwentydB'-Function-Names)
 
 Functions and attributes:
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions)
