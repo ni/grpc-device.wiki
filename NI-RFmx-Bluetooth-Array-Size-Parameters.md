@@ -8,8 +8,12 @@ Here, `arraySize` is just the size of the `time` and `df1max` parameters.
 
 In the gRPC API, the `arraySize` parameter is not present; the gRPC layer automatically determines the correct value to pass in.
 
+Additionally, some functions behave similarly for character arrays. For example, `RFmxBT_GetError`'s parameter `errorDescriptionBufferSize` is present in the C API but absent in the gRPC API, because the gRPC layer automatically determines the necessary buffer size.
+
 The following is a list of functions that this API difference applies to:
 
+> RFmxBT_GetError  
+> RFmxBT_GetErrorString  
 > RFmxBT_SetAttributeI8Array  
 > RFmxBT_SetAttributeI32Array  
 > RFmxBT_SetAttributeI64Array  
@@ -50,3 +54,7 @@ The following is a list of functions that this API difference applies to:
 > RFmxBT_TXPFetchLECTETransmitSlotPowersArray  
 > RFmxBT_FrequencyRangeFetchSpectrum  
 > RFmxBT_AnalyzeIQ1Waveform  
+> RFmxBT_BuildSignalString  
+> RFmxBT_BuildOffsetString  
+> RFmxBT_BuildSlotString  
+> RFmxBT_GetAllNamedResultNames  
