@@ -1,3 +1,4 @@
+## C API Functions
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Functions)
   - [RFmxSpecAn\_Initialize](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Functions#RFmxSpecAn_Initialize)
   - [RFmxSpecAn\_SelectMeasurements](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Functions#RFmxSpecAn_SelectMeasurements)
@@ -480,6 +481,7 @@
   - [RFmxSpecAn\_ClearNamedResult](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Advanced-Functions#RFmxSpecAn_ClearNamedResult)
   - [RFmxSpecAn\_ClearAllNamedResults](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Advanced-Functions#RFmxSpecAn_ClearAllNamedResults)
   - [RFmxSpecAn\_ClearNoiseCalibrationDatabase](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Advanced-Functions#RFmxSpecAn_ClearNoiseCalibrationDatabase)
+## C API Attributes
 - [General Attributes](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Attributes)
   - [RFMXSPECAN\_ATTR\_SELECTED\_PORTS](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Attributes#RFMXSPECAN_ATTR_SELECTED_PORTS)
   - [RFMXSPECAN\_ATTR\_CENTER\_FREQUENCY](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Attributes#RFMXSPECAN_ATTR_CENTER_FREQUENCY)
