@@ -16,7 +16,6 @@
     - [**RFmxBT\_ModAccFetchDEVMPerSymbolTrace**](#RFmxBT_ModAccFetchDEVMPerSymbolTrace)
     - [**RFmxBT\_ModAccFetchDemodulatedBitTrace**](#RFmxBT_ModAccFetchDemodulatedBitTrace)
     - [**RFmxBT\_ModAccFetchConstellationTrace**](#RFmxBT_ModAccFetchConstellationTrace)
-    - [**RFmxBT\_ModAccFetchConstellationTraceSplit**](#RFmxBT_ModAccFetchConstellationTraceSplit)
     - [**RFmxBT\_ModAccFetchDEVMMagnitudeError**](#RFmxBT_ModAccFetchDEVMMagnitudeError)
     - [**RFmxBT\_ModAccFetchDEVMPhaseError**](#RFmxBT_ModAccFetchDEVMPhaseError)
   - [**ACP**](#acp-fetch-results)
@@ -541,40 +540,6 @@ Fetches the demodulated symbols from the enhanced data rate (EDR) portion of the
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
-
-# **RFmxBT\_ModAccFetchConstellationTraceSplit**
-int32 \_\_stdcall RFmxBT\_ModAccFetchConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Returns the complex chips of the corrected received signal for the ModAcc measurement.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|constellation|NIComplexSingle[]|Returns the real part of the array of demodulated symbols from over the EDR portion of the EDR packet. |
-|constellation|NIComplexSingle[]|Returns the imaginary part of the array of demodulated symbols from over the EDR portion of the EDR packet. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxBT_GetError function.<br><br>The general meaning of the status code is as follows:|
-
-|**Value**|**Meaning**|
-| :-: | :-: |
-|0|Success|
-|Positive Values|Warnings|
-|Negative Values|Errors|
-
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchDEVMMagnitudeError**
 int32 \_\_stdcall RFmxBT\_ModAccFetchDEVMMagnitudeError (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* averageRMSMagnitudeErrorMean, float64\* peakRMSMagnitudeErrorMaximum);
