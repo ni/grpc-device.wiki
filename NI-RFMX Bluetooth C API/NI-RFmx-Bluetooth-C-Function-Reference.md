@@ -1,4 +1,3 @@
-## C API Functions
 
 gRPC API differences from C API:
 - [General API Differences](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-API-Differences)
@@ -7,7 +6,7 @@ gRPC API differences from C API:
 - ['20dB' versus 'TwentydB' Function Names](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-'20dB'-versus-'TwentydB'-Function-Names)
 - [8- and 16-bit Get and Set Integer Attribute Functions Represent Attribute Value with 32 Bits](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-8--and-16-bit-Get-and-Set-Integer-Attribute-Functions-Represent-Attribute-Value-with-32-Bits)
 
-Functions and attributes:
+## C API Functions
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions)
   - [RFmxBT\_Initialize](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_Initialize)
   - [RFmxBT\_SelectMeasurements](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions#RFmxBT_SelectMeasurements)
@@ -154,6 +153,7 @@ Functions and attributes:
   - [RFmxBT\_GetAllNamedResultNames](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_GetAllNamedResultNames)
   - [RFmxBT\_ClearNamedResult](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_ClearNamedResult)
   - [RFmxBT\_ClearAllNamedResults](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Advanced-Functions#RFmxBT_ClearAllNamedResults)
+## C API Attributes
 - [General Attributes](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes)
   - [RFMXBT\_ATTR\_SELECTED\_PORTS](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_SELECTED_PORTS)
   - [RFMXBT\_ATTR\_CENTER\_FREQUENCY](https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Attributes#RFMXBT_ATTR_CENTER_FREQUENCY)
