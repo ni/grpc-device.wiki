@@ -3280,11 +3280,7 @@
                         <details>
                                 <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-C-Function-Reference">gRPC API Differences From C API</a></summary>
                                 <ul>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-API-Differences">General API Differences</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Miscellaneous-API-Differences">Miscellaneous API Differences</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-Array-Size-Parameters">Array Size Parameters</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-'20dB'-versus-'TwentydB'-Function-Names">'20dB' versus 'TwentydB' Function Names</a></li>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-8--and-16-bit-Get-and-Set-Integer-Attribute-Functions-Represent-Attribute-Value-with-32-Bits">8- and 16-bit Get and Set Integer Attribute Functions Represent Attribute Value with 32 Bits</a></li>
+                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-API-Differences">NI RFmx Bluetooth API Differences</a></li>
                                 </ul>
                         </details>
                                 <details>
