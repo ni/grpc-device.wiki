@@ -13,7 +13,7 @@
   - [**RFmxSpecAn\_CfgFrequencyReference**](#RFmxSpecAn_CfgFrequencyReference)
   - [**RFmxSpecAn\_CfgRFAttenuation**](#RFmxSpecAn_CfgRFAttenuation)
   - [**RFmxSpecAn\_CfgMechanicalAttenuation**](#RFmxSpecAn_CfgMechanicalAttenuation)
-  - [**Analog Input**](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-ACP-Configuration-Functions)
+  - [**ACP**](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-ACP-Configuration-Functions)
   - [**CCDF**](#ccdf-configure)
     - [**RFmxSpecAn\_CCDFCfgMeasurementInterval**](#RFmxSpecAn_CCDFCfgMeasurementInterval)
     - [**RFmxSpecAn\_CCDFCfgRBWFilter**](#RFmxSpecAn_CCDFCfgRBWFilter)
