@@ -1,3 +1,3 @@
 # NI-RFmx SpecAn API Differences
 
-- See also [NI-RFmx API Differences](NI-RFmx-API-Differences).
+- See [NI-RFmx API Differences](NI-RFmx-API-Differences).
