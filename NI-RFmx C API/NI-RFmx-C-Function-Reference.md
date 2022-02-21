@@ -5,3 +5,5 @@
 # Supported personalities
 
 - [NI-RFmx Bluetooth C Function Reference](NI-RFmx-Bluetooth-C-Function-Reference)
+- [NI-RFmx Instr C Function Reference](NI-RFmx-Instruments-C-Function-Reference)
+- [NI-RFmx SpecAn C Function Reference](NI-RFmx-SpecAn-C-Function-Reference)

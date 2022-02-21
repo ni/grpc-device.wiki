@@ -219,6 +219,14 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-Advanced-Attributes">Advanced Attributes</a></li>
                         </ul>
                 </details>
+                <!--  --------------NI-RFmx Instr details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-Instruments-C-Function-Reference">NI-RFmx Instr</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Functions">Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Attributes">Attributes</a></li>
+                        </ul>
+                </details>
                 <!--  --------------NI-RFmx SpecAn details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-SpecAn-C-Function-Reference">NI-RFmx SpecAn</a></summary>
