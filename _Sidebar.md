@@ -199,6 +199,7 @@
                 <details>
                         <summary><a href="NI-RFmx-Bluetooth-C-Function-Reference">NI-RFmx Bluetooth</a></summary>
                         <ul>
+<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-API-Differences">gRPC API Differences From C API</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-General-Functions">General Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-Configuration-Functions">Configuration Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
