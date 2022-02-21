@@ -14,6 +14,8 @@
 
 <a href="Driver-Documentation">Driver Documentation</a>
 
+<a href="General-API-Differences">gRPC API Differences From C API</a>
+
 <details>
         <summary><a href="C-API-Documentation">C API Docs</a></summary>
         <blockquote>
@@ -3273,16 +3275,18 @@
                                 </details>
                         </blockquote>
                 </details>
+                <!--  --------------NI-RFmx details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-C-Function-Reference">NI-RFmx</a></summary>
+                                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-API-Differences">gRPC API Differences From C API</a></li>
+                                </ul>
+                </details>  
                 <!--  --------------NI-RFmx Bluetooth details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-Bluetooth-C-Function-Reference">NI-RFmx Bluetooth</a></summary>
                         <blockquote>
-                        <details>
-                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-C-Function-Reference">gRPC API Differences From C API</a></summary>
-                                <ul>
-                                        <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-API-Differences">NI RFmx Bluetooth API Differences</a></li>
-                                </ul>
-                        </details>
+                                <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-API-Differences">gRPC API Differences From C API</a></summary>
                                 <details>
                                         <summary><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-General-Functions">General Functions</a></summary>
                                         <ul>
