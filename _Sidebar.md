@@ -302,7 +302,7 @@
                 </details>
                 <!--  --------------NI-SWITCH details block------------------- -->
                 <details>
-                        <summary><a href="NI-SCOPE-C-Function-Reference">NI-SCOPE</a></summary>
+                        <summary><a href="NI-SWITCH-C-Function-Reference">NI-SWITCH</a></summary>
                         <ul>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions">Setup Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions">Attribute Functions</a></li>
@@ -320,7 +320,7 @@
                 </details>
                 <!--  --------------NI-TCLK details block------------------- -->
                 <details>
-                        <summary><a href="NI-SCOPE-C-Function-Reference">NI-SCOPE</a></summary>
+                        <summary><a href="NI-TCLK-C-Function-Reference">NI-TCLK</a></summary>
                         <ul>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-TClk-High-Level-Functions">High-level Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-TCLK-Advanced-Functions">Advanced Functions</a></li>
