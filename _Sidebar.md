@@ -199,7 +199,7 @@
                 <details>
                         <summary><a href="NI-RFmx-Bluetooth-C-Function-Reference">NI-RFmx Bluetooth</a></summary>
                         <ul>
-<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-API-Differences">gRPC API Differences From C API</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Bluetooth-API-Differences">gRPC API Differences From C API</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-General-Functions">General Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-Configuration-Functions">Configuration Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
@@ -217,6 +217,42 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-Frequency-Range-Attributes">Frequency Range Attributes</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-TXP-Attributes">TXP Attributes</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-Advanced-Attributes">Advanced Attributes</a></li>
+                        </ul>
+                </details>
+                <!--  --------------NI-RFmx SpecAn details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-SpecAn-C-Function-Reference">NI-RFmx SpecAn</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-API-Differences">gRPC API Differences From C API</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Functions">General Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Configuration-Functions">Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Read-Functions">Read Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Fetch-Functions">Fetch Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Utility-Functions">Utility Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Marker-Functions">Marker Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Build-String-Functions">Build String Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Advanced-Functions">Advanced Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Attributes">General Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Trigger-Attributes">Trigger Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-ACP-Attributes">ACP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Cdf-Attributes">Cdf Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-CHP-Attributes">CHP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Fcnt-Attributes">Fcnt Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Harm-Attributes">Harm Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-OBW-Attributes">OBW Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-SEM-Attributes">SEM Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Spectrum-Attributes">Spectrum Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Spur-Attributes">Spur Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-TXP-Attributes">TXP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-AMPM-Attributes">AMPM Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Dpd-Attributes">Dpd Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-IQ-Attributes">IQ Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-IM-Attributes">IM Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-NF-Attributes">NF Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Phasenoise-Attributes">Phasenoise Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-PAVT-Attributes">PAVT Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Advanced-Attributes">Advanced Attributes</a></li>
                         </ul>
                 </details>
                 <!--  --------------NI-RFSA details block------------------- -->
