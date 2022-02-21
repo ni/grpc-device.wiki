@@ -1,5 +1,5 @@
 
-gRPC API differences from C API:
+### gRPC API differences from C API
 - [NI RFmx Bluetooth API Differences](NI-RFmx-Bluetooth-API-Differences)
 
 ## C API Functions
