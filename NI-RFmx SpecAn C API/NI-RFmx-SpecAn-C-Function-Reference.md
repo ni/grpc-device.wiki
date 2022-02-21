@@ -1,5 +1,5 @@
 ### gRPC API differences from C API
-- [NI RFmx SpecAn API Differences](NI-RFmx-SpecAn-API-Differences) # NI-RFmx-SpecAn-API-Differences
+- [NI RFmx SpecAn API Differences](NI-RFmx-SpecAn-API-Differences)
 
 ## C API Functions
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Functions)
