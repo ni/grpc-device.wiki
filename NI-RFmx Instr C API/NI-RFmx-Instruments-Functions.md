@@ -139,7 +139,7 @@ On a 32-bit Windows, SFP debug can be enabled/disabled from the RFSA Soft Front 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -147,9 +147,7 @@ On a 32-bit Windows, SFP debug can be enabled/disabled from the RFSA Soft Front 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Configuration
 
@@ -181,7 +179,7 @@ Configures the Reference Clock and the frequency reference source.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -189,9 +187,8 @@ Configures the Reference Clock and the frequency reference source.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CfgRFAttenuation**
 int32 \_\_stdcall RFmxInstr\_CfgRFAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 rfAttenuationAuto, float64 rfAttenuationValue); 
@@ -219,7 +216,7 @@ Supported devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -227,9 +224,8 @@ Supported devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CfgMechanicalAttenuation**
 int32 \_\_stdcall RFmxInstr\_CfgMechanicalAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 mechanicalAttenuationAuto, float64 mechanicalAttenuationValue); 
@@ -257,7 +253,7 @@ Supported devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -265,9 +261,8 @@ Supported devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_ExportSignal**
 int32 \_\_stdcall RFmxInstr\_ExportSignal (niRFmxInstrHandle instrumentHandle, int32 exportSignalSource, char exportSignalOutputTerminal[]); 
@@ -318,7 +313,7 @@ Routes signals (triggers, clocks, and events) to the specified output terminal. 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -326,9 +321,8 @@ Routes signals (triggers, clocks, and events) to the specified output terminal. 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SendSoftwareEdgeStartTrigger**
 int32 \_\_stdcall RFmxInstr\_SendSoftwareEdgeStartTrigger (niRFmxInstrHandle instrumentHandle);
@@ -350,7 +344,7 @@ This function returns an error if:
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -358,9 +352,8 @@ This function returns an error if:
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SendSoftwareEdgeAdvanceTrigger**
 int32 \_\_stdcall RFmxInstr\_SendSoftwareEdgeAdvanceTrigger (niRFmxInstrHandle instrumentHandle);
@@ -382,7 +375,7 @@ This function returns an error if:
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -390,9 +383,8 @@ This function returns an error if:
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # External Attenuation Table
 
@@ -425,7 +417,7 @@ If there is only one table configured in any calibration plane, it is automatica
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -433,9 +425,8 @@ If there is only one table configured in any calibration plane, it is automatica
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CfgSParameterExternalAttenuationType**
 int32 \_\_stdcall RFmxInstr\_CfgSParameterExternalAttenuationType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sParameterType); 
@@ -466,7 +457,7 @@ Configures the type of S-parameter to apply to measurements on the specified por
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -474,9 +465,8 @@ Configures the type of S-parameter to apply to measurements on the specified por
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CfgSParameterExternalAttenuationTable**
 int32 \_\_stdcall RFmxInstr\_CfgSParameterExternalAttenuationTable( niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[], float64 frequency[], int32 frequencyArraySize, NIComplexDouble sParameters[], int32 sParameterTableSize, int32 numberOfPorts, int32 sParameterOrientation ); 
@@ -517,7 +507,7 @@ Stores the S-parameter table in the calibration plane specified by the **Selecto
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -525,9 +515,8 @@ Stores the S-parameter table in the calibration plane specified by the **Selecto
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # RFmxInstr_CfgExternalAttenuationInterpolation
 
@@ -557,7 +546,7 @@ Selects the nearest interpolation method when interpolating S-parameters for a s
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -565,9 +554,8 @@ Selects the nearest interpolation method when interpolating S-parameters for a s
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CfgExternalAttenuationInterpolationLinear**
 int32 \_\_stdcall RFmxInstr\_CfgExternalAttenuationInterpolationLinear( niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[], int32 format ); 
@@ -604,7 +592,7 @@ Supported Devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668, PXIe-5644/5645/5646, P
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -612,9 +600,8 @@ Supported Devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668, PXIe-5644/5645/5646, P
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CfgExternalAttenuationInterpolationSpline**
 int32 \_\_stdcall RFmxInstr\_CfgExternalAttenuationInterpolationSpline (niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[]);
@@ -642,7 +629,7 @@ Selects the spline interpolation method when interpolating parameters for the sp
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -650,9 +637,8 @@ Selects the spline interpolation method when interpolating parameters for the sp
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_LoadSParameterExternalAttenuationTableFromS2PFile**
 int32 \_\_stdcall RFmxInstr\_LoadSParameterExternalAttenuationTableFromS2PFile( niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[], char S2PFilePath[], int32 sParameterOrientation ); 
@@ -690,7 +676,7 @@ Stores the S-parameter table from S2P file in the calibration plane specified by
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -698,9 +684,8 @@ Stores the S-parameter table from S2P file in the calibration plane specified by
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetExternalAttenuationTableActualValue**
 int32 \_\_stdcall RFmxInstr\_GetExternalAttenuationTableActualValue (niRFmxInstrHandle instrumentHandle, char selectorString[], float64\* externalAttenuation);
@@ -723,7 +708,7 @@ On a MIMO session, this function returns the external attenuation table actual v
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -731,9 +716,8 @@ On a MIMO session, this function returns the external attenuation table actual v
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetSParameterExternalAttenuationType**
 int32 \_\_stdcall RFmxInstr\_GetSParameterExternalAttenuationType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* sParameterType); 
@@ -758,7 +742,7 @@ Returns the type of S-parameter that is applied to the measurements on the speci
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -766,9 +750,8 @@ Returns the type of S-parameter that is applied to the measurements on the speci
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SelectActiveExternalAttenuationTable**
 int32 \_\_stdcall RFmxInstr\_SelectActiveExternalAttenuationTable (niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[]);
@@ -793,7 +776,7 @@ Activates the external attenuation table set by the **tableName** parameter in t
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -801,9 +784,8 @@ Activates the external attenuation table set by the **tableName** parameter in t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_DeleteExternalAttenuationTable**
 int32 \_\_stdcall RFmxInstr\_DeleteExternalAttenuationTable (niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[]);
@@ -828,7 +810,7 @@ Deletes the external attenuation table set by the **tableName** parameter in the
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -836,9 +818,8 @@ Deletes the external attenuation table set by the **tableName** parameter in the
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_DeleteAllExternalAttenuationTables**
 int32 \_\_stdcall RFmxInstr\_DeleteAllExternalAttenuationTables (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -862,7 +843,7 @@ Deletes all the external attenuation tables in the calibration plane specified b
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -870,9 +851,8 @@ Deletes all the external attenuation tables in the calibration plane specified b
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_EnableCalibrationPlane**
 int32 \_\_stdcall RFmxInstr\_EnableCalibrationPlane (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -890,7 +870,7 @@ Enables the calibration plane specified by the **selectorString** parameter for 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -898,9 +878,8 @@ Enables the calibration plane specified by the **selectorString** parameter for 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_DisableCalibrationPlane**
 int32 \_\_stdcall RFmxInstr\_DisableCalibrationPlane (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -918,7 +897,7 @@ Disables the calibration plane specified by the **selectorString** parameter for
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -926,9 +905,8 @@ Disables the calibration plane specified by the **selectorString** parameter for
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # Set and Get Attributes
 
@@ -951,7 +929,7 @@ Sets the value of an RFmx string attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -959,9 +937,8 @@ Sets the value of an RFmx string attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeI8**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal);
@@ -980,7 +957,7 @@ Sets the value of an RFmx 8-bit integer (int8) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -988,9 +965,8 @@ Sets the value of an RFmx 8-bit integer (int8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeU8**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal); 
@@ -1009,7 +985,7 @@ Sets the value of an RFmx 8-bit unsigned integer (uInt8) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1017,9 +993,8 @@ Sets the value of an RFmx 8-bit unsigned integer (uInt8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeI16**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int16 attrVal);
@@ -1038,7 +1013,7 @@ Sets the value of an RFmx 16-bit integer (int16) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1046,9 +1021,8 @@ Sets the value of an RFmx 16-bit integer (int16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeU16**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt16 attrVal);
@@ -1067,7 +1041,7 @@ Sets the value of an RFmx 16-bit unsigned integer (uInt16) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1075,9 +1049,8 @@ Sets the value of an RFmx 16-bit unsigned integer (uInt16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeI32**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal); 
@@ -1096,7 +1069,7 @@ Sets the value of an RFmx 32-bit integer (int32) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1104,9 +1077,8 @@ Sets the value of an RFmx 32-bit integer (int32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeU32**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal);
@@ -1125,7 +1097,7 @@ Sets the value of an RFmx 32-bit unsigned integer (uInt32) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1133,9 +1105,8 @@ Sets the value of an RFmx 32-bit unsigned integer (uInt32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeI64**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal);
@@ -1154,7 +1125,7 @@ Sets the value of an RFmx 64-bit integer (int64) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1162,9 +1133,8 @@ Sets the value of an RFmx 64-bit integer (int64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeF64**
 int32 \_\_stdcall RFmxInstr\_SetAttributeF64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal); 
@@ -1183,7 +1153,7 @@ Sets the value of an RFmx 64-bit floating point number (float64) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1191,9 +1161,8 @@ Sets the value of an RFmx 64-bit floating point number (float64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeF32**
 int32 \_\_stdcall RFmxInstr\_SetAttributeF32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 attrVal);
@@ -1212,7 +1181,7 @@ Sets the value of an RFmx 32-bit floating point number (float32) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1220,9 +1189,8 @@ Sets the value of an RFmx 32-bit floating point number (float32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeI8Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal[], int32 arraySize);
@@ -1244,7 +1212,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1252,9 +1220,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeI32Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal[], int32 arraySize);
@@ -1276,7 +1243,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1284,9 +1251,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeI64Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal[], int32 arraySize);
@@ -1308,7 +1274,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1316,9 +1282,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeU8Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal[], int32 arraySize);
@@ -1340,7 +1305,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1348,9 +1313,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeU32Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal[], int32 arraySize);
@@ -1372,7 +1336,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1380,9 +1344,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeF32Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeF32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 attrVal[], int32 arraySize);
@@ -1404,7 +1367,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1412,9 +1375,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeF64Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeF64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal[], int32 arraySize);
@@ -1436,7 +1398,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1444,9 +1406,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeNIComplexSingleArray**
 int32 \_\_stdcall RFmxInstr\_SetAttributeNIComplexSingleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexSingle attrVal[], int32 arraySize);
@@ -1468,7 +1429,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1476,9 +1437,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SetAttributeNIComplexDoubleArray**
 int32 \_\_stdcall RFmxInstr\_SetAttributeNIComplexDoubleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexDouble attrVal[], int32 arraySize);
@@ -1500,7 +1460,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1508,9 +1468,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # Get Attributes
 
@@ -1536,7 +1495,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1544,9 +1503,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeI8**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 \*attrVal);
@@ -1567,7 +1525,7 @@ Queries the value of an RFmx 8-bit integer (int8) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1575,9 +1533,8 @@ Queries the value of an RFmx 8-bit integer (int8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeU8**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 \*attrVal); 
@@ -1598,7 +1555,7 @@ Queries the value of an RFmx 8-bit unsigned integer (uInt8) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1606,9 +1563,8 @@ Queries the value of an RFmx 8-bit unsigned integer (uInt8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeI16**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int16 \*attrVal);
@@ -1629,7 +1585,7 @@ Queries the value of an RFmx 16-bit integer (int16) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1637,9 +1593,8 @@ Queries the value of an RFmx 16-bit integer (int16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeU16**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt16 \*attrVal);
@@ -1660,7 +1615,7 @@ Queries the value of an RFmx 16-bit unsigned integer (uInt16) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1668,9 +1623,8 @@ Queries the value of an RFmx 16-bit unsigned integer (uInt16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeI32**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 \*attrVal); 
@@ -1691,7 +1645,7 @@ Queries the value of an RFmx 32-bit integer (int32) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1699,9 +1653,8 @@ Queries the value of an RFmx 32-bit integer (int32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeU32**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 \*attrVal);
@@ -1722,7 +1675,7 @@ Queries the value of an RFmx 32-bit unsigned integer (uInt32) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1730,9 +1683,8 @@ Queries the value of an RFmx 32-bit unsigned integer (uInt32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeI64**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 \*attrVal);
@@ -1753,7 +1705,7 @@ Queries the value of an RFmx 64-bit integer (int64) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1761,9 +1713,8 @@ Queries the value of an RFmx 64-bit integer (int64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeF64**
 int32 \_\_stdcall RFmxInstr\_GetAttributeF64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 \*attrVal); 
@@ -1784,7 +1735,7 @@ Queries the value of an RFmx 64-bit floating point number (float64) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1792,9 +1743,8 @@ Queries the value of an RFmx 64-bit floating point number (float64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeF32**
 int32 \_\_stdcall RFmxInstr\_GetAttributeF32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 \*attrVal);
@@ -1815,7 +1765,7 @@ Queries the value of an RFmx 32-bit floating point number (float32) attribute.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1823,9 +1773,8 @@ Queries the value of an RFmx 32-bit floating point number (float32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeI8Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1850,7 +1799,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1858,9 +1807,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeI32Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1885,7 +1833,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1893,9 +1841,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeI64Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1920,7 +1867,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1928,9 +1875,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeU8Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1955,7 +1901,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1963,9 +1909,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeU32Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1990,7 +1935,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1998,9 +1943,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeF32Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeF32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -2025,7 +1969,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2033,9 +1977,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeF64Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeF64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -2060,7 +2003,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2068,9 +2011,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeNIComplexSingleArray**
 int32 \_\_stdcall RFmxInstr\_GetAttributeNIComplexSingleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexSingle attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -2095,7 +2037,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2103,9 +2045,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAttributeNIComplexDoubleArray**
 int32 \_\_stdcall RFmxInstr\_GetAttributeNIComplexDoubleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexDouble attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -2130,7 +2071,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2138,9 +2079,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_Close**
 int32 \_\_stdcall RFmxInstr\_Close (niRFmxInstrHandle instrumentHandle, int32 forceDestroy);
@@ -2164,7 +2104,7 @@ Closes the RFmx session.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2172,9 +2112,8 @@ Closes the RFmx session.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # Utility
 
@@ -2193,7 +2132,7 @@ Waits and blocks the data flow until the acquisition is complete. This function 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2201,9 +2140,8 @@ Waits and blocks the data flow until the acquisition is complete. This function 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CheckAcquisitionStatus**
 int32 \_\_stdcall RFmxInstr\_CheckAcquisitionStatus (niRFmxInstrHandle instrumentHandle, int32\* acquisitionDone);
@@ -2222,7 +2160,7 @@ Checks the status of the acquisition. Use this function to check for any errors 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2230,9 +2168,8 @@ Checks the status of the acquisition. Use this function to check for any errors 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_ResetToDefault**
 int32 \_\_stdcall RFmxInstr\_ResetToDefault (niRFmxInstrHandle instrumentHandle);
@@ -2249,7 +2186,7 @@ This function disables all the calibration planes.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2257,15 +2194,14 @@ This function disables all the calibration planes.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_ResetDriver**
 int32 \_\_stdcall RFmxInstr\_ResetDriver (niRFmxInstrHandle instrumentHandle);
 ## **Purpose**
 Restores the NI-RFSA driver state to a default state to avoid RFmx using any hardware or driver state that was set by the RF toolkits or other custom NI-RFSA code.
-Use this function when you switch back to using RFmx to perform measurements after you have used the NI-RFSA handle to perform measurements with RF toolkits or you have used other custom NI-RFSA code. Unlike the [RFmxInstr_ResettoDefault](javascript:LaunchMergedHelp\('rfmxInstr.chm', 'rfmxInstrcvi.chm', 'cviRFmxInstr_ResettoDefault.html'\)) function, the RfmxInstr Reset Driver function does not reset RFmx attributes configured on the RFmx session. Hence, you do not need to set RFmx attributes again when switching back to RFmx measurements. Refer to RFmx SpecAn CHP - WCDMA ModAcc - CHP Example (LabVIEW) for more information about using RFmx to perform measurements.
+Use this function when you switch back to using RFmx to perform measurements after you have used the NI-RFSA handle to perform measurements with RF toolkits or you have used other custom NI-RFSA code. Unlike the [RFmxInstr\_ResettoDefault](#RFmxInstr_ResettoDefault) function, the RfmxInstr Reset Driver function does not reset RFmx attributes configured on the RFmx session. Hence, you do not need to set RFmx attributes again when switching back to RFmx measurements. Refer to RFmx SpecAn CHP - WCDMA ModAcc - CHP Example (LabVIEW) for more information about using RFmx to perform measurements.
 ## **Parameters**
 
 |*Input*|||
@@ -2276,7 +2212,7 @@ Use this function when you switch back to using RFmx to perform measurements aft
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2284,9 +2220,8 @@ Use this function when you switch back to using RFmx to perform measurements aft
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetNIRFSASession**
 int32 \_\_stdcall RFmxInstr\_GetNIRFSASession (niRFmxInstrHandle instrumentHandle, uInt32 \*niRfsaSession);
@@ -2308,7 +2243,7 @@ Returns the NI-RFSA driver session used by the RFmx.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2316,9 +2251,8 @@ Returns the NI-RFSA driver session used by the RFmx.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_InitializeFromNIRFSASession**
 int32 \_\_stdcall RFmxInstr\_InitializeFromNIRFSASession (uInt32 NIRFSASession, niRFmxInstrHandle \*handleOut); 
@@ -2341,7 +2275,7 @@ Closing the RFmx session will not close the NI-RFSA driver session.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2349,9 +2283,8 @@ Closing the RFmx session will not close the NI-RFSA driver session.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CheckIfSignalConfigurationExists**
 int32 \_\_stdcall RFmxInstr\_CheckIfSignalConfigurationExists( niRFmxInstrHandle instrumentHandle, char signalName[], int32\* signalConfigurationExists, int32\* personality ); 
@@ -2392,7 +2325,7 @@ Returns whether the signal you specify in the **signalName** parameter exists, a
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2400,9 +2333,8 @@ Returns whether the signal you specify in the **signalName** parameter exists, a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_CheckIfListExists**
 int32 \_\_stdcall RFmxInstr\_CheckIfListExists (niRFmxInstrHandle instrumentHandle, char listName[], int32\* listExists, int32\* personality);
@@ -2430,7 +2362,7 @@ Returns whether the list you specify in the **listName** parameter exists, and a
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2438,9 +2370,8 @@ Returns whether the list you specify in the **listName** parameter exists, and a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SaveAllConfigurations**
 int32 \_\_stdcall RFmxInstr\_SaveAllConfigurations (niRFmxInstrHandle instrumentHandle, char filePath[]);
@@ -2460,7 +2391,7 @@ Saves all the configured attributes in the RFmx session to a file in the specifi
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2468,14 +2399,13 @@ Saves all the configured attributes in the RFmx session to a file in the specifi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_LoadAllConfigurations**
 int32 \_\_stdcall RFmxInstr\_LoadAllConfigurations (niRFmxInstrHandle instrumentHandle, char filePath[], int32 loadRFInstrConfiguration);
 ## **Purpose**
-Loads the attributes of an RFmx session saved in a file. This file can be generated using [RFmxInstr_SaveAllConfigurations](javascript:LaunchMergedHelp\('rfmxInstr.chm', 'rfmxInstrcvi.chm', 'cviRFmxInstr_SaveAllConfigurations.html'\)) function, or the RFmx Soft Front Panel.
+Loads the attributes of an RFmx session saved in a file. This file can be generated using [RFmxInstr\_SaveAllConfigurations](#RFmxInstr_SaveAllConfigurations) function, or the RFmx Soft Front Panel.
 
 |! function to delete all the named signal configurations in the session. |
 | :- | :- |
@@ -2491,7 +2421,7 @@ Loads the attributes of an RFmx session saved in a file. This file can be genera
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2499,9 +2429,8 @@ Loads the attributes of an RFmx session saved in a file. This file can be genera
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_ResetEntireSession**
 int32 \_\_stdcall RFmxInstr\_ResetEntireSession (niRFmxInstrHandle instrumentHandle);
@@ -2518,7 +2447,7 @@ This function disables all the calibration planes.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2526,9 +2455,8 @@ This function disables all the calibration planes.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_ResetAttribute**
 int32 \_\_stdcall RFmxInstr\_ResetAttribute (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID);
@@ -2546,7 +2474,7 @@ Resets an attribute that you specify in the **attributeID** parameter to default
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2554,9 +2482,8 @@ Resets an attribute that you specify in the **attributeID** parameter to default
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetSignalConfigurationNames**
 int32 \_\_stdcall RFmxInstr\_GetSignalConfigurationNames( niRFmxInstrHandle instrumentHandle, char selectorString[], int32 personalityFilter, char signalNames[], int32 signalNamesSize, int32\* actualSignalNamesSize, int32 personality[], int32 personalityArraySize, int32\* actualPersonalityArraySize );
@@ -2599,7 +2526,7 @@ Returns the signal names and corresponding personality type, for the personality
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2607,9 +2534,8 @@ Returns the signal names and corresponding personality type, for the personality
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetListNames**
 int32 \_\_stdcall RFmxInstr\_GetListNames (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 personalityFilter, char listNames[], int32 listNamesSize, int32\* actualListNamesSize, int32 personality[], int32 personalityArraySize, int32\* actualPersonalityArraySize);
@@ -2635,7 +2561,7 @@ Returns the list names and the corresponding selected personality type from the 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2643,9 +2569,8 @@ Returns the list names and the corresponding selected personality type from the 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetAvailablePorts**
 int32 \_\_stdcall RFmxInstr\_GetAvailablePorts (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 arraySize, char availablePorts[]);
@@ -2666,7 +2591,7 @@ Fetches the list of ports available for use based on your instrument configurati
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2674,9 +2599,8 @@ Fetches the list of ports available for use based on your instrument configurati
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # MIMO
 
@@ -2702,7 +2626,7 @@ Returns the NI-RFSA driver sessions used by the RFmx.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2710,9 +2634,8 @@ Returns the NI-RFSA driver sessions used by the RFmx.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_InitializeFromNIRFSASessionArray**
 int32 \_\_stdcall RFmxInstr\_InitializeFromNIRFSASessionArray (uInt32 NIRFSASession, niRFmxInstrHandle \*handleOut); 
@@ -2736,7 +2659,7 @@ Closing the RFmx session will not close the NI-RFSA driver sessions.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2744,9 +2667,8 @@ Closing the RFmx session will not close the NI-RFSA driver sessions.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # Build String
 
@@ -2759,7 +2681,7 @@ Creates the port string to use as the selector string with External Attenuation 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies the calibration plane string when used for building port string for the external attenuation table functions. If you do not specify the calibration plane string, the default calibration plane instance is used.<br><br><br>**example:**<br>""<br>"calplane::plane0"<br>You can use the [RFmxInstr_BuildCalibrationPlaneString](javascript:LaunchMergedHelp\('rfmxInstr.chm', 'rfmxInstrcvi.chm', 'cviRFmxInstr_BuildCalibrationPlaneString.html'\)) to build the selector string.|
+|selectorString|char[]|Specifies the calibration plane string when used for building port string for the external attenuation table functions. If you do not specify the calibration plane string, the default calibration plane instance is used.<br><br><br>**example:**<br>""<br>"calplane::plane0"<br>You can use the [RFmxInstr\_BuildCalibrationPlaneString](#RFmxInstr_BuildCalibrationPlaneString) to build the selector string.|
 |portName|char[]|Specifies the port for building the selector string. |
 |deviceName|char[]|Specifies the device name for building the selector string. |
 |channelNumber|int32|Specifies the channel number for building the selector string. |
@@ -2771,7 +2693,7 @@ Creates the port string to use as the selector string with External Attenuation 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2779,9 +2701,8 @@ Creates the port string to use as the selector string with External Attenuation 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_BuildCalibrationPlaneString**
 int32 \_\_stdcall RFmxInstr\_BuildCalibrationPlaneString (char calibrationPlaneName[], int32 selectorStringLength, char selectorString[]);
@@ -2799,7 +2720,7 @@ Creates the selector string to use with External Attenuation Table functions.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2807,9 +2728,8 @@ Creates the selector string to use with External Attenuation Table functions.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_BuildLOString**
 int32 \_\_stdcall RFmxInstr\_BuildLOString (char selectorString[], int32 LOIndex, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -2830,7 +2750,7 @@ Creates the LO string to use as the selector string for LO related attributes.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2838,9 +2758,8 @@ Creates the LO string to use as the selector string for LO related attributes.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_BuildModuleString**
 int32 \_\_stdcall RFmxInstr\_BuildModuleString (char selectorString[], char moduleName[], int32 selectorStringOutLength, char selectorStringOut[]);
@@ -2861,7 +2780,7 @@ Configures the Module string to use as the Selector String for reading temperatu
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2869,9 +2788,8 @@ Configures the Module string to use as the Selector String for reading temperatu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_BuildInstrumentString**
 int32 \_\_stdcall RFmxInstr\_BuildInstrumentString (char selectorString[], int32 LOIndex, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -2892,7 +2810,7 @@ Creates the instrument string to use as the Selector String for reading the reco
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2900,9 +2818,8 @@ Creates the instrument string to use as the Selector String for reading the reco
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetError**
 int32 \_\_stdcall RFmxInstr\_GetError (niRFmxInstrHandle instrumentHandle, int32\* errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -2929,7 +2846,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2937,9 +2854,8 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetErrorString**
 int32 \_\_stdcall RFmxInstr\_GetErrorString (niRFmxInstrHandle instrumentHandle, int32 errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -3001,7 +2917,7 @@ Refer to the specifications document for your device for more information about 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3009,9 +2925,8 @@ Refer to the specifications document for your device for more information about 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_SelfCalibrateRange**
 int32 \_\_stdcall RFmxInstr\_SelfCalibrateRange( niRFmxInstrHandle instrumentHandle, char selectorString[], int32 stepsToOmit, float64 minimumFrequency, float64 maximumFrequency, float64 minimumReferenceLevel, float64 maximumReferenceLevel ); 
@@ -3053,7 +2968,7 @@ Self-calibrates all configurations within the specified frequency and reference 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3061,9 +2976,8 @@ Self-calibrates all configurations within the specified frequency and reference 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_IsSelfCalibrateValid**
 int32 \_\_stdcall RFmxInstr\_IsSelfCalibrateValid( niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* selfCalibrateValid, int32\* validSteps ); 
@@ -3094,7 +3008,7 @@ Supported Devices: PXIe-5663/5663E/5665/5668
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3102,9 +3016,8 @@ Supported Devices: PXIe-5663/5663E/5665/5668
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # Calibration Utility
 
@@ -3147,7 +3060,7 @@ Supported Devices: PXIe-5644/5645/5646, PXIe-5663/5663E/5665/5668, PXIe-5820/583
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3155,9 +3068,8 @@ Supported Devices: PXIe-5644/5645/5646, PXIe-5663/5663E/5665/5668, PXIe-5820/583
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
+
 
 # **RFmxInstr\_GetSelfCalibrateLastTemperature**
 int32 \_\_stdcall RFmxInstr\_GetSelfCalibrateLastTemperature( niRFmxInstrHandle instrumentHandle, char selectorString[], int64 selfCalibrateStep, float64\* temperature ); 
@@ -3198,15 +3110,10 @@ Supported Devices: PXIe-5644/5645/5646, PXIe-5663/5663E/5665/5668, PXIe-5820/583
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr_GetError](javascript:LaunchMergedHelp\('rfmxinstr.chm', 'rfmxinstrcvi.chm', 'cviRFmxInstr_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxInstr\_GetError](#RFmxInstr_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-
