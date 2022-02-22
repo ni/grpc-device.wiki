@@ -30,6 +30,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |![](yjk0azx5.001.png)|**Note** To simulate a device using the NI 5622 (25 MHz) digitizer, set the *Digitizer* field to 5622\_25MHz\_DDC and the *Simulate* field to 1. You can set the *Digitizer* field to 5622\_25MHz\_DDC only when using the NI 5665. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |isNewSession|int32\*|Returns RFMXWLAN\_VAL\_TRUE if the function created a new session, or RFMXWLAN\_VAL\_FALSE if the function returned a reference to an existing session.|
 |*Output*|||
