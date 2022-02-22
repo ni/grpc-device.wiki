@@ -33,7 +33,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_20DB\_BANDWIDTH\_AVERAGING\_ENABLED\_TRUE (1)|The 20dBBandwidth measurement uses the RFMXBT\_ATTR\_20DB\_BANDWIDTH\_AVERAGING\_COUNT attribute as the number of acquisitions over which the 20dBBandwidth measurement is averaged. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_20DB\_BANDWIDTH\_AVERAGING\_COUNT**
 
