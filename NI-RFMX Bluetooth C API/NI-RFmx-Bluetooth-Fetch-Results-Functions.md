@@ -69,7 +69,6 @@ Fetches the ModAcc df1 measurement results. These results are valid only for bas
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchDf1maxTrace**
 int32 \_\_stdcall RFmxBT\_ModAccFetchDf1maxTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 time[], float32 df1max[], int32 arraySize, int32\* actualArraySize);
@@ -101,7 +100,6 @@ Fetches the df1max versus the time trace. This function is applicable only for b
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchFrequencyTrace**
 int32 \_\_stdcall RFmxBT\_ModAccFetchFrequencyTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 frequency[], int32 arraySize, int32\* actualArraySize);
@@ -134,7 +132,6 @@ Fetches the frequency versus time trace. This trace is valid only for basic rate
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchDf2**
 int32 \_\_stdcall RFmxBT\_ModAccFetchDf2 (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* df2avgMinimum, float64\* percentageOfSymbolsAboveDf2maxThreshold);
@@ -164,7 +161,6 @@ Fetches the ModAcc df2 measurement results. These results are valid only for bas
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchDf2maxTrace**
 int32 \_\_stdcall RFmxBT\_ModAccFetchDf2maxTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 time[], float32 df2max[], int32 arraySize, int32\* actualArraySize);
@@ -196,7 +192,6 @@ Fetches the df2max versus the time trace. This function is valid only for basic 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchFrequencyErrorBR**
 int32 \_\_stdcall RFmxBT\_ModAccFetchFrequencyErrorBR (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* initialFrequencyErrorMaximum, float64\* peakFrequencyDriftMaximum, float64\* peakFrequencyDriftRateMaximum);
@@ -227,7 +222,6 @@ Fetches the ModAcc frequency error trace for basic rate (BR) packets.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchFrequencyErrorTraceBR**
 int32 \_\_stdcall RFmxBT\_ModAccFetchFrequencyErrorTraceBR (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 time[], float32 frequencyError[], int32 arraySize, int32\* actualArraySize);
@@ -259,7 +253,6 @@ Fetches the ModAcc frequency error trace for basic rate (BR) packets.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchFrequencyErrorEDR**
 int32 \_\_stdcall RFmxBT\_ModAccFetchFrequencyErrorEDR (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* headerFrequencyErrorWiMaximum, float64\* peakFrequencyErrorWiPlusW0Maximum, float64\* peakFrequencyErrorW0Maximum);
@@ -290,7 +283,6 @@ Fetches ModAcc frequency error measurement results for enhanced data rate (EDR) 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchFrequencyErrorWiPlusW0TraceEDR**
 int32 \_\_stdcall RFmxBT\_ModAccFetchFrequencyErrorWiPlusW0TraceEDR (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 time[], float32 frequencyErrorWiPlusW0[], int32 arraySize, int32\* actualArraySize);
@@ -322,7 +314,6 @@ Fetches the ModAcc frequency error trace for enhanced data rate (EDR) packets.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchFrequencyErrorLE**
 int32 \_\_stdcall RFmxBT\_ModAccFetchFrequencyErrorLE (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* peakFrequencyErrorMaximum, float64\* initialFrequencyDriftMaximum, float64\* peakFrequencyDriftMaximum, float64\* peakFrequencyDriftRateMaximum);
@@ -354,7 +345,6 @@ Fetches ModAcc frequency error measurement results for low energy (LE) packets.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchFrequencyErrorTraceLE**
 int32 \_\_stdcall RFmxBT\_ModAccFetchFrequencyErrorTraceLE (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 time[], float32 frequencyError[], int32 arraySize, int32\* actualArraySize);
@@ -386,7 +376,6 @@ Fetches the ModAcc frequency error trace for low energy (LE) packets.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchDEVM**
 int32 \_\_stdcall RFmxBT\_ModAccFetchDEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* peakRMSDEVMMaximum, float64\* peakDEVMMaximum, float64\* ninetyninePercentDEVM);
@@ -417,7 +406,6 @@ Fetches ModAcc differential EVM (DEVM) measurement results. These results are va
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchRMSDEVMTrace**
 int32 \_\_stdcall RFmxBT\_ModAccFetchRMSDEVMTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 RMSDEVM[], int32 arraySize, int32\* actualArraySize);
@@ -448,7 +436,6 @@ Fetches the RMS DEVM values from each 50us block of EDR portion of EDR packet. T
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchDEVMPerSymbolTrace**
 int32 \_\_stdcall RFmxBT\_ModAccFetchDEVMPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 DEVMPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -479,7 +466,6 @@ Fetches the DEVM values for symbols from the enhanced data rate (EDR) portion of
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchDemodulatedBitTrace**
 int32 \_\_stdcall RFmxBT\_ModAccFetchDemodulatedBitTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int8 demodulatedBits[], int32 arraySize, int32\* actualArraySize);
@@ -510,7 +496,6 @@ Fetches the ModAcc demodulated bit trace.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchConstellationTrace**
 int32 \_\_stdcall RFmxBT\_ModAccFetchConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle constellation[], int32 arraySize, int32\* actualArraySize);
@@ -569,7 +554,6 @@ Fetches ModAcc RMS magnitude error results. These results are valid only for enh
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ModAccFetchDEVMPhaseError**
 int32 \_\_stdcall RFmxBT\_ModAccFetchDEVMPhaseError (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* averageRMSPhaseErrorMean, float64\* peakRMSPhaseErrorMaximum);
@@ -599,7 +583,6 @@ Fetches ModAcc RMS phase error results. These results are valid only for enhance
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # ACP Fetch Results
 
@@ -630,7 +613,6 @@ Fetches the overall ACP measurement status based on the measurement limits as de
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPFetchReferenceChannelPower**
 int32 \_\_stdcall RFmxBT\_ACPFetchReferenceChannelPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* referenceChannelPower);
@@ -659,7 +641,6 @@ Returns the measured power of the reference channel.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPFetchOffsetMeasurement**
 int32 \_\_stdcall RFmxBT\_ACPFetchOffsetMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* lowerAbsolutePower, float64\* upperAbsolutePower, float64\* lowerRelativePower, float64\* upperRelativePower, float64\* lowerMargin, float64\* upperMargin);
@@ -694,7 +675,6 @@ Use "offset<*k*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPFetchOffsetMeasurementArray**
 int32 \_\_stdcall RFmxBT\_ACPFetchOffsetMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 lowerAbsolutePower[], float64 upperAbsolutePower[], float64 lowerRelativePower[], float64 upperRelativePower[], float64 lowerMargin[], float64 upperMargin[], int32 arraySize, int32\* actualArraySize);
@@ -730,7 +710,6 @@ Fetches the array of absolute powers, relative powers and margins measured in th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPFetchSpectrum**
 int32 \_\_stdcall RFmxBT\_ACPFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -763,7 +742,6 @@ Fetches the spectrum used for ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPFetchAbsolutePowerTrace**
 int32 \_\_stdcall RFmxBT\_ACPFetchAbsolutePowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 absolutePower[], int32 arraySize, int32\* actualArraySize);
@@ -796,7 +774,6 @@ Fetches the absolute power trace for ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ACPFetchMaskTrace**
 int32 \_\_stdcall RFmxBT\_ACPFetchMaskTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 limitWithExceptionMask[], float32 limitWithoutExceptionMask[], int32 arraySize, int32\* actualArraySize);
@@ -830,7 +807,6 @@ Fetches the limit with exception mask and limit without exception mask traces fo
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # Twenty dB Bandwidth Fetch Results
 
@@ -864,7 +840,6 @@ Fetches the 20dBBandwidth measurement results.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_20dBBandwidthFetchSpectrum**
 int32 \_\_stdcall RFmxBT\_20dBBandwidthFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -897,7 +872,6 @@ Fetches the 20dBBandwidth spectrum trace.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # TXP Fetch Results
 
@@ -931,7 +905,6 @@ Fetches TXP measurement results. These results are valid for all packets.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_TXPFetchEDRPowers**
 int32 \_\_stdcall RFmxBT\_TXPFetchEDRPowers (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* EDRGFSKAveragePowerMean, float64\* EDRDPSKAveragePowerMean, float64\* EDR\_DPSK\_GFSKAveragePowerRatioMean);
@@ -962,7 +935,6 @@ Fetches TXP measurement results for enhanced data rate (EDR) packets.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_TXPFetchPowerTrace**
 int32 \_\_stdcall RFmxBT\_TXPFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 power[], int32 arraySize, int32\* actualArraySize);
@@ -995,7 +967,6 @@ Fetches the power versus time trace.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_TXPFetchLECTEReferencePeriodPowers**
 int32 \_\_stdcall RFmxBT\_TXPFetchLECTEReferencePeriodPowers (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* referencePeriodAveragePowerMean, float64\* referencePeriodPeakAbsolutePowerDeviationMaximum);
@@ -1025,7 +996,6 @@ Fetches the transmit power (TXP) measurement results over the reference period o
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_TXPFetchLECTETransmitSlotPowers**
 int32 \_\_stdcall RFmxBT\_TXPFetchLECTETransmitSlotPowers (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* transmitSlotAveragePowerMean, float64\* transmitSlotPeakAbsolutePowerDeviationMaximum);
@@ -1055,7 +1025,6 @@ Fetches the transmit power (TXP) measurement results over each transmit slot of 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_TXPFetchLECTETransmitSlotPowersArray**
 int32 \_\_stdcall RFmxBT\_TXPFetchLECTETransmitSlotPowersArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 transmitSlotAveragePowerMean[], float64 transmitSlotPeakAbsolutePowerDeviationMaximum[], int32 arraySize, int32\* actualArraySize);
@@ -1087,7 +1056,6 @@ Fetches an array of transmit power (TXP) measurement results over all the transm
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # Frequency Range Fetch Results
 
@@ -1119,7 +1087,6 @@ Fetches the FrequencyRange measurement results.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_FrequencyRangeFetchSpectrum**
 int32 \_\_stdcall RFmxBT\_FrequencyRangeFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -1152,5 +1119,4 @@ Fetches the FrequencyRange spectrum trace.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
