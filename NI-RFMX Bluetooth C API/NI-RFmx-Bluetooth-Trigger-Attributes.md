@@ -27,7 +27,6 @@
 |RFMXBT\_VAL\_TRIGGER\_TYPE\_IQ\_POWER\_EDGE (2)|An I/Q power-edge trigger is used for signal acquisition, which is configured using the RFMXBT\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_SLOPE attribute. |
 |RFMXBT\_VAL\_TRIGGER\_TYPE\_SOFTWARE (3)|A software trigger is used for signal acquisition. |
 
-| :- | :- |
 
 # Digital Edge
 
@@ -55,7 +54,6 @@
 |RFMXBT\_VAL\_PXIE\_DSTARB\_STR (PXIe\_DStarB)|The trigger is received on the PXIe DStar B trigger line. |
 |RFMXBT\_VAL\_TIMER\_EVENT\_STR (TimerEvent)|The trigger is received from the timer event. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_DIGITAL\_EDGE\_TRIGGER\_EDGE**
 
@@ -70,7 +68,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_DIGITAL\_EDGE\_FALLING\_EDGE (1)|The trigger asserts on the falling edge of the signal. |
 
-| :- | :- |
 
 # IQ Power Edge
 
@@ -103,7 +100,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE (1)|The IQ Power Edge Level attribute specifies the absolute power. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_SLOPE**
 
@@ -118,7 +114,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE (1)|The trigger asserts when the signal power is falling. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_TRIGGER\_DELAY**
 
@@ -143,7 +138,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_TRIGGER\_MINIMUM\_QUIET\_TIME\_MODE\_AUTO (1)|The measurement computes the minimum quiet time used for triggering. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_TRIGGER\_MINIMUM\_QUIET\_TIME\_DURATION**
 
