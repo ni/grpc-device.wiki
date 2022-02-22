@@ -41,7 +41,6 @@
 |RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1)|Specifies that the measurement uses the preamble field to detect the start of the packet. |
 |RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2)|Specifies that the measurement uses sync word for the BR/EDR packets and access address for LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT\_ATTR\_BD\_ADDRESS\_LAP attribute. |
 
-| :- | :- |
 
 # TXP Averaging
 
@@ -58,7 +57,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the RFMXBT\_ATTR\_TXP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the TXP measurement is averaged. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_TXP\_AVERAGING\_COUNT**
 
