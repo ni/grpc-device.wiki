@@ -24,7 +24,7 @@ Additionally, some functions behave similarly for character arrays. For example,
 
 ## 8- and 16-bit Integer types
 
-protobuf does not support integer types narrower than 32 bits
+Protobuf does not support integer types narrower than 32 bits
 (see [Scalar Value Types](https://developers.google.com/protocol-buffers/docs/proto3#scalar)).
 When these types are used NI Driver C APIs, they are copy converted to or from the corresponding
 32-bit type (`int32` or `uint32`).
