@@ -27,7 +27,6 @@ Commits settings to the hardware. Calling this function is optional. RFmxBT comm
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ResetToDefault**
 int32 \_\_stdcall RFmxBT\_ResetToDefault (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -52,7 +51,6 @@ Resets a signal to the default values.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_WaitForAcquisitionComplete**
 int32 \_\_stdcall RFmxBT\_WaitForAcquisitionComplete (niRFmxInstrHandle instrumentHandle, float64 timeout);
@@ -79,7 +77,6 @@ This function is a wrapper over the NI-RFmx Instruments API, and calls the RFmxI
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_WaitForMeasurementComplete**
 int32 \_\_stdcall RFmxBT\_WaitForMeasurementComplete (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout);
@@ -105,7 +102,6 @@ Waits for the specified number for seconds for all the measurements to complete.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_CheckMeasurementStatus**
 int32 \_\_stdcall RFmxBT\_CheckMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* isDone);
@@ -133,5 +129,4 @@ Checks the status of the measurement. Use this function to check for any errors 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
