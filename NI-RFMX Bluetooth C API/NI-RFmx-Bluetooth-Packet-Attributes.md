@@ -40,7 +40,6 @@
 |RFMXBT\_VAL\_PACKET\_TYPE\_3\_EV5 (15)|Specifies that the packet type is 3-EV5. The packet belongs to EDR PHY. Refer to section 6.5.3.7, Part B, Volume 2 of the Bluetooth Core Specification v5.1 for more information about this packet. |
 |RFMXBT\_VAL\_PACKET\_TYPE\_LE (16)|Specifies that the packet belongs to LE PHY. Refer to sections 2.1 and 2.2, Part B, Volume 6 of the Bluetooth Core Specification v5.1 for more information about this packet. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_DATA\_RATE**
 
@@ -82,7 +81,6 @@
 |RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_11110000 (1)|Specifies that the payload bit pattern is 11110000. |
 |RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_10101010 (2)|Specifies that the payload bit pattern is 10101010. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_PAYLOAD\_LENGTH\_MODE**
 
@@ -97,7 +95,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO (1)|Enables the standard defined maximum payload length for the selected packet type. If this attribute is set to Auto, the maximum standard defined payload length for the selected Packet Type is chosen. For LE, the maximum payload length that a device under test(DUT) can generate varies from 37 to 255 bytes. When you set the payload length mode for the LE packet type to Auto, RFmx chooses 37 bytes as the payload length. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_PAYLOAD\_LENGTH**
 
@@ -123,7 +120,6 @@
 |RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_ARRIVAL (1)|Specifies that the LE packets uses the Angle of Arrival method of direction finding. |
 |RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_DEPARTURE (2)|Specifies that the LE packets uses the Angle of Departure method of direction finding. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_CTE\_LENGTH**
 
