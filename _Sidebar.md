@@ -263,6 +263,33 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Advanced-Attributes">Advanced Attributes</a></li>
                         </ul>
                 </details>
+				<!--  --------------NI-RFmx WLAN details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-WLAN-C-Function-Reference">NI-RFmx WLAN</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Functions">General Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions">Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Fetch-DSSS-ModAcc-Functions">Fetch DSSS ModAcc Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Fetch-OFDM-ModAcc-Functions">Fetch OFDM ModAcc Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Fetch-SEM-Functions">Fetch SEM Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Fetch-TXP-Functions">Fetch TXP Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Fetch-PowerRamp-Functions">Fetch PowerRamp Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Utility-Functions">Utility Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Build-String-Functions">Build String Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Advanced-Functions">Advanced Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Attributes">General Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Trigger-Attributes">Trigger Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-OFDM-Attributes">OFDM Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Auto-Detect-Signal-Attributes">Auto Detect Signal Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-DSSS-ModAcc-Attributes">DSSS ModAcc Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-OFDM-ModAcc-Attributes">OFDM ModAcc Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-SEM-Attributes">SEM Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-TXP-Attributes">TXP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-PowerRamp-Attributes">PowerRamp Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Advanced-Attributes">Advanced Attributes</a></li>
+                        </ul>
+                </details>
                 <!--  --------------NI-RFSA details block------------------- -->
                 <details>
                         <summary><a href="NI-RFSA-C-Function-Reference">NI-RFSA</a></summary>

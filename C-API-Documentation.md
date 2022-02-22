@@ -9,6 +9,7 @@ The C Function Reference documentation is taken from help content released with 
 - [NI-RFmx Bluetooth C Function Reference](NI-RFmx-Bluetooth-C-Function-Reference)
 - [NI-RFmx Instr C Function Reference](NI-RFmx-Instruments-C-Function-Reference)
 - [NI-RFmx SpecAn C Function Reference](NI-RFmx-SpecAn-C-Function-Reference)
+- [NI-RFmx WLAN C Function Reference](NI-RFmx-WLAN-C-Function-Reference)
 - [NI-RFSA C Function Reference](https://github.com/ni/grpc-device/wiki/NI-RFSA-C-Function-Reference)
 - [NI-RFSG C Function Reference](https://github.com/ni/grpc-device/wiki/NI-RFSG-C-Function-Reference)
 - [NI-SCOPE C Function Reference](https://github.com/ni/grpc-device/wiki/NI-SCOPE-C-Function-Reference)
