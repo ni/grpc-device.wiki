@@ -30,7 +30,6 @@ Stops acquisition and measurements associated with signal instance that you spec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_AnalyzeIQ1Waveform**
 int32 \_\_stdcall RFmxBT\_AnalyzeIQ1Waveform (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[], float64 x0, float64 dx, NIComplexSingle IQ[], int32 arraySize, int32 reset, int64 reserved);
@@ -85,7 +84,6 @@ Creates a new instance of a signal.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_CloneSignalConfiguration**
 int32 \_\_stdcall RFmxBT\_CloneSignalConfiguration (niRFmxInstrHandle instrumentHandle, char oldSignalName[], char newSignalName[]);
@@ -111,7 +109,6 @@ Creates a new instance of a signal by copying all the attribute values from an e
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_DeleteSignalConfiguration**
 int32 \_\_stdcall RFmxBT\_DeleteSignalConfiguration (niRFmxInstrHandle instrumentHandle, char signalName[]);
@@ -136,7 +133,6 @@ Deletes an instance of a signal that you specify in the **signalName** parameter
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_GetAllNamedResultNames**
 int32 \_\_stdcall RFmxBT\_GetAllNamedResultNames (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultNames[], int32 resultNamesBufferSize, int32\* actualResultNamesSize, int32\* defaultResultExists);
@@ -167,7 +163,6 @@ Returns all the named result names of the signal that you specify in the **selec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ClearNamedResult**
 int32 \_\_stdcall RFmxBT\_ClearNamedResult (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -192,7 +187,6 @@ Clears a result instance specified by the result name in the **selectorString** 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_ClearAllNamedResults**
 int32 \_\_stdcall RFmxBT\_ClearAllNamedResults (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -217,5 +211,4 @@ Clears all results for the signal that you specify in the **selectorString** par
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
