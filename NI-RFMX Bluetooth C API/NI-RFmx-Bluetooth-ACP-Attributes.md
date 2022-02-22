@@ -41,7 +41,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_INBAND (1)|Specifies that the measurement is performed over all the channels as specified by the standard. For BR and EDR packets, 79 channels starting from 2.402GHz to 2.48GHz are used for the measurement. For LE packets, 81 channels starting from 2.401GHz to 2.481GHz are used for the measurement. In In-band mode, the RFMX\_ATTR\_CENTER\_FREQUENCY attribute specifies the frequency of acquisition which must be equal to 2.441GHz. Configure the RFMXBT\_ATTR\_CHANNEL\_NUMBER attribute to specify the frequency of the reference channel. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_ACP\_NUMBER\_OF\_OFFSETS**
 
@@ -73,7 +72,6 @@
 |RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1)|Specifies that the measurement uses the preamble field bits to detect the start of the EDR packet. |
 |RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2)|Specifies that the measurement uses the sync word to detect the start of the EDR packet. For EDR packets, the sync word is derived from the RFMXBT\_ATTR\_BD\_ADDRESS\_LAP attribute. |
 
-| :- | :- |
 
 # ACP Averaging
 
@@ -90,7 +88,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_ACP\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the RFMXBT\_ATTR\_ACP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the ACP measurement is averaged. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_ACP\_AVERAGING\_COUNT**
 
@@ -132,7 +129,6 @@
 |RFMXBT\_VAL\_ACP\_RESULTS\_MEASUREMENT\_STATUS\_FAIL (0)|This attribute returns Fail if more than 3 offsets from offset 3 onwards fail the mask with exception or any offset channel fails the mask without exception. |
 |RFMXBT\_VAL\_ACP\_RESULTS\_MEASUREMENT\_STATUS\_PASS (1)|This attribute returns Pass if all offsets except up to a maximum of 3 from offset 3 onwards do not fail the mask with exception and all offset channels do not fail the mask without exception. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_ACP\_RESULTS\_REFERENCE\_CHANNEL\_POWER**
 
