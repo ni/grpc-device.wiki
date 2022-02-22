@@ -27,7 +27,6 @@ Creates a selector string.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_BuildOffsetString**
 int32 \_\_stdcall RFmxBT\_BuildOffsetString (char selectorString[], int32 offsetNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -56,7 +55,6 @@ Creates the offset string.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxBT\_BuildSlotString**
 int32 \_\_stdcall RFmxBT\_BuildSlotString (char selectorString[], int32 slotNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -85,5 +83,4 @@ Creates a slot string for use with the TXP configuration or fetch attributes and
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
