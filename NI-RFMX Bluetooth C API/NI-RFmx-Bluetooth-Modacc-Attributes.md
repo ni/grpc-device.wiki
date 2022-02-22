@@ -72,7 +72,6 @@
 |RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1)|Specifies that the measurement uses the preamble field to detect the start of the packet. |
 |RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2)|Specifies that the measurement uses sync word for the BR/EDR packets and access address for the LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT\_ATTR\_BD\_ADDRESS\_LAP attribute. |
 
-| :- | :- |
 
 # Modacc Edr
 
@@ -89,7 +88,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_MODACC\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_TRUE (1)|Enables the I/Q origin offset correction for EDR packets. |
 
-| :- | :- |
 
 # Modacc Averaging
 
@@ -106,7 +104,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the RFMXBT\_ATTR\_MODACC\_AVERAGING\_COUNT attribute as the number of acquisitions over which the ModAcc measurement is averaged. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_MODACC\_AVERAGING\_COUNT**
 
