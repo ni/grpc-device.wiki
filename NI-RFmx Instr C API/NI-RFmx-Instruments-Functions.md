@@ -129,6 +129,7 @@ On a 32-bit Windows, SFP debug can be enabled/disabled from the RFSA Soft Front 
 |![](Aspose.Words.3bb933b4-d408-4fa7-9d04-7e8397b23db3.001.png)|**Note** To simulate a device using the PXIe-5622 (25 MHz) digitizer, set the *Digitizer* field to 5622\_25MHz\_DDC and the *Simulate* field to 1. You can set the *Digitizer* field to 5622\_25MHz\_DDC only when using the PXIe-5665. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |isNewSession|int32\*|Returns RFMXInstr\_VAL\_TRUE if the function created a new session, or RFMXInstr\_VAL\_FALSE if the function returned a reference to an existing session.|
 |*Output*|||
@@ -146,7 +147,9 @@ On a 32-bit Windows, SFP debug can be enabled/disabled from the RFSA Soft Front 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # Configuration
 
@@ -171,6 +174,7 @@ Configures the Reference Clock and the frequency reference source.
 |RFMXINSTR\_VAL\_REF2\_IN\_STR (RefIn2)|<p>PXIe-5840 with PXIe-5653: RFmx locks the reference clock to the clock sourced at the PXIe-5840 REF IN terminal that is previously configured by an NI-RFSG session. Connect the PXIe-5840 REF OUT connector to the PXIe-5653 REF IN connector. </p><p>Configure open NI-RFSG sessions to the device to use RFMXINSTR\_VAL\_REF\_IN\_STR for the PXIe-5840 or RFMXINSTR\_VAL\_ONBOARD\_CLOCK\_STR for the PXIe-5840 with PXIe-5653.</p><p>This configuration does not apply for PXIe-5663/5663E/5665/5668, PXIe-5644/5645/5646, and PXIe-5820/5830/5831/5831 with PXIe-5653/5832/5832 with PXIe-5653/5840/5841.</p><p>PXIe-5663/5663E/5665/5668, PXIe-5644/5645/5646, and PXIe-5820/5830/5831/5831 with PXIe-5653/5832/5832 with PXIe-5653/5840/5841: This configuration does not apply.</p>|
 |RFMXINSTR\_VAL\_PXI\_CLKMASTER\_IN\_STR (PXI\_ClkMaster)|<p>PXIe-5831 with PXIe-5653: RFmx configures the PXIe-5653 to export the reference clock and configures the PXIe-5820 with PXIe-3622 to use RFMXINSTR\_VAL\_PXI\_CLK\_STR as the reference clock source. You must connect the PXIe-5653 REF OUT (10 MHz) connector to the PXI chassis REF IN connector. PXIe-5832 with PXIe-5653: RFmx configures the PXIe-5653 to export the reference clock and configures the PXIe-5820 with PXIe-3623 to use RFMXINSTR\_VAL\_PXI\_CLK\_STR as the reference clock source. You must connect the PXIe-5653 REF OUT (10 MHz) connector to the PXI chassis REF IN connector. </p><p>PXIe-5840 with PXIe-5653: RFmx configures the PXIe-5653 to export the reference clock, and configures PXIe-5840/5841 to use RFMXINSTR\_VAL\_PXI\_CLK\_STR. Connect the PXIe-5653 REF OUT (10 MHz) connector to the PXIe-5840 REF IN connector for this configuration. For best performance, configure all other devices in the system to use RFMXINSTR\_VAL\_PXI\_CLK\_STR as the reference clock source. PXIe-5663/5663E/5665/5668, PXIe-5644/5645/5646, PXIe-5820/5830/5831/5832/5840/5841: This configuration does not apply.</p>|
 
+||||
 | :- | :- | :- |
 |frequencyReferenceFrequency|float64|Specifies the Reference Clock rate when you set the **frequencyReferenceSource** parameter to RFMXINSTR\_VAL\_CLK\_IN\_STR or RFMXINSTR\_VAL\_REF\_IN\_STR. This value is expressed in Hz. |
 ## **Return Value**
@@ -185,7 +189,9 @@ Configures the Reference Clock and the frequency reference source.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CfgRFAttenuation**
 int32 \_\_stdcall RFmxInstr\_CfgRFAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 rfAttenuationAuto, float64 rfAttenuationValue); 
@@ -206,6 +212,7 @@ Supported devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668
 | :- | :- |
 |RFMXINSTR\_VAL\_RF\_ATTENUATION\_AUTO\_TRUE (1)|Specifies that RFmx computes the RF attenuation.|
 
+||||
 | :- | :- | :- |
 |rfAttenuationValue|float64|<p>Specifies the nominal attenuation setting for all attenuators that are present before the first mixer in the RF signal chain. This value is expressed in dB. </p><p>If you set the **RF Attenuation Auto** parameter to **True**, RFmx chooses an attenuation setting automatically.</p>|
 ## **Return Value**
@@ -220,7 +227,9 @@ Supported devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CfgMechanicalAttenuation**
 int32 \_\_stdcall RFmxInstr\_CfgMechanicalAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 mechanicalAttenuationAuto, float64 mechanicalAttenuationValue); 
@@ -241,6 +250,7 @@ Supported devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668
 | :- | :- |
 |RFMXINSTR\_VAL\_MECHANICAL\_ATTENUATION\_AUTO\_TRUE (1)|Specifies that the measurement computes the mechanical attenuation.|
 
+||||
 | :- | :- | :- |
 |mechanicalAttenuationValue|float64|Specifies the level of mechanical attenuation for the RF path. This value is expressed in dB.|
 ## **Return Value**
@@ -255,7 +265,9 @@ Supported devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_ExportSignal**
 int32 \_\_stdcall RFmxInstr\_ExportSignal (niRFmxInstrHandle instrumentHandle, int32 exportSignalSource, char exportSignalOutputTerminal[]); 
@@ -280,6 +292,7 @@ Routes signals (triggers, clocks, and events) to the specified output terminal. 
 |RFMXINSTR\_VAL\_DONE\_EVENT (7)|Done event is sourced.|
 |RFMXINSTR\_VAL\_REFERENCE\_CLOCK (8)|Reference Clock is exported.|
 
+||||
 | :- | :- | :- |
 |exportSignalOutputTerminal|char[]|Specifies the terminal where the signal is exported. You can also choose not to export any signal. |
 
@@ -299,6 +312,7 @@ Routes signals (triggers, clocks, and events) to the specified output terminal. 
 |RFMXINSTR\_VAL\_PXI\_TRIG6\_STR (PXI\_Trig6)|Exports the signal to the PXI trigger line 6. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIE\_DSTARC)|Exports the signal to the PXI DStar C trigger line. This value is valid only on PXIe-5820/5830/5831/5832/5840/5841. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -312,7 +326,9 @@ Routes signals (triggers, clocks, and events) to the specified output terminal. 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SendSoftwareEdgeStartTrigger**
 int32 \_\_stdcall RFmxInstr\_SendSoftwareEdgeStartTrigger (niRFmxInstrHandle instrumentHandle);
@@ -342,7 +358,9 @@ This function returns an error if:
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SendSoftwareEdgeAdvanceTrigger**
 int32 \_\_stdcall RFmxInstr\_SendSoftwareEdgeAdvanceTrigger (niRFmxInstrHandle instrumentHandle);
@@ -372,7 +390,9 @@ This function returns an error if:
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # External Attenuation Table
 
@@ -395,6 +415,7 @@ If there is only one table configured in any calibration plane, it is automatica
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |tableName|char[]|Specifies the name to be associated with external attenuation table within a calibration plane. Provide a unique name, such as "table1" to configure the table. <br><br><br>**example:**<br>""<br>"table1"|
 |frequency|float64[]|Specifies an array of frequencies in the external attenuation table. This value is expressed in Hz. |
@@ -412,7 +433,9 @@ If there is only one table configured in any calibration plane, it is automatica
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CfgSParameterExternalAttenuationType**
 int32 \_\_stdcall RFmxInstr\_CfgSParameterExternalAttenuationType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sParameterType); 
@@ -429,6 +452,7 @@ Configures the type of S-parameter to apply to measurements on the specified por
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |sParameterType|int32|Specifies the type of S-parameter which applies to measurements on the specified port for a Calplane. If you set this parameter to RFMXINSTR\_VAL\_SPARAMETER\_TYPE\_SCALAR or RFMXINSTR\_VAL\_SPARAMETER\_TYPE\_VECTOR, RFmx adjusts the instrument settings and the returned data to remove the effects of the external network between the instrument and the DUT. <br><br>PXIe-5831/5832: Valid values for this parameter are RFMXINSTR\_VAL\_SPARAMETER\_TYPE\_SCALAR and RFMXINSTR\_VAL\_SPARAMETER\_TYPE\_VECTOR. RFMXINSTR\_VAL\_SPARAMETER\_TYPE\_VECTOR is only supported for TRX ports in a semiconductor test system (STS). <br><br>PXIe-5840/5841: The only valid value for this parameter is RFMXINSTR\_VAL\_SPARAMETER\_TYPE\_SCALAR. |
 
@@ -436,6 +460,7 @@ Configures the type of S-parameter to apply to measurements on the specified por
 | :- | :- |
 |RFMXINSTR\_VAL\_SPARAMETER\_TYPE\_VECTOR (2)|De-embeds the measurement using the gain term and the reflection term. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -449,7 +474,9 @@ Configures the type of S-parameter to apply to measurements on the specified por
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CfgSParameterExternalAttenuationTable**
 int32 \_\_stdcall RFmxInstr\_CfgSParameterExternalAttenuationTable( niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[], float64 frequency[], int32 frequencyArraySize, NIComplexDouble sParameters[], int32 sParameterTableSize, int32 numberOfPorts, int32 sParameterOrientation ); 
@@ -472,6 +499,7 @@ Stores the S-parameter table in the calibration plane specified by the **Selecto
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |tableName|char[]|Specifies the name to be associated with the S-parameter table within a calibration plane. Provide a unique name, such as "table1" to configure the table.<br>Example:<br>""<br>"table1"|
 |frequency|float64[]|Specifies an array of frequencies in the S-parameter table. This value is expressed in Hz.|
@@ -497,7 +525,9 @@ Stores the S-parameter table in the calibration plane specified by the **Selecto
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # RFmxInstr_CfgExternalAttenuationInterpolation
 
@@ -520,6 +550,7 @@ Selects the nearest interpolation method when interpolating S-parameters for a s
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |tableName|char[]|Specifies the name to be associated with either the S-parameter table or the external attenuation table within a calibration plane. Provide a unique name, such as "table1" to configure the table. <br><br><br>**example:**<br>""<br>"table1"|
 ## **Return Value**
@@ -534,7 +565,9 @@ Selects the nearest interpolation method when interpolating S-parameters for a s
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CfgExternalAttenuationInterpolationLinear**
 int32 \_\_stdcall RFmxInstr\_CfgExternalAttenuationInterpolationLinear( niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[], int32 format ); 
@@ -555,6 +588,7 @@ Supported Devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668, PXIe-5644/5645/5646, P
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |tableName|char[]|Specifies the name to be associated with either the S-parameter table or the external attenuation table within a calibration plane. Provide a unique name, such as "table1" to configure the table.<br>Example:<br>""<br>"table1"|
 |format|int32|Specifies the format of parameters to interpolate. |
@@ -564,6 +598,7 @@ Supported Devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668, PXIe-5644/5645/5646, P
 |RFMXINSTR\_VAL\_LINEAR\_INTERPOLATION\_FORMAT\_MAGNITUDE\_AND\_PHASE (1)|Results in a linear interpolation. |
 |RFMXINSTR\_VAL\_LINEAR\_INTERPOLATION\_FORMAT\_MAGNITUDE\_DB\_AND\_PHASE (2)|Results in a linear interpolation. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -577,7 +612,9 @@ Supported Devices: PXIe-5663/5663E, PXIe-5665, PXIe-5668, PXIe-5644/5645/5646, P
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CfgExternalAttenuationInterpolationSpline**
 int32 \_\_stdcall RFmxInstr\_CfgExternalAttenuationInterpolationSpline (niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[]);
@@ -598,6 +635,7 @@ Selects the spline interpolation method when interpolating parameters for the sp
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |tableName|char[]|Specifies the name to be associated with either the S-parameter table or the external attenuation table within a calibration plane. Provide a unique name, such as "table1" to configure the table. <br><br><br>**example:**<br>""<br>"table1"|
 ## **Return Value**
@@ -612,7 +650,9 @@ Selects the spline interpolation method when interpolating parameters for the sp
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_LoadSParameterExternalAttenuationTableFromS2PFile**
 int32 \_\_stdcall RFmxInstr\_LoadSParameterExternalAttenuationTableFromS2PFile( niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[], char S2PFilePath[], int32 sParameterOrientation ); 
@@ -634,6 +674,7 @@ Stores the S-parameter table from S2P file in the calibration plane specified by
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |tableName|char[]|Specifies the name to be associated with the S-parameter table within a calibration plane. Provide a unique name, such as "table1" to configure the table.<br><br>Example:<br>""<br>"table1"|
 |S2PFilePath|char[]|Specifies the path to the S2P file that contains S-parameter table information for the specified port. |
@@ -643,6 +684,7 @@ Stores the S-parameter table from S2P file in the calibration plane specified by
 | :- | :- |
 |RFMXINSTR\_VAL\_PORT2\_TOWARDS\_DUT (1)|Port 2 of the S2P is oriented towards the DUT. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -656,7 +698,9 @@ Stores the S-parameter table from S2P file in the calibration plane specified by
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetExternalAttenuationTableActualValue**
 int32 \_\_stdcall RFmxInstr\_GetExternalAttenuationTableActualValue (niRFmxInstrHandle instrumentHandle, char selectorString[], float64\* externalAttenuation);
@@ -687,7 +731,9 @@ On a MIMO session, this function returns the external attenuation table actual v
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetSParameterExternalAttenuationType**
 int32 \_\_stdcall RFmxInstr\_GetSParameterExternalAttenuationType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* sParameterType); 
@@ -705,6 +751,7 @@ Returns the type of S-parameter that is applied to the measurements on the speci
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |sParameterType|int32|Returns the type of S-parameter which is applied to measurements on the specified port of a Calplane.|
 ## **Return Value**
@@ -719,7 +766,9 @@ Returns the type of S-parameter that is applied to the measurements on the speci
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SelectActiveExternalAttenuationTable**
 int32 \_\_stdcall RFmxInstr\_SelectActiveExternalAttenuationTable (niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[]);
@@ -737,6 +786,7 @@ Activates the external attenuation table set by the **tableName** parameter in t
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |tableName|char[]|Specifies the name to be associated with external attenuation table within a calibration plane. Provide a unique name, such as "table1" to configure the table. <br><br><br>**example:**<br>""<br>"table1"|
 ## **Return Value**
@@ -751,7 +801,9 @@ Activates the external attenuation table set by the **tableName** parameter in t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_DeleteExternalAttenuationTable**
 int32 \_\_stdcall RFmxInstr\_DeleteExternalAttenuationTable (niRFmxInstrHandle instrumentHandle, char selectorString[], char tableName[]);
@@ -769,6 +821,7 @@ Deletes the external attenuation table set by the **tableName** parameter in the
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |tableName|char[]|Specifies the name to be associated with external attenuation table within a calibration plane. Provide a unique name, such as "table1" to configure the table. <br><br><br>**example:**<br>""<br>"table1"|
 ## **Return Value**
@@ -783,7 +836,9 @@ Deletes the external attenuation table set by the **tableName** parameter in the
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_DeleteAllExternalAttenuationTables**
 int32 \_\_stdcall RFmxInstr\_DeleteAllExternalAttenuationTables (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -801,6 +856,7 @@ Deletes all the external attenuation tables in the calibration plane specified b
 |! function to get the valid port names. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -814,7 +870,9 @@ Deletes all the external attenuation tables in the calibration plane specified b
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_EnableCalibrationPlane**
 int32 \_\_stdcall RFmxInstr\_EnableCalibrationPlane (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -840,7 +898,9 @@ Enables the calibration plane specified by the **selectorString** parameter for 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_DisableCalibrationPlane**
 int32 \_\_stdcall RFmxInstr\_DisableCalibrationPlane (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -866,7 +926,9 @@ Disables the calibration plane specified by the **selectorString** parameter for
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # Set and Get Attributes
 
@@ -897,7 +959,9 @@ Sets the value of an RFmx string attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeI8**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal);
@@ -924,7 +988,9 @@ Sets the value of an RFmx 8-bit integer (int8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeU8**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal); 
@@ -951,7 +1017,9 @@ Sets the value of an RFmx 8-bit unsigned integer (uInt8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeI16**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int16 attrVal);
@@ -978,7 +1046,9 @@ Sets the value of an RFmx 16-bit integer (int16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeU16**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt16 attrVal);
@@ -1005,7 +1075,9 @@ Sets the value of an RFmx 16-bit unsigned integer (uInt16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeI32**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal); 
@@ -1032,7 +1104,9 @@ Sets the value of an RFmx 32-bit integer (int32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeU32**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal);
@@ -1059,7 +1133,9 @@ Sets the value of an RFmx 32-bit unsigned integer (uInt32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeI64**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal);
@@ -1086,7 +1162,9 @@ Sets the value of an RFmx 64-bit integer (int64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeF64**
 int32 \_\_stdcall RFmxInstr\_SetAttributeF64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal); 
@@ -1113,7 +1191,9 @@ Sets the value of an RFmx 64-bit floating point number (float64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeF32**
 int32 \_\_stdcall RFmxInstr\_SetAttributeF32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 attrVal);
@@ -1140,7 +1220,9 @@ Sets the value of an RFmx 32-bit floating point number (float32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeI8Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal[], int32 arraySize);
@@ -1170,7 +1252,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeI32Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal[], int32 arraySize);
@@ -1200,7 +1284,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeI64Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeI64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal[], int32 arraySize);
@@ -1230,7 +1316,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeU8Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal[], int32 arraySize);
@@ -1260,7 +1348,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeU32Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeU32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal[], int32 arraySize);
@@ -1290,7 +1380,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeF32Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeF32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 attrVal[], int32 arraySize);
@@ -1320,7 +1412,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeF64Array**
 int32 \_\_stdcall RFmxInstr\_SetAttributeF64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal[], int32 arraySize);
@@ -1350,7 +1444,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeNIComplexSingleArray**
 int32 \_\_stdcall RFmxInstr\_SetAttributeNIComplexSingleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexSingle attrVal[], int32 arraySize);
@@ -1380,7 +1476,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SetAttributeNIComplexDoubleArray**
 int32 \_\_stdcall RFmxInstr\_SetAttributeNIComplexDoubleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexDouble attrVal[], int32 arraySize);
@@ -1410,7 +1508,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # Get Attributes
 
@@ -1444,7 +1544,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeI8**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 \*attrVal);
@@ -1473,7 +1575,9 @@ Queries the value of an RFmx 8-bit integer (int8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeU8**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 \*attrVal); 
@@ -1502,7 +1606,9 @@ Queries the value of an RFmx 8-bit unsigned integer (uInt8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeI16**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int16 \*attrVal);
@@ -1531,7 +1637,9 @@ Queries the value of an RFmx 16-bit integer (int16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeU16**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt16 \*attrVal);
@@ -1560,7 +1668,9 @@ Queries the value of an RFmx 16-bit unsigned integer (uInt16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeI32**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 \*attrVal); 
@@ -1589,7 +1699,9 @@ Queries the value of an RFmx 32-bit integer (int32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeU32**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 \*attrVal);
@@ -1618,7 +1730,9 @@ Queries the value of an RFmx 32-bit unsigned integer (uInt32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeI64**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 \*attrVal);
@@ -1647,7 +1761,9 @@ Queries the value of an RFmx 64-bit integer (int64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeF64**
 int32 \_\_stdcall RFmxInstr\_GetAttributeF64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 \*attrVal); 
@@ -1676,7 +1792,9 @@ Queries the value of an RFmx 64-bit floating point number (float64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeF32**
 int32 \_\_stdcall RFmxInstr\_GetAttributeF32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 \*attrVal);
@@ -1705,7 +1823,9 @@ Queries the value of an RFmx 32-bit floating point number (float32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeI8Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1738,7 +1858,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeI32Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1771,7 +1893,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeI64Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeI64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1804,7 +1928,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeU8Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1837,7 +1963,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeU32Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeU32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1870,7 +1998,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeF32Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeF32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1903,7 +2033,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeF64Array**
 int32 \_\_stdcall RFmxInstr\_GetAttributeF64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1936,7 +2068,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeNIComplexSingleArray**
 int32 \_\_stdcall RFmxInstr\_GetAttributeNIComplexSingleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexSingle attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1969,7 +2103,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAttributeNIComplexDoubleArray**
 int32 \_\_stdcall RFmxInstr\_GetAttributeNIComplexDoubleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexDouble attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -2002,7 +2138,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_Close**
 int32 \_\_stdcall RFmxInstr\_Close (niRFmxInstrHandle instrumentHandle, int32 forceDestroy);
@@ -2020,6 +2158,7 @@ Closes the RFmx session.
 | :- | :- |
 |RFMXInstr\_VAL\_TRUE (1)|Forcefully destroys the RFmx session. You do not have to call the RFmxInstr\_Close function multiple times. Destroying the RFmx session invalidates all references to the session.|
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -2033,7 +2172,9 @@ Closes the RFmx session.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # Utility
 
@@ -2060,7 +2201,9 @@ Waits and blocks the data flow until the acquisition is complete. This function 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CheckAcquisitionStatus**
 int32 \_\_stdcall RFmxInstr\_CheckAcquisitionStatus (niRFmxInstrHandle instrumentHandle, int32\* acquisitionDone);
@@ -2087,7 +2230,9 @@ Checks the status of the acquisition. Use this function to check for any errors 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_ResetToDefault**
 int32 \_\_stdcall RFmxInstr\_ResetToDefault (niRFmxInstrHandle instrumentHandle);
@@ -2112,7 +2257,9 @@ This function disables all the calibration planes.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_ResetDriver**
 int32 \_\_stdcall RFmxInstr\_ResetDriver (niRFmxInstrHandle instrumentHandle);
@@ -2137,7 +2284,9 @@ Use this function when you switch back to using RFmx to perform measurements aft
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetNIRFSASession**
 int32 \_\_stdcall RFmxInstr\_GetNIRFSASession (niRFmxInstrHandle instrumentHandle, uInt32 \*niRfsaSession);
@@ -2167,7 +2316,9 @@ Returns the NI-RFSA driver session used by the RFmx.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_InitializeFromNIRFSASession**
 int32 \_\_stdcall RFmxInstr\_InitializeFromNIRFSASession (uInt32 NIRFSASession, niRFmxInstrHandle \*handleOut); 
@@ -2198,7 +2349,9 @@ Closing the RFmx session will not close the NI-RFSA driver session.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CheckIfSignalConfigurationExists**
 int32 \_\_stdcall RFmxInstr\_CheckIfSignalConfigurationExists( niRFmxInstrHandle instrumentHandle, char signalName[], int32\* signalConfigurationExists, int32\* personality ); 
@@ -2233,6 +2386,7 @@ Returns whether the signal you specify in the **signalName** parameter exists, a
 | :-: | :- |
 |**TRUE**|Indicates that the signal exists.|
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -2246,7 +2400,9 @@ Returns whether the signal you specify in the **signalName** parameter exists, a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_CheckIfListExists**
 int32 \_\_stdcall RFmxInstr\_CheckIfListExists (niRFmxInstrHandle instrumentHandle, char listName[], int32\* listExists, int32\* personality);
@@ -2267,6 +2423,7 @@ Returns whether the list you specify in the **listName** parameter exists, and a
 | :-: | :- |
 |**TRUE**|Indicates that the list exists.|
 
+||||
 | :- | :- | :- |
 |personality|int32\*|Indicates the personality of the list if the list exists. |
 ## **Return Value**
@@ -2281,7 +2438,9 @@ Returns whether the list you specify in the **listName** parameter exists, and a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SaveAllConfigurations**
 int32 \_\_stdcall RFmxInstr\_SaveAllConfigurations (niRFmxInstrHandle instrumentHandle, char filePath[]);
@@ -2309,7 +2468,9 @@ Saves all the configured attributes in the RFmx session to a file in the specifi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_LoadAllConfigurations**
 int32 \_\_stdcall RFmxInstr\_LoadAllConfigurations (niRFmxInstrHandle instrumentHandle, char filePath[], int32 loadRFInstrConfiguration);
@@ -2338,7 +2499,9 @@ Loads the attributes of an RFmx session saved in a file. This file can be genera
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_ResetEntireSession**
 int32 \_\_stdcall RFmxInstr\_ResetEntireSession (niRFmxInstrHandle instrumentHandle);
@@ -2363,7 +2526,9 @@ This function disables all the calibration planes.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_ResetAttribute**
 int32 \_\_stdcall RFmxInstr\_ResetAttribute (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID);
@@ -2389,7 +2554,9 @@ Resets an attribute that you specify in the **attributeID** parameter to default
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetSignalConfigurationNames**
 int32 \_\_stdcall RFmxInstr\_GetSignalConfigurationNames( niRFmxInstrHandle instrumentHandle, char selectorString[], int32 personalityFilter, char signalNames[], int32 signalNamesSize, int32\* actualSignalNamesSize, int32 personality[], int32 personalityArraySize, int32\* actualPersonalityArraySize );
@@ -2440,7 +2607,9 @@ Returns the signal names and corresponding personality type, for the personality
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetListNames**
 int32 \_\_stdcall RFmxInstr\_GetListNames (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 personalityFilter, char listNames[], int32 listNamesSize, int32\* actualListNamesSize, int32 personality[], int32 personalityArraySize, int32\* actualPersonalityArraySize);
@@ -2474,7 +2643,9 @@ Returns the list names and the corresponding selected personality type from the 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetAvailablePorts**
 int32 \_\_stdcall RFmxInstr\_GetAvailablePorts (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 arraySize, char availablePorts[]);
@@ -2503,7 +2674,9 @@ Fetches the list of ports available for use based on your instrument configurati
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # MIMO
 
@@ -2537,7 +2710,9 @@ Returns the NI-RFSA driver sessions used by the RFmx.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_InitializeFromNIRFSASessionArray**
 int32 \_\_stdcall RFmxInstr\_InitializeFromNIRFSASessionArray (uInt32 NIRFSASession, niRFmxInstrHandle \*handleOut); 
@@ -2569,7 +2744,9 @@ Closing the RFmx session will not close the NI-RFSA driver sessions.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # Build String
 
@@ -2602,7 +2779,9 @@ Creates the port string to use as the selector string with External Attenuation 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_BuildCalibrationPlaneString**
 int32 \_\_stdcall RFmxInstr\_BuildCalibrationPlaneString (char calibrationPlaneName[], int32 selectorStringLength, char selectorString[]);
@@ -2628,7 +2807,9 @@ Creates the selector string to use with External Attenuation Table functions.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_BuildLOString**
 int32 \_\_stdcall RFmxInstr\_BuildLOString (char selectorString[], int32 LOIndex, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -2657,7 +2838,9 @@ Creates the LO string to use as the selector string for LO related attributes.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_BuildModuleString**
 int32 \_\_stdcall RFmxInstr\_BuildModuleString (char selectorString[], char moduleName[], int32 selectorStringOutLength, char selectorStringOut[]);
@@ -2686,7 +2869,9 @@ Configures the Module string to use as the Selector String for reading temperatu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_BuildInstrumentString**
 int32 \_\_stdcall RFmxInstr\_BuildInstrumentString (char selectorString[], int32 LOIndex, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -2715,7 +2900,9 @@ Creates the instrument string to use as the Selector String for reading the reco
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetError**
 int32 \_\_stdcall RFmxInstr\_GetError (niRFmxInstrHandle instrumentHandle, int32\* errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -2750,7 +2937,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetErrorString**
 int32 \_\_stdcall RFmxInstr\_GetErrorString (niRFmxInstrHandle instrumentHandle, int32 errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -2806,6 +2995,7 @@ Refer to the specifications document for your device for more information about 
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_SYNTHESIZER\_ALIGNMENT (100)|Not used by this function. |
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_DC\_OFFSET (200)|Not used by this function. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -2819,7 +3009,9 @@ Refer to the specifications document for your device for more information about 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_SelfCalibrateRange**
 int32 \_\_stdcall RFmxInstr\_SelfCalibrateRange( niRFmxInstrHandle instrumentHandle, char selectorString[], int32 stepsToOmit, float64 minimumFrequency, float64 maximumFrequency, float64 minimumReferenceLevel, float64 maximumReferenceLevel ); 
@@ -2851,6 +3043,7 @@ Self-calibrates all configurations within the specified frequency and reference 
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_SYNTHESIZER\_ALIGNMENT (100)|Omits the VCO Alignment step. If you omit this step, the LO PLL will not get adjusted. |
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_DC\_OFFSET (200)|Omits the DC Offset step. |
 
+||||
 | :- | :- | :- |
 |minimumFrequency|float64|Specifies the minimum frequency for the custom self calibration range. This value is expressed in Hz. <br>Note: For the PXIe-5830/5831/5832, only the applicable ports within the specified frequency range are calibrated.|
 |maximumFrequency|float64|Specifies the maximum frequency for the custom self calibration range. This value is expressed in Hz.|
@@ -2868,7 +3061,9 @@ Self-calibrates all configurations within the specified frequency and reference 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_IsSelfCalibrateValid**
 int32 \_\_stdcall RFmxInstr\_IsSelfCalibrateValid( niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* selfCalibrateValid, int32\* validSteps ); 
@@ -2893,6 +3088,7 @@ Supported Devices: PXIe-5663/5663E/5665/5668
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_DIGITIZER\_SELF\_CAL (8)|Indicates the Digitizer Self Cal calibration data is valid. This step calls for digitizer self-calibration if the digitizer is associated with the RF downconverter. |
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_LO\_SELF\_CAL (10)|Indicates the LO Self Cal calibration data is valid. This step calls for LO self-calibration if the LO source module is associated with the RF downconverter.|
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
@@ -2906,7 +3102,9 @@ Supported Devices: PXIe-5663/5663E/5665/5668
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # Calibration Utility
 
@@ -2940,6 +3138,7 @@ Supported Devices: PXIe-5644/5645/5646, PXIe-5663/5663E/5665/5668, PXIe-5820/583
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_SYNTHESIZER\_ALIGNMENT (100)|Selects the Synthesizer Alignment self-calibration step. |
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_DC\_OFFSET (200)|Selects the DC Offset self-calibration step.|
 
+||||
 | :- | :- | :- |
 |*Output*|||
 |Name|Type|Description|
@@ -2956,7 +3155,9 @@ Supported Devices: PXIe-5644/5645/5646, PXIe-5663/5663E/5665/5668, PXIe-5820/583
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxInstr\_GetSelfCalibrateLastTemperature**
 int32 \_\_stdcall RFmxInstr\_GetSelfCalibrateLastTemperature( niRFmxInstrHandle instrumentHandle, char selectorString[], int64 selfCalibrateStep, float64\* temperature ); 
@@ -2988,6 +3189,7 @@ Supported Devices: PXIe-5644/5645/5646, PXIe-5663/5663E/5665/5668, PXIe-5820/583
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_SYNTHESIZER\_ALIGNMENT (100)|Selects the Synthesizer Alignment self-calibration step. |
 |RFMXINSTR\_VAL\_SELF\_CAL\_STEP\_DC\_OFFSET (200)|Selects the DC Offset self-calibration step.|
 
+||||
 | :- | :- | :- |
 |*Output*|||
 |Name|Type|Description|
@@ -3004,5 +3206,7 @@ Supported Devices: PXIe-5644/5645/5646, PXIe-5663/5663E/5665/5668, PXIe-5820/583
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 

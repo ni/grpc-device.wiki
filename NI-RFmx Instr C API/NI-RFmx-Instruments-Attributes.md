@@ -133,6 +133,7 @@
 |RFMXINSTR\_VAL\_REF\_IN2\_STR (RefIn2)|PXIe-5840 with PXIe-5653: RFmx locks the reference clock to the clock sourced at the PXIe-5840 REF IN terminal that is previously configured by an NI-RFSG session. Connect the PXIe-5840 REF OUT connector to the PXIe-5653 REF IN connector. Configure open NI-RFSG sessions to the device to use RefIn for the PXIe-5840 or OnboardClock for the PXIe-5840 with PXIe-5653. PXIe-5663/5663E/5665/5668, PXIe-5644/5645/5646, and PXIe-5820/5830/5831/5831 with PXIe-5653/5832/5832 with PXIe-5653/5840/5841: This configuration does not apply. |
 |RFMXINSTR\_VAL\_PXI\_CLK\_MASTER\_STR (PXI\_ClkMaster)|PXIe-5831 with PXIe-5653: RFmx configures the PXIe-5653 to export the reference clock and configures the PXIe-5820 and PXIe-3622 to use PXI\_Clk as the reference clock source. You must connect the PXIe-5653 REF OUT (10 MHz) connector to the PXI chassis REF IN connector. PXIe-5832 with PXIe-5653: RFmx configures the PXIe-5653 to export the reference clock and configures the PXIe-5820 and PXIe-3623 to use PXI\_Clk as the reference clock source. You must connect the PXIe-5653 REF OUT (10 MHz) connector to the PXI chassis REF IN connector. PXIe-5840 with PXIe-5653: RFmx configures the PXIe-5653 to export the reference clock, and configures the PXIe-5840 to use PXI\_Clk. For best performance, configure all other devices in the system to use PXI\_Clk as the reference clock source. You must connect the PXIe-5653 REF OUT (10 MHz) connector to the PXIe-5840 REF IN connector for this configuration. PXIe-5663/5663E/5665/5668, PXIe-5644/5645/5646, PXIe-5820/5830/5831/5832/5840/5841: This configuration does not apply. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_FREQUENCY\_REFERENCE\_FREQUENCY**
@@ -158,6 +159,7 @@
 |RFMXINSTR\_VAL\_REF\_OUT2\_STR (RefOut2)|Export the clock on the REF OUT2 terminal on the PXIe-5652. This value is valid only for the PXIe-5663E. |
 |RFMXINSTR\_VAL\_CLK\_OUT\_STR (ClkOut)|Export the Reference Clock on the CLK OUT terminal on the Digitizer. This value is not valid for the PXIe-5644/5645/5646 or PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # RF Attenuation
@@ -175,6 +177,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_RF\_ATTENUATION\_AUTO\_TRUE (1)|Specifies that RFmx computes the RF attenuation. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_RF\_ATTENUATION\_VALUE**
@@ -200,6 +203,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_MECHANICAL\_ATTENUATION\_AUTO\_TRUE (1)|Specifies that the measurement computes the mechanical attenuation. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_MECHANICAL\_ATTENUATION\_VALUE**
@@ -225,6 +229,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_LO\_LEAKAGE\_AVOIDANCE\_ENABLED\_TRUE (1)|RFmx calculates the required LO offset based on the measurement configuration and appropriately sets the Downconverter Frequency Offset attribute. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_LO\_SOURCE**
@@ -244,6 +249,7 @@
 |RFMXINSTR\_VAL\_LO\_SOURCE\_SG\_SA\_SHARED (SG\_SA\_Shared)|Specifies that the internal LO can be shared between RFmx and RFSG sessions. RFmx selects an internal synthesizer and the synthesizer signal is switched to both the RX and TX mixers. This value is valid only on PXIe-5830/5831/5832/5841. |
 |RFMXINSTR\_VAL\_LO\_SOURCE\_AUTOMATIC\_SG\_SA\_SHARED (Automatic\_SG\_SA\_Shared)|Specifies whether RFmx automatically configures the signal analyzer to use the LO utilized by the signal generator on the same vector signal transceiver (VST) based on the configured measurements. When using instruments that do not have LOs with excellent phase noise and to minimize the contribution of the instrument's phase noise affecting your measurements, NI recommends to share the LO between the signal generator (SG) and the signal analyzer (SA). This value is recommended in test setups that use a VST with NI-RFSG to generate a signal at the DUT's input and RFmx to measure the signal at the DUT's output. This value automatically: determines whether the SG LO can be shared with SA based on the test instrument used, selected measurement, and the measurement settings.configures instrument specific attributes on SA to share the LO between the generator and analyzer, whenever possible. To enable automatically sharing SG LO with SA, you must first setup the required device specific physical connections mentioned below and then follow the steps in the recommended order. PXIe-5840/5841: SG LO is shared with SA via an external path. Hence, you must connect RF Out LO Out to RF In LO In using a cable. PXIe-5830/5831/5832: SG LO is shared with SA via an internal path. Hence, an external cable connection is not required. NI recommends the following order of steps: 1. Set LO Source attribute to Automatic SG SA Shared in NI-RFSG (or enable Automatic SG SA shared LO on NI-RFSG Playback Library) 2. Set RFMXINSTR\_ATTR\_LO\_SOURCE attribute to RFMXINSTR\_VAL\_LO\_SOURCE\_AUTOMATIC\_SG\_SA\_SHARED in RFmx 3. Configure any additional settings on RFSG and RFmx, including selecting waveforms 4. Initiate RFSG 5. Initiate RFmx. Note: When using a DPD applied signal for performing measurements like ModAcc, PvT, or TXP, you must set the RFMXINSTR\_ATTR\_LO\_LEAKAGE\_AVOIDANCE\_ENABLED attribute to RFMXINSTR\_VAL\_FALSE and RFMXINSTR\_ATTR\_LO\_SOURCE attribute to RFMXINSTR\_VAL\_LO\_SOURCE\_AUTOMATIC\_SG\_SA\_SHARED. Refer to following functions for examples in RFmx WLAN and RFmx NR that show the behavior of Automatic SG SA Shared LO. (LabVIEW directory)\examples\RFmx\WLAN\RFmxWLAN FEM Test with Automatic SG SA Shared LO.vi(LabVIEW directory)\examples\RFmx\NR\RFmxNR FEM Test with Automatic SG SA Shared LO.vi This value is valid only on PXIe-5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_LO\_FREQUENCY**
@@ -275,6 +281,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_LO2\_EXPORT\_ENABLED (1)|Enables the LO2 OUT terminals. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_LO\_IN\_POWER**
@@ -307,6 +314,7 @@
 |RFMXINSTR\_VAL\_TUNING\_SPEED\_MEDIUM (1)|Specifies that the RF downconverter module uses a medium loop bandwidth. This value is not supported on PXIe-5663/5663E/5665/5668 devices. |
 |RFMXINSTR\_VAL\_TUNING\_SPEED\_FAST (2)|PXIe-5665/5668: Adjusts the YIG main coil on the LO for an overdamped response. Setting this attribute to Fast allows the frequency to settle significantly faster for some frequency transitions at the expense of increased phase noise. PXIe-5663/5663E/5644/5645/5646: Specifies that the RF downconverter module uses a wide loop bandwidth. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_DOWNCONVERTER\_FREQUENCY\_OFFSET**
@@ -338,6 +346,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_LO\_INJECTION\_LOW\_SIDE (1)|Configures the LO signal that the device generates at a frequency lower than the RF signal. This LO frequency is given by the following formula: fLO = fRF â€“ fIF |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_LO\_FREQUENCY\_STEP\_SIZE**
@@ -369,6 +378,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_LO\_PLL\_FRACTIONAL\_MODE\_ENABLED (1)|Indicates that the attribute is enabled. |
 
+|||
 | :- | :- |
 
 # Trigger
@@ -400,6 +410,7 @@
 |RFMXINSTR\_VAL\_PXI\_STAR\_STR (PXI\_STAR)|Exports the signal to the PXI star trigger line. This value is not valid for the PXIe-5644/5645/5646. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIe\_DStarC)|Exports the signal to the PXIe DStar C trigger line. This value is valid on only for PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_TRIGGER\_TERMINAL\_NAME**
@@ -426,6 +437,7 @@
 |RFMXINSTR\_VAL\_START\_TRIGGER\_TYPE\_DIGITAL\_EDGE (1)|The start trigger is not asserted until a digital edge is detected. The source of the digital edge is specified by the RFMXINSTR\_ATTR\_START\_TRIGGER\_DIGITAL\_EDGE\_SOURCE attribute. |
 |RFMXINSTR\_VAL\_START\_TRIGGER\_TYPE\_SOFTWARE (3)|The start trigger is not asserted until a software trigger occurs. You can assert the software trigger by calling the RFmxInstr\_SendSoftwareEdgeTrigger function. |
 
+|||
 | :- | :- |
 
 # Digital Edge Start Trigger
@@ -454,6 +466,7 @@
 |RFMXINSTR\_VAL\_PXIE\_DSTARB\_STR (PXIe\_DStarB)|The trigger is received on the PXIe DStar B trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 |RFMXINSTR\_VAL\_TIMER\_EVENT (TimerEvent)|The trigger is received from the timer event. This value is valid only for PXIe-5820/5840/5841 and for digital edge advance triggers on PXIe-5663E/5665. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_START\_TRIGGER\_DIGITAL\_EDGE**
@@ -469,6 +482,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_START\_TRIGGER\_DIGITAL\_EDGE\_FALLING\_EDGE (1)|The trigger asserts on the falling edge of the signal. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_START\_TRIGGER\_EXPORT\_OUTPUT\_TERMINAL**
@@ -498,6 +512,7 @@
 |RFMXINSTR\_VAL\_PXI\_STAR\_STR (PXI\_STAR)|Exports the signal to the PXI star trigger line. This value is not valid for PXIe-5644/5645/5646. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIe\_DStarC)|Exports the signal to the PXIe DStar C trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_START\_TRIGGER\_TERMINAL\_NAME**
@@ -524,6 +539,7 @@
 |RFMXINSTR\_VAL\_ADVANCE\_TRIGGER\_TYPE\_DIGITAL\_EDGE (1)|The advance trigger is not asserted until a digital edge is detected. The source of the digital edge is specified with the RFMXINSTR\_ATTR\_ADVANCE\_TRIGGER\_DIGITAL\_EDGE\_SOURCE attribute. |
 |RFMXINSTR\_VAL\_ADVANCE\_TRIGGER\_TYPE\_SOFTWARE (3)|The advance trigger is not asserted until a software trigger occurs. You can assert the software trigger by calling the RFmxInstr\_SendSoftwareEdgeTrigger function. |
 
+|||
 | :- | :- |
 
 # Digital Edge Advance Trigger
@@ -552,6 +568,7 @@
 |RFMXINSTR\_VAL\_PXIE\_DSTARB\_STR (PXIe\_DStarB)|The trigger is received on the PXIe DStar B trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 |RFMXINSTR\_VAL\_TIMER\_EVENT (TimerEvent)|The trigger is received from the timer event. This value is valid only for PXIe-5820/5840/5841 and for digital edge advance triggers on PXIe-5663E/5665. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_ADVANCE\_TRIGGER\_EXPORT\_OUTPUT\_TERMINAL**
@@ -581,6 +598,7 @@
 |RFMXINSTR\_VAL\_PXI\_STAR\_STR (PXI\_STAR)|Exports the signal to the PXI star trigger line. This value is not valid for PXIe-5644/5645/5646. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIe\_DStarC)|Exports the signal to the PXIe DStar C trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_ADVANCE\_TRIGGER\_TERMINAL\_NAME**
@@ -622,6 +640,7 @@
 |RFMXINSTR\_VAL\_PXI\_STAR\_STR (PXI\_STAR)|Exports the signal to the PXI star trigger line. This value is not valid for PXIe-5644/5645/5646. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIe\_DStarC)|Exports the signal to the PXIe DStar C trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_READY\_FOR\_START\_EVENT\_TERMINAL\_NAME**
@@ -661,6 +680,7 @@
 |RFMXINSTR\_VAL\_PXI\_STAR\_STR (PXI\_STAR)|Exports the signal to the PXI star trigger line. This value is not valid for PXIe-5644/5645/5646. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIe\_DStarC)|Exports the signal to the PXIe DStar C trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_READY\_FOR\_ADVANCE\_EVENT\_TERMINAL\_NAME**
@@ -700,6 +720,7 @@
 |RFMXINSTR\_VAL\_PXI\_STAR\_STR (PXI\_STAR)|Exports the signal to the PXI star trigger line. This value is not valid for PXIe-5644/5645/5646. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIe\_DStarC)|Exports the signal to the PXIe DStar C trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_READY\_FOR\_REFERENCE\_EVENT\_TERMINAL\_NAME**
@@ -739,6 +760,7 @@
 |RFMXINSTR\_VAL\_PXI\_STAR\_STR (PXI\_STAR)|Exports the signal to the PXI star trigger line. This value is not valid for PXIe-5644/5645/5646. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIe\_DStarC)|Exports the signal to the PXIe DStar C trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_END\_OF\_RECORD\_EVENT\_TERMINAL\_NAME**
@@ -778,6 +800,7 @@
 |RFMXINSTR\_VAL\_PXI\_STAR\_STR (PXI\_STAR)|Exports the signal to the PXI star trigger line. This value is not valid for PXIe-5644/5645/5646. |
 |RFMXINSTR\_VAL\_PXIE\_DSTARC\_STR (PXIe\_DStarC)|Exports the signal to the PXIe DStar C trigger line. This value is valid only for PXIe-5820/5830/5831/5832/5840/5841. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_DONE\_EVENT\_TERMINAL\_NAME**
@@ -878,6 +901,7 @@
 |RFMXINSTR\_VAL\_PREAMP\_ENABLED (1)|Enables the RF preamplifier when it is in the signal path and disables it when it is not in the signal path. Only devices with an RF preamplifier on the downconverter and an RF preselector support this option. Use the RFMXINSTR\_ATTR\_RF\_PREAMP\_PRESENT attribute to determine whether the downconverter has a preamplifier. Supported Devices: PXIe-5663/5663E/5665/5668 |
 |RFMXINSTR\_VAL\_PREAMP\_AUTOMATIC (3)|Automatically enables the RF preamplifier based on the value of the reference level. Supported Devices: PXIe-5644/5645/5646, PXIe-5830/5831/5832/5840/5841 |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_CHANNEL\_COUPLING**
@@ -893,6 +917,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_CHANNEL\_COUPLING\_DC\_COUPLED (1)|Specifies that the RF input channel is DC-coupled. RFmx enforces a minimum RF attenuation for device protection. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_DOWNCONVERTER\_PRESELECTOR\_ENABLED**
@@ -908,6 +933,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_DOWNCONVERTER\_PRESELECTOR\_ENABLED (1)|The preselector is automatically enabled when it is in the signal path and is automatically disabled when it is not in the signal path. Use the RFMXINSTR\_ATTR\_PRESELECTOR\_PRESENT attribute to determine if the downconverter has a preselector. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_MIXER\_LEVEL**
@@ -947,6 +973,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_OSP\_DELAY\_ENABLED (1)|Enables the attribute. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_PHASE\_OFFSET**
@@ -978,6 +1005,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_CLEANER\_SPECTRUM\_ENABLED (1)|Enable this attribute to get the lowest noise floor and avoid digitizer spurs. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_IF\_OUTPUT\_POWER\_LEVEL\_OFFSET**
@@ -1001,6 +1029,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_DIGITIZER\_DITHER\_ENABLED (1)|Enables the attribute. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_IF\_FILTER\_BANDWIDTH**
@@ -1025,6 +1054,7 @@
 |RFMXINSTR\_VAL\_FREQUENCY\_SETTLING\_UNITS\_SECONDS\_AFTER\_LOCK (1)|Specifies the frequency settling in time after lock (seconds). |
 |RFMXINSTR\_VAL\_FREQUENCY\_SETTLING\_UNITS\_SECONDS\_AFTER\_IO (2)|Specifies the frequency settling in time after I/O (seconds). |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_FREQUENCY\_SETTLING**
@@ -1080,6 +1110,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_OVERFLOW\_ERROR\_REPORTING\_DISABLED (1)|RFmx does not return an error or a warning when an ADC or OSP overflow occurs. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_COMMON\_MODE\_LEVEL**
@@ -1120,6 +1151,7 @@
 |RFMXINSTR\_VAL\_OPTIMIZE\_PATH\_FOR\_SIGNAL\_BANDWIDTH\_ENABLED (1)|Enables the optimized path for signal bandwidth. |
 |RFMXINSTR\_VAL\_OPTIMIZE\_PATH\_FOR\_SIGNAL\_BANDWIDTH\_AUTOMATIC (2)|Automatically enables the optimized path based on other configurations. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_INPUT\_ISOLATION\_ENABLED**
@@ -1135,6 +1167,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_INPUT\_ISOLATION\_ENABLED (1)|Indicates that the attribute is enabled. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_THERMAL\_CORRECTION\_HEADROOM\_RANGE**
@@ -1176,6 +1209,7 @@
 | :- | :- |
 |RFMXINSTR\_VAL\_SELF\_CALIBRATION\_VALIDITY\_CHECK\_ENABLED (1)|Indicates that RFmx checks whether device self-calibration data is valid and reports a warning from the RFmx Commit and RFmx Initiate functions when the data is invalid. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_SELF\_CALIBRATION\_VALIDITY\_CHECK\_TIME\_INTERVAL**
@@ -1202,6 +1236,7 @@
 |RFMXINSTR\_VAL\_LO\_SHARING\_MODE\_EXTERNAL\_STAR (3)|The LO connection configuration is configured as External Star. |
 |RFMXINSTR\_VAL\_LO\_SHARING\_MODE\_EXTERNAL\_DAISY\_CHAIN (4)|The LO connection configuration is configured as External Daisy Chain. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_NUMBER\_OF\_LO\_SHARING\_GROUPS**
@@ -1228,6 +1263,7 @@
 |RFMXINSTR\_VAL\_RECOMMENDED\_ACQUISITION\_TYPE\_SPECTRAL (1)|Indicates that the recommended acquisition type is Spectral. Use Analyze (Spectrum) function to perform the measurement. |
 |RFMXINSTR\_VAL\_RECOMMENDED\_ACQUISITION\_TYPE\_IQ\_OR\_SPECTRAL (2)|Indicates that the recommended acquisition type is I/Q or Spectral. Use either Analyze (IQ) or Analyze (Spectrum) function to perform the measurement. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_RECOMMENDED\_CENTER\_FREQUENCY**
@@ -1309,6 +1345,7 @@
 |RFMXINSTR\_VAL\_RECOMMENDED\_SPECTRAL\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Indicates a Blackman-Harris FFT window type. |
 |RFMXINSTR\_VAL\_RECOMMENDED\_SPECTRAL\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Indicates a Kaiser-Bessel FFT window type. |
 
+|||
 | :- | :- |
 
 # **RFMXINSTR\_ATTR\_RECOMMENDED\_SPECTRAL\_RESOLUTION\_BANDWIDTH**
