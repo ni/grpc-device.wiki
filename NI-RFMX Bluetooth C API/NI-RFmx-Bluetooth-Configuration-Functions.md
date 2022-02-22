@@ -466,7 +466,6 @@ Configures the type of Bluetooth packet to be measured.
 |RFMXBT\_VAL\_PACKET\_TYPE\_3\_EV5 (15) |Specifies that the packet type is 3-EV5. The packet belongs to EDR PHY. Refer to section 6.5.3.7, Part B, Volume 2 of the *Bluetooth Core Specification v5.1* for more information about this packet. |
 |RFMXBT\_VAL\_PACKET\_TYPE\_LE (16) |Specifies that the packet belongs to LE PHY. Refer to sections 2.1 and 2.2, Part B, Volume 6 of the *Bluetooth Core Specification v5.1* for more information about this packet. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -718,7 +717,6 @@ Configures the burst synchronization type for ModAcc measurement.
 |RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1) |Specifies that the measurement uses the preamble field to detect the start of the EDR packet.|
 |RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2) |Specifies that the measurement uses sync word for the BR/EDR packets and access address for the LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT_ATTR_BD_ADDRESS_LAP attribute.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -784,7 +782,6 @@ Configures the type of synchronization used for detecting the start of the packe
 |RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1) |Specifies that the measurement uses the preamble field to detect the start of the EDR packet.|
 |RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2) |Specifies that the measurement uses sync word for the BR/EDR packets and access address for the LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT_ATTR_BD_ADDRESS_LAP attribute.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -815,7 +812,6 @@ Configures the offset channels used for the adjacent channel power (ACP) measure
 | :- | :- |
 |RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_INBAND (1) |Specifies that the measurement is performed over all the channels as specified by the standard. For BR and EDR packets, 79 channels starting from 2.402GHz to 2.48GHz are used for the measurement. For LE packets, 81 channels starting from 2.401GHz to 2.481GHz are used for the measurement. In In-band mode, the RFMX\_ATTR\_CENTER\_FREQUENCY attribute specifies the frequency of acquisition which must be equal to 2.441GHz. Configure the RFMXBT_ATTR_CHANNEL_NUMBER attribute to specify the frequency of the reference channel.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -941,7 +937,6 @@ Configures the type of synchronization used for detecting the start of the packe
 |RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1) |Specifies that the measurement uses the preamble field to detect the start of the EDR packet.|
 |RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2) |Specifies that the measurement uses sync word for the BR/EDR packets and access address for the LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT_ATTR_BD_ADDRESS_LAP attribute.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
