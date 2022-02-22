@@ -40,7 +40,6 @@
 | :- | :- |
 |RFMXBT\_VAL\_FREQUENCY\_RANGE\_AVERAGING\_ENABLED\_TRUE (1)|The FrequencyRange measurement uses the RFMXBT\_ATTR\_FREQUENCY\_RANGE\_AVERAGING\_COUNT attribute as the number of acquisitions over which the FrequencyRange measurement is averaged. |
 
-| :- | :- |
 
 # **RFMXBT\_ATTR\_FREQUENCY\_RANGE\_AVERAGING\_COUNT**
 
