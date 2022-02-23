@@ -98,8 +98,9 @@ This function is a wrapper over the NI-RFmx Instruments API, and calls the RFmxI
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |forceDestroy|int32|Specifies whether to destroy the NI-RFmx session.|
 
-|RFMXBT\_VAL\_FALSE (0)|Destroys the NI-RFmx session. Call the RFmxBT\_Close function a number of times equal to the number of times you obtained a reference to the NI-RFmx session.|
+|Possible values of forceDestroy:||
 | :- | :- |
+|**RFMXBT\_VAL\_FALSE (0)**|**Destroys the NI-RFmx session. Call the RFmxBT\_Close function a number of times equal to the number of times you obtained a reference to the NI-RFmx session.**|
 |RFMXBT\_VAL\_TRUE (1)|Destroys the NI-RFmx session. You do not have to call the RFmxBT\_Close function multiple times. Destroying the NI-RFmx session invalidates all references to the session.|
 
 ## **Return Value**
