@@ -1,15 +1,15 @@
 # XNET PDU Properties
-  - [**Cluster**](#Cluster)
-  - [**Comment**](#Comment)
-  - [**Configuration Status**](#Configuration%20Status)
-  - [**Frames**](#Frames)
-  - [**Mux:Data Multiplexer Signal**](#Mux:Data%20Multiplexer%20Signal)
-  - [**Mux:Is Data Multiplexed?**](#Mux:Is%20Data%20Multiplexed?)
-  - [**Mux:Static Signals**](#Mux:Static%20Signals)
-  - [**Mux:Subframes**](#Mux:Subframes)
-  - [**Name (Short)**](#Name%20(Short))
-  - [**Payload Length**](#Payload%20Length)
-  - [**Signals**](#Signals)
+  - [**Cluster**](#cluster)
+  - [**Comment**](#comment)
+  - [**Configuration Status**](#configuration-status)
+  - [**Frames**](#frames)
+  - [**Mux:Data Multiplexer Signal**](#muxdata-multiplexer-signal)
+  - [**Mux:Is Data Multiplexed?**](#muxis-data-multiplexed)
+  - [**Mux:Static Signals**](#muxstatic-signals)
+  - [**Mux:Subframes**](#muxsubframes)
+  - [**Name (Short)**](#name-short)
+  - [**Payload Length**](#payload-length)
+  - [**Signals**](#signals)
 # **Cluster**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|

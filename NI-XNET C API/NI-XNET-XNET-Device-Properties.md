@@ -1,12 +1,12 @@
 # XNET Device Properties
-  - [**Interfaces**](#Interfaces)
-  - [**Interfaces (All)**](#Interfaces%20(All))
-  - [**Number of Ports**](#Number%20of%20Ports)
-  - [**Number of Ports (All)**](#Number%20of%20Ports%20(All))
-  - [**Product Name**](#Product%20Name)
-  - [**Product Number**](#Product%20Number)
-  - [**Serial Number**](#Serial%20Number)
-  - [**Slot Number**](#Slot%20Number)
+  - [**Interfaces**](#interfaces)
+  - [**Interfaces (All)**](#interfaces-all)
+  - [**Number of Ports**](#number-of-ports)
+  - [**Number of Ports (All)**](#number-of-ports-all)
+  - [**Product Name**](#product-name)
+  - [**Product Number**](#product-number)
+  - [**Serial Number**](#serial-number)
+  - [**Slot Number**](#slot-number)
 # **Interfaces**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|

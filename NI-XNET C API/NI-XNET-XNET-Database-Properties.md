@@ -1,7 +1,7 @@
 # XNET Database Properties
-  - [**Clusters**](#Clusters)
-  - [**Database Name**](#Database%20Name)
-  - [**ShowInvalidFromOpen?**](#ShowInvalidFromOpen?)
+  - [**Clusters**](#clusters)
+  - [**Database Name**](#database-name)
+  - [**ShowInvalidFromOpen?**](#showinvalidfromopen)
 # **Clusters**
 The basic entity of a database is a cluster. A cluster is the description of a single network (for example, a CAN or FlexRay bus).
 

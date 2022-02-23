@@ -1,13 +1,13 @@
 # XNET LIN Schedule Entry Properties
-  - [**Collision Resolving Schedule**](#Collision%20Resolving%20Schedule)
-  - [**Delay**](#Delay)
-  - [**Event Identifier**](#Event%20Identifier)
-  - [**Frames**](#Frames)
-  - [**Name**](#Name)
-  - [**Name Unique to Cluster**](#Name%20Unique%20to%20Cluster)
-  - [**Node Configuration:Free Format:Data Bytes**](#Node%20Configuration:Free%20Format:Data%20Bytes)
-  - [**Schedule**](#Schedule)
-  - [**Type**](#Type)
+  - [**Collision Resolving Schedule**](#collision-resolving-schedule)
+  - [**Delay**](#delay)
+  - [**Event Identifier**](#event-identifier)
+  - [**Frames**](#frames)
+  - [**Name**](#name)
+  - [**Name Unique to Cluster**](#name-unique-to-cluster)
+  - [**Node Configuration:Free Format:Data Bytes**](#node-configurationfree-formatdata-bytes)
+  - [**Schedule**](#schedule)
+  - [**Type**](#type)
 # **Frames**
 Each cluster can contain an arbitrary number of frames. A frame is a single message that is exchanged on the cluster. In NI-CAN, this is equivalent to an NI-CAN message.
 
@@ -69,8 +69,7 @@ Node configuration defines a set of services used to configure slave nodes in th
 
 The node configuration service is executed only if the Schedule Entry Type property is set to Node Configuration.
 
-**Caution**  This property is not saved to the FIBEX file. If you write this property, save the database, and reopen it, the node configuration services are not contained in the database. Writing this property is useful only in the NI-XNET session immediately following.|
-| :- | :- |
+**Caution**  This property is not saved to the FIBEX file. If you write this property, save the database, and reopen it, the node configuration services are not contained in the database. Writing this property is useful only in the NI-XNET session immediately following.
 
 # **Schedule**
 

@@ -1,11 +1,11 @@
 # XNET LIN Schedule Properties
-  - [**Cluster**](#Cluster)
-  - [**Comment**](#Comment)
-  - [**Configuration Status**](#Configuration%20Status)
-  - [**Entries**](#Entries)
-  - [**Name**](#Name)
-  - [**Priority**](#Priority)
-  - [**Run Mode**](#Run%20Mode)
+  - [**Cluster**](#cluster)
+  - [**Comment**](#comment)
+  - [**Configuration Status**](#configuration-status)
+  - [**Entries**](#entries)
+  - [**Name**](#name)
+  - [**Priority**](#priority)
+  - [**Run Mode**](#run-mode)
 # **Cluster**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|

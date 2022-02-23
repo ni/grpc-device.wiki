@@ -1,10 +1,10 @@
 # XNET Subframe Properties
-  - [**Dynamic Signals**](#Dynamic%20Signals)
-  - [**Frame**](#Frame)
-  - [**Multiplexer Value**](#Multiplexer%20Value)
-  - [**Name (Short)**](#Name%20(Short))
-  - [**Name Unique to Cluster**](#Name%20Unique%20to%20Cluster)
-  - [**PDU**](#PDU)
+  - [**Dynamic Signals**](#dynamic-signals)
+  - [**Frame**](#frame)
+  - [**Multiplexer Value**](#multiplexer-value)
+  - [**Name (Short)**](#name-short)
+  - [**Name Unique to Cluster**](#name-unique-to-cluster)
+  - [**PDU**](#pdu)
 # **Name (Short)**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|

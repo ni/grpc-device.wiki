@@ -1,17 +1,17 @@
 # XNET Session Properties
-  - [**Application Protocol**](#Application%20Protocol)
-  - [**Auto Start?**](#Auto%20Start?)
-  - [**ClusterName**](#ClusterName)
-  - [**DatabaseName**](#DatabaseName)
-  - [**List**](#List)
-  - [**Mode**](#Mode)
-  - [**Number in List**](#Number%20in%20List)
-  - [**Number of Values Pending**](#Number%20of%20Values%20Pending)
-  - [**Number of Values Unused**](#Number%20of%20Values%20Unused)
-  - [**Payload Length Maximum**](#Payload%20Length%20Maximum)
-  - [**Protocol**](#Protocol)
-  - [**Queue Size**](#Queue%20Size)
-  - [**Resample Rate**](#Resample%20Rate)
+  - [**Application Protocol**](#application-protocol)
+  - [**Auto Start?**](#auto-start)
+  - [**ClusterName**](#clustername)
+  - [**DatabaseName**](#databasename)
+  - [**List**](#list)
+  - [**Mode**](#mode)
+  - [**Number in List**](#number-in-list)
+  - [**Number of Values Pending**](#number-of-values-pending)
+  - [**Number of Values Unused**](#number-of-values-unused)
+  - [**Payload Length Maximum**](#payload-length-maximum)
+  - [**Protocol**](#protocol)
+  - [**Queue Size**](#queue-size)
+  - [**Resample Rate**](#resample-rate)
 # **Application Protocol**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -204,21 +204,20 @@ You calculate the default queue size based on the following assumptions:
 
 The following pseudo code describes the default queue size formula:
 
-`   `if (session is Signal I/O Waveform)
+if (session is Signal I/O Waveform) { 
+  
+          Queue\_Size = (Application\_Time \* Resample\_Rate)
+          
+}
 
-`       `Queue\_Size = (Application\_Time \* Resample\_Rate);
+else { 
+  
+          Queue\_Size = (Application\_Time / Frame\_Time);
 
-`   `else
+          if (Queue\_Size < 64) Queue\_Size = 64;
 
-`       `Queue\_Size = (Application\_Time / Frame\_Time);
-
-`   `if (Queue\_Size < 64)
-
-`       `Queue\_Size = 64;
-
-`   `if (session mode is Frame I/O)
-
-`       `Queue\_Size = Queue\_Size \* Frame\_Size;
+          if (session mode is Frame I/O) Queue\_Size = Queue\_Size \* Frame\_Size;
+}
 
 For Signal I/O Waveform sessions, the initial formula calculates the number of resampled values that occur within the Application Time. This is done by multiplying Application Time by the XNET Session Resample Rate property.
 

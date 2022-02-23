@@ -1,16 +1,16 @@
 # XNET System Properties
-  - [**Devices**](#Devices)
-  - [**Interfaces**](#Interfaces)
-  - [**Interfaces (All)**](#Interfaces%20(All))
-  - [**Interfaces (CAN)**](#Interfaces%20(CAN))
-  - [**Interfaces (FlexRay)**](#Interfaces%20(FlexRay))
-  - [**Interfaces (LIN)**](#Interfaces%20(LIN))
-  - [**Interfaces (Ethernet)**](#Interfaces%20(Ethernet))
-  - [**Version:Build**](#Version:Build)
-  - [**Version:Major**](#Version:Major)
-  - [**Version:Minor**](#Version:Minor)
-  - [**Version:Phase**](#Version:Phase)
-  - [**Version:Update**](#Version:Update)
+  - [**Devices**](#devices)
+  - [**Interfaces**](#interfaces)
+  - [**Interfaces (All)**](#interfaces-all)
+  - [**Interfaces (CAN)**](#interfaces-can)
+  - [**Interfaces (FlexRay)**](#interfaces-flexray)
+  - [**Interfaces (LIN)**](#interfaces-lin)
+  - [**Interfaces (Ethernet)**](#interfaces-ethernet)
+  - [**Version:Build**](#versionbuild)
+  - [**Version:Major**](#versionmajor)
+  - [**Version:Minor**](#versionminor)
+  - [**Version:Phase**](#versionphase)
+  - [**Version:Update**](#versionupdate)
 # **Interfaces**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -200,8 +200,7 @@ Returns the driver version [Phase] as a u32.
 |nxPhase\_Release|3|
 
 
-|![Note](sgp3dzvn.002.png)|**Note**  The driver's official version always has a phase of Release.|
-| :- | :- |
+**Note**  The driver's official version always has a phase of Release.
 ## **Remarks**
 The driver version is specified in the following format: *[Major].[Minor].[Update][Phase][Build]*.
 

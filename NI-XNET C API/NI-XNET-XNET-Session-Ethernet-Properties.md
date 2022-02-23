@@ -1,13 +1,13 @@
 # XNET Session Ethernet Properties
-  - [**Ethernet:Filtering:Frame Filter**](#Ethernet:Filtering:Frame%20Filter)
-  - [**Ethernet:Number of Frames Received**](#Ethernet:Number%20of%20Frames%20Received)
-  - [**Ethernet:Source MAC Address Auto?**](#Ethernet:Source%20MAC%20Address%20Auto?)
-  - [**Ethernet:Logging:Error?**](#Ethernet:Logging:Error?)
-  - [**Ethernet:Logging:Filepath**](#Ethernet:Logging:Filepath)
-  - [**Ethernet:Logging:Mode**](#Ethernet:Logging:Mode)
-  - [**Ethernet:Logging:Operation**](#Ethernet:Logging:Operation)
-  - [**Ethernet:Logging:MultipleFiles:EnableMultipleFiles**](#Ethernet:Logging:MultipleFiles:EnableMultipleFiles)
-  - [**Ethernet:Logging:MultipleFiles:FileSizeThreshold**](#Ethernet:Logging:MultipleFiles:FileSizeThreshold)
+  - [**Ethernet:Filtering:Frame Filter**](#ethernetfilteringframe-filter)
+  - [**Ethernet:Number of Frames Received**](#ethernetnumber-of-frames-received)
+  - [**Ethernet:Source MAC Address Auto?**](#ethernetsource-mac-address-auto)
+  - [**Ethernet:Logging:Error?**](#ethernetloggingerror)
+  - [**Ethernet:Logging:Filepath**](#ethernetloggingfilepath)
+  - [**Ethernet:Logging:Mode**](#ethernetloggingmode)
+  - [**Ethernet:Logging:Operation**](#ethernetloggingoperation)
+  - [**Ethernet:Logging:MultipleFiles:EnableMultipleFiles**](#ethernetloggingmultiplefilesenablemultiplefiles)
+  - [**Ethernet:Logging:MultipleFiles:FileSizeThreshold**](#ethernetloggingmultiplefilesfilesizethreshold)
 # **Ethernet:Filtering:Frame Filter**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -120,8 +120,7 @@ nxPropSession\_EnetLogFileSizeThreshold
 ## **Description**
 Threshold, specified in bytes, above which a new log file will be created if the value of the EnableMultipleFiles property is True. FileSizeThreshold is ignored if the EnableMultipleFiles property is False.
 
-**Note**  If the value of EnableMultipleFiles is True, the FileSizeThreshold must be greater than 0.|
-| :- | :- |
+**Note**  If the value of EnableMultipleFiles is True, the FileSizeThreshold must be greater than 0.
 
 # **Ethernet:Number of Frames Received**
 
