@@ -490,7 +490,6 @@ Use "user<*n*>" as the selector string to read results from this function.
 |6 |12 Mbps, 24 Mbps, and 48 Mbps for channel bandwidths of 5 MHz, 10 MHz, and 20 MHz, respectively. |
 |7 |13.5 Mbps, 27 Mbps, and 54 Mbps for channel bandwidths of 5 MHz, 10 MHz, and 20 MHz, respectively. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -654,7 +653,6 @@ Fetches the HE-LTF or EHT-LTF size for 802.11ax or 802.11be, respectively.
 |FMXWLAN\_VAL\_OFDM\_LTF\_SIZE\_2X (1) |The HE-LTF or EHT-LTF size is 2x. |
 |FMXWLAN\_VAL\_OFDM\_LTF\_SIZE\_1X (2) |The HE-LTF or EHT-LTF size is 1x. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -690,7 +688,6 @@ Fetches the L-SIG parity check status.
 |RFMXWLAN\_VAL\_OFDMMODACC\_L\_SIG\_PARITY\_CHECK\_STATUS\_FAIL (0) |Returns that the parity check failed. |
 |RFMXWLAN\_VAL\_OFDMMODACC\_L\_SIG\_PARITY\_CHECK\_STATUS\_PASS (1) |Returns that the parity check passed. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -726,7 +723,6 @@ Fetches the SIG CRC Status.
 |RFMXWLAN\_VAL\_OFDMMODACC\_SIG\_CRC\_STATUS\_FAIL (0) |Returns that the SIG CRC failed. |
 |RFMXWLAN\_VAL\_OFDMMODACC\_SIG\_CRC\_STATUS\_PASS (1) |Returns that the SIG CRC passed. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -762,7 +758,6 @@ Fetches the SIG-B CRC Status.
 |RFMXWLAN\_VAL\_OFDMMODACC\_SIG\_B\_CRC\_STATUS\_FAIL (0) |Returns that the SIG-B CRC failed. |
 |RFMXWLAN\_VAL\_OFDMMODACC\_SIG\_B\_CRC\_STATUS\_PASS (1) |Returns that the SIG-B CRC passed. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -797,7 +792,6 @@ Fetches the PLCP service data unit (PSDU) CRC status.
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_PSDU\_CRC\_STATUS\_PASS (1) |Indicates that the PSDU CRC passed. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
