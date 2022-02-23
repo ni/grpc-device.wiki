@@ -126,8 +126,8 @@ If the error description, including the terminating NULL byte, is larger than th
 
 If you want to call this function just to get the required buffer size, you must pass 0 for **errorDescriptionBufferSize** and NULL for the **errorDescription** buffer.
 
-|![](Aspose.Words.5224eae9-566f-4374-aa86-0ca4fda5af0b.001.png)|**Note**  Use the RFmxBT_GetErrorString function if the RFmxBT\_GetError function does not return an error message.|
-| :- | :- |
+**Note**  Use the RFmxBT_GetErrorString function if the RFmxBT\_GetError function does not return an error message.
+
 ## **Parameters**
 
 |*Input*|||
