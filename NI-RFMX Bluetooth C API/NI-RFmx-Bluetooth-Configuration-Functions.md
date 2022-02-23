@@ -797,8 +797,9 @@ Configures the offset channels used for the adjacent channel power (ACP) measure
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |offsetChannelMode|int32|Specifies which offset channels are used for the measurement. |
 
-|RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_SYMMETRIC (0) |Specifies that the offset channels are symmetrically located around the reference channel. The number of offsets on either side of the reference channel is specified by the RFMXBT_ATTR_ACP_NUMBER_OF_OFFSETS attribute specifies the frequency of the reference channel, expressed in Hz.|
+|Possible Values of offsetChannelMode:||
 | :- | :- |
+|**RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_SYMMETRIC (0)** |**Specifies that the offset channels are symmetrically located around the reference channel. The number of offsets on either side of the reference channel is specified by the RFMXBT_ATTR_ACP_NUMBER_OF_OFFSETS attribute specifies the frequency of the reference channel, expressed in Hz.**|
 |RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_INBAND (1) |Specifies that the measurement is performed over all the channels as specified by the standard. For BR and EDR packets, 79 channels starting from 2.402GHz to 2.48GHz are used for the measurement. For LE packets, 81 channels starting from 2.401GHz to 2.481GHz are used for the measurement. In In-band mode, the RFMX\_ATTR\_CENTER\_FREQUENCY attribute specifies the frequency of acquisition which must be equal to 2.441GHz. Configure the RFMXBT_ATTR_CHANNEL_NUMBER attribute to specify the frequency of the reference channel.|
 
 ## **Return Value**
