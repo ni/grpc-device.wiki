@@ -40,9 +40,7 @@
     - [**RFmxWLAN\_OFDMModAccClearNoiseCalibrationDatabase**](#RFmxWLAN_OFDMModAccClearNoiseCalibrationDatabase)
     - [**RFmxWLAN\_OFDMModAccValidateCalibrationData**](#RFmxWLAN_OFDMModAccValidateCalibrationData)
     - [**RFmxWLAN\_OFDMModAccCfg1ReferenceWaveform**](#RFmxWLAN_OFDMModAccCfg1ReferenceWaveform)
-    - [**RFmxWLAN\_OFDMModAccCfg1ReferenceWaveformSplit**](#RFmxWLAN_OFDMModAccCfg1ReferenceWaveformSplit)
     - [**RFmxWLAN\_OFDMModAccCfgNReferenceWaveforms**](#RFmxWLAN_OFDMModAccCfgNReferenceWaveforms)
-    - [**RFmxWLAN\_OFDMModAccCfgNReferenceWaveformsSplit**](#RFmxWLAN_OFDMModAccCfgNReferenceWaveformsSplit)
     - [**RFmxWLAN\_OFDMModAccAutoLevel**](#RFmxWLAN_OFDMModAccAutoLevel)
   - [**SEM**](#sem-configuration)
     - [**RFmxWLAN\_SEMCfgAveraging**](#RFmxWLAN_SEMCfgAveraging)
@@ -1212,37 +1210,6 @@ Configures the reference waveform for a SISO measurement when you set the RFMXWL
 |Negative Values|Errors|
 
 
-
-# **RFmxWLAN\_OFDMModAccCfg1ReferenceWaveformSplit**
-int32 \_\_stdcall RFmxWLAN\_OFDMModAccCfg1ReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0, float64 dx, float32 I[], float32 Q[], int32 arraySize);
-## **Purpose**
-Configures the reference waveform for a SISO measurement when you set the RFMXWLAN_ATTR_OFDMMODACC_EVM_REFERENCE_DATA_SYMBOLS_MODE attribute to RFMXWLAN\_VAL\_OFDMMODACC\_EVM\_REFERENCE\_DATA\_SYMBOLS\_MODE\_REFERENCE\_WAVEFORM. 
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxWLAN_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxWLAN_BuildSignalString function to build the selector string.|
-|x0|float64|Specifies the starting time of the reference waveform. This value is expressed in seconds.|
-|dx|float64|Specifies the sampling interval of the reference waveform. This value is expressed in seconds.|
-|I|float32[]|Specifies an imaginary part of an array of waveform samples of the reference waveform.|
-|Q|float32[]|Specifies the real part of an array of waveform samples of the reference waveform.|
-|arraySize|int32|Specifies the size of the array.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxWLAN_GetError function.<br><br>The general meaning of the status code is as follows:|
-
-|**Value**|**Meaning**|
-| :-: | :-: |
-|0|Success|
-|Positive Values|Warnings|
-|Negative Values|Errors|
-
-
-
 # **RFmxWLAN\_OFDMModAccCfgNReferenceWaveforms**
 int32 \_\_stdcall RFmxWLAN\_OFDMModAccCfgNReferenceWaveforms (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0[], float64 dx[], NIComplexSingle referenceWaveform[], int32 referenceWaveformSize[], int32 arraySize);
 ## **Purpose**
@@ -1270,38 +1237,6 @@ Configures the reference waveform array for a MIMO measurement when you set the 
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-
-
-# **RFmxWLAN\_OFDMModAccCfgNReferenceWaveformsSplit**
-int32 \_\_stdcall RFmxWLAN\_OFDMModAccCfgNReferenceWaveformsSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0[], float64 dx[], float32 I[], float32 Q[], int32 referenceWaveformSize[], int32 arraySize);
-## **Purpose**
-Configures the reference waveform array for a MIMO measurement when you set the RFMXWLAN_ATTR_OFDMMODACC_EVM_REFERENCE_DATA_SYMBOLS_MODE attribute to RFMXWLAN\_VAL\_OFDMMODACC\_EVM\_REFERENCE\_DATA\_SYMBOLS\_MODE\_REFERENCE\_WAVEFORM. 
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxWLAN_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxWLAN_BuildSignalString function to build the selector string.|
-|x0|float64[]|Specifies the starting time of the reference waveform. This value is expressed in seconds. |
-|dx|float64[]|Specifies the sampling interval of the reference waveform. This value is expressed in seconds. |
-|referenceWaveform|NIComplexSingle[]|Specifies an imaginary part of an array of waveform samples of the reference waveform. |
-|referenceWaveform|NIComplexSingle[]|Specifies the real part of an array of waveform samples of the reference waveform. |
-|referenceWaveformSize|int32[]|Specifies the size of reference waveform.|
-|arraySize|int32|Specifies the size of the array.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxWLAN_GetError function.<br><br>The general meaning of the status code is as follows:|
-
-|**Value**|**Meaning**|
-| :-: | :-: |
-|0|Success|
-|Positive Values|Warnings|
-|Negative Values|Errors|
-
 
 
 # **RFmxWLAN\_OFDMModAccAutoLevel**
