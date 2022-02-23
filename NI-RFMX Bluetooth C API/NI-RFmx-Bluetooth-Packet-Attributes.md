@@ -19,10 +19,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies the type of the Bluetooth packet to be measured.<br><br>In this document, packet type is sometimes referred to by the Bluetooth physical layer (PHY) it belongs to. Supported Bluetooth physical layers are basic rate (BR), enhanced data rate (EDR) and low energy (LE).<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_PACKET\_TYPE\_DH1.<br><br>Get Function: RFmxBT\_GetPacketType<br>Set Function: RFmxBT\_SetPacketType|
-|**Values:**||
 
-|RFMXBT\_VAL\_PACKET\_TYPE\_DH1 (0)|Specifies that the packet type is DH1. The packet belongs to BR PHY. Refer to sections 6.5.1.5 and 6.5.4.2, Part B, Volume 2 of the Bluetooth Core Specification v5.1 for more information about this packet. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_PACKET\_TYPE\_DH1 (0)**|**Specifies that the packet type is DH1. The packet belongs to BR PHY. Refer to sections 6.5.1.5 and 6.5.4.2, Part B, Volume 2 of the Bluetooth Core Specification v5.1 for more information about this packet.** |
 |RFMXBT\_VAL\_PACKET\_TYPE\_DH3 (1)|Specifies that the packet type is DH3. The packet belongs to BR PHY. Refer to section 6.5.4.4, Part B, Volume 2 of the Bluetooth Core Specification v5.1 for more information about this packet. |
 |RFMXBT\_VAL\_PACKET\_TYPE\_DH5 (2)|Specifies that the packet type is DH5. The packet belongs to BR PHY. Refer to section 6.5.4.6, Part B, Volume 2 of the Bluetooth Core Specification v5.1 for more information about this packet. |
 |RFMXBT\_VAL\_PACKET\_TYPE\_DM1 (3)|Specifies that the packet type is DM1. The packet belongs to BR PHY. Refer to sections 6.5.1.5 and 6.5.4.1, Part B, Volume 2 of the Bluetooth Core Specification v5.1 for more information about this packet. |
@@ -74,10 +74,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies the bit pattern present in the payload of the packet. This value is used to determine the set of ModAcc measurements to be performed.<br><br>Refer to the Payload Bit Pattern property that lists the measurements that are applicable for different payload bit patterns. <br><br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_STANDARD\_DEFINED.<br><br>Get Function: RFmxBT\_GetPayloadBitPattern<br>Set Function: RFmxBT\_SetPayloadBitPattern|
-|**Values:**||
 
-|RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_STANDARD\_DEFINED (0)|Specifies that the payload bit pattern is Standard Defined. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_STANDARD\_DEFINED (0)**|**Specifies that the payload bit pattern is Standard Defined.** |
 |RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_11110000 (1)|Specifies that the payload bit pattern is 11110000. |
 |RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_10101010 (2)|Specifies that the payload bit pattern is 10101010. |
 
@@ -89,10 +89,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies the payload length mode of the signal to be measured. The payload length mode and Payload Length attributes decide the length of the payload to be used for measurement.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO.<br><br>Get Function: RFmxBT\_GetPayloadLengthMode<br>Set Function: RFmxBT\_SetPayloadLengthMode|
-|**Values:**||
 
-|RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_MANUAL (0)|Enables the value specified by the Payload Length attribute. The acquisition and measurement durations will be decided based on this value. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_MANUAL (0)**|**Enables the value specified by the Payload Length attribute. The acquisition and measurement durations will be decided based on this value.** |
 |RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO (1)|Enables the standard defined maximum payload length for the selected packet type. If this attribute is set to Auto, the maximum standard defined payload length for the selected Packet Type is chosen. For LE, the maximum payload length that a device under test(DUT) can generate varies from 37 to 255 bytes. When you set the payload length mode for the LE packet type to Auto, RFmx chooses 37 bytes as the payload length. |
 
 
@@ -113,10 +113,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies the mode of direction finding.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_DISABLED.<br><br>Get Function: RFmxBT\_GetDirectionFindingMode<br>Set Function: RFmxBT\_SetDirectionFindingMode|
-|**Values:**||
 
-|RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_DISABLED (0)|Specifies that the LE packet does not have fields required for direction finding. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_DISABLED (0)**|**Specifies that the LE packet does not have fields required for direction finding.** |
 |RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_ARRIVAL (1)|Specifies that the LE packets uses the Angle of Arrival method of direction finding. |
 |RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_DEPARTURE (2)|Specifies that the LE packets uses the Angle of Departure method of direction finding. |
 
