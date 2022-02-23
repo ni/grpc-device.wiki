@@ -339,33 +339,28 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |IQPowerEdgeSource|char[]|Specifies the channel from which the device monitors the trigger. The default of this attribute is hardware dependent. |
 |IQPowerEdgeSlope|int32|Specifies whether the device asserts the trigger when the signal power is rising or when it is falling. The device asserts the trigger when the signal power exceeds the specified level with the slope you specify. |
-
-|RFMXBT\_VAL\_IQ\_POWER\_EDGE\_RISING\_SLOPE (0) |The trigger asserts when the signal power is rising.|
-| :- | :- |
-|RFMXBT\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE (1) |The trigger asserts when the signal power is falling.|
-
-||||
-| :- | :- | :- |
 |IQPowerEdgeLevel|float64|Specifies the power level at which the device triggers. This value is expressed in dB when you set the **IQPowerEdgeLevelType** parameter to RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_RELATIVE; and is expressed in dBm when you set the **IQPowerEdgeLevelType** parameter to RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE. The device asserts the trigger when the signal exceeds the level specified by the value of this parameter, taking into consideration the specified slope. The default of this attribute is hardware dependent. |
 |triggerDelay|float64|Specifies the trigger delay time, in seconds. |
 |triggerMinQuietTimeMode|int32|Specifies whether the measurement computes the minimum quiet time used for triggering. |
-
-|RFMXBT\_VAL\_TRIGGER\_MINIMUM\_QUIET\_TIME\_MODE\_MANUAL (0)|The minimum quiet time used for triggering is the value of the **triggerMinQuietTimeDuration** parameter.|
-| :- | :- |
-|RFMXBT\_VAL\_TRIGGER\_MINIMUM\_QUIET\_TIME\_MODE\_AUTO (1)|The measurement computes the minimum quiet time used for triggering. |
-
-||||
-| :- | :- | :- |
 |triggerMinQuietTimeDuration|float64|Specifies the duration, in seconds, for which the signal must be quiet before the signal analyzer arms the I/Q Power Edge trigger. If you set the **IQPowerEdgeSlope** parameter to RFMXBT\_VAL\_IQ\_POWER\_EDGE\_RISING\_SLOPE, the signal is quiet when it is below the trigger level. If you set the **IQPowerEdgeSlope** parameter to RFMXBT\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE, the signal is quiet when it is above the trigger level. |
 |IQPowerEdgeLevelType|int32|Specifies the reference for the **IQPowerEdgeLevel** parameter. |
+|enableTrigger|int32|Specifies whether to enable the trigger. |
 
-|RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_RELATIVE (0) |The **IQPowerEdgeLevel** parameter is relative to the value of the RFMXBT_ATTR_REFERENCE_LEVEL attribute.|
+|Possible Values of IQPowerEdgeSlope:||
 | :- | :- |
+|**RFMXBT\_VAL\_IQ\_POWER\_EDGE\_RISING\_SLOPE (0)** |**The trigger asserts when the signal power is rising.**|
+|RFMXBT\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE (1) |The trigger asserts when the signal power is falling.|
+
+|Possible Values of triggerMinQuietTimeMode:||
+| :- | :- |
+|**RFMXBT\_VAL\_TRIGGER\_MINIMUM\_QUIET\_TIME\_MODE\_MANUAL (0)**|**The minimum quiet time used for triggering is the value of the **triggerMinQuietTimeDuration** parameter.**|
+|RFMXBT\_VAL\_TRIGGER\_MINIMUM\_QUIET\_TIME\_MODE\_AUTO (1)|The measurement computes the minimum quiet time used for triggering. |
+
+|Possible Values of IQPowerEdgeLevelType:||
+| :- | :- |
+|**RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_RELATIVE (0)** |**The **IQPowerEdgeLevel** parameter is relative to the value of the RFMXBT_ATTR_REFERENCE_LEVEL attribute.**|
 |RFMXBT\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE (1) |The **IQPowerEdgeLevel** parameter specifies the absolute power.|
 
-||||
-| :- | :- | :- |
-|enableTrigger|int32|Specifies whether to enable the trigger. |
 ## **Return Value**
 
 |Name|Type|Description|
