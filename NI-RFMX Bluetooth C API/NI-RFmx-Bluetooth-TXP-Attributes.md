@@ -34,10 +34,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies the type of synchronization used for detecting the start of packet in the transmit power (TXP) measurement.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE.<br><br>Get Function: RFmxBT\_TXPGetBurstSynchronizationType<br>Set Function: RFmxBT\_TXPSetBurstSynchronizationType|
-|**Values:**||
 
-|RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0)|Specifies that the measurement does not perform synchronization to detect the start of the packet. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0)**|**Specifies that the measurement does not perform synchronization to detect the start of the packet.** |
 |RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1)|Specifies that the measurement uses the preamble field to detect the start of the packet. |
 |RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2)|Specifies that the measurement uses sync word for the BR/EDR packets and access address for LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT\_ATTR\_BD\_ADDRESS\_LAP attribute. |
 
@@ -51,10 +51,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies whether to enable averaging for the transmit power (TxP) measurements.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_FALSE.<br><br>Get Function: RFmxBT\_TXPGetAveragingEnabled<br>Set Function: RFmxBT\_TXPSetAveragingEnabled|
-|**Values:**||
 
-|RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_FALSE (0)|The measurement is performed on a single acquisition. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_FALSE (0)**|**The measurement is performed on a single acquisition.** |
 |RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the RFMXBT\_ATTR\_TXP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the TXP measurement is averaged. |
 
 
