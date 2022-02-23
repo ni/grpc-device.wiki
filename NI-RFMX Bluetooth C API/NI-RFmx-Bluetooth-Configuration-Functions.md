@@ -700,8 +700,9 @@ Configures the burst synchronization type for ModAcc measurement.
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |burstSynchronizationType|int32|Specifies the type of synchronization used for detecting the start of packet in the measurement. |
 
-|RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0) |Specifies that the measurement does not perform synchronization to detect the start of the packet.|
+|Possible Values of burstSynchronizationType:||
 | :- | :- |
+|**RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0)** |**Specifies that the measurement does not perform synchronization to detect the start of the packet.**|
 |RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1) |Specifies that the measurement uses the preamble field to detect the start of the EDR packet.|
 |RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2) |Specifies that the measurement uses sync word for the BR/EDR packets and access address for the LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT_ATTR_BD_ADDRESS_LAP attribute.|
 
