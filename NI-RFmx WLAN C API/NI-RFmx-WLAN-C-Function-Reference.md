@@ -1,3 +1,8 @@
+
+### gRPC API differences from C API
+- [NI RFmx WLAN API Differences](NI-RFmx-WLAN-API-Differences)
+
+## C API Functions
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Functions)
   - [RFmxWLAN\_Initialize](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Functions#RFmxWLAN_Initialize)
   - [RFmxWLAN\_SelectMeasurements](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Functions#RFmxWLAN_SelectMeasurements)
@@ -250,6 +255,7 @@
   - [RFmxWLAN\_GetAllNamedResultNames](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Advanced-Functions#RFmxWLAN_GetAllNamedResultNames)
   - [RFmxWLAN\_ClearNamedResult](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Advanced-Functions#RFmxWLAN_ClearNamedResult)
   - [RFmxWLAN\_ClearAllNamedResults](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Advanced-Functions#RFmxWLAN_ClearAllNamedResults)
+## C API Attributes
 - [General Attributes](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Attributes)
   - [RFMXWLAN\_ATTR\_SELECTED\_PORTS](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Attributes#RFMXWLAN_ATTR_SELECTED_PORTS)
   - [RFMXWLAN\_ATTR\_CENTER\_FREQUENCY](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Attributes#RFMXWLAN_ATTR_CENTER_FREQUENCY)

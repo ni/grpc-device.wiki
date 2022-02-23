@@ -267,6 +267,7 @@
                 <details>
                         <summary><a href="NI-RFmx-WLAN-C-Function-Reference">NI-RFmx WLAN</a></summary>
                         <ul>
+								<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-API-Differences">gRPC API Differences From C API</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-General-Functions">General Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions">Configuration Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
