@@ -509,13 +509,13 @@ Configures the bit pattern present in theÂ payloadÂ of the packet.
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |payloadBitPattern|int32|Specifies the bit pattern present in the payload of the packet. This value is used to determine the set of ModAcc measurements to be performed. |
 
-|RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_STANDARD\_DEFINED (0) |Specifies that the payload bit pattern is **standardDefined**.|
+|Possible Values of payloadBitPattern:||
 | :- | :- |
+|**RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_STANDARD\_DEFINED (0)** |**Specifies that the payload bit pattern is **standardDefined**.**|
 |RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_11110000 (1) |Specifies that the payload bit pattern is **11110000**.|
 |RFMXBT\_VAL\_PAYLOAD\_BIT\_PATTERN\_10101010 (2) |Specifies that the payload bit pattern is **10101010**.|
 
-|||The following table shows the measurements applicable for different payload bit patterns: |
-| :- | :- | :- |
+The following table shows the measurements applicable for different payload bit patterns:
 
 |**Bluetooth PHY**|**Data Rate**|**Standard**|**11110000**|**10101010**|
 | :-: | :-: | :-: | :-: | :-: |
@@ -525,8 +525,7 @@ Configures the bit pattern present in theÂ payloadÂ of the packet.
 |LE|2 Mbps|Error|df1 and LE frequency errors on the constant tone extension (CTE) field within the direction finding packets.|df2 and LE frequency error|
 |LE|125 kbps|df1 and LE frequency errors (The measurement considers 11111111 as payload pattern)|Error|Error|
 
-|||Note: ModAcc measurement cannot be enabled for LE 500 kbps packets. The default value is Standard Defined.|
-| :- | :- | :- |
+**Note:** ModAcc measurement cannot be enabled for LE 500 kbps packets. The default value is Standard Defined.
 ## **Return Value**
 
 |Name|Type|Description|
