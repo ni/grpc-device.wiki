@@ -288,9 +288,13 @@ Configures the device to wait for a digital edge trigger and then marks a refere
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |digitalEdgeSource|char[]|Specifies the source terminal for the digital edge trigger. The default of this attribute is hardware dependent.|
+|digitalEdge|int32|Specifies the trigger edge to detect. |
+|triggerDelay|float64|Specifies the trigger delay time, in seconds. |
+|enableTrigger|int32|Specifies whether to enable the trigger. |
 
-|RFMXBT\_VAL\_PFI0\_STR (PFI0) |The trigger is received on PFI 0.|
+|Possible Values of digitalEdgeSource:||
 | :- | :- |
+|**RFMXBT\_VAL\_PFI0\_STR (PFI0)** |**The trigger is received on PFI 0.**|
 |RFMXBT\_VAL\_PFI1\_STR (PFI1) |The trigger is received on PFI 1.|
 |RFMXBT\_VAL\_PXI\_TRIG0\_STR (PXI\_Trig0) |The trigger is received on PXI trigger line 0.|
 |RFMXBT\_VAL\_PXI\_TRIG1\_STR (PXI\_Trig1) |The trigger is received on PXI trigger line 1.|
@@ -304,18 +308,11 @@ Configures the device to wait for a digital edge trigger and then marks a refere
 |RFMXBT\_VAL\_PXIE\_DSTARB\_STR (PXI\_STAR) |The trigger is received on the PXIe DStar B trigger line. |
 |RFMXBT\_VAL\_TIMER\_EVENT\_STR (PXI\_STAR) |The trigger is received from the timer event.|
 
-||||
-| :- | :- | :- |
-|digitalEdge|int32|Specifies the trigger edge to detect. |
-
-|RFMXBT\_VAL\_DIGITAL\_EDGE\_RISING\_EDGE (0) |The trigger asserts on the rising edge of the signal.|
+|Possible Values of digitalEdge:||
 | :- | :- |
+|**RFMXBT\_VAL\_DIGITAL\_EDGE\_RISING\_EDGE (0)** |**The trigger asserts on the rising edge of the signal.**|
 |RFMXBT\_VAL\_DIGITAL\_EDGE\_FALLING\_EDGE (1) |The trigger asserts on the falling edge of the signal.|
 
-||||
-| :- | :- | :- |
-|triggerDelay|float64|Specifies the trigger delay time, in seconds. |
-|enableTrigger|int32|Specifies whether to enable the trigger. |
 ## **Return Value**
 
 |Name|Type|Description|
