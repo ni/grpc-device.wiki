@@ -852,14 +852,13 @@ Configures averaging for the 20dBBandwidth measurement.
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |averagingEnabled|int32|Specifies whether to enable averaging for 20dBBandwidth measurement. |
+|averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXBT\_VAL\_20DB\_BANDWIDTH\_AVERAGING\_ENABLED\_TRUE. |
 
-|RFMXBT\_VAL\_20DB\_BANDWIDTH\_AVERAGING\_ENABLED\_FALSE (0) |The measurement is performed on a single acquisition.|
+|Possible Values of averagingEnabled:||
 | :- | :- |
+|**RFMXBT\_VAL\_20DB\_BANDWIDTH\_AVERAGING\_ENABLED\_FALSE (0)** |**The measurement is performed on a single acquisition.**|
 |RFMXBT\_VAL\_20DB\_BANDWIDTH\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the **averagingCount** parameter as the number of acquisitions over which the 20dBBandwidth measurement is averaged.|
 
-||||
-| :- | :- | :- |
-|averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXBT\_VAL\_20DB\_BANDWIDTH\_AVERAGING\_ENABLED\_TRUE. |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -887,14 +886,13 @@ Configures averaging for the transmit power (TXP) measurement.
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |averagingEnabled|int32|Specifies whether to enable averaging for the TXP measurement. |
+|averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE. |
 
-|RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_FALSE (0) |The measurement is performed on a single acquisition.|
+|Possible Values of averagingEnabled:||
 | :- | :- |
+|**RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_FALSE (0)** |**The measurement is performed on a single acquisition.**|
 |RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the **averagingCount** parameter as the number of acquisitions over which the TXP measurement is averaged.|
 
-||||
-| :- | :- | :- |
-|averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXBT\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE. |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -921,8 +919,9 @@ Configures the type of synchronization used for detecting the start of the packe
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |burstSynchronizationType|int32|Specifies the type of synchronization used for detecting the start of packet in the measurement. |
 
-|RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0) |Specifies that the measurement does not perform synchronization to detect the start of the packet.|
+|Possible Values of burstSynchronizationType:||
 | :- | :- |
+|**RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0)** |**Specifies that the measurement does not perform synchronization to detect the start of the packet.**|
 |RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1) |Specifies that the measurement uses the preamble field to detect the start of the EDR packet.|
 |RFMXBT\_VAL\_TXP\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2) |Specifies that the measurement uses sync word for the BR/EDR packets and access address for the LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT_ATTR_BD_ADDRESS_LAP attribute.|
 
