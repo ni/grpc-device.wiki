@@ -438,8 +438,9 @@ Configures the type of Bluetooth packet to be measured.
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |packetType|int32|Specifies the type of Bluetooth packet to be measured. In this document, packet type is sometimes referred to by the Bluetooth physical layer (PHY) it belongs to. Supported Bluetooth physical layers are basic rate (BR), enhanced data rate (EDR) and low energy (LE).|
 
-|RFMXBT\_VAL\_PACKET\_TYPE\_DH1 (0) |Specifies that the packet type is DH1. The packet belongs to BR PHY. Refer to sections 6.5.1.5 and 6.5.4.2, Part B, Volume 2 of the *Bluetooth Core Specification v5.1* for more information about this packet.|
+|Possible Values of packetType:||
 | :- | :- |
+|**RFMXBT\_VAL\_PACKET\_TYPE\_DH1 (0)** |**Specifies that the packet type is DH1. The packet belongs to BR PHY. Refer to sections 6.5.1.5 and 6.5.4.2, Part B, Volume 2 of the *Bluetooth Core Specification v5.1* for more information about this packet.**|
 |RFMXBT\_VAL\_PACKET\_TYPE\_DH3 (1) |Specifies that the packet type is DH3. The packet belongs to BR PHY. Refer to section 6.5.4.4, Part B, Volume 2 of the *Bluetooth Core Specification v5.1* for more information about this packet.|
 |RFMXBT\_VAL\_PACKET\_TYPE\_DH5 (2) |Specifies that the packet type is DH5. The packet belongs to BR PHY. Refer to section 6.5.4.6, Part B, Volume 2 of the *Bluetooth Core Specification v5.1* for more information about this packet. |
 |RFMXBT\_VAL\_PACKET\_TYPE\_DM1 (3) |Specifies that the packet type is DM1. The packet belongs to BR PHY. Refer to sections 6.5.1.5 and 6.5.4.1, Part B, Volume 2 of the *Bluetooth Core Specification v5.1* for more information about this packet. |
