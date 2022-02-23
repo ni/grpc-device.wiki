@@ -668,14 +668,13 @@ Configures averaging for the ModAcc measurement.
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |averagingEnabled|int32|Specifies whether to enable averaging for the ModAcc measurement. |
+|averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_TRUE. |
 
-|RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_FALSE (0) |The measurement is performed on a single acquisition.|
+|Possible Values of averagingEnabled:||
 | :- | :- |
+|**RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_FALSE (0)** |**The measurement is performed on a single acquisition.**|
 |RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the **averagingCount** parameter as the number of acquisitions over which the ModAcc measurement is averaged.|
 
-||||
-| :- | :- | :- |
-|averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_TRUE. |
 ## **Return Value**
 
 |Name|Type|Description|
