@@ -282,6 +282,7 @@ Spectral measurements are sometimes implemented with multiple acquisitions and t
 |RFMXWLAN\_VAL\_PXIE\_DSTARB\_STR (PXIe\_DStarB) |The trigger is received on the PXIe DStar B trigger line. |
 |RFMXWLAN\_VAL\_TIMER\_EVENT\_STR (TimerEvent) |The trigger is received from the timer event. |
 
+||||
 | :- | :- | :- |
 |digitalEdge|int32|Specifies the active edge for the trigger. This parameter is used only when you set the RFMXWLAN\_ATTR\_TRIGGER\_TYPE attribute to RFMXWLAN\_VAL\_TRIGGER\_TYPE\_DIGITAL\_EDGE. |
 
@@ -289,6 +290,7 @@ Spectral measurements are sometimes implemented with multiple acquisitions and t
 | :- | :- |
 |RFMXWLAN\_VAL\_DIGITAL\_EDGE\_FALLING\_EDGE (1) |The trigger asserts on the falling edge of the signal.|
 
+||||
 | :- | :- | :- |
 |triggerDelay|float64|Specifies the trigger delay time. This value is expressed in seconds. |
 |enableTrigger|int32|Specifies whether to enable the trigger. |
@@ -326,6 +328,7 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 | :- | :- |
 |RFMXWLAN\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE (1) |The trigger asserts when the signal power is falling.|
 
+||||
 | :- | :- | :- |
 |IQPowerEdgeLevel|float64|Specifies the power level at which the device triggers. This value is expressed in dB when you set the **IQPowerEdgeLevelType** parameter to RFMXWLAN\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_RELATIVE and is expressed in dBm when you set the **IQPowerEdgeLevelType** parameter to RFMXWLAN\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE. <br>The device asserts the trigger when the signal exceeds the level specified by the value of this attribute, taking into consideration the specified slope. This attribute is used only when you set the RFMXWLAN_ATTR_TRIGGER_TYPE attribute to RFMXWLAN\_VAL\_TRIGGER\_TYPE\_IQ\_POWER\_EDGE|
 |triggerDelay|float64|Specifies the trigger delay time. This value is expressed in seconds. |
@@ -337,6 +340,7 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 | :- | :- |
 |RFMXWLAN\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE (1) |The IQ Power Edge Level attribute specifies the absolute power.|
 
+||||
 | :- | :- | :- |
 |enableTrigger|int32|Specifies whether to enable the trigger. |
 ## **Return Value**
@@ -431,7 +435,6 @@ Configures the IEEE 802.11 standard for the signal under analysis.
 |RFMXWLAN\_VAL\_STANDARD\_802\_11\_AX (6) |Corresponds to the OFDM based PPDU formats as defined in *IEEE Standard P802.11ax/D8.0*.|
 |RFMXWLAN\_VAL\_STANDARD\_802\_11\_BE (7) |Corresponds to the OFDM based PPDU formats as defined in *IEEE Standard P802.11be/D1.3*.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -520,6 +523,7 @@ Configures averaging for the measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_DSSSMODACC\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the **averagingCount** parameter as the number of acquisitions over which the results are averaged.|
 
+||||
 | :- | :- | :- |
 |averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXWLAN\_VAL\_DSSSMODACC\_AVERAGING\_ENABLED\_TRUE. |
 ## **Return Value**
@@ -553,7 +557,6 @@ Configures EVM unit for the measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_DSSSMODACC\_EVM\_UNIT\_DB (1) |EVM results are returned as a percentage.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -585,6 +588,7 @@ Configures the **acquisitionLength** parameter and the **acquisitionLengthMode**
 | :- | :- |
 |RFMXWLAN\_VAL\_DSSSMODACC\_ACQUISITION\_LENGTH\_MODE\_AUTO (1) |Computes the acquisition length based on the RFMXWLAN_ATTR_DSSSMODACC_MEASUREMENT_OFFSET attribute and the RFMXWLAN_ATTR_DSSSMODACC_MAXIMUM_MEASUREMENT_LENGTH attribute. |
 
+||||
 | :- | :- | :- |
 |acquisitionLength|float64|Specifies the length of the waveform to be acquired for the DSSSModAcc measurement when you set the **acquisitionLengthMode** parameter to RFMXWLAN\_VAL\_DSSSMODACC\_ACQUISITION\_LENGTH\_MODE\_MANUAL. This value is expressed in seconds. |
 ## **Return Value**
@@ -645,7 +649,6 @@ Configures whether power measurement is enabled for the DSSSModAcc measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_DSSSMODACC\_POWER\_MEASUREMENT\_ENABLED\_TRUE (1) |Enables power measurement.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -733,6 +736,7 @@ Configures averaging for the measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the value of the **averagingCount** parameter as the number of acquisitions over which the results are averaged.|
 
+||||
 | :- | :- | :- |
 |averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXWLAN\_VAL\_OFDMMODACC\_AVERAGING\_ENABLED\_TRUE. |
 ## **Return Value**
@@ -766,7 +770,6 @@ Configures the measurement mode for the OFDMModAcc measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_MEASUREMENT\_MODE\_CALIBRATE\_NOISE\_FLOOR (1) |The OFDMModAcc measurement measures the noise floor of the instrument across the frequency range of interest determined by the carrier frequency and channel bandwidth. In this mode, the measurement expects that the signal generator to be turned off and checks whether no signal power is detected at the RF In port of the analyzer beyond a certain threshold. All scalar results and traces are invalid in this mode. Even if the instrument noise floor is previously calibrated, the measurement performs all the required acquisitions and overwrites any pre-existing noise floor calibration data. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -798,7 +801,6 @@ Configures EVM unit for the measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_EVM\_UNIT\_DB (1) |EVM results are returned as a percentage.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -830,6 +832,7 @@ Configures the **acquisitionLength** parameter and the **acquisitionLengthMode**
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_ACQUISITION\_LENGTH\_MODE\_AUTO (1) |Computes the acquisition length based on the RFMXWLAN_ATTR_OFDMMODACC_MEASUREMENT_OFFSET and the RFMXWLAN_ATTR_OFDMMODACC_MAXIMUM_MEASUREMENT_LENGTH attributes.|
 
+||||
 | :- | :- | :- |
 |acquisitionLength|float64|Specifies the length of the waveform to be acquired for the OFDMModAcc measurement when you set the **acquisitionLengthMode** parameter to RFMXWLAN\_VAL\_OFDMMODACC\_ACQUISITION\_LENGTH\_MODE\_MANUAL. This value is expressed in seconds. |
 ## **Return Value**
@@ -893,7 +896,6 @@ Configures the frequency error estimation method for the OFDMModAcc measurement.
 |RFMXWLAN\_VAL\_OFDMMODACC\_FREQUENCY\_ERROR\_ESTIMATION\_METHOD\_PREAMBLE\_AND\_PILOTS (3) |The initial short and long training fields, SIGnal fields, and the pilot subcarriers in the DATA field are used.|
 |RFMXWLAN\_VAL\_OFDMMODACC\_FREQUENCY\_ERROR\_ESTIMATION\_METHOD\_PREAMBLE\_PILOTS\_AND\_DATA (4) |The initial short and long training fields, SIGnal fields, and all the subcarriers in the DATA field are used.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -925,7 +927,6 @@ Configures whether the transmitter uses the same reference clock signal for gene
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_COMMON\_CLOCK\_SOURCE\_ENABLED\_TRUE (1) |Specifies that the transmitter uses a common reference clock. The OFDMModAcc measurement derives the symbol clock error from the configured center frequency and carrier frequency error.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -957,7 +958,6 @@ Configures whether to enable pilot-based mean amplitude tracking per OFDM data s
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_AMPLITUDE\_TRACKING\_ENABLED\_TRUE (1) |Amplitude tracking is enabled.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -989,7 +989,6 @@ Configures whether to enable pilot-based common phase error correction per OFDM 
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_PHASE\_TRACKING\_ENABLED\_TRUE (1) |Phase tracking is enabled. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1021,7 +1020,6 @@ Configures whether to enable symbol clock error correction.
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_SYMBOL\_CLOCK\_ERROR\_CORRECTION\_ENABLED\_TRUE (1) |Symbol clock error correction is enabled.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1053,7 +1051,6 @@ Configures the fields in the PPDU used to estimate the channel frequency respons
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_CHANNEL\_ESTIMATION\_TYPE\_REFERENCE\_AND\_DATA (1) |The channel is estimated using long training fields (LTFs) in the preamble, the midamble (if present), and the data field.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1086,7 +1083,6 @@ Configures whether to enable EVM noise compensation for the OFDMModAcc measureme
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1) |Enables instrument noise compensation for EVM results. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1119,6 +1115,7 @@ Specifies whether to optimize analyzerâ€™s dynamic range for the EVM measur
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_OPTIMIZE\_DYNAMIC\_RANGE\_FOR\_EVM\_ENABLED\_TRUE (1) |Specifies that the dynamic range is optimized for EVM measurement. |
 
+||||
 | :- | :- | :- |
 |optimizeDynamicRangeForEVMMargin|float64|Specifies the margin above the reference level you specify when you set the **optimizeDynamicRangeForEVMEnabled** parameter to RFMXWLAN\_VAL\_OFDMMODACC\_OPTIMIZE\_DYNAMIC\_RANGE\_FOR\_EVM\_ENABLED\_TRUE. This value is expressed in dB. When the parameter's value is 0, the dynamic range is optimized. When you set a positive value to the parameter, the dynamic range reduces from the optimized dynamic range. You can use this parameter to avoid ADC and onboard signal processing (OSP) overflows. |
 ## **Return Value**
@@ -1363,6 +1360,7 @@ Configures averaging for the measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the **averagingCount** parameter as the number of acquisitions over which the results are averaged.|
 
+||||
 | :- | :- | :- |
 |averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXWLAN\_VAL\_SEM\_AVERAGING\_ENABLED\_TRUE. |
 |averagingType|int32|Specifies the averaging type for averaging multiple spectrum acquisitions. The averaged spectrum is used for SEM measurement. |
@@ -1374,7 +1372,6 @@ Configures averaging for the measurement.
 |RFMXWLAN\_VAL\_SEM\_AVERAGING\_TYPE\_MAXIMUM (3) |The peak power in the spectrum at each frequency bin is retained from one record to the next.|
 |RFMXWLAN\_VAL\_SEM\_AVERAGING\_TYPE\_MINIMUM (4) |The least power in the spectrum at each frequency bin is retained from one record to the next.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1406,6 +1403,7 @@ Configures the sweep time.
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_SWEEP\_TIME\_AUTO\_TRUE (1) |The sweep time is computed automatically based on the configured standard.|
 
+||||
 | :- | :- | :- |
 |sweepTimeInterval|float64|Specifies the sweep time for the SEM measurement. This value is expressed in seconds. This parameter is ignored when you set the **Sweep Time Auto** parameter to RFMXWLAN\_VAL\_SEM\_SWEEP\_TIME\_AUTO\_FALSE. The default value is 1 ms|
 ## **Return Value**
@@ -1439,6 +1437,7 @@ Configures the frequency range around the center frequency to be acquired for th
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_SPAN\_AUTO\_TRUE (1) |The span is automatically computed based on the configured standard and bandwidth.|
 
+||||
 | :- | :- | :- |
 |span|float64|Specifies the frequency range of the spectrum that is used for the SEM measurement. This value is expressed in Hz. This parameter is applicable only when you set the **spanAuto** parameter to RFMXWLAN\_VAL\_SEM\_SPAN\_AUTO\_FALSE, and the RFMXWLAN_ATTR_SEM_MASK_TYPE attribute to RFMXWLAN\_VAL\_SEM\_MASK\_TYPE\_STANDARD. |
 ## **Return Value**
@@ -1472,7 +1471,6 @@ Configures the mask type for the SEM measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_MASK\_TYPE\_CUSTOM (1) |Mask limits are configured by you.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1535,6 +1533,7 @@ Configures the array of offset start and stop frequencies and specifies whether 
 |RFMXWLAN\_VAL\_SEM\_OFFSET\_SIDEBAND\_POSITIVE (1) |Configures an upper offset segment to the right of the carrier.|
 |RFMXWLAN\_VAL\_SEM\_OFFSET\_SIDEBAND\_BOTH (2) |Configures both negative and positive offset segments.|
 
+||||
 | :- | :- | :- |
 |numberOfElements|int32|Specifies the number of elements in each array.|
 ## **Return Value**
@@ -1598,6 +1597,7 @@ Configures averaging for the measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the **averagingCount** parameter as the number of acquisitions over which the results are averaged.|
 
+||||
 | :- | :- | :- |
 |averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXWLAN\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE. |
 ## **Return Value**
@@ -1657,7 +1657,6 @@ Configures burst detection for the TXP measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_TXP\_BURST\_DETECTION\_ENABLED\_TRUE (1) |Enables burst detection.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1691,6 +1690,7 @@ Configures averaging for the measurement.
 | :- | :- |
 |RFMXWLAN\_VAL\_POWERRAMP\_AVERAGING\_ENABLED\_TRUE (1) |The measurement uses the **averagingCount** parameter as the number of acquisitions over which the results are averaged.|
 
+||||
 | :- | :- | :- |
 |averagingCount|int32|Specifies the number of acquisitions used for averaging when you set the **averagingEnabled** parameter to RFMXWLAN\_VAL\_POWERRAMP\_AVERAGING\_ENABLED\_TRUE. |
 ## **Return Value**
