@@ -54,7 +54,6 @@
     - [RFmxWLAN\_OFDMModAccCfg1ReferenceWaveform](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions#RFmxWLAN_OFDMModAccCfg1ReferenceWaveform)
     - [RFmxWLAN\_OFDMModAccCfg1ReferenceWaveformSplit](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions#RFmxWLAN_OFDMModAccCfg1ReferenceWaveformSplit)
     - [RFmxWLAN\_OFDMModAccCfgNReferenceWaveforms](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions#RFmxWLAN_OFDMModAccCfgNReferenceWaveforms)
-    - [RFmxWLAN\_OFDMModAccCfgNReferenceWaveformsSplit](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions#RFmxWLAN_OFDMModAccCfgNReferenceWaveformsSplit)
     - [RFmxWLAN\_OFDMModAccAutoLevel](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions#RFmxWLAN_OFDMModAccAutoLevel)
   - [SEM](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions#sem-configuration)
     - [RFmxWLAN\_SEMCfgAveraging](https://github.com/ni/grpc-device/wiki/NI-RFmx-WLAN-Configuration-Functions#RFmxWLAN_SEMCfgAveraging)
