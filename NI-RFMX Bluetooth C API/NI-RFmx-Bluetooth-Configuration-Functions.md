@@ -551,14 +551,13 @@ Configures the **payloadLengthMode** and RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUT
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |payloadLengthMode|int32|Specifies the payload length mode of the signal to be measured. The **payloadLengthMode** and RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO parameters decide the length of the payload to be used for measurement. |
+|payloadLength|int32|Specifies the payload length of the signal in bytes. The parameter is applicable only when you set the **payloadLengthMode** parameter to RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_MANUAL. This parameter returns the payload length used for measurement if you set the Payload Length Mode parameter to RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO. |
 
-|RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_MANUAL (0) |Enables the value specified by the **payloadLength** parameter. The acquisition and measurement durations will be decided based on this value.|
+|Possible Values of payloadLengthMode:||
 | :- | :- |
+|**RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_MANUAL (0)** |**Enables the value specified by the **payloadLength** parameter. The acquisition and measurement durations will be decided based on this value.**|
 |RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO (1) |Enables the standard defined maximum payload length for the selected packet type. If this parameter is set to Auto, the maximum standard defined payload length for the selected packet type is chosen. For LE, the maximum payload length that a device under test(DUT) can generate varies from 37 to 255 bytes. When you set the payload length mode for the LE packet type to **auto**, RFmx chooses 37 bytes as the payload length.|
 
-||||
-| :- | :- | :- |
-|payloadLength|int32|Specifies the payload length of the signal in bytes. The parameter is applicable only when you set the **payloadLengthMode** parameter to RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_MANUAL. This parameter returns the payload length used for measurement if you set the Payload Length Mode parameter to RFMXBT\_VAL\_PAYLOAD\_LENGTH\_MODE\_AUTO. |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -608,16 +607,15 @@ Configures the mode of direction finding, length of the constant tone extension 
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Examples:<br>""<br>"signal::sig1"<br>You can use the RFmxBT_BuildSignalString function to build the selector string.|
 |directionFindingMode|int32|Specifies the mode of direction finding. The default value is RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_DISABLED. |
+|CTELength|float64|Specifies the length of the constant tone extension (CTE) field in the generated signal. This value is expressed in seconds. This parameter is applicable only when you set the Direction Finding Mode parameter to either RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_ARRIVAL or RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_DEPARTURE. The default value is 160 microseconds.|
+|CTESlotDuration|float64|Specifies the length of the switching slots and transmit slots in the constant tone extension field in the generated signal.|
 
-|RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_DISABLED (0)|Specifies that the LE packet does not have fields required for direction finding.|
+|Possible Values of directionFindingMode:||
 | :- | :- |
+|**RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_DISABLED (0)**|**Specifies that the LE packet does not have fields required for direction finding.**|
 |RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_ARRIVAL (1)|Specifies the LE packets uses the angle of arrival method of direction finding.|
 |RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_DEPARTURE (2)|Specifies the LE packet uses angle of departure method of direction finding. |
 
-||||
-| :- | :- | :- |
-|CTELength|float64|Specifies the length of the constant tone extension (CTE) field in the generated signal. This value is expressed in seconds. This parameter is applicable only when you set the Direction Finding Mode parameter to either RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_ARRIVAL or RFMXBT\_VAL\_DIRECTION\_FINDING\_MODE\_ANGLE\_OF\_DEPARTURE. The default value is 160 microseconds.|
-|CTESlotDuration|float64|Specifies the length of the switching slots and transmit slots in the constant tone extension field in the generated signal.|
 ## **Return Value**
 
 |Name|Type|Description|
