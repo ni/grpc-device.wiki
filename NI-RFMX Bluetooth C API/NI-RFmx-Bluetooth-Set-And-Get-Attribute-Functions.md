@@ -461,14 +461,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |selectorString|char[]|Specifies the selector string for the attribute being read. Refer to the Selector String (C/CVI) topic for more information about configuring the selector string.|
 |attributeID|int32|Pass the ID of an attribute.|
-|attrVal|uInt64[]|Pass the value to which you want to set the attribute. |
-
-|![](Aspose.Words.5224eae9-566f-4374-aa86-0ca4fda5af0b.001.png)|**Note**  Some of the values might not be valid depending on the current state of the instrument session.|
-| :- | :- |
-
-||||
-| :- | :- | :- |
+|attrVal|uInt64[]|Pass the value to which you want to set the attribute. <br>**Note**  Some of the values might not be valid depending on the current state of the instrument session.|
 |arraySize|int32|Specifies the size of the array.|
+
 ## **Return Value**
 
 |Name|Type|Description|
