@@ -482,6 +482,7 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |![](yjk0azx5.001.png)|**Note**  Some of the values might not be valid depending on the current state of the instrument session.|
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |arraySize|int32|Specifies the size of the array.|
 ## **Return Value**

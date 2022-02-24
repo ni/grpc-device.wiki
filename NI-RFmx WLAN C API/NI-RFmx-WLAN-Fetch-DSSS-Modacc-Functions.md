@@ -102,6 +102,7 @@ Fetches the PPDU information.
 |RFMXWLAN\_VAL\_DSSSMODACC\_DATA\_MODULATION\_FORMAT\_PBCC22MBPS (6) |Indicates that the modulation format is PBCC and the data rate is 22 Mbps.|
 |RFMXWLAN\_VAL\_DSSSMODACC\_DATA\_MODULATION\_FORMAT\_PBCC33MBPS (7) |Indicates that the modulation format is PBCC and the data rate is 33 Mbps.|
 
+||||
 | :- | :- | :- |
 |payloadLength|int32\*|Returns the payload length of the acquired burst. This value is expressed in bytes. |
 |preambleType|int32\*|Returns the detected preamble type. |
@@ -110,6 +111,7 @@ Fetches the PPDU information.
 | :- | :- |
 |RFMXWLAN\_VAL\_DSSSMODACC\_PREAMBLE\_TYPE\_SHORT (1) |Indicates that the PPDU has a short PHY preamble and header.|
 
+||||
 | :- | :- | :- |
 |lockedClocksBit|int32\*|Returns the value of the locked clocks bit in the Long PHY SERVICE field. A value of 1 indicates that the transmit frequency and the symbol clock are derived from the same oscillator. A value of 0 indicates that the transmit frequency and the symbol clock are derived from independent oscillators. |
 |headerCRCStatus|int32\*|Returns whether the header CRC is successfully passed, as defined under section 16.2.3.7 of *IEEE Standard 802.11 2016*. |
@@ -118,6 +120,7 @@ Fetches the PPDU information.
 | :- | :- |
 |RFMXWLAN\_VAL\_DSSSMODACC\_HEADER\_CRC\_STATUS\_PASS (1) |Indicates that the header CRC passed. |
 
+||||
 | :- | :- | :- |
 |PSDUCRCStatus|int32\*|ReturnsÂ whether the PLCP service data unit (PSDU) cyclic redundancy check (CRC) has successfully passed. |
 
@@ -125,7 +128,6 @@ Fetches the PPDU information.
 | :- | :- |
 |RFMXWLAN\_VAL\_DSSSMODACC\_PSDU\_CRC\_STATUS\_PASS (1) |Indicates that the PSDU CRC passed.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|

@@ -65,10 +65,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies the type of synchronization used for detecting the start of packet in ModAcc measurement.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE.<br><br>Get Function: RFmxBT\_ModAccGetBurstSynchronizationType<br>Set Function: RFmxBT\_ModAccSetBurstSynchronizationType|
-|**Values:**||
 
-|RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0)|Specifies that the measurement does not perform synchronization to detect the start of the packet. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0)**|**Specifies that the measurement does not perform synchronization to detect the start of the packet.** |
 |RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1)|Specifies that the measurement uses the preamble field to detect the start of the packet. |
 |RFMXBT\_VAL\_MODACC\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2)|Specifies that the measurement uses sync word for the BR/EDR packets and access address for the LE packets to detect the start of the packet. For BR /EDR packets, the sync word is derived from the RFMXBT\_ATTR\_BD\_ADDRESS\_LAP attribute. |
 
@@ -82,10 +82,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies whether to enable the I/Q origin offset correction for EDR packets. If you set this attribute to RFMXBT\_VAL\_MODACC\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_TRUE, the DEVM results are computed after correcting for the I/Q origin offset.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_MODACC\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_FALSE.<br><br>Get Function: RFmxBT\_ModAccGetIQOriginOffsetCorrectionEnabled<br>Set Function: RFmxBT\_ModAccSetIQOriginOffsetCorrectionEnabled|
-|**Values:**||
 
-|RFMXBT\_VAL\_MODACC\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_FALSE (0)|Disables the I/Q origin offset correction for EDR packets. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_MODACC\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_FALSE (0)**|**Disables the I/Q origin offset correction for EDR packets.** |
 |RFMXBT\_VAL\_MODACC\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_TRUE (1)|Enables the I/Q origin offset correction for EDR packets. |
 
 
@@ -98,10 +98,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies whether to enable averaging for the ModAcc measurements.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_FALSE.<br><br>Get Function: RFmxBT\_ModAccGetAveragingEnabled<br>Set Function: RFmxBT\_ModAccSetAveragingEnabled|
-|**Values:**||
 
-|RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_FALSE (0)|The measurement is performed on a single acquisition. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_FALSE (0)**|**The measurement is performed on a single acquisition.** |
 |RFMXBT\_VAL\_MODACC\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the RFMXBT\_ATTR\_MODACC\_AVERAGING\_COUNT attribute as the number of acquisitions over which the ModAcc measurement is averaged. |
 
 

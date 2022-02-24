@@ -60,31 +60,23 @@
 Blinks LEDs for the XNET interface to identify its physical port in the system.
 ## **Format**
 nxStatus\_t \_NXFUNC nxBlink (
-
-`   `nxSessionRef\_t InterfaceRef,
-
-`   `u32 Modifier);
+nxSessionRef\_t InterfaceRef,
+u32 Modifier);
 ## **Inputs**
-nxSessionRef\_t InterfaceRef
+**nxSessionRef\_t InterfaceRef**: The XNET Interface I/O name. 
 
-The XNET Interface I/O name. 
+**u32 Modifier**: Controls LED blinking:
 
-u32 Modifier
-
-Controls LED blinking:
-
-Disable (0)
-
+Disable (0):
 Disable blinking for identification. This option turns off both LEDs for the port. 
 
-Enable (1)
-
+Enable (1):
 Enable blinking for identification. Both LEDs of the interface's physical port turn on and off. The hardware blinks the LEDs automatically until you disable, so there is no need to call the nxBlink function repetitively.
 
 Both LEDs blink green (not red). The blinking rate is approximately three times per second.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -102,52 +94,42 @@ The LEDs of each port support two states:
 You can use the nxBlink function only in the Identification state. If you call this function while one or more XNET sessions for the interface are open (created), it returns an error, because the port's LEDs are in the In Use state.
 ### **In Use LED State**
 When you create an XNET session for the interface, the LEDs for that physical port transition to the In Use state. If you called the nxBlink function previously to enable blinking for identification, that LED behavior no longer applies. The In Use LED state remains until all XNET sessions are cleared. This typically occurs when the application terminates. The patterns that appear on the LEDs while In Use are documented in LEDs.
+
 # **nxClear**
 ## **Purpose**
 Clears (closes) the XNET session.
 ## **Format**
 nxStatus\_t nxClear (
-
-`   `nxSessionRef\_t SessionRef);
+nxSessionRef\_t SessionRef);
 ## **Inputs**
-nxSessionRef\_t SessionRef
-
-The reference to the session to clear. This session reference is returned from nxCreateSession.
+**nxSessionRef\_t SessionRef**: The reference to the session to clear. This session reference is returned from nxCreateSession.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 This function stops communication for the session and releases all resources the session uses. nxClear internally calls nxStop with normal scope, so if this is the last session using the interface, communication stops.
 
 You typically use nxClear when you need to clear the existing session to create a new session that uses the same objects. For example, if you create a session for a frame named *frameA* using Frame Output Single-Point mode, then you create a second session for frameA using Frame Output Queued mode, the second call to nxCreateSession returns an error, because frameA can be accessed using only one output mode. If you call nxClear before the second nxCreateSession call, you can close the previous use of frameA to create the new session.
+
 # **nxConnectTerminals**
 ## **Purpose**
 Connects terminals on the XNET interface.
 ## **Format**
 nxStatus\_t \_NXFUNC nxConnectTerminals (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `const char \* source,
-
-`   `const char \* destination);
+nxSessionRef\_t SessionRef,
+const char \* source,
+const char \* destination);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The reference to the session to use for the connection. 
 
-The reference to the session to use for the connection. 
+**const char \* source terminal**: The connection source name.
 
-const char \* source terminal
-
-The connection source name.
-
-const char \* destination terminal
-
-The connection destination name.
+**const char \* destination terminal**: The connection destination name.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -238,328 +220,216 @@ The following table describes the valid destination terminals.
 Converts between an NI-XNET byte array signal and a frame using a session of Conversion Mode.
 ## **Format**
 nxStatus\_t nxConvertByteArrayToFramesSinglePoint (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u8 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer
-
-`   `void \* Buffer,
-
-`   `u32 SizeOfBuffer,
-
-`   `u32 \* NumberOfBytesReturned);
+nxSessionRef\_t SessionRef,
+u8 \* ValueBuffer,
+u32 SizeOfValueBuffer
+void \* Buffer,
+u32 SizeOfBuffer,
+u32 \* NumberOfBytesReturned);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to convert. This session is returned from nxCreateSession. The session mode must be Conversion.
 
-The session to convert. This session is returned from nxCreateSession. The session mode must be Conversion.
-
-u8 \* ValueBuffer
-
-Provides a byte array representation of the signal value. The value is transferred 1:1 to the signal in the frame.
-
+**u8 \* ValueBuffer**: Provides a byte array representation of the signal value. The value is transferred 1:1 to the signal in the frame.
 If the session contains more than one signal, or the signal cannot be represented as a byte array, an error is returned.
 
-u32 SizeOfValueBuffer
+**u32 SizeOfValueBuffer**: You should set this to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
 
-You should set this to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
-
-u32 SizeOfBuffer
-
-You should set this to the size (in bytes) of the array passed to Buffer.
-
+**u32 SizeOfBuffer**: You should set this to the size (in bytes) of the array passed to Buffer.
 This number does not represent the number of frames to convert. As encoded in raw data, each frame can vary in length. Therefore, the number represents the maximum raw bytes to be converted, not the number of frames.
-
 For each frame used in the session, you must provide buffer space in the array passed to Buffer.
-
 CAN and LIN frames are always 24 bytes in length. To convert a specific number of frames, multiply that number by 24.
-
 FlexRay frames vary in length. For example, if you pass SizeOfBuffer of 91, the buffer may return 80 bytes, within which the first 24 bytes encode the first frame, and the next 56 bytes encode the second frame.
-
 If SizeOfBuffer is positive, the data array size is no greater than this number. The minimum size for a single frame is 24 bytes, so you must use at least that number.
 ## **Outputs**
-void \* Buffer
-
-Returns an array of bytes.
-
+**void \* Buffer**: Returns an array of bytes.
 The raw bytes encode one or more frames using the Raw Frame Format. This frame format is the same for read and write of raw data, and it is also used for log file examples.
-
 The data always returns complete frames.
-
 For each frame that appears in the session, exactly one frame is returned. If the buffer is not large enough to hold all the data, an error is returned.
 
-u32 \* NumberOfBytesReturned
-
-Returns the number of valid bytes in the Buffer array.
+**u32 \* NumberOfBytesReturned**: Returns the number of valid bytes in the Buffer array.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 The signal value written to the ValueBuffer array is written to a raw frame buffer array. For the frame included in the session, a frame is generated in the array that contains the signal value. Signals not present in the session are written as their respective default values; empty space in the frames that signals do not occupy is written with the frame's default payload.
 
 The frame header values are filled with appropriate values so that this function's output can be directly written to a Frame Output session.
+
 # **nxConvertFramesToByteArraySinglePoint**
 ## **Purpose**
 Converts between NI-XNET frames and a byte array signal using a session of Conversion Mode.
 ## **Format**
 nxStatus\_t nxConvertFramesToByteArraySinglePoint (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `void \* FrameBuffer,
-
-`   `u32 NumberOfBytesForFrames,
-
-`   `u8 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer);
+nxSessionRef\_t SessionRef,
+void \* FrameBuffer,
+u32 NumberOfBytesForFrames,
+u8 \* ValueBuffer,
+u32 SizeOfValueBuffer);
 ## **Inputs**
-nxSessionRef\_t SessionRef
-
+**nxSessionRef\_t SessionRef**: 
 The session to convert. This session is returned from nxCreateSession. The session mode must be Conversion.
 
-void \* FrameBuffer
-
+**void \* FrameBuffer**: 
 Provides the array of bytes, representing frames to convert.
-
 The raw bytes encode one or more frames using the Raw Frame Format. This frame format is the same for read and write of raw data and also is used for log file examples.
-
 For information about which elements of the raw frame are applicable, refer to Raw Frame Format.
-
 The data you write is queued for transmit on the network. Using the default queue configuration for this mode, you can safely write 1536 frames if you have a sufficiently long timeout. To write more data, refer to the XNET Session Number of Values Unused property to determine the actual amount of queue space available for writing.
 
-u32 NumberOfBytesForFrames
+**u32 NumberOfBytesForFrames**: The size (in bytes) of the buffer passed to FrameBuffer. This is used to calculate the number of frames to convert.
 
-The size (in bytes) of the buffer passed to FrameBuffer. This is used to calculate the number of frames to convert.
-
-u32 SizeOfValueBuffer
-
-You should set this to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
+**u32 SizeOfValueBuffer**: You should set this to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
 ## **Outputs**
-u8\* ValueBuffer
-
-Returns a byte array representation of the signal value.
+**u8\* ValueBuffer**: Returns a byte array representation of the signal value.
 
 If the session contains more than one signal, or the signal cannot be represented as a byte array, an error is returned.
-
 The data returns the most recent value received for the signal. If multiple frames for the signal are received since the previous call to nxReadSignalSinglePoint (or session start), only signal data from the most recent frame is returned.
-
 If no frame is received for the corresponding signals since you started the session, the XNET Signal Default Value is returned.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 The frames passed into the FrameBuffer array are read one by one, and the signal values found are written to internal buffers for each signal. Frames are identified by their identifier (FlexRay: slot/cycle count/chA/B) field. Frames unknown to the session are silently ignored. After all frames in the FrameBuffer array are processed, the internal signal buffers' status is returned in the ValueBuffer array. The signal internal buffers' status is being preserved over multiple calls to this function.
 
 This way, for example, data returned from multiple calls of nxFrameRead for a Frame Input Stream Mode session (or any other Frame Input session) can be passed to this function directly.
+
 # **nxConvertFramesToSignalsSinglePoint**
 ## **Purpose**
 Converts between NI-XNET frames and signals using a session of Conversion Mode.
 ## **Format**
 nxStatus\_t nxConvertFramesToSignalsSinglePoint (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `void \* FrameBuffer,
-
-`   `u32 NumberOfBytesForFrames,
-
-`   `f64 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer,
-
-`   `nxTimestamp100ns\_t \* TimestampBuffer,
-
-`   `u32 SizeOfTimestampBuffer);
+nxSessionRef\_t SessionRef,
+void \* FrameBuffer,
+u32 NumberOfBytesForFrames,
+f64 \* ValueBuffer,
+u32 SizeOfValueBuffer,
+nxTimestamp100ns\_t \* TimestampBuffer,
+u32 SizeOfTimestampBuffer);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to convert. This session is returned from nxCreateSession. The session mode must be Conversion.
 
-The session to convert. This session is returned from nxCreateSession. The session mode must be Conversion.
-
-void \* FrameBuffer
-
-Provides the array of bytes, representing frames to convert.
-
+**void \* FrameBuffer**: Provides the array of bytes, representing frames to convert.
 The raw bytes encode one or more frames using the Raw Frame Format. This frame format is the same for read and write of raw data and also is used for log file examples.
-
 For information about which elements of the raw frame are applicable, refer to Raw Frame Format.
-
 The data you write is queued for transmit on the network. Using the default queue configuration for this mode, you can safely write 1536 frames if you have a sufficiently long timeout. To write more data, refer to the XNET Session Number of Values Unused property to determine the actual amount of queue space available for writing.
 
-u32 NumberOfBytesForFrames
+**u32 NumberOfBytesForFrames**: The size (in bytes) of the buffer passed to FrameBuffer. This is used to calculate the number of frames to convert.
 
-The size (in bytes) of the buffer passed to FrameBuffer. This is used to calculate the number of frames to convert.
+**u32 SizeOfValueBuffer**: You should set this to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
 
-u32 SizeOfValueBuffer
-
-You should set this to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
-
-u32 SizeOfTimestampBuffer
-
-You should set this to the size (in bytes) of the array passed to TimestampBuffer. If TimestampBuffer is not NULL, and this is too small to fit one element for each signal in the session, an error is returned.
+**u32 SizeOfTimestampBuffer**: You should set this to the size (in bytes) of the array passed to TimestampBuffer. If TimestampBuffer is not NULL, and this is too small to fit one element for each signal in the session, an error is returned.
 ## **Outputs**
-f64\* ValueBuffer
-
-Returns a one-dimensional array of signal values. Each signal value is scaled, 64-bit floating point.
+**f64\* ValueBuffer**: Returns a one-dimensional array of signal values. Each signal value is scaled, 64-bit floating point.
 
 Each array element corresponds to a signal configured for the session. The order of signals in the array corresponds to the order in the session list.
-
 The data returns the most recent value received for each signal. If multiple frames for a signal are received since the previous call to nxReadSignalSinglePoint (or session start), only signal data from the most recent frame is returned.
-
 If no frame is received for the corresponding signals since you started the session, the XNET Signal Default Value is returned.
 
-nxTimestamp100ns\_t\* TimestampBuffer
-
-Optionally returns a one-dimensional array of timestamp values of the times when the corresponding signal values arrived. nxTimestamp100ns\_t is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
-
+**nxTimestamp100ns\_t\* TimestampBuffer**: Optionally returns a one-dimensional array of timestamp values of the times when the corresponding signal values arrived. nxTimestamp100ns\_t is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
 You can pass TimestampBuffer as NULL; in this case, no timestamps are returned. You also should pass 0 to SizeOfTimeStampBuffer in this case.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 The frames passed into the FrameBuffer array are read one by one, and the signal values found are written to internal buffers for each signal. Frames are identified by their identifier (FlexRay: slot/cycle count/chA/B) field. Frames unknown to the session are silently ignored. After all frames in the FrameBuffer array are processed, the internal signal buffers' status is returned in the ValueBuffer array, and optionally, the corresponding timestamps from the frames where a signal value was found are returned in the TimestampBuffer array. The signal internal buffers' status is being preserved over multiple calls to this function.
 
 This way, for example, data returned from multiple calls of nxFrameRead for a Frame Input Stream Mode session (or any other Frame Input session) can be passed to this function directly.
+
 # **nxConvertSignalsToFramesSinglePoint**
 ## **Purpose**
 Converts between NI-XNET signals and frames using a session of Conversion Mode.
 ## **Format**
 nxStatus\_t nxConvertSignalsToFramesSinglePoint (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `f64 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer
-
-`   `void \* Buffer,
-
-`   `u32 SizeOfBuffer,
-
-`   `u32 \* NumberOfBytesReturned);
+nxSessionRef\_t SessionRef,
+f64 \* ValueBuffer,
+u32 SizeOfValueBuffer
+void \* Buffer,
+u32 SizeOfBuffer,
+u32 \* NumberOfBytesReturned);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to convert. This session is returned from nxCreateSession. The session mode must be Conversion.
 
-The session to convert. This session is returned from nxCreateSession. The session mode must be Conversion.
-
-f64 \* ValueBuffer
-
-Provides a one-dimensional array of signal values. Each signal value is scaled, 64-bit floating point.
-
+**f64 \* ValueBuffer**: Provides a one-dimensional array of signal values. Each signal value is scaled, 64-bit floating point.
 Each array element corresponds to a signal configured for the session. The order of signals in the array corresponds to the order in the session list.
-
 The data provides the value for the conversion of each signal. 
 
-u32 SizeOfValueBuffer
+**u32 SizeOfValueBuffer**: You should set this to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
 
-You should set this to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
-
-u32 SizeOfBuffer
-
-You should set this to the size (in bytes) of the array passed to Buffer.
+**u32 SizeOfBuffer**: You should set this to the size (in bytes) of the array passed to Buffer.
 
 This number does not represent the number of frames to convert. As encoded in raw data, each frame can vary in length. Therefore, the number represents the maximum raw bytes to be converted, not the number of frames.
-
 For each frame used in the session, you must provide buffer space in the array passed to Buffer.
-
 CAN and LIN frames are always 24 bytes in length. To convert a specific number of frames, multiply that number by 24.
-
 FlexRay frames vary in length. For example, if you pass SizeOfBuffer of 91, the buffer may return 80 bytes, within which the first 24 bytes encode the first frame, and the next 56 bytes encode the second frame.
-
 If SizeOfBuffer is positive, the data array size is no greater than this number. The minimum size for a single frame is 24 bytes, so you must use at least that number.
 ## **Outputs**
-void \* Buffer
-
-Returns an array of bytes.
+**void \* Buffer**: Returns an array of bytes.
 
 The raw bytes encode one or more frames using the Raw Frame Format. This frame format is the same for read and write of raw data, and it is also used for log file examples.
-
 The data always returns complete frames.
-
 For each frame that appears in the session, exactly one frame is returned. If the buffer is not large enough to hold all the data, an error is returned.
 
-u32 \* NumberOfBytesReturned
-
-Returns the number of valid bytes in the Buffer array.
+**u32 \* NumberOfBytesReturned**: Returns the number of valid bytes in the Buffer array.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 The signal values written to the ValueBuffer array are written to a raw frame buffer array. For each frame included in the session, one frame is generated in the array that contains the signal values. Signals not present in the session are written as their respective default values; empty space in the frames that signals do not occupy is written with the frame's default payload.
 
 The frame header values are filled with appropriate values so that this function's output can be directly written to a Frame Output session.
+
 # **nxConvertTimestamp100nsTo1ns**
 ## **Purpose**
 This function converts an nxTimestamp100ns\_t value to an nxTimestamp1ns\_t value.
 ## **Format**
 nxStatus\_t \_NXFUNC nxConvertTimestamp100nsTo1ns (
-
-`                           `nxTimestamp100ns\_t From,
-
-`                           `nxTimestamp1ns\_t \* To);
+nxTimestamp100ns\_t From,
+nxTimestamp1ns\_t \* To);
 ## **Inputs**
-nxTimestamp100ns\_t From
-
-The nxTimestamp100ns\_t value to convert from.
+**nxTimestamp100ns\_t From**:The nxTimestamp100ns\_t value to convert from.
 ## **Outputs**
-nxTimestamp1ns\_t \* To
-
-Pointer to a buffer that returns the nxTimestamp1ns\_t value that was converted from nxTimestamp100ns\_t.
+**nxTimestamp1ns\_t \* To**: Pointer to a buffer that returns the nxTimestamp1ns\_t value that was converted from nxTimestamp100ns\_t.
 ## **Description**
 This function converts the value of an nxTimestamp100ns\_t timestamp to a timestamp of type nxTimestamp100ns\_t.
 
 *nxTimestamp100ns\_t* is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
 
 *nxTimestamp1ns\_t* is an absolute timestamp in 1 nanosecond increments. This 64-bit type contains the number of 1 ns intervals that have elapsed since 1 January 1970 00:00:00 International Atomic Time (TAI).
+
 # **nxConvertTimestamp1nsTo100ns**
 ## **Purpose**
 This function converts an nxTimestamp1ns\_t value to an nxTimestamp100ns\_t value.
 ## **Format**
 nxStatus\_t \_NXFUNC nxConvertTimestamp1nsTo100ns (
-
-`                           `nxTimestamp1ns\_t From,
-
-`                           `nxTimestamp100ns\_t \* To);
+nxTimestamp1ns\_t From,
+nxTimestamp100ns\_t \* To);
 ## **Inputs**
-nxTimestamp1ns\_t From
-
-The nxTimestamp1ns\_t value to convert from.
+**nxTimestamp1ns\_t From**: The nxTimestamp1ns\_t value to convert from.
 ## **Outputs**
-nxTimestamp100ns\_t \* To
-
-Pointer to a buffer that returns the nxTimestamp100ns\_t value that was converted from nxTimestamp1ns\_t.
+**nxTimestamp100ns\_t \* To**: Pointer to a buffer that returns the nxTimestamp100ns\_t value that was converted from nxTimestamp1ns\_t.
 ## **Description**
 This function converts the value of an nxTimestamp1ns\_t timestamp to a timestamp of type nxTimestamp100ns\_t. 
 
 *nxTimestamp1ns\_t* is an absolute timestamp in 1 nanosecond increments. This 64-bit type contains the number of 1 ns intervals that have elapsed since 1 January 1970 00:00:00 International Atomic Time (TAI).
 
 *nxTimestamp100ns\_t* is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
+
 # **nxCreateSession**
 ## **Purpose**
 Creates an XNET session at run time using strings.
 ## **Format**
 nxStatus\_t nxCreateSession (
-
-`   `const char \* DatabaseName,
-
-`   `const char \* ClusterName,
-
-`   `const char \* List,
-
-`   `const char \* Interface,
-
-`   `u32 Mode,
-
-`   `nxSessionRef\_t \* SessionRef);
+const char \* DatabaseName,
+const char \* ClusterName,
+const char \* List,
+const char \* Interface,
+u32 Mode,
+nxSessionRef\_t \* SessionRef);
 ## **Inputs**
-const char \* DatabaseName
-
-The XNET database to use for interface configuration. The database name must use the *<alias>* or *<filepath>* syntax (refer to Databases).
+**const char \* DatabaseName**: The XNET database to use for interface configuration. The database name must use the *<alias>* or *<filepath>* syntax (refer to Databases).
 
 Three special values for this parameter exist:
 
@@ -568,13 +438,9 @@ Three special values for this parameter exist:
 - **:can\_j1939:**—This database is similar to the empty in-memory database (:memory:), but configures the cluster in CAN SAE J1939 application protocol mode. After you create the session, you must set the XNET Session Interface:64bit Baud Rate property using a Session node. You must set this baud rate prior to starting the session.
 - **:subordinate:**—This "database" is available only for a mode of nxMode\_FrameInStream. A subordinate session uses the cluster and interface configuration from other sessions. For example, you may have a test application with which the end user specifies the database file, cluster, and signals to read/write. You also have a second application with which you want to log all received frames (input stream), but that application does not specify a database. You run this second application using a subordinate session, meaning it does not configure or start the interface, but depends on the primary test application. For a subordinate session, start and stop of the interface (using the nxStart/nxStop functions) is ignored. The subordinate session reads frames only when another nonsubordinate session starts the interface.
 
-const char \* ClusterName
+**const char \* ClusterName**: The XNET cluster to use for interface configuration. The name must specify a cluster from the database given in the DatabaseName parameter. If it is left blank, the cluster is extracted from the List parameter; this is not allowed for modes of nxMode\_FrameInStream or nxMode\_FrameOutStream.
 
-The XNET cluster to use for interface configuration. The name must specify a cluster from the database given in the DatabaseName parameter. If it is left blank, the cluster is extracted from the List parameter; this is not allowed for modes of nxMode\_FrameInStream or nxMode\_FrameOutStream.
-
-const char \* List
-
-Provides the list of signals or frames for the session.
+**const char \* List**: Provides the list of signals or frames for the session.
 
 The List syntax depends on the mode:
 
@@ -587,13 +453,9 @@ The List syntax depends on the mode:
 |nxMode\_FrameInQueued, nxMode\_FrameOutQueued|<p>List contains only one XNET Frame or PDU name. Only one name is supported. Each name must be one of the following options, whichever uniquely identifies a frame within the database given in the DatabaseName parameter: </p><p>- *<Frame>*</p><p>- *<Cluster>.<Frame>*</p><p>- *<PDU>*</p><p>- *<Cluster>.<PDU>*</p>|
 |nxMode\_FrameInSinglePoint, nxMode\_FrameOutSinglePoint|<p>List contains one or more XNET Frame or PDU names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a frame within the database given in the DatabaseName parameter: </p><p>- *<Frame>*</p><p>- *<Cluster>.<Frame>*</p><p>- *<PDU>*</p><p>- *<Cluster>.<PDU>*</p>|
 |nxMode\_SignalConversionSinglePoint|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *<Signal>*</p><p>- *<Frame>.<Signal>*</p><p>- *<Cluster>.<Frame>.<Signal>*</p><p>- *<PDU>.<Signal>*</p><p>- *<Cluster>.<PDU>.<Signal>*</p>|
-const char \* Interface
+**const char \* Interface**: The XNET Interface to use for this session. If Mode is nxMode\_SignalConversionSinglePoint, this input is ignored. You can set it to an empty string.
 
-The XNET Interface to use for this session. If Mode is nxMode\_SignalConversionSinglePoint, this input is ignored. You can set it to an empty string.
-
-u32 Mode
-
-The session mode. It can be one of the following constants defined in nixnet.h: 
+**u32 Mode**: The session mode. It can be one of the following constants defined in nixnet.h: 
 
 |nxMode\_SignalInSinglePoint|0|
 | :- | :- |
@@ -610,38 +472,28 @@ The session mode. It can be one of the following constants defined in nixnet.h:
 |nxMode\_FrameOutSinglePoint|11|
 |nxMode\_SignalConversionSinglePoint|12|
 ## **Outputs**
-nxSessionRef\_t\* SessionRef
-
-Returns the handle to the session created. Pass this value to any other NI-XNET API functions.
+**nxSessionRef\_t\* SessionRef**: Returns the handle to the session created. Pass this value to any other NI-XNET API functions.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 This function creates a session using the named database objects specified in List from the database named in DatabaseName.
+
 # **nxCreateSessionByRef**
 ## **Purpose**
 Creates an XNET session at run time using database references.
 ## **Format**
 nxStatus\_t nxCreateSessionByRef (
-
-`   `u32 NumberOfDatabaseRef,
-
-`   `nxDatabaseRef\_t \* ArrayOfDatabaseRef,
-
-`   `const char \* Interface,
-
-`   `u32 Mode,
-
-`   `nxSessionRef\_t \* SessionRef);
+u32 NumberOfDatabaseRef,
+nxDatabaseRef\_t \* ArrayOfDatabaseRef,
+const char \* Interface,
+u32 Mode,
+nxSessionRef\_t \* SessionRef);
 ## **Inputs**
-u32 NumberOfDatabaseRef
+**u32 NumberOfDatabaseRef**: The number of references passed in ArrayOfDatabaseRef. 
 
-The number of references passed in ArrayOfDatabaseRef. 
-
-nxDatabaseRef\_t \*ArrayOfDatabaseRef
-
-The array of database objects to be used in the session. This can be an array of signal references, an array of frame references, or a single cluster reference, depending on the mode:
+**nxDatabaseRef\_t \*ArrayOfDatabaseRef**: The array of database objects to be used in the session. This can be an array of signal references, an array of frame references, or a single cluster reference, depending on the mode:
 
 |**Mode**|**ArrayOfDatabaseRef Syntax**|
 | :-: | :-: |
@@ -651,13 +503,9 @@ The array of database objects to be used in the session. This can be an array of
 |nxMode\_FrameInStream, nxMode\_FrameOutStream|ArrayOfDatabaseRef contains only one XNET Cluster ref.|
 |nxMode\_FrameInQueued, nxMode\_FrameOutQueued|ArrayOfDatabaseRef contains only one XNET Frame or PDU ref.|
 |nxMode\_FrameInSinglePoint, nxMode\_FrameOutSinglePoint|ArrayOfDatabaseRef contains one or more XNET Frame or PDU refs.|
-const char \* Interface
+**const char \* Interface**: The XNET Interface to use for this session. 
 
-The XNET Interface to use for this session. 
-
-u32 Mode
-
-The session mode. It can be one of the following constants defined in nixnet.h: 
+**u32 Mode**: The session mode. It can be one of the following constants defined in nixnet.h: 
 
 |nxMode\_SignalInSinglePoint|0|
 | :- | :- |
@@ -677,15 +525,14 @@ The session mode. It can be one of the following constants defined in nixnet.h:
 |![Note](sgp3dzvn.002.png)|**Note**  You can use the nxMode\_FrameInQueued, nxMode\_FrameInSinglePoint, nxMode\_FrameOutQueued, and nxMode\_FrameOutSinglePoint modes for PDUs also.|
 | :- | :- |
 ## **Outputs**
-nxSessionRef\_t\* SessionRef
-
-Returns the handle to the session created. Pass this value to any other NI-XNET API functions.
+**nxSessionRef\_t\* SessionRef**: Returns the handle to the session created. Pass this value to any other NI-XNET API functions.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 This function creates a session using the referenced database objects from an open database specified in ArrayOfDatabaseRef.
+
 # **nxdbAddAlias**
 ## **Purpose**
 Adds a new alias to a database file.
@@ -694,29 +541,22 @@ Adds a new alias to a database file.
 | :- | :- |
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbAddAlias (
-
-`   `const char \* DatabaseAlias,
-
-`   `const char \* DatabaseFilepath,
-
-`   `u32   DefaultBaudRate);
+const char \* DatabaseAlias,
+const char \* DatabaseFilepath,
+u32   DefaultBaudRate);
 ## **Description**
 Refer to nxdbAddAlias64 for a description of this function.
+
 # **nxdbAddAlias64**
 ## **Purpose**
 Adds a new alias with baud rate size of up to 64 bits to a database file.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbAddAlias64 (
-
-`   `const char \* DatabaseAlias,
-
-`   `const char \* DatabaseFilepath,
-
-`   `u64   DefaultBaudRate);
+const char \* DatabaseAlias,
+const char \* DatabaseFilepath,
+u64   DefaultBaudRate);
 ## **Inputs**
-const char \* DatabaseAlias
-
-Provides the desired alias name. Alias names are more flexible than other XNET database objects. Alias names must match the following rules: 
+**const char \* DatabaseAlias**: Provides the desired alias name. Alias names are more flexible than other XNET database objects. Alias names must match the following rules: 
 
 - Begin with a letter (a-z, A-Z), number (0-9), hyphen (-), or underscore (\_).
 - May contain spaces and the following symbols: ! # $ % & ' ( ) + - ; = ` { } ~
@@ -724,18 +564,14 @@ Provides the desired alias name. Alias names are more flexible than other XNET d
 
 If the alias name already exists, this function changes the previous filepath to the specified filepath.
 
-const char \* DatabaseFilepath
+**const char \* DatabaseFilepath**: Provides the path to the CANdb, FIBEX, AUTOSAR, or LDF file. Commas are not allowed in the alias name, because nxdbGetDatabaseList returns the alias list as a comma-separated list of strings.
 
-Provides the path to the CANdb, FIBEX, AUTOSAR, or LDF file. Commas are not allowed in the alias name, because nxdbGetDatabaseList returns the alias list as a comma-separated list of strings.
-
-u64 DefaultBaudRate
-
-Provides the default baud rate, used when filepath refers to a CANdb database (.dbc) or an NI-CAN database (.ncd). These database formats are specific to CAN and do not specify a cluster baud rate. Use this default baud rate to specify a default CAN baud rate to use with this alias. If Filepath refers to a FIBEX database (.xml), AUTOSAR database (.arxml), or LIN LDF file, the DefaultBaudRate parameter is ignored. The FIBEX, AUTOSAR, and LDF database formats require a valid baud rate for every cluster, and NI-XNET uses that baud rate as the default.
+**u64 DefaultBaudRate**: Provides the default baud rate, used when filepath refers to a CANdb database (.dbc) or an NI-CAN database (.ncd). These database formats are specific to CAN and do not specify a cluster baud rate. Use this default baud rate to specify a default CAN baud rate to use with this alias. If Filepath refers to a FIBEX database (.xml), AUTOSAR database (.arxml), or LIN LDF file, the DefaultBaudRate parameter is ignored. The FIBEX, AUTOSAR, and LDF database formats require a valid baud rate for every cluster, and NI-XNET uses that baud rate as the default.
 
 If this call replaces an existing alias with the same name, the previous default baud rate will be retained if this value is set to zero (0).
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -760,63 +596,47 @@ To set the locale used for importing files, define a "locale" key in a Javascrip
 } 
 
 If no JSON configuration file is present during import, the NIXNET\_USE\_SYSTEM\_LOCALE environment variable controls whether the file is imported using the default NI-XNET locale setting en\_US.cp1252 (0) or the current system locale (1).
+
 # **nxdbCloseDatabase**
 ## **Purpose**
 Closes the database.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbCloseDatabase (
-
-`   `nxDatabaseRef\_t DatabaseRef,
-
-`   `u32 CloseAllRefs);
+nxDatabaseRef\_t DatabaseRef,
+u32 CloseAllRefs);
 ## **Inputs**
-nxDatabaseRef\_t DatabaseRef
+**nxDatabaseRef\_t DatabaseRef**: The reference to the database to close.
 
-The reference to the database to close.
-
-u32 CloseAllRefs
-
-Indicates that a database open multiple times (refer to nxdbOpenDatabase) should be closed completely (CloseAllRefs = 1), or just the reference counter should be decremented (CloseAllRefs = 0), and the database remains open. When the database is closed completely, all references to objects in this database become invalid.
+**u32 CloseAllRefs**: Indicates that a database open multiple times (refer to nxdbOpenDatabase) should be closed completely (CloseAllRefs = 1), or just the reference counter should be decremented (CloseAllRefs = 0), and the database remains open. When the database is closed completely, all references to objects in this database become invalid.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 This function closes a database. For the case that different threads of an application are using the same database, nxdbOpenDatabase and nxdbCloseDatabase maintain a reference counter indicating how many times the database is open. Every thread can open the database, work with it, and close the database independently using CloseAllRefs = 0. Only the last call to nxdbCloseDatabase actually closes access to the database.
 
 Another option is that only one thread executes nxdbCloseDatabase once, using CloseAllRefs = 1, which closes access for all other threads. This may be convenient when, for example, the main program needs to stop all running threads and be sure the database is closed properly, even if some threads could not execute nxdbCloseDatabase.
+
 # **nxdbCreateObject**
 ## **Purpose**
 Creates a new XNET cluster.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbCreateObject (
-
-`   `nxDatabaseRef\_t ParentObjectRef,
-
-`   `u32 ObjectClass,
-
-`   `const char \* ObjectName,
-
-`   `nxDatabaseRef\_t \* DbObjectRef);
+nxDatabaseRef\_t ParentObjectRef,
+u32 ObjectClass,
+const char \* ObjectName,
+nxDatabaseRef\_t \* DbObjectRef);
 ## **Inputs**
-nxDatabaseRef\_t ParentObjectRef
+**nxDatabaseRef\_t ParentObjectRef**: The reference to the parent database object. You first must open a database file using nxdbOpenDatabase. 
 
-The reference to the parent database object. You first must open a database file using nxdbOpenDatabase. 
+**u32 ObjectClass**: The class of object to be created.
 
-u32 ObjectClass
-
-The class of object to be created.
-
-const char \* ObjectName
-
-The name of the database object to create. The name must be unique for all database objects of the same class in a database. Lowercase letters (a–z), uppercase letters (A–Z), numbers, and the underscore (\_) are valid characters for the name. The space ( ), period (.), and other special characters are not supported within the name. The name must begin with a letter (uppercase or lowercase) or underscore, and not a number. The name is limited to 128 characters.
+**const char \* ObjectName**: The name of the database object to create. The name must be unique for all database objects of the same class in a database. Lowercase letters (a–z), uppercase letters (A–Z), numbers, and the underscore (\_) are valid characters for the name. The space ( ), period (.), and other special characters are not supported within the name. The name must begin with a letter (uppercase or lowercase) or underscore, and not a number. The name is limited to 128 characters.
 ## **Outputs**
-nxDatabaseRef\_t \* DbObjectRef
-
-The reference to the newly created database object. 
+**nxDatabaseRef\_t \* DbObjectRef**: The reference to the newly created database object. 
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -836,20 +656,18 @@ The ObjectName input becomes the nxProp...\_Name property of the created object.
 The database object is created and remains in memory until the database is closed. This function does not change the open database file on disk. To save the newly created object to the file, use nxdbSaveDatabase.
 
 1You can create a subframe or signal on a frame object only if there is a one-to-one relationship between frames and PDUs, or PDUs are not used (for example, in DBC files). 
+
 # **nxdbDeleteObject**
 ## **Purpose**
 Deletes an XNET database object and all its child objects.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbDeleteObject (
-
-`   `nxDatabaseRef\_t DbObjectRef);
+nxDatabaseRef\_t DbObjectRef);
 ## **Inputs**
-nxDatabaseRef\_t DbObjectRef
-
-References the database object to delete. 
+**nxDatabaseRef\_t DbObjectRef**: References the database object to delete. 
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -858,37 +676,26 @@ This function deletes an XNET database object with all its child objects. When d
 Upon deletion, the references to all deleted objects are closed and no longer can be used.
 
 The objects are deleted from a database in memory. The change is in force until the database is closed. This function does not change the open database file on disk. To save the changed database to the file, use nxdbSaveDatabase.
+
 # **nxdbDeploy**
 ## **Purpose**
 Deploys a database to a remote Real-Time (RT) target.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbDeploy (
-
-`   `const char \* IPAddress,
-
-`   `const char \* DatabaseAlias,
-
-`   `u32 WaitForComplete,
-
-`   `u32 \* PercentComplete);
+const char \* IPAddress,
+const char \* DatabaseAlias,
+u32 WaitForComplete,
+u32 \* PercentComplete);
 ## **Inputs**
-const char \* IPAddress
+**const char \* IPAddress**: The target IP address. 
 
-The target IP address. 
+**const char \* DatabaseAlias**: Provides the database alias name. To deploy a database text file, first add an alias using nxdbAddAlias64.
 
-const char \* DatabaseAlias
-
-Provides the database alias name. To deploy a database text file, first add an alias using nxdbAddAlias64.
-
-u32 WaitForComplete
-
-Determines whether the function returns directly or waits until the entire transmission is completed.
+**u32 WaitForComplete**: Determines whether the function returns directly or waits until the entire transmission is completed.
 ## **Outputs**
-u32 \* PercentComplete
-
-Indicates the deployment progress. 
+**u32 \* PercentComplete**: Indicates the deployment progress. 
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -905,37 +712,26 @@ Remote file transfer can take a few seconds, especially when the RT target is fa
 If WaitForComplete is true, this function waits for the entire transfer to complete, then returns. The return value reflects the deployment status, and PercentComplete is 100.
 
 If WaitForComplete is false, this function transfers a portion of the database and returns before it is complete. For an incomplete transfer, the return value returns success, and PercentComplete is less than 100. You can use PercentComplete to display transfer progress on your front panel. You must call nxdbDeploy in a loop until PercentComplete is returned as 100, at which time the return value reflects the entire deployment status.
+
 # **nxdbFindObject**
 ## **Purpose**
 Finds an object in the database.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbFindObject (
-
-`   `nxDatabaseRef\_t ParentObjectRef,
-
-`   `u32 ObjectClass,
-
-`   `const char \* ObjectName,
-
-`   `nxDatabaseRef\_t \* DbObjectRef);
+nxDatabaseRef\_t ParentObjectRef,
+u32 ObjectClass,
+const char \* ObjectName,
+nxDatabaseRef\_t \* DbObjectRef);
 ## **Inputs**
-nxDatabaseRef\_t ParentObjectRef
+**nxDatabaseRef\_t ParentObjectRef**: The reference to the parent object.
 
-The reference to the parent object.
+**u32 ObjectClass**: The class of the object to find.
 
-u32 ObjectClass
-
-The class of the object to find.
-
-const char \* ObjectName
-
-The name of the object to find.
+**const char \* ObjectName**: The name of the object to find.
 ## **Outputs**
-nxDatabaseRef\_t \* DbObjectRef
-
-A reference to the found object that you can use in subsequent function calls to reference the object.
+**nxDatabaseRef\_t \* DbObjectRef**: A reference to the found object that you can use in subsequent function calls to reference the object.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -961,55 +757,36 @@ NI-XNET supports the following database classes:
 - nxClass\_ECU
 - nxClass\_LINSched
 - nxClass\_LINSchedEntry
+
 # **nxdbGetDatabaseList**
 ## **Purpose**
 Gets the current list of databases on a system.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbGetDatabaseList (
-
-`   `const char \* IPAddress,
-
-`   `u32 SizeofAliasBuffer,
-
-`   `char \* AliasBuffer,
-
-`   `u32 SizeofFilepathBuffer,
-
-`   `char \* FilepathBuffer,
-
-`   `u32 \* NumberOfDatabases);
+const char \* IPAddress,
+u32 SizeofAliasBuffer,
+char \* AliasBuffer,
+u32 SizeofFilepathBuffer,
+char \* FilepathBuffer,
+u32 \* NumberOfDatabases);
 ## **Inputs**
-const char \* IPAddress
-
-The target IP address.
+**const char \* IPAddress**: The target IP address.
 
 If IPAddress is an empty string, this function retrieves aliases and file paths for the local Windows system.
-
 If IPAddress is a valid IP address, this function retrieves aliases and file paths for the remote RT target. You can find this IP address using NI MAX.
 
-u32 SizeofAliasBuffer
+**u32 SizeofAliasBuffer**: The size of the buffer provided to take the list of alias names.
 
-The size of the buffer provided to take the list of alias names.
-
-u32 SizeofFilepathBuffer
-
-The size of the buffer provided to take the list of filepaths of the database files.
+**u32 SizeofFilepathBuffer**: The size of the buffer provided to take the list of filepaths of the database files.
 ## **Outputs**
-char \* AliasBuffer
+**char \* AliasBuffer**: Returns a comma-separated list of strings, one for every alias registered in the system. If no aliases are registered, the list is empty.
 
-Returns a comma-separated list of strings, one for every alias registered in the system. If no aliases are registered, the list is empty.
-
-char \* FilepathBuffer
-
-Returns a comma-separated list of strings that contain the file paths and filenames of the databases assigned to the aliases, one for every alias registered in the system.
-
+**char \* FilepathBuffer**: Returns a comma-separated list of strings that contain the file paths and filenames of the databases assigned to the aliases, one for every alias registered in the system.
 If no aliases are registered, the list is empty. This parameter applies to Windows targets only; on RT targets, this list always is empty.
 
-u32 \* NumberOfDatabases
-
-Returns the number of databases registered on the system.
+**u32 \* NumberOfDatabases**: Returns the number of databases registered on the system.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1022,43 +799,30 @@ If the LabVIEW RT target access is password protected, use the following syntax 
 This function is supported on Windows only. RT database deployments are managed remotely from Windows.
 
 This call checks for the existence of the database file and removes any aliases that are no longer valid.
+
 # **nxdbGetDatabaseListSizes**
 ## **Purpose**
 Gets the buffer sizes required to read the current list of databases on a system.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbGetDatabaseListSizes (
-
-`   `const char \* IPAddress,
-
-`   `u32 \* SizeofAliasBuffer,
-
-`   `u32 \* SizeofFilepathBuffer);
+const char \* IPAddress,
+u32 \* SizeofAliasBuffer,
+u32 \* SizeofFilepathBuffer);
 ## **Inputs**
-const char \* IPAddress
-
-The target IP address.
+**const char \* IPAddress**: The target IP address.
 
 If IPAddress is an empty string, this function retrieves aliases and file paths for the local Windows system.
-
 If IPAddress is a valid IP address, this function retrieves aliases and file paths for the remote RT target. You can find this IP address using NI MAX.
 
-u32 SizeofAliasBuffer
+**u32 SizeofAliasBuffer**: Size of the buffer provided to take the list of alias names.
 
-Size of the buffer provided to take the list of alias names.
-
-u32 SizeofFilepathBuffer
-
-Size of the buffer provided to take the list of file paths of the database files.
+**u32 SizeofFilepathBuffer**: Size of the buffer provided to take the list of file paths of the database files.
 ## **Outputs**
-u32 SizeofAliasBuffer
+**u32 SizeofAliasBuffer**: Size of the buffer needed to take the list of alias names.
 
-Size of the buffer needed to take the list of alias names.
-
-u32 SizeofFilepathBuffer
-
-Size of the buffer needed to take the list of file paths of the database files.
+**u32 SizeofFilepathBuffer**: Size of the buffer needed to take the list of file paths of the database files.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1069,54 +833,37 @@ For a remote call to RT, SizeofFilepathBuffer is empty. NI-XNET handles the file
 If the LabVIEW RT target access is password protected, use the following syntax for the IP address: *user:password@IPaddress*.
 
 This function is supported on Windows only. RT database deployments are managed remotely from Windows.
+
 # **nxdbGetDBCAttribute**
 ## **Purpose**
 Reads an attribute value, attribute enumeration, defined attributes, or signal value table from a DBC file.
 ## **Format**
 nxStatus\_t nxdbGetDBCAttribute (
-
-`   `nxDatabaseRef\_t DbObjectRef,
-
-`   `const u32 Mode,
-
-`   `const char\* AttributeName,
-
-`   `const u32 AttributeTextSize,
-
-`   `char\* AttributeText,
-
-`   `u32\* IsDefault);
+nxDatabaseRef\_t DbObjectRef,
+const u32 Mode,
+const char\* AttributeName,
+const u32 AttributeTextSize,
+char\* AttributeText,
+u32\* IsDefault);
 ## **Inputs**
-nxDatabaseRef\_t DbObjectRef
+**nxDatabaseRef\_t DbObjectRef**: The reference to the database object for which to get the attribute.
 
-The reference to the database object for which to get the attribute.
-
-const u32 Mode
-
-The mode specification of this function. Depending on this value, the function returns the following data:
+**const u32 Mode**: The mode specification of this function. Depending on this value, the function returns the following data:
 
 - **Mode 0: Get Attribute Value:** For a given object (for example, a signal), the function returns the attribute value assigned to the object. The attribute values always are returned as text in AttributeText. The DBC specification also allows defining other data types, such as integer or float. If necessary, you can convert the value to a number by using, for example, the atoi() function. If the attribute is defined as an enumeration of text strings, the attribute value returned here is the index to the enumeration list, which you can retrieve using Mode 1 of this function.
 - **Mode 1: Get Enumeration:** For a given attribute name, the function returns the enumeration text table as a comma-separated string in AttributeText. Because the enumeration for a given attribute name is the same for all objects of the same type, ObjectRef can point to any object with the given class (ObjectRef specifies the class). If no enumeration is defined for an attribute, the function returns an empty string.
 - **Mode 2: Get Attribute Name List:** Returns all attribute names defined for the given object type as a comma-separated string. ObjectRef can point to any object in the database of the given class (ObjectRef specifies the object class). AttributeName is ignored (it should be set to empty string or NULL).
 - **Mode 3: Get Signal Value Table:** This is valid only when ObjectRef points to a signal. AttributeName is ignored (it should be set to empty string or NULL). If the given signal contains a value table, the function returns a comma-separated list in the form *{[value,string],<value>,<string>}*. The list contains any number of corresponding *value,string* pairs. If no value table is defined for the signal, the result is an empty string.
 
-const char\* AttributeName
+**const char\* AttributeName**: The attribute name as defined in the DBC file.
 
-The attribute name as defined in the DBC file.
+**u32 AttributeTextSize**: The size in bytes for the AttributeText buffer passed to this function, including \0 for the end of string mark.
 
-u32 AttributeTextSize
+**char\* AttributeText**: The buffer in which the attribute value is returned. You can use the nxdbGetDBCAttributeSize function to determine the minimum buffer size for the given attribute.
 
-The size in bytes for the AttributeText buffer passed to this function, including \0 for the end of string mark.
-
-char\* AttributeText
-
-The buffer in which the attribute value is returned. You can use the nxdbGetDBCAttributeSize function to determine the minimum buffer size for the given attribute.
-
-u32\* IsDefault
-
-Indicates that a default value is used instead of a specific value for this object. DBC files define a default value for an attribute with the given name, and then specific values for particular objects. If the specific value for an object is not defined, the default value is returned. If the value returned in IsDefault is 0 (false), the attribute value is specific for this object; otherwise, it is a default. IsDefault has no meaning if the Mode parameter is not 0 (refer to the Mode description above).
+**u32\* IsDefault**: Indicates that a default value is used instead of a specific value for this object. DBC files define a default value for an attribute with the given name, and then specific values for particular objects. If the specific value for an object is not defined, the default value is returned. If the value returned in IsDefault is 0 (false), the attribute value is specific for this object; otherwise, it is a default. IsDefault has no meaning if the Mode parameter is not 0 (refer to the Mode description above).
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1130,72 +877,50 @@ Attributes are supported for the following object types:
 - ECU (DBC file: Node attribute)
 
 Databases other than DBC do not support attributes. Attributes are not saved to a FIBEX file when you open and save a DBC file.
+
 # **nxdbGetDBCAttributeSize**
 ## **Purpose**
 Retrieves the minimum size of the buffer required by the nxdbGetDBCAttribute function.
 ## **Format**
 nxStatus\_t nxdbGetDBCAttributeSize (
-
-`   `nxDatabaseRef\_t DbObjectRef,
-
-`   `const int Mode,
-
-`   `const char\* AttributeName,
-
-`   `u32\* AttributeTextSize);
+nxDatabaseRef\_t DbObjectRef,
+const int Mode,
+const char\* AttributeName,
+u32\* AttributeTextSize);
 ## **Inputs**
-nxDatabaseRef\_t DbObjectRef
+**nxDatabaseRef\_t DbObjectRef**: The reference to the database object for which to get the attribute size.
 
-The reference to the database object for which to get the attribute size.
+**const u32 Mode**: The mode specification of this function. Refer to nxdbGetDBCAttribute for details.
 
-const u32 Mode
+**const char\* AttributeName**: The attribute name as defined in the DBC file.
 
-The mode specification of this function. Refer to nxdbGetDBCAttribute for details.
-
-const char\* AttributeName
-
-The attribute name as defined in the DBC file.
-
-u32\* AttributeTextSize
-
-Returns the required buffer size in bytes for the attribute value, including \0 for the end of string mark.
+**u32\* AttributeTextSize**: Returns the required buffer size in bytes for the attribute value, including \0 for the end of string mark.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 You can use nxdbGetDBCAttributeSize prior to calling the nxdbGetDBCAttribute function to retrieve the required buffer size. Using this size, you can allocate memory for a buffer large enough to hold the attribute value.
+
 # **nxdbGetProperty**
 ## **Purpose**
 Reads properties for an XNET Database object.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbGetProperty (
-
-`   `nxDatabaseRef\_t DbObjectRef,
-
-`   `u32 PropertyID,
-
-`   `u32 PropertySize,
-
-`   `void \* PropertyValue);
+nxDatabaseRef\_t DbObjectRef,
+u32 PropertyID,
+u32 PropertySize,
+void \* PropertyValue);
 ## **Inputs**
-nxDatabaseRef\_t DbObjectRef
+**nxDatabaseRef\_t DbObjectRef**: The reference to the database object for which to get the property value.
 
-The reference to the database object for which to get the property value.
+**u32 PropertyID**: Specifies the ID of the property to get.
 
-u32 PropertyID
-
-Specifies the ID of the property to get.
-
-u32 PropertySize
-
-The size of the property to get.
+**u32 PropertySize**: The size of the property to get.
 ## **Outputs**
-void \* PropertyValue
-
-A void pointer to a buffer that receives the property value. 
+**void \* PropertyValue**: A void pointer to a buffer that receives the property value. 
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1214,35 +939,25 @@ XNET Frame Properties
 XNET Signal Properties
 
 XNET Subframe Properties
+
 # **nxdbGetPropertySize**
 ## **Purpose**
 Gets a property value size in bytes.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbGetPropertySize (
-
-`   `nxDatabaseRef\_t DbObjectRef,
-
-`   `u32 PropertyID,
-
-`   `u32 \* PropertySize);
+nxDatabaseRef\_t DbObjectRef,
+u32 PropertyID,
+u32 \* PropertySize);
 ## **Inputs**
-nxDatabaseRef\_t DbObjectRef
+**nxDatabaseRef\_t DbObjectRef**: The reference to the database object for which to get the property value size.
 
-The reference to the database object for which to get the property value size.
+**u32 PropertyID**: Specifies the ID of the property for which to get the size.
 
-u32 PropertyID
-
-Specifies the ID of the property for which to get the size.
-
-u32 PropertySize
-
-The size of the property to get.
+**u32 PropertySize**: The size of the property to get.
 ## **Outputs**
-u32 PropertySize
-
-The size of the property value in bytes.
+**u32 PropertySize**: The size of the property value in bytes.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1261,49 +976,32 @@ XNET Frame Properties
 XNET Signal Properties
 
 XNET Subframe Properties
+
 # **nxdbMerge**
 ## **Purpose**
 Merges database objects and related subobjects from the source to the destination cluster.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbMerge (
-
-`   `nxDatabaseRef\_t TargetClusterRef,
-
-`   `nxDatabaseRef\_t SourceObjRef,
-
-`   `u32 CopyMode,
-
-`   `const char \* Prefix,
-
-`   `u32 WaitForComplete,
-
-`   `u32 \*PercentComplete);
+nxDatabaseRef\_t TargetClusterRef,
+nxDatabaseRef\_t SourceObjRef,
+u32 CopyMode,
+const char \* Prefix,
+u32 WaitForComplete,
+u32 \*PercentComplete);
 ## **Inputs**
-nxDatabaseRef\_t TargetClusterRef
+**nxDatabaseRef\_t TargetClusterRef**: References the cluster object where the source object is merged.
 
-References the cluster object where the source object is merged.
+**nxDatabaseRef\_t SourceObjRef**: References the object to be merged into the target cluster.
 
-nxDatabaseRef\_t SourceObjRef
+**u32 CopyMode**: Defines the merging behavior if the target cluster already contains an object with the same name.
 
-References the object to be merged into the target cluster.
+**Const char \* Prefix**: The prefix to be added to the source object name if an abject with the same name and type exists in the target cluster.
 
-u32 CopyMode
-
-Defines the merging behavior if the target cluster already contains an object with the same name.
-
-Ccnst char \* Prefix
-
-The prefix to be added to the source object name if an abject with the same name and type exists in the target cluster.
-
-U32 WaitForComplete
-
-Determines whether the function returns directly or waits until the entire transmission is completed.
+**U32 WaitForComplete**: Determines whether the function returns directly or waits until the entire transmission is completed.
 ## **Outputs**
-u32 \* PercentComplete
-
-Indicates the merging progress.
+**u32 \* PercentComplete**: Indicates the merging progress.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1330,25 +1028,20 @@ Target frame F1(v1) has signals S1 and S2(v1). Source frame F1(v2) has signals S
 If the source object is a cluster, this function copies all contained PDUs, ECUs, and LIN schedules with their child objects to the destination cluster.
 
 Depending on the number of contained objects in the source and destination clusters, the execution can take a longer time. If WaitForComplete is true, this function waits until the merging process gets completed. If the execution completes without errors, PercentComplete returns 100. If WaitForComplete is false, the function returns quickly, and PercentComplete returns values less than 100. You must call nxdbMerge repeatedly until PercentComplete returns 100. You can use the time between calls to update a progress bar.
+
 # **nxdbOpenDatabase**
 ## **Purpose**
 Opens a database file.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbOpenDatabase (
-
-`   `const char \* DatabaseName,
-
-`   `nxDatabaseRef\_t \* DatabaseRef);
+const char \* DatabaseName,
+nxDatabaseRef\_t \* DatabaseRef);
 ## **Inputs**
-const char \* DatabaseName
-
-The database alias or file pathname to open.
+**const char \* DatabaseName**: The database alias or file pathname to open.
 ## **Outputs**
-nxDatabaseRef\_t \* DatabaseRef
-
-A reference to the database that you can use in subsequent function calls to reference the database. 
+**nxDatabaseRef\_t \* DatabaseRef**: A reference to the database that you can use in subsequent function calls to reference the database. 
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1367,46 +1060,39 @@ To set the locale used for importing files, define a "locale" key in a Javascrip
 } 
 
 If no JSON configuration file is present during import, the NIXNET\_USE\_SYSTEM\_LOCALE environment variable controls whether the file is imported using the default NI-XNET locale setting en\_US.cp1252 (0) or the current system locale (1).
+
 # **nxdbRemoveAlias**
 ## **Purpose**
 Removes a database alias from the system.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbRemoveAlias (
-
-`   `const char \* DatabaseAlias);
+const char \* DatabaseAlias);
 ## **Inputs**
-const char \* DatabaseAlias
-
-The name of the alias to delete.
+**const char \* DatabaseAlias**: The name of the alias to delete.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 This function removes the alias from NI-XNET, but does not affect the database text file. It just removes the alias association to the database file path.
 
 This function is supported on Windows only, and the alias is removed from Windows only (not RT targets). Use nxdbUndeploy to remove an alias from a Real-Time (RT) target.
+
 # **nxdbSaveDatabase**
 ## **Purpose**
 Saves the open database to a FIBEX 3.1.0 file file or exports a cluster from a database to a specific file format.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbSaveDatabase (
-
-`   `nxDatabaseRef\_t DatabaseRef,
-
-`   `const char \* DbFilepath);
+nxDatabaseRef\_t DatabaseRef,
+const char \* DbFilepath);
 ## **Inputs**
-nxDatabaseRef\_t DatabaseRef
+**nxDatabaseRef\_t DatabaseRef**: References the database to be saved or the database cluster to be exported.
 
-References the database to be saved or the database cluster to be exported.
-
-const char \* DbFilepath
-
-Contains the pathname to the database file or is empty (saves to the original filepath). 
+**const char \* DbFilepath**: Contains the pathname to the database file or is empty (saves to the original filepath). 
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1433,37 +1119,26 @@ To set the locale used for importing files, define a "locale" key in a Javascrip
 } 
 
 If no JSON configuration file is present during import, the NIXNET\_USE\_SYSTEM\_LOCALE environment variable controls whether the file is imported using the default NI-XNET locale setting en\_US.cp1252 (0) or the current system locale (1).
+
 # **nxdbSetProperty**
 ## **Purpose**
 Writes properties for an XNET Database object.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbSetProperty (
-
-`   `nxDatabaseRef\_t DbObjectRef,
-
-`   `u32 PropertyID,
-
-`   `u32 PropertySize,
-
-`   `void \* PropertyValue);
+nxDatabaseRef\_t DbObjectRef,
+u32 PropertyID,
+u32 PropertySize,
+void \* PropertyValue);
 ## **Inputs**
-nxDatabaseRef\_t DbObjectRef
+**nxDatabaseRef\_t DbObjectRef**: The reference to the database object for which to get the property value.
 
-The reference to the database object for which to get the property value.
+**u32 PropertyID**: Specifies the ID of the property to set.
 
-u32 PropertyID
-
-Specifies the ID of the property to set.
-
-u32 PropertySize
-
-The size of the property to set.
+**u32 PropertySize**: The size of the property to set.
 ## **Outputs**
-void \* PropertyValue
-
-A void pointer to a buffer that contains the property value to set. 
+**void \* PropertyValue**: A void pointer to a buffer that contains the property value to set. 
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1482,26 +1157,21 @@ XNET Frame Properties
 XNET Signal Properties
 
 [XNET Subframe Properties
+
 # **nxdbUndeploy**
 ## **Purpose**
 Undeploys a database from a remote LabVIEW Real-Time (RT) target.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbUndeploy (
-
-`   `const char \* IPAddress,
-
-`   `const char \* DatabaseAlias);
+const char \* IPAddress,
+const char \* DatabaseAlias);
 ## **Inputs**
-const char \* IPAddress
+**const char \* IPAddress**: The target IP address. 
 
-The target IP address. 
-
-const char \* DatabaseAlias
-
-Provides the database alias name. 
+**const char \* DatabaseAlias**: Provides the database alias name. 
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1512,32 +1182,24 @@ This function is supported on Windows only. RT database deployments are managed 
 This function must access the remote RT target from Windows, so IPAddress must specify a valid IP address for the RT target. You can find this IP address using NI MAX.
 
 If the RT target access is password protected, you can use the following syntax for the IP address: *user:password@IPaddress*.
+
 # **nxDisconnectTerminals**
 ## **Purpose**
 Disconnects terminals on the XNET interface.
 ## **Format**
 nxStatus\_t \_NXFUNC nxDisconnectTerminals (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `const char \* source,
-
-`   `const char \* destination);
+nxSessionRef\_t SessionRef,
+const char \* source,
+const char \* destination);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The reference to the session to use for the connection. 
 
-The reference to the session to use for the connection. 
+**const char \* source terminal**: The connection source name.
 
-const char \* source terminal
-
-The connection source name.
-
-const char \* destination terminal
-
-The connection destination name.
+**const char \* destination terminal**: The connection destination name.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1548,20 +1210,18 @@ When the final session for a given interface is cleared, NI-XNET automatically d
 This function typically is used to change terminal connections dynamically while an application is running. To disconnect a terminal, you first must stop the interface using nxStop with the Interface Only scope. Then you can call nxDisconnectTerminals and nxConnectTerminals to adjust terminal connections. Finally, you can call nxStart with the Interface Only scope to restart the interface.
 
 You can disconnect only a terminal that has been previously connected. Attempting to disconnect a nonconnected terminal results in an error.
+
 # **nxFlush**
 ## **Purpose**
 Flushes (empties) all XNET session queues.
 ## **Format**
 nxStatus\_t \_NXFUNC nxFlush (
-
-`   `nxSessionRef\_t SessionRef);
+nxSessionRef\_t SessionRef);
 ## **Inputs**
-nxSessionRef\_t SessionRef
-
-The reference to the session to flush. This session is from nxCreateSession. 
+**nxSessionRef\_t SessionRef**: The reference to the session to flush. This session is from nxCreateSession. 
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1583,30 +1243,21 @@ As another example, if you receive three frames, then call nxStop, the three fra
 Provides the future timestamp for an exported Time Trigger.
 ## **Format**
 nxStatus\_t \_NXFUNC nxFutureTimeTrigger (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `nxTimestamp1ns\_t When,
-
-`   `u32 Timescale);
+nxSessionRef\_t SessionRef,
+nxTimestamp1ns\_t When,
+u32 Timescale);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session on which to generate the future time trigger. This session is returned from nxCreateSession.
 
-The session on which to generate the future time trigger. This session is returned from nxCreateSession.
+**nxTimestamp1ns\_t When**: Provides the future timestamp at which the exported Time Trigger terminal will transition from low to high. The Time Trigger generates a pulse (low to high followed by high to low). The timestamp is an nxTimestamp1ns\_t absolute time, using the timescale specified in the **Timescale** input. If you set When to zero, the Time Trigger will pulse immediately.
 
-nxTimestamp1ns\_t When
-
-Provides the future timestamp at which the exported Time Trigger terminal will transition from low to high. The Time Trigger generates a pulse (low to high followed by high to low). The timestamp is an nxTimestamp1ns\_t absolute time, using the timescale specified in the **Timescale** input. If you set When to zero, the Time Trigger will pulse immediately.
-
-u32 Timescale
-
-Specifies the timescale that is used with the Time Trigger. Possible values are:
+**u32 Timescale**: Specifies the timescale that is used with the Time Trigger. Possible values are:
 
 - nxTimescale\_LocalTime: This is the local timescale of the XNET hardware (such as the PXI backplane clock).
 - nxTimescale\_NetworkTime: This is the network timescale (time sync protocol such as IEEE Std 802.1AS).
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1617,37 +1268,26 @@ If you provide a **when** timestamp that cannot be generated (e.g., in the past,
 If you invoke nxFutureTimeTrigger while a previous invocation of nxFutureTimeTrigger is pending, an error is returned; future timestamps are not queued.
 
 An invocation of nxFutureTimeTrigger is cancelled if you disconnect the exported Time Trigger (using the nxDisconnectTerminals, nxClear, or by stopping execution of your top-level VI).
+
 # **nxGetProperty**
 ## **Purpose**
 Retrieves an XNET session property.
 ## **Format**
 nxStatus\_t nxGetProperty (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 PropertyID,
-
-`   `u32 PropertySize,
-
-`   `void \* PropertyValue);
+nxSessionRef\_t SessionRef,
+u32 PropertyID,
+u32 PropertySize,
+void \* PropertyValue);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to get the property from. This session is returned from nxCreateSession. 
 
-The session to get the property from. This session is returned from nxCreateSession. 
+**u32 PropertyID**: The ID of the property desired. The appropriate constants are listed in the Properties section and defined in nixnet.h.
 
-u32 PropertyID
-
-The ID of the property desired. The appropriate constants are listed in the Properties section and defined in nixnet.h.
-
-u32 PropertySize
-
-The number of bytes provided for the buffer passed to PropertyValue. This can be a fixed-size (for example, 4 bytes for a u32 property) or variable-sized buffer. If the property has variable size (for example, a string property whose size is determined at runtime), call nxGetPropertySize to retrieve the necessary size of the buffer beforehand.
+**u32 PropertySize**: The number of bytes provided for the buffer passed to PropertyValue. This can be a fixed-size (for example, 4 bytes for a u32 property) or variable-sized buffer. If the property has variable size (for example, a string property whose size is determined at runtime), call nxGetPropertySize to retrieve the necessary size of the buffer beforehand.
 ## **Outputs**
-void \* PropertyValue
-
-Returns the value of the desired property.
+**void \* PropertyValue**: Returns the value of the desired property.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1660,34 +1300,26 @@ XNET Interface Properties
 XNET Session Properties
 
 XNET System Properties
+
 # **nxGetPropertySize**
 ## **Purpose**
 Retrieves the data size of an XNET session property.
 ## **Format**
 nxStatus\_t nxGetPropertySize (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 PropertyID,
-
-`   `u32 \* PropertySize);
+nxSessionRef\_t SessionRef,
+u32 PropertyID,
+u32 \* PropertySize);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to get the property from. This session is returned from nxCreateSession. 
 
-The session to get the property from. This session is returned from nxCreateSession. 
-
-u32 PropertyID
-
-The ID of the property desired. The appropriate constants are listed in the Properties section and defined in nixnet.h.
+**u32 PropertyID**: The ID of the property desired. The appropriate constants are listed in the Properties section and defined in nixnet.h.
 ## **Outputs**
-u32 \* PropertySize
-
-Returns the number of bytes to be provided for the buffer to retrieve the property. Pass a buffer of that size to nxGetProperty.
+**u32 \* PropertySize**: Returns the number of bytes to be provided for the buffer to retrieve the property. Pass a buffer of that size to nxGetProperty.
 
 **Note**  For string properties, the property size returned includes the space for the terminating NULL byte.|
 | :- | :- |
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1700,142 +1332,96 @@ XNET Interface Properties
 XNET Session Properties
 
 XNET System Properties
+
 # **nxGetSubProperty**
 ## **Purpose**
 Retrieves a property of a frame or signal within an XNET session.
 ## **Format**
 nxStatus\_t nxGetSubProperty (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 ActiveIndex,
-
-`   `u32 PropertyID,
-
-`   `u32 PropertySize,
-
-`   `void \* PropertyValue);
+nxSessionRef\_t SessionRef,
+u32 ActiveIndex,
+u32 PropertyID,
+u32 PropertySize,
+void \* PropertyValue);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to get the property from. This session is returned from nxCreateSession.
 
-The session to get the property from. This session is returned from nxCreateSession.
+**u32 ActiveIndex**: Identifies the frame or signal within the session. It is the index to the list given in nxCreateSession. 
 
-u32 ActiveIndex
+**u32 PropertyID**: The ID of the property desired. The properties to use with this function are listed in the Frame Properties topic for the session. Within your code, applicable PropertyID values begin with the prefix nxProp\_SessionSub.
 
-Identifies the frame or signal within the session. It is the index to the list given in nxCreateSession. 
-
-u32 PropertyID
-
-The ID of the property desired. The properties to use with this function are listed in the Frame Properties topic for the session. Within your code, applicable PropertyID values begin with the prefix nxProp\_SessionSub.
-
-u32 PropertySize
-
-The number of bytes provided for the buffer passed to PropertyValue. This can be a fixed-size (for example, 4 bytes for a u32 property) or variable-sized buffer. If the property has variable size (for example, a string property whose size is determined at runtime), call nxGetSubPropertySize to retrieve the necessary size of the buffer beforehand.
+**u32 PropertySize**: The number of bytes provided for the buffer passed to PropertyValue. This can be a fixed-size (for example, 4 bytes for a u32 property) or variable-sized buffer. If the property has variable size (for example, a string property whose size is determined at runtime), call nxGetSubPropertySize to retrieve the necessary size of the buffer beforehand.
 ## **Outputs**
-void \* PropertyValue
-
-Returns the value of the desired property.
+**void \* PropertyValue**: Returns the value of the desired property.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
+
 # **nxGetSubPropertySize**
 ## **Purpose**
 Retrieves the data size of a property of a frame or signal within an XNET session.
 ## **Format**
 nxStatus\_t nxGetSubPropertySize (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 ActiveIndex,
-
-`   `u32 PropertyID,
-
-`   `u32 \* PropertySize);
+nxSessionRef\_t SessionRef,
+u32 ActiveIndex,
+u32 PropertyID,
+u32 \* PropertySize);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to get the property from. This session is returned from nxCreateSession.
 
-The session to get the property from. This session is returned from nxCreateSession.
+**u32 ActiveIndex**: Identifies the frame or signal within the session. It is the index to the list given in nxCreateSession. 
 
-u32 ActiveIndex
-
-Identifies the frame or signal within the session. It is the index to the list given in nxCreateSession. 
-
-u32 PropertyID
-
-The ID of the property desired. The properties to use with this function are listed in the Frame Properties topic for the session. Within your code, applicable PropertyID values begin with the prefix nxProp\_SessionSub.
+**u32 PropertyID**: The ID of the property desired. The properties to use with this function are listed in the Frame Properties topic for the session. Within your code, applicable PropertyID values begin with the prefix nxProp\_SessionSub.
 ## **Outputs**
-u32 \* PropertySize
-
-Returns the number of bytes to be provided for the buffer to retrieve the property. Pass a buffer of that size to nxGetSubProperty.
+**u32 \* PropertySize**: Returns the number of bytes to be provided for the buffer to retrieve the property. Pass a buffer of that size to nxGetSubProperty.
 **Note**  For string properties, the property size returned includes the space for the terminating NULL byte.|
 | :- | :- |
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
+
 # **nxReadFrame**
 ## **Purpose**
 Reads data from a session as an array of raw bytes.
 ## **Format**
 nxStatus\_t nxReadFrame (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `void \* Buffer,
-
-`   `u32 SizeOfBuffer,
-
-`   `f64 Timeout,
-
-`   `u32 \* NumberOfBytesReturned);
+nxSessionRef\_t SessionRef,
+void \* Buffer,
+u32 SizeOfBuffer,
+f64 Timeout,
+u32 \* NumberOfBytesReturned);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to read. This session is returned from nxCreateSession. The session mode must be Frame Input Stream Mode, Frame Input Queued Mode, or Frame Input Single-Point Mode.
 
-The session to read. This session is returned from nxCreateSession. The session mode must be Frame Input Stream Mode, Frame Input Queued Mode, or Frame Input Single-Point Mode.
-
-u32 SizeOfBuffer
-
-SizeOfBuffer is the size of the provided memory buffer (passed by the Buffer argument). This is the limit of the number of bytes nxReadFrame delivers.
+**u32 SizeOfBuffer**: SizeOfBuffer is the size of the provided memory buffer (passed by the Buffer argument). This is the limit of the number of bytes nxReadFrame delivers.
 
 As encoded in raw data, each frame can vary in length. Therefore, the number represents the maximum raw bytes to read, not the number of frames.
-
 Standard CAN and LIN frames are always 24 bytes in length. To read a specific number of standard CAN and/or LIN frames, multiply that number by 24.
-
 CAN FD and FlexRay frames vary in length. For example, if you pass SizeOfBuffer of 91, the buffer might return 80 bytes, within which the first 24 bytes encode the first frame, and the next 56 bytes encode the second frame.
-
 The minimum useful size for a single frame is 24 bytes. You should allow at least that number of bytes.
 
-f64 Timeout
-
-The time to wait for number to read frame bytes to become available; the timeout is represented as 64-bit floating-point in units of seconds.
+**f64 Timeout**: The time to wait for number to read frame bytes to become available; the timeout is represented as 64-bit floating-point in units of seconds.
 
 To avoid returning a partial frame, even when SizeOfBuffer bytes are available from the hardware, this read may return fewer bytes in Buffer. For example, assume you pass SizeOfBuffer of 70 bytes and Timeout of 10 seconds. During the read, two frames are received, the first 24 bytes in size, and the second 56 bytes in size, for a total of 80 bytes. The read returns after the two frames are received, but only the first frame is copied to data. If the read copied 46 bytes of the second frame (up to the limit of 70), that frame would be incomplete and therefore difficult to interpret. To avoid this problem, the read always returns complete frames in Buffer.
-
 If Timeout is positive, nxReadFrame waits for SizeOfBuffer frame bytes to be received, then returns complete frames up to that number. If the bytes do not arrive prior to the timeout, an error is returned.
 
 If Timeout is negative, nxReadFrame waits indefinitely for SizeOfBuffer frame bytes.
-
 If Timeout is zero, nxReadFrame does not wait and immediately returns all available frame bytes up to the limit SizeOfBuffer specifies.
-
 If the session mode is Frame Input Single-Point, you must set Timeout to 0.0. Because this mode reads the most recent value of each frame, Timeout does not apply.
 ## **Outputs**
-void \* Buffer
-
-Returns an array of bytes.
+**void \* Buffer**: Returns an array of bytes.
 
 The raw bytes encode one or more frames using the Raw Frame Format. This frame format is the same for read and write of raw data, and it is also used for log file examples.
-
 The data always returns complete frames.
 **Note**  For PDU sessions, only the payload for the specified PDU is returned in the array of bytes.|
 | :- | :- |
 For an example of how this data applies to network traffic, refer to Frame Input Stream Mode, Frame Input Queued Mode, or Frame Input Single-Point Mode. 
 
-u32 \* NumberOfBytesReturned
-
-Returns the number of valid bytes in the Buffer array.
+**u32 \* NumberOfBytesReturned**: Returns the number of valid bytes in the Buffer array.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1855,54 +1441,34 @@ The raw frames are associated to the session's list of frames as follows:
 Reads data from a session of Signal Input Single-Point Mode.
 ## **Format**
 nxStatus\_t nxReadSignalSinglePoint (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `f64 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer,
-
-`   `nxTimestamp100ns\_t \* TimestampBuffer,
-
-`   `u32 SizeOfTimestampBuffer);
+nxSessionRef\_t SessionRef,
+f64 \* ValueBuffer,
+u32 SizeOfValueBuffer,
+nxTimestamp100ns\_t \* TimestampBuffer,
+u32 SizeOfTimestampBuffer);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to read. This session is returned from nxCreateSession. The session mode must be a Signal Input Single-Point Mode.
 
-The session to read. This session is returned from nxCreateSession. The session mode must be a Signal Input Single-Point Mode.
+**u32 SizeOfValueBuffer**: Should be set to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
 
-u32 SizeOfValueBuffer
-
-Should be set to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
-
-u32 SizeOfTimestampBuffer
-
-Should be set to the size (in bytes) of the array passed to TimestampBuffer. If TimestampBuffer is not NULL and this is too small to fit one element for each signal in the session, an error is returned.
+**u32 SizeOfTimestampBuffer**: Should be set to the size (in bytes) of the array passed to TimestampBuffer. If TimestampBuffer is not NULL and this is too small to fit one element for each signal in the session, an error is returned.
 ## **Outputs**
-f64\* ValueBuffer
-
-Returns a one-dimensional array of signal values. Each signal value is scaled, 64-bit floating point.
+**f64\* ValueBuffer**: Returns a one-dimensional array of signal values. Each signal value is scaled, 64-bit floating point.
 
 Each array element corresponds to a signal configured for the session. The order of signals in the array corresponds to the order in the session list.
-
 The data returns the most recent value received for each signal. If multiple frames for a signal are received since the previous call to nxReadSignalSinglePoint (or session start), only signal data from the most recent frame is returned.
-
 If no frame is received for the corresponding signals since you started the session, the XNET Signal Default Value is returned.
-
 For an example of how this data applies to network traffic, refer to Signal Input Single-Point Mode.
-
 A trigger signal returns a value of 1.0 or 0.0, depending on whether its frame arrived since the last Read (or Start) or not. For more information about trigger signals, refer to Signal Input Single-Point Mode.
 
-nxTimestamp100ns\_t\* TimestampBuffer
+**nxTimestamp100ns\_t\* TimestampBuffer**: Optionally returns a one-dimensional array of timestamp values of the times when the corresponding signal values arrived. Each timestamp value is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
 
-Optionally returns a one-dimensional array of timestamp values of the times when the corresponding signal values arrived. Each timestamp value is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
-
-TimestampBuffer
-
-Can be passed as NULL; then no timestamps are returned. SizeOfTimeStampBuffer also should be passed 0 in this case.
+TimestampBuffer can be passed as NULL; then no timestamps are returned. SizeOfTimeStampBuffer also should be passed 0 in this case.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
+
 # **nxReadSignalWaveform**
 ## **Purpose**
 Reads data from a session of Signal Input Waveform Mode.
@@ -1910,71 +1476,44 @@ Reads data from a session of Signal Input Waveform Mode.
 The data represents a waveform of resampled values for each signal in the session.
 ## **Format**
 nxStatus\_t nxReadSignalWaveform (
-
-`   `cnxSessionRef\_t SessionRef,
-
-`   `f64 Timeout,
-
-`   `nxTimestamp100ns\_t \* StartTime,
-
-`   `f64 \* DeltaTime,
-
-`   `f64 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer,
-
-`   `u32 \* NumberOfValuesReturned);
+cnxSessionRef\_t SessionRef,
+f64 Timeout,
+nxTimestamp100ns\_t \* StartTime,
+f64 \* DeltaTime,
+f64 \* ValueBuffer,
+u32 SizeOfValueBuffer,
+u32 \* NumberOfValuesReturned);
 ## **Inputs**
 
 **Note**  In the following, *N* means the maximum number of samples to read. It is calculated from SizeOfValueBuffer.|
 | :- | :- |
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to read. This session is returned from nxCreateSession. The session mode must be Signal Input Waveform. 
 
-The session to read. This session is returned from nxCreateSession. The session mode must be Signal Input Waveform. 
-
-f64 Timeout
-
-The time to wait for *N* samples to become available.
+**f64 Timeout**: The time to wait for *N* samples to become available.
 
 The timeout is represented as 64-bit floating-point in units of seconds.
-
 If Timeout is positive, nxReadSignalWaveform waits for *N* samples, then returns that number. If the samples do not arrive prior to the timeout, an error is returned.
-
 If Timeout is negative, nxReadSignalWaveform waits indefinitely for *N* samples.
-
 If Timeout is zero, nxReadSignalWaveform does not wait and immediately returns all available samples up to the limit *N* specifies.
-
 Because time determines sample availability, typical values for this timeout are 0 (return available) or a large positive value such as 100.0 (wait for a specific *N*). 
 
-u32 SizeOfValueBuffer
-
-The size (in bytes) of the array passed to ValueBuffer. It is used to calculate *N* = trunc (SizeOfValueBuffer / (sizeof (f64) \* (number of signals in the session))). There always is a maximum of *N* samples per waveform returned, even if SizeOfValueBuffer is not a multiple of (sizeof (f64) \* (number of signals in the session)).
+**u32 SizeOfValueBuffer**: The size (in bytes) of the array passed to ValueBuffer. It is used to calculate *N* = trunc (SizeOfValueBuffer / (sizeof (f64) \* (number of signals in the session))). There always is a maximum of *N* samples per waveform returned, even if SizeOfValueBuffer is not a multiple of (sizeof (f64) \* (number of signals in the session)).
 ## **Outputs**
-nxTimestamp100ns\_t\* StartTime
-
+**nxTimestamp100ns\_t\* StartTime**: 
 Optionally returns the start time of the waveform returned in ValueBuffer. It is the absolute time of the first sample, given as the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
-
 StartTime can be passed as NULL; in this case, no value is returned.
 
-f64\* DeltaTime
-
-Optionally returns the time increment between successive values of the waveform returned in ValueBuffer. The value returned is 1.0/Resample Rate.
-
+**f64\* DeltaTime**: Optionally returns the time increment between successive values of the waveform returned in ValueBuffer. The value returned is 1.0/Resample Rate.
 DeltaTime can be passed as NULL; in this case, no value is returned.
 
-f64\* ValueBuffer
-
-Returns a two-dimensional array of f64 samples. First, *N* samples are reserved for the first signal in the session, then *N* samples for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfValueBuffer to recalculate *N*.
+**f64\* ValueBuffer**: Returns a two-dimensional array of f64 samples. First, *N* samples are reserved for the first signal in the session, then *N* samples for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfValueBuffer to recalculate *N*.
 
 For an example of how this data applies to network traffic, refer to Signal Input Waveform Mode.
 
-u32\* NumberOfValuesReturned
-
-The number of waveform samples per signal that have been returned in ValueBuffer. This is always less than or equal to *N*.
-
+**u32\* NumberOfValuesReturned**: The number of waveform samples per signal that have been returned in ValueBuffer. This is always less than or equal to *N*.
 NumberOfValuesReturned can be passed as NULL; in this case, no value is returned.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**

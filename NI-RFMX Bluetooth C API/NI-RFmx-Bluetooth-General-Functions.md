@@ -17,10 +17,12 @@ This function is a wrapper over the NI-RFmx Instruments API, and calls the RFmxI
 | :- | :- | :- |
 |Name|Type|Description|
 |resourceName|char[]|Specifies the resource name of the device to initialize.<br><br>The following table shows examples of how to specify the resource name.<br><br><table><thead><tr><th>Example #</th><th>Device Type</th><th>Syntax</th></tr></thead><tbody><tr><td>1</td><td>myRFmxDevice</td><td>NI-RFmx device, device name is "myRFmxDevice"</td></tr><tr><td>2</td><td>myLogicalName</td><td>IVI logical name or virtual instrument, name is "myLogicalName"</td></tr></tbody></table><br>For NI-DAQmx devices, the syntax is the device name specified in MAX, as shown in Example 1. Typical default names for NI-DAQmx devices in MAX are Dev1 or PXI1Slot2. You can rename an NI-DAQmx device by right-clicking the name in MAX, selecting **Rename** from the pull-down menu, and entering a new name. You can also pass the name of an IVI logical name configured with the IVI Configuration utility. For additional information about IVI, refer to the IVI section of the *Measurement & Automation Explorer Help*.|
-|optionString|char[]|<p>Sets the initial value of certain attributes for the session.<br><br>The following attributes are used in this parameter:</p><p>- RFmxSetup</p><p>- Simulate</p><p>- AnalysisOnly</p><p><br><br>For more information about attributes used in this parameter, refer to the *NI RF Vector Signal Analyzers Help*.<br><br>The format of this string is "*AttributeName=Value*", where *AttributeName* is the name of the attribute and *Value* is the value to which the attribute is set. For example, you can simulate an NI 5663E using either of the following strings:<br><br>"Simulate=1, RFmxSetup=Model:5663E"<br><br>"Simulate=1, RFmxSetup=Model:5601; Digitizer:5622; LO:5652; LOBoardType:PXIe"<br><br>To set multiple attributes, separate their assignments with a comma.</p><p>To use FPGA extensions, specify the custom LabVIEW FPGA bitfile to use with the bitfile specifier within the RFmxSetup string. For example, "RFmxSetup=bitfile:yourbitfile.lvbitx" specifies that RFmx uses yourbitfile.lvbitx as the LabVIEW FPGA bitfile for the session.</p><p>To use AnalysisOnly mode, specify the string as "AnalysisOnly=1". In this mode, user is responsible for waveform acquisition and NI-RFmx driver will perform analysis on user specified IQ waveform or Spectrum. Use personality specific Analyze functions to perform measurements. </p>|
-|![](Aspose.Words.5224eae9-566f-4374-aa86-0ca4fda5af0b.001.png)||**Note** To simulate a device using the NI 5622 (25 MHz) digitizer, set the *Digitizer* field to 5622\_25MHz\_DDC and the *Simulate* field to 1. You can set the *Digitizer* field to 5622\_25MHz\_DDC only when using the NI 5665. |
+|optionString|char[]|<p>Sets the initial value of certain attributes for the session.<br><br>The following attributes are used in this parameter:</p><p>- RFmxSetup</p><p>- Simulate</p><p>- AnalysisOnly</p><p><br><br>For more information about attributes used in this parameter, refer to the *NI RF Vector Signal Analyzers Help*.<br><br>The format of this string is "*AttributeName=Value*", where *AttributeName* is the name of the attribute and *Value* is the value to which the attribute is set. For example, you can simulate an NI 5663E using either of the following strings:<br><br>"Simulate=1, RFmxSetup=Model:5663E"<br><br>"Simulate=1, RFmxSetup=Model:5601; Digitizer:5622; LO:5652; LOBoardType:PXIe"<br><br>To set multiple attributes, separate their assignments with a comma.</p><p>To use FPGA extensions, specify the custom LabVIEW FPGA bitfile to use with the bitfile specifier within the RFmxSetup string. For example, "RFmxSetup=bitfile:yourbitfile.lvbitx" specifies that RFmx uses yourbitfile.lvbitx as the LabVIEW FPGA bitfile for the session.</p><p>To use AnalysisOnly mode, specify the string as "AnalysisOnly=1". In this mode, user is responsible for waveform acquisition and NI-RFmx driver will perform analysis on user specified IQ waveform or Spectrum. Use personality specific Analyze functions to perform measurements. </p><p>![](Aspose.Words.5224eae9-566f-4374-aa86-0ca4fda5af0b.001.png)**Note** To simulate a device using the NI 5622 (25 MHz) digitizer, set the *Digitizer* field to 5622\_25MHz\_DDC and the *Simulate* field to 1. You can set the *Digitizer* field to 5622\_25MHz\_DDC only when using the NI 5665.</p>|
 |isNewSession|int32\*|Returns RFMXBT\_VAL\_TRUE if the function created a new session, or RFMXBT\_VAL\_FALSE if the function returned a reference to an existing session.|
+
+
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |handleOut|niRFmxInstrHandle\*|Identifies your instrument session.|
 
@@ -99,8 +101,9 @@ This function is a wrapper over the NI-RFmx Instruments API, and calls the RFmxI
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxBT_Initialize function.|
 |forceDestroy|int32|Specifies whether to destroy the NI-RFmx session.|
 
-|RFMXBT\_VAL\_FALSE (0)|Destroys the NI-RFmx session. Call the RFmxBT\_Close function a number of times equal to the number of times you obtained a reference to the NI-RFmx session.|
+|Possible values of forceDestroy:||
 | :- | :- |
+|**RFMXBT\_VAL\_FALSE (0)**|**Destroys the NI-RFmx session. Call the RFmxBT\_Close function a number of times equal to the number of times you obtained a reference to the NI-RFmx session.**|
 |RFMXBT\_VAL\_TRUE (1)|Destroys the NI-RFmx session. You do not have to call the RFmxBT\_Close function multiple times. Destroying the NI-RFmx session invalidates all references to the session.|
 
 ## **Return Value**
@@ -126,8 +129,8 @@ If the error description, including the terminating NULL byte, is larger than th
 
 If you want to call this function just to get the required buffer size, you must pass 0 for **errorDescriptionBufferSize** and NULL for the **errorDescription** buffer.
 
-|![](Aspose.Words.5224eae9-566f-4374-aa86-0ca4fda5af0b.001.png)|**Note**  Use the RFmxBT_GetErrorString function if the RFmxBT\_GetError function does not return an error message.|
-| :- | :- |
+**Note**  Use the RFmxBT_GetErrorString function if the RFmxBT\_GetError function does not return an error message.
+
 ## **Parameters**
 
 |*Input*|||

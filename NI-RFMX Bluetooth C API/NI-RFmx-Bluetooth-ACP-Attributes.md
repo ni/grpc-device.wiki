@@ -35,10 +35,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies which offset channels are used for the measurement.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_SYMMETRIC.<br><br>Get Function: RFmxBT\_ACPGetOffsetChannelMode<br>Set Function: RFmxBT\_ACPSetOffsetChannelMode|
-|**Values:**||
 
-|RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_SYMMETRIC (0)|Specifies that the offset channels are symmetrically located around the reference channel. The number of offsets on either side of the reference channel is specified by the RFMXBT\_ATTR\_ACP\_NUMBER\_OF\_OFFSETS attribute. In symmetric mode, the RFMX\_ATTR\_CENTER\_FREQUENCY attribute specifies the frequency of the reference channel, expressed in Hz. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_SYMMETRIC (0)**|**Specifies that the offset channels are symmetrically located around the reference channel. The number of offsets on either side of the reference channel is specified by the RFMXBT\_ATTR\_ACP\_NUMBER\_OF\_OFFSETS attribute. In symmetric mode, the RFMX\_ATTR\_CENTER\_FREQUENCY attribute specifies the frequency of the reference channel, expressed in Hz.** |
 |RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_INBAND (1)|Specifies that the measurement is performed over all the channels as specified by the standard. For BR and EDR packets, 79 channels starting from 2.402GHz to 2.48GHz are used for the measurement. For LE packets, 81 channels starting from 2.401GHz to 2.481GHz are used for the measurement. In In-band mode, the RFMX\_ATTR\_CENTER\_FREQUENCY attribute specifies the frequency of acquisition which must be equal to 2.441GHz. Configure the RFMXBT\_ATTR\_CHANNEL\_NUMBER attribute to specify the frequency of the reference channel. |
 
 
@@ -65,10 +65,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies the type of synchronization used for detecting the start of the EDR packet in the adjacent channel power (ACP) measurement.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE.<br><br>Get Function: RFmxBT\_ACPGetBurstSynchronizationType<br>Set Function: RFmxBT\_ACPSetBurstSynchronizationType|
-|**Values:**||
 
-|RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0)|Specifies that the measurement does not perform synchronization to detect the start of the packet. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_NONE (0)**|**Specifies that the measurement does not perform synchronization to detect the start of the packet.** |
 |RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_PREAMBLE (1)|Specifies that the measurement uses the preamble field bits to detect the start of the EDR packet. |
 |RFMXBT\_VAL\_ACP\_BURST\_SYNCHRONIZATION\_TYPE\_SYNC\_WORD (2)|Specifies that the measurement uses the sync word to detect the start of the EDR packet. For EDR packets, the sync word is derived from the RFMXBT\_ATTR\_BD\_ADDRESS\_LAP attribute. |
 
@@ -82,10 +82,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies whether to enable averaging for the ACP measurement.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_ACP\_AVERAGING\_ENABLED\_FALSE.<br><br>Get Function: RFmxBT\_ACPGetAveragingEnabled<br>Set Function: RFmxBT\_ACPSetAveragingEnabled|
-|**Values:**||
 
-|RFMXBT\_VAL\_ACP\_AVERAGING\_ENABLED\_FALSE (0)|The measurement is performed on a single acquisition. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_ACP\_AVERAGING\_ENABLED\_FALSE (0)**|**The measurement is performed on a single acquisition.** |
 |RFMXBT\_VAL\_ACP\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the RFMXBT\_ATTR\_ACP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the ACP measurement is averaged. |
 
 
@@ -122,10 +122,10 @@
 |**Access:**|read only|
 |**Functions:**|RFmxBT\_GetAttributeI32|
 |**Description:**|Indicates the overall measurement status based on the measurement limits specified by the standard when you set the RFMXBT\_ATTR\_ACP\_OFFSET\_CHANNEL\_MODE attribute to RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_INBAND.<br><br>The standard defines two masks, mask with exception and mask without exception. Mask with exception is more stringent than mask without exception. Refer to the ACP Results Meas Status property for more details about the exception limits. <br><br><br>You do not need to use a selector string to read this result for the default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br><br>Get Function: RFmxBT\_ACPGetResultsMeasurementStatus|
-|**Values:**||
 
-|RFMXBT\_VAL\_ACP\_RESULTS\_MEASUREMENT\_STATUS\_NOT\_APPLICABLE (-1)|This attribute returns Not Applicable when you set the RFMXBT\_ATTR\_ACP\_OFFSET\_CHANNEL\_MODE attribute to RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_SYMMETRIC. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_ACP\_RESULTS\_MEASUREMENT\_STATUS\_NOT\_APPLICABLE (-1)**|**This attribute returns Not Applicable when you set the RFMXBT\_ATTR\_ACP\_OFFSET\_CHANNEL\_MODE attribute to RFMXBT\_VAL\_ACP\_OFFSET\_CHANNEL\_MODE\_SYMMETRIC.** |
 |RFMXBT\_VAL\_ACP\_RESULTS\_MEASUREMENT\_STATUS\_FAIL (0)|This attribute returns Fail if more than 3 offsets from offset 3 onwards fail the mask with exception or any offset channel fails the mask without exception. |
 |RFMXBT\_VAL\_ACP\_RESULTS\_MEASUREMENT\_STATUS\_PASS (1)|This attribute returns Pass if all offsets except up to a maximum of 3 from offset 3 onwards do not fail the mask with exception and all offset channels do not fail the mask without exception. |
 

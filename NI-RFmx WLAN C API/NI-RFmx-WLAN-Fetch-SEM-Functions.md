@@ -30,7 +30,6 @@ Fetches the overall measurement status.
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |The spectrum does not exceed the SEM measurement mask limits for any offset segment.|
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -97,6 +96,7 @@ Use "segment<*n*>/chain<*k*>/offset<*l*>" as the selector string to read results
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |The spectrum does not exceed the SEM measurement mask limits for the lower offset segment.|
 
+||||
 | :- | :- | :- |
 |margin|float64\*|Returns the margin from the SEM measurement mask for the lower offset. This value is expressed in dB. Margin is defined as the maximum difference between the spectrum and the mask. |
 |marginFrequency|float64\*|Returns the frequency corresponding to the margin for the lower offset. This value is expressed in Hz. |
@@ -171,6 +171,7 @@ Use "segment<*n*>/chain<*k*>/offset<*l*>" as the selector string to read results
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |The spectrum does not exceed the SEM measurement mask limits for the upper offset segment.|
 
+||||
 | :- | :- | :- |
 |margin|float64\*|Returns the margin from the SEM measurement mask for the upper offset. Margin is defined as the maximum difference between the spectrum and the mask. This value is expressed in dB. |
 |marginFrequency|float64\*|Returns the frequency corresponding to the margin for the upper offset. This value is expressed in Hz. |
@@ -246,6 +247,7 @@ Use "segment<*n*>/chain<*k*>" as the selector string to read results from this f
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |The spectrum does not exceed the SEM measurement mask limits for the lower offset segment.|
 
+||||
 | :- | :- | :- |
 |margin|float64[]|Returns an array of margins from the SEM measurement mask for the lower offset. This value is expressed in dB. Margin is defined as the maximum difference between the spectrum and the mask. |
 |marginFrequency|float64[]|Returns an array of frequencies corresponding to the margins for the lower (negative) offsets. This value is expressed in dB. |
@@ -324,6 +326,7 @@ Use "segment<*n*>/chain<*k*>" as the selector string to read results from this f
 | :- | :- |
 |RFMXWLAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |The spectrum does not exceed the SEM measurement mask limits for the upper offset segment.|
 
+||||
 | :- | :- | :- |
 |margin|float64[]|Returns an array of margins from the SEM measurement mask for the upper offset. This value is expressed in dB. Margin is defined as the maximum difference between the spectrum and the mask. |
 |marginFrequency|float64[]|Returns an array of frequencies corresponding to the margins for the upper offsets. This value is expressed in Hz. |

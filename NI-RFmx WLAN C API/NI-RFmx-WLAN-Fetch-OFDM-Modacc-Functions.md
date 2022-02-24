@@ -42,13 +42,9 @@
   - [**RFmxWLAN\_OFDMModAccFetchUnusedToneError**](#RFmxWLAN_OFDMModAccFetchUnusedToneError)
   - [**RFmxWLAN\_OFDMModAccFetchUnusedToneErrorMarginPerRU**](#RFmxWLAN_OFDMModAccFetchUnusedToneErrorMarginPerRU)
   - [**RFmxWLAN\_OFDMModAccFetchDataConstellationTrace**](#RFmxWLAN_OFDMModAccFetchDataConstellationTrace)
-  - [**RFmxWLAN\_OFDMModAccFetchDataConstellationTraceSplit**](#RFmxWLAN_OFDMModAccFetchDataConstellationTraceSplit)
   - [**RFmxWLAN\_OFDMModAccFetchPilotConstellationTrace**](#RFmxWLAN_OFDMModAccFetchPilotConstellationTrace)
-  - [**RFmxWLAN\_OFDMModAccFetchPilotConstellationTraceSplit**](#RFmxWLAN_OFDMModAccFetchPilotConstellationTraceSplit)
   - [**RFmxWLAN\_OFDMModAccFetchUserDataConstellationTrace**](#RFmxWLAN_OFDMModAccFetchUserDataConstellationTrace)
-  - [**RFmxWLAN\_OFDMModAccFetchUserDataConstellationTraceSplit**](#RFmxWLAN_OFDMModAccFetchUserDataConstellationTraceSplit)
   - [**RFmxWLAN\_OFDMModAccFetchUserPilotConstellationTrace**](#RFmxWLAN_OFDMModAccFetchUserPilotConstellationTrace)
-  - [**RFmxWLAN\_OFDMModAccFetchUserPilotConstellationTraceSplit**](#RFmxWLAN_OFDMModAccFetchUserPilotConstellationTraceSplit)
   - [**RFmxWLAN\_OFDMModAccFetchStreamRMSEVMPerSubcarrierMeanTrace**](#RFmxWLAN_OFDMModAccFetchStreamRMSEVMPerSubcarrierMeanTrace)
   - [**RFmxWLAN\_OFDMModAccFetchStreamRMSEVMPerSymbolMeanTrace**](#RFmxWLAN_OFDMModAccFetchStreamRMSEVMPerSymbolMeanTrace)
   - [**RFmxWLAN\_OFDMModAccFetchStreamDataRMSEVMPerSymbolMeanTrace**](#RFmxWLAN_OFDMModAccFetchStreamDataRMSEVMPerSymbolMeanTrace)
@@ -490,7 +486,6 @@ Use "user<*n*>" as the selector string to read results from this function.
 |6 |12 Mbps, 24 Mbps, and 48 Mbps for channel bandwidths of 5 MHz, 10 MHz, and 20 MHz, respectively. |
 |7 |13.5 Mbps, 27 Mbps, and 54 Mbps for channel bandwidths of 5 MHz, 10 MHz, and 20 MHz, respectively. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -654,7 +649,6 @@ Fetches the HE-LTF or EHT-LTF size for 802.11ax or 802.11be, respectively.
 |FMXWLAN\_VAL\_OFDM\_LTF\_SIZE\_2X (1) |The HE-LTF or EHT-LTF size is 2x. |
 |FMXWLAN\_VAL\_OFDM\_LTF\_SIZE\_1X (2) |The HE-LTF or EHT-LTF size is 1x. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -690,7 +684,6 @@ Fetches the L-SIG parity check status.
 |RFMXWLAN\_VAL\_OFDMMODACC\_L\_SIG\_PARITY\_CHECK\_STATUS\_FAIL (0) |Returns that the parity check failed. |
 |RFMXWLAN\_VAL\_OFDMMODACC\_L\_SIG\_PARITY\_CHECK\_STATUS\_PASS (1) |Returns that the parity check passed. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -726,7 +719,6 @@ Fetches the SIG CRC Status.
 |RFMXWLAN\_VAL\_OFDMMODACC\_SIG\_CRC\_STATUS\_FAIL (0) |Returns that the SIG CRC failed. |
 |RFMXWLAN\_VAL\_OFDMMODACC\_SIG\_CRC\_STATUS\_PASS (1) |Returns that the SIG CRC passed. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -762,7 +754,6 @@ Fetches the SIG-B CRC Status.
 |RFMXWLAN\_VAL\_OFDMMODACC\_SIG\_B\_CRC\_STATUS\_FAIL (0) |Returns that the SIG-B CRC failed. |
 |RFMXWLAN\_VAL\_OFDMMODACC\_SIG\_B\_CRC\_STATUS\_PASS (1) |Returns that the SIG-B CRC passed. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -797,7 +788,6 @@ Fetches the PLCP service data unit (PSDU) CRC status.
 | :- | :- |
 |RFMXWLAN\_VAL\_OFDMMODACC\_PSDU\_CRC\_STATUS\_PASS (1) |Indicates that the PSDU CRC passed. |
 
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1472,30 +1462,6 @@ Fetches the constellation trace for the data-subcarriers.
 |Negative Values|Errors|
 
 
-
-# **RFmxWLAN\_OFDMModAccFetchDataConstellationTraceSplit**
-int32 \_\_stdcall RFmxWLAN\_OFDMModAccFetchDataConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of constellation trace for the data-subcarriers.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxWLAN_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxWLAN_BuildSignalString function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of demodulated QAM symbols from all the data-subcarriers in all the OFDM symbols.|
-|Q|float32[]|Returns the quadrature-phase part of demodulated QAM symbols from all the data-subcarriers in all the OFDM symbols.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxWLAN\_OFDMModAccFetchPilotConstellationTrace**
 int32 \_\_stdcall RFmxWLAN\_OFDMModAccFetchPilotConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle pilotConstellation[], int32 arraySize, int32\* actualArraySize);
 ## **Purpose**
@@ -1526,30 +1492,6 @@ Use "segment<*n*>/stream<*k*>" as the selector string to read results from this 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-
-# **RFmxWLAN\_OFDMModAccFetchPilotConstellationTraceSplit**
-int32 \_\_stdcall RFmxWLAN\_OFDMModAccFetchPilotConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of constellation trace for the pilot-subcarriers.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxWLAN_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxWLAN_BuildSignalString function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of demodulated QAM symbols from all the pilot-subcarriers in all OFDM symbols.|
-|Q|float32[]|Returns the quadrature-phase part of demodulated QAM symbols from all the pilot-subcarriers in all OFDM symbols.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # **RFmxWLAN\_OFDMModAccFetchUserDataConstellationTrace**
 int32 \_\_stdcall RFmxWLAN\_OFDMModAccFetchUserDataConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle userDataConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -1582,40 +1524,6 @@ Use "user<*n*>/stream<*k*>" as the selector string to read results from this fun
 |Negative Values|Errors|
 
 
-
-# **RFmxWLAN\_OFDMModAccFetchUserDataConstellationTraceSplit**
-int32 \_\_stdcall RFmxWLAN\_OFDMModAccFetchUserDataConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the constellation trace for the data-subcarriers of each user. 
-Use "user<*n*>" as the selector channel string to read parameters from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxWLAN_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"user0"<br>"signal::sig1/user0"<br>"signal::sig1/result::r1/user0"<br>"result::r1/user0"<br>You can use the RFmxWLAN_BuildUserString function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the real part of demodulated QAM symbols from all the data-subcarriers in all of the OFDM symbols for each user. |
-|Q|float32[]|Returns the imaginary part of demodulated QAM symbols from all the data-subcarriers in all of the OFDM symbols for each user. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxWLAN_GetError function.<br><br>The general meaning of the status code is as follows:|
-
-|**Value**|**Meaning**|
-| :-: | :-: |
-|0|Success|
-|Positive Values|Warnings|
-|Negative Values|Errors|
-
-
-
 # **RFmxWLAN\_OFDMModAccFetchUserPilotConstellationTrace**
 int32 \_\_stdcall RFmxWLAN\_OFDMModAccFetchUserPilotConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle userPilotConstellation[], int32 arraySize, int32\* actualArraySize);
 ## **Purpose**
@@ -1633,39 +1541,6 @@ Use "user<*n*>/stream<*k*>" as the selector string to read results from this fun
 |*Output*|||
 |Name|Type|Description|
 |userPilotConstellation|NIComplexSingle[]|Returns the demodulated QAM symbols from all the pilot-subcarriers in all of the OFDM symbols for each user. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxWLAN_GetError function.<br><br>The general meaning of the status code is as follows:|
-
-|**Value**|**Meaning**|
-| :-: | :-: |
-|0|Success|
-|Positive Values|Warnings|
-|Negative Values|Errors|
-
-
-
-# **RFmxWLAN\_OFDMModAccFetchUserPilotConstellationTraceSplit**
-int32 \_\_stdcall RFmxWLAN\_OFDMModAccFetchUserPilotConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the constellation trace for the pilot-subcarriers of each user. 
-Use "user<*n*>" as the selector channel string to read parameters from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxWLAN_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"user0"<br>"signal::sig1/user0"<br>"signal::sig1/result::r1/user0"<br>"result::r1/user0"<br>You can use the RFmxWLAN_BuildUserString function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the real part of demodulated QAM symbols from all the pilot-subcarriers in all of the OFDM symbols for each user. |
-|Q|float32[]|Returns the imaginary part of demodulated QAM symbols from all the pilot-subcarriers in all of the OFDM symbols for each user. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 

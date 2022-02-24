@@ -34,10 +34,10 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxBT\_SetAttributeI32<br>RFmxBT\_GetAttributeI32|
 |**Description:**|Specifies whether to enable averaging for the FrequencyRange measurement.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is RFMXBT\_VAL\_FREQUENCY\_RANGE\_AVERAGING\_ENABLED\_FALSE.<br><br>Get Function: RFmxBT\_FrequencyRangeGetAveragingEnabled<br>Set Function: RFmxBT\_FrequencyRangeSetAveragingEnabled|
-|**Values:**||
 
-|RFMXBT\_VAL\_FREQUENCY\_RANGE\_AVERAGING\_ENABLED\_FALSE (0)|The measurement is performed on a single acquisition. |
+|**Values:**||
 | :- | :- |
+|**RFMXBT\_VAL\_FREQUENCY\_RANGE\_AVERAGING\_ENABLED\_FALSE (0)**|**The measurement is performed on a single acquisition.** |
 |RFMXBT\_VAL\_FREQUENCY\_RANGE\_AVERAGING\_ENABLED\_TRUE (1)|The FrequencyRange measurement uses the RFMXBT\_ATTR\_FREQUENCY\_RANGE\_AVERAGING\_COUNT attribute as the number of acquisitions over which the FrequencyRange measurement is averaged. |
 
 
