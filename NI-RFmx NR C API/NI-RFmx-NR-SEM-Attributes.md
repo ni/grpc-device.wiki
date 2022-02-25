@@ -95,6 +95,7 @@
 |RFMXNR\_VAL\_SEM\_UPLINK\_MASK\_TYPE\_NS27 (7)|The measurement selects the offset frequencies and limits for the SEM, as defined in Table 6.5.2.3.8-1 in section 6.5.2 of the 3GPP TS 38.101-1 specification. In case of intra-band contiguous CA consisting of at least one subblock with all NR carriers, for the NR subblock, the measurement selects the offset frequencies and limits for the SEM, as defined in Table 6.2A.2.3.2.1-1 in section 6.5A.2.3 of the 3GPP TS 38.101-1 specification. In case of non-contiguous EN-DC consisting of at least one subblock with all E-UTRA carriers, for the E-UTRA subblock, the measurement selects the offset frequencies and limits for the SEM, as defined in Table 6.6.2.2.3.4-1 in section 6.6.2 of the 3GPP TS 36.521-1 specification. |
 |RFMXNR\_VAL\_SEM\_UPLINK\_MASK\_TYPE\_NS07 (8)|The measurement selects the offset frequencies and limits for the SEM, as defined in Table 6.5.2.3.4-1 in section 6.5.2 of the 3GPP TS 38.101-1 specification. In case of non-contiguous EN-DC consisting of at least one subblock with all E-UTRA carriers, for the E-UTRA subblock, the measurement selects the offset frequencies and limits for the SEM, as defined in Table 6.6.2.2.5.3-1 and Table 6.6.2.2.5.3-2 in section 6.6.2 of the 3GPP TS 36.521-1 specification. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_DOWNLINK\_MASK\_TYPE**
@@ -110,6 +111,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_DOWNLINK\_MASK\_TYPE\_CUSTOM (2)|Specifies that limits are applied based on user-defined offset segments. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_DELTA\_F\_MAXIMUM**
@@ -194,6 +196,7 @@
 |RFMXNR\_VAL\_SEM\_OFFSET\_SIDEBAND\_POSITIVE (1)|Configures an upper offset segment to the right of the rightmost carrier. |
 |RFMXNR\_VAL\_SEM\_OFFSET\_SIDEBAND\_BOTH (2)|Configures both the negative and the positive offset segments. |
 
+|||
 | :- | :- |
 
 # RBW Filter
@@ -220,6 +223,7 @@
 |RFMXNR\_VAL\_SEM\_OFFSET\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|The RBW filter has a Gaussian response. |
 |RFMXNR\_VAL\_SEM\_OFFSET\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_OFFSET\_BANDWIDTH\_INTEGRAL**
@@ -245,6 +249,7 @@
 |RFMXNR\_VAL\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK\_ABSOLUTE (2)|Specifies that the measurement fails if the power in the segment exceeds the absolute mask. |
 |RFMXNR\_VAL\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK\_RELATIVE (3)|Specifies that the measurement fails if the power in the segment exceeds the relative mask. |
 
+|||
 | :- | :- |
 
 # Absolute Limit
@@ -298,6 +303,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement uses a sweep time of 1 ms. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_SWEEP\_TIME\_INTERVAL**
@@ -323,6 +329,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_AVERAGING\_ENABLED\_TRUE (1)|The SEM measurement uses the value of the RFMXNR\_ATTR\_SEM\_AVERAGING\_COUNT attribute as the number of acquisitions over which the SEM measurement is averaged. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_AVERAGING\_COUNT**
@@ -349,6 +356,7 @@
 |RFMXNR\_VAL\_SEM\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXNR\_VAL\_SEM\_AVERAGING\_TYPE\_MINIMUM (4)|The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
+|||
 | :- | :- |
 
 # FFT
@@ -372,6 +380,7 @@
 |RFMXNR\_VAL\_SEM\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Spectral leakage is reduced using Blackman-Harris window type. |
 |RFMXNR\_VAL\_SEM\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Spectral leakage is reduced using Kaiser-Bessel window type. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_AMPLITUDE\_CORRECTION\_TYPE**
@@ -387,6 +396,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_ALL\_TRACES\_ENABLED**
@@ -428,6 +438,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_RESULTS\_SUBBLOCK\_POWER**
@@ -487,6 +498,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_LOWER\_OFFSET\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_RESULTS\_LOWER\_OFFSET\_ABSOLUTE\_INTEGRATED\_POWER**
@@ -576,6 +588,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_UPPER\_OFFSET\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_SEM\_RESULTS\_UPPER\_OFFSET\_ABSOLUTE\_INTEGRATED\_POWER**

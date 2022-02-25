@@ -100,8 +100,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -114,7 +114,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -122,7 +122,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPeakEVMPerSubcarrierMaximumTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPeakEVMPerSubcarrierMaximumTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 peakEVMPerSubcarrierMaximum[], int32 arraySize, int32\* actualArraySize);
@@ -134,8 +136,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -148,7 +150,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -156,7 +158,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchRMSEVMPerSlotMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchRMSEVMPerSlotMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMPerSlotMean[], int32 arraySize, int32\* actualArraySize);
@@ -168,8 +172,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -182,7 +186,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -190,7 +194,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPeakEVMPerSlotMaximumTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPeakEVMPerSlotMaximumTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 peakEVMPerSlotMaximum[], int32 arraySize, int32\* actualArraySize);
@@ -202,8 +208,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -216,7 +222,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -224,7 +230,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchRMSEVMPerSymbolMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchRMSEVMPerSymbolMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMPerSymbolMean[], int32 arraySize, int32\* actualArraySize);
@@ -236,8 +244,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -250,7 +258,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -258,7 +266,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPeakEVMPerSymbolMaximumTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPeakEVMPerSymbolMaximumTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 peakEVMPerSymbolMaximum[], int32 arraySize, int32\* actualArraySize);
@@ -270,8 +280,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -284,7 +294,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -292,7 +302,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchRMSEVMHighPerSymbolMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchRMSEVMHighPerSymbolMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMHighPerSymbolMean[], int32 arraySize, int32\* actualArraySize);
@@ -304,8 +316,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -318,7 +330,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -326,7 +338,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchRMSEVMLowPerSymbolMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchRMSEVMLowPerSymbolMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMLowPerSymbolMean[], int32 arraySize, int32\* actualArraySize);
@@ -338,8 +352,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -352,7 +366,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -360,7 +374,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchSpectralFlatnessTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchSpectralFlatnessTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectralFlatness[], float32 spectralFlatnessLowerMask[], float32 spectralFlatnessUpperMask[], int32 arraySize, int32\* actualArraySize);
@@ -372,8 +388,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -388,7 +404,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -396,7 +412,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchSubblockInBandEmissionTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchSubblockInBandEmissionTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 subblockInBandEmission[], float64 subblockInBandEmissionMask[], float64 subblockInBandEmissionRBIndices[], int32 arraySize, int32\* actualArraySize);
@@ -408,8 +426,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -422,7 +440,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -430,7 +448,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchInBandEmissionTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchInBandEmissionTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 inBandEmission[], float32 inBandEmissionMask[], int32 arraySize, int32\* actualArraySize);
@@ -442,8 +462,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -457,7 +477,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -465,7 +485,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchIQGainImbalancePerSubcarrierMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchIQGainImbalancePerSubcarrierMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 IQGainImbalancePerSubcarrierMean[], int32 arraySize, int32\* actualArraySize);
@@ -477,8 +499,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -491,7 +513,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -499,7 +521,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchIQQuadratureErrorPerSubcarrierMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchIQQuadratureErrorPerSubcarrierMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 IQQuadratureErrorPerSubcarrierMean[], int32 arraySize, int32\* actualArraySize);
@@ -511,8 +535,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -525,7 +549,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -533,7 +557,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPUSCHDataConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHDataConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PUSCHDataConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -545,8 +571,8 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the [RFmxNR_BuildUserString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildUserString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the RFmxNR_BuildUserString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -557,7 +583,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -565,7 +591,9 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPUSCHDMRSConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHDMRSConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PUSCHDMRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -577,8 +605,8 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the [RFmxNR_BuildUserString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildUserString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the RFmxNR_BuildUserString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -589,7 +617,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -597,7 +625,9 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPUSCHPTRSConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHPTRSConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PUSCHPTRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -609,8 +639,8 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the [RFmxNR_BuildUserString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildUserString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the RFmxNR_BuildUserString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -621,7 +651,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -629,7 +659,9 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPUSCHDemodulatedBits**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHDemodulatedBits (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int8 bits[], int32 arraySize, int32\* actualArraySize);
@@ -641,8 +673,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -653,7 +685,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -661,7 +693,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCHDMRSConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHDMRSConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PDSCHDMRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -673,8 +707,8 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the [RFmxNR_BuildUserString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildUserString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the RFmxNR_BuildUserString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -685,7 +719,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -693,7 +727,9 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCHPTRSConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHPTRSConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PDSCHPTRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -705,8 +741,8 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the [RFmxNR_BuildUserString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildUserString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/user0"<br>"signal::sig1/subblock0/carrier0/user0"<br>"result::r1/subblock0/carrier0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/user0"<br>You can use the RFmxNR_BuildUserString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -717,7 +753,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -725,7 +761,9 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCHQPSKConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHQPSKConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QPSKConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -737,8 +775,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -749,7 +787,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -757,7 +795,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCH16QAMConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH16QAMConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM16Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -769,8 +809,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -781,7 +821,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -789,7 +829,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCH1024QAMConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH1024QAMConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM1024Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -801,8 +843,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -813,7 +855,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -821,7 +863,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCH8PSKConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH8PSKConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PSK8Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -833,8 +877,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -845,7 +889,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -853,7 +897,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCHDemodulatedBits**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHDemodulatedBits (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int8 bits[], int32 arraySize, int32\* actualArraySize);
@@ -865,8 +911,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -877,7 +923,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -885,7 +931,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCH16QAMConstellationTraceSplit**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH16QAMConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -897,8 +945,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -921,8 +969,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -933,7 +981,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -941,7 +989,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCH256QAMConstellationTraceSplit**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH256QAMConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -953,8 +1003,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -977,8 +1027,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -989,7 +1039,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -997,7 +1047,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ModAccFetchPDSCH64QAMConstellationTraceSplit**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH64QAMConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -1009,8 +1061,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1033,8 +1085,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1057,8 +1109,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1081,8 +1133,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1105,8 +1157,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1129,8 +1181,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1153,8 +1205,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1178,8 +1230,8 @@ Returns the sum of powers in all the subblocks.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1188,7 +1240,7 @@ Returns the sum of powers in all the subblocks.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1196,7 +1248,9 @@ Returns the sum of powers in all the subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ACPFetchSubblockMeasurement**
 int32 \_\_stdcall RFmxNR\_ACPFetchSubblockMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockPower, float64\* integrationBandwidth, float64\* frequency);
@@ -1207,19 +1261,19 @@ Fetches the power, integration bandwidth, and center frequency of the subblock.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|subblockPower|float64\*|Returns the sum of powers of all the frequency bins over the integration bandwidth of the subblock. This includes the power in inter-carrier gaps within a subblock. The carrier power is reported in dBm when you set the [RFMXNR_ATTR_ACP_POWER_UNITS](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'RFMXNR_ATTR_ACP_POWER_UNITS.html'\)) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
+|subblockPower|float64\*|Returns the sum of powers of all the frequency bins over the integration bandwidth of the subblock. This includes the power in inter-carrier gaps within a subblock. The carrier power is reported in dBm when you set the RFMXNR_ATTR_ACP_POWER_UNITS) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
 |integrationBandwidth|float64\*|Returns the integration bandwidth used in calculating the power of the subblock. Integration bandwidth is the span from left edge of the leftmost carrier to the right edge of the rightmost carrier within a subblock. This value is expressed in Hz. |
 |frequency|float64\*|Returns the absolute center frequency of the subblock. This value is the center of the subblock integration bandwidth. This value is expressed in Hz. |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1227,7 +1281,9 @@ Fetches the power, integration bandwidth, and center frequency of the subblock.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ACPFetchComponentCarrierMeasurement**
 int32 \_\_stdcall RFmxNR\_ACPFetchComponentCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* relativePower);
@@ -1239,18 +1295,18 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|absolutePower|float64\*|Returns the power measured over the integration bandwidth of the component carrier. This value is expressed in dBm. The carrier power is reported in dBm when you set the [RFMXNR_ATTR_ACP_POWER_UNITS](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'RFMXNR_ATTR_ACP_POWER_UNITS.html'\)) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
+|absolutePower|float64\*|Returns the power measured over the integration bandwidth of the component carrier. This value is expressed in dBm. The carrier power is reported in dBm when you set the RFMXNR_ATTR_ACP_POWER_UNITS) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
 |relativePower|float64\*|Returns the component carrier power relative to its subblock power. This value is expressed in dB. |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1258,7 +1314,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ACPFetchComponentCarrierMeasurementArray**
 int32 \_\_stdcall RFmxNR\_ACPFetchComponentCarrierMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absolutePower[], float64 relativePower[], int32 arraySize, int32\* actualArraySize);
@@ -1270,20 +1328,20 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|absolutePower|float64[]|Returns an array of the power measured over the integration bandwidth of the component carrier. This value is expressed in dBm. The carrier power is reported in dBm when you set the [RFMXNR_ATTR_ACP_POWER_UNITS](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'RFMXNR_ATTR_ACP_POWER_UNITS.html'\)) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
+|absolutePower|float64[]|Returns an array of the power measured over the integration bandwidth of the component carrier. This value is expressed in dBm. The carrier power is reported in dBm when you set the RFMXNR_ATTR_ACP_POWER_UNITS) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
 |relativePower|float64[]|Returns an array of the component carrier power relative to its subblock power. This value is expressed in dB. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1291,7 +1349,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ACPFetchOffsetMeasurement**
 int32 \_\_stdcall RFmxNR\_ACPFetchOffsetMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* lowerRelativePower, float64\* upperRelativePower, float64\* lowerAbsolutePower, float64\* upperAbsolutePower);
@@ -1303,20 +1363,20 @@ Use "offset<*k*>" or "subblock<*n*>" or "subblock<*n*>/offset<*k*>" as the selec
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the [RFmxNR_BuildOffsetString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildOffsetString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the RFmxNR_BuildOffsetString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
 |lowerRelativePower|float64\*|Returns the power in lower (negative) offset channel relative to the total aggregated power. This value is expressed in dB. |
 |upperRelativePower|float64\*|Returns the power in the upper (positive) offset channel relative to the total aggregated power. This value is expressed in dB. |
-|lowerAbsolutePower|float64\*|Returns the lower offset channel power. The carrier power is reported in dBm when you set the [RFMXNR_ATTR_ACP_POWER_UNITS](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'RFMXNR_ATTR_ACP_POWER_UNITS.html'\)) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
-|upperAbsolutePower|float64\*|Returns the upper offset channel power. The carrier power is reported in dBm when you set the [RFMXNR_ATTR_ACP_POWER_UNITS](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'RFMXNR_ATTR_ACP_POWER_UNITS.html'\)) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
+|lowerAbsolutePower|float64\*|Returns the lower offset channel power. The carrier power is reported in dBm when you set the RFMXNR_ATTR_ACP_POWER_UNITS) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
+|upperAbsolutePower|float64\*|Returns the upper offset channel power. The carrier power is reported in dBm when you set the RFMXNR_ATTR_ACP_POWER_UNITS) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1324,7 +1384,9 @@ Use "offset<*k*>" or "subblock<*n*>" or "subblock<*n*>/offset<*k*>" as the selec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ACPFetchOffsetMeasurementArray**
 int32 \_\_stdcall RFmxNR\_ACPFetchOffsetMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 lowerRelativePower[], float64 upperRelativePower[], float64 lowerAbsolutePower[], float64 upperAbsolutePower[], int32 arraySize, int32\* actualArraySize);
@@ -1337,22 +1399,22 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
 |lowerRelativePower|float64[]|Returns an array of the power in lower (negative) offset channel relative to the total aggregated power. This value is expressed in dB. |
 |upperRelativePower|float64[]|Returns an array of the power in the upper (positive) offset channel relative to the total aggregated power. This value is expressed in dB. |
-|lowerAbsolutePower|float64[]|Returns an array of the lower offset channel power. TThe carrier power is reported in dBm when you set the [RFMXNR_ATTR_ACP_POWER_UNITS](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'RFMXNR_ATTR_ACP_POWER_UNITS.html'\)) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
-|upperAbsolutePower|float64[]|Returns an array of the upper offset channel power. The carrier power is reported in dBm when you set the [RFMXNR_ATTR_ACP_POWER_UNITS](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'RFMXNR_ATTR_ACP_POWER_UNITS.html'\)) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
+|lowerAbsolutePower|float64[]|Returns an array of the lower offset channel power. TThe carrier power is reported in dBm when you set the RFMXNR_ATTR_ACP_POWER_UNITS) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
+|upperAbsolutePower|float64[]|Returns an array of the upper offset channel power. The carrier power is reported in dBm when you set the RFMXNR_ATTR_ACP_POWER_UNITS) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1360,7 +1422,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ACPFetchSpectrum**
 int32 \_\_stdcall RFmxNR\_ACPFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -1371,21 +1435,21 @@ Fetches the spectrum used for ACP measurements.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
 |x0|float64\*|Returns the start frequency of the channel. This value is expressed in Hz. |
 |dx|float64\*|Returns the frequency bin spacing. This value is expressed in Hz. |
-|spectrum|float32[]|Returns the array of averaged power measured at each frequency bin. The carrier power is reported in dBm when you set the [RFMXNR_ATTR_ACP_POWER_UNITS](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'RFMXNR_ATTR_ACP_POWER_UNITS.html'\)) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
+|spectrum|float32[]|Returns the array of averaged power measured at each frequency bin. The carrier power is reported in dBm when you set the RFMXNR_ATTR_ACP_POWER_UNITS) attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXNR\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1393,7 +1457,9 @@ Fetches the spectrum used for ACP measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ACPFetchRelativePowersTrace**
 int32 \_\_stdcall RFmxNR\_ACPFetchRelativePowersTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 relativePowersTrace[], int32 arraySize, int32\* actualArraySize);
@@ -1404,8 +1470,8 @@ Fetches the relative powers trace for ACP measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |traceIndex|int32|Specifies the index of the trace to fetch. The traceIndex can range from 0 to (Number of carriers + 2\*Number of offsets).|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
@@ -1419,7 +1485,7 @@ Fetches the relative powers trace for ACP measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1427,7 +1493,9 @@ Fetches the relative powers trace for ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_ACPFetchAbsolutePowersTrace**
 int32 \_\_stdcall RFmxNR\_ACPFetchAbsolutePowersTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 absolutePowersTrace[], int32 arraySize, int32\* actualArraySize);
@@ -1438,8 +1506,8 @@ Fetches the absolute powers trace for ACP measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |traceIndex|int32|Specifies the index of the trace to fetch. The traceIndex can range from 0 to (Number of carriers + 2\*Number of offsets).|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
@@ -1453,7 +1521,7 @@ Fetches the absolute powers trace for ACP measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1461,7 +1529,9 @@ Fetches the absolute powers trace for ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # CHP
 
@@ -1474,8 +1544,8 @@ Returns the sum of powers in all the subblocks.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1484,7 +1554,7 @@ Returns the sum of powers in all the subblocks.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1492,7 +1562,9 @@ Returns the sum of powers in all the subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_CHPFetchSubblockPower**
 int32 \_\_stdcall RFmxNR\_CHPFetchSubblockPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockPower);
@@ -1504,8 +1576,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1514,7 +1586,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1522,7 +1594,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_CHPFetchComponentCarrierMeasurement**
 int32 \_\_stdcall RFmxNR\_CHPFetchComponentCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* relativePower);
@@ -1534,8 +1608,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1545,7 +1619,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1553,7 +1627,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_CHPFetchComponentCarrierMeasurementArray**
 int32 \_\_stdcall RFmxNR\_CHPFetchComponentCarrierMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absolutePower[], float64 relativePower[], int32 arraySize, int32\* actualArraySize);
@@ -1565,8 +1641,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1578,7 +1654,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1586,7 +1662,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_CHPFetchSpectrum**
 int32 \_\_stdcall RFmxNR\_CHPFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -1597,8 +1675,8 @@ Fetches the spectrum used for CHP measurements.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1611,7 +1689,7 @@ Fetches the spectrum used for CHP measurements.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1619,7 +1697,9 @@ Fetches the spectrum used for CHP measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # OBW
 
@@ -1633,8 +1713,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1646,7 +1726,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1654,7 +1734,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_OBWFetchSpectrum**
 int32 \_\_stdcall RFmxNR\_OBWFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -1665,8 +1747,8 @@ Fetches the spectrum used for OBW measurements.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1679,7 +1761,7 @@ Fetches the spectrum used for OBW measurements.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1687,7 +1769,9 @@ Fetches the spectrum used for OBW measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # SEM
 
@@ -1700,8 +1784,8 @@ Returns the sum of powers in all the subblocks.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1710,7 +1794,7 @@ Returns the sum of powers in all the subblocks.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1718,7 +1802,9 @@ Returns the sum of powers in all the subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchMeasurementStatus**
 int32 \_\_stdcall RFmxNR\_SEMFetchMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus);
@@ -1729,8 +1815,8 @@ Returns the overall measurement status based on the standard mask type that you 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1740,12 +1826,13 @@ Returns the overall measurement status based on the standard mask type that you 
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |Indicates that the measurement has passed.|
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1753,7 +1840,9 @@ Returns the overall measurement status based on the standard mask type that you 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchSubblockMeasurement**
 int32 \_\_stdcall RFmxNR\_SEMFetchSubblockMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockPower, float64\* integrationBandwidth, float64\* frequency);
@@ -1764,8 +1853,8 @@ Fetches the power, integration bandwidth, and center frequency of the subblock.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1776,7 +1865,7 @@ Fetches the power, integration bandwidth, and center frequency of the subblock.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1784,7 +1873,9 @@ Fetches the power, integration bandwidth, and center frequency of the subblock.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchComponentCarrierMeasurement**
 int32 \_\_stdcall RFmxNR\_SEMFetchComponentCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* peakAbsolutePower, float64\* peakFrequency, float64\* relativePower);
@@ -1796,8 +1887,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1809,7 +1900,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1817,7 +1908,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchLowerOffsetMargin**
 int32 \_\_stdcall RFmxNR\_SEMFetchLowerOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower);
@@ -1829,8 +1922,8 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the [RFmxNR_BuildOffsetString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildOffsetString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the RFmxNR_BuildOffsetString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1840,6 +1933,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |Indicates that the measurement has passed.|
 
+||||
 | :- | :- | :- |
 |margin|float64\*|Returns the margin from the absolute limit mask for lower (negative) offset. Margin is defined as the minimum difference between the spectrum and the limit mask. This value is expressed in dB. |
 |marginFrequency|float64\*|Returns the frequency at which the margin occurs in the lower offset. This value is expressed in Hz. |
@@ -1849,7 +1943,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1857,7 +1951,9 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchLowerOffsetPower**
 int32 \_\_stdcall RFmxNR\_SEMFetchLowerOffsetPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* totalAbsolutePower, float64\* totalRelativePower, float64\* peakAbsolutePower, float64\* peakFrequency, float64\* peakRelativePower);
@@ -1869,8 +1965,8 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the [RFmxNR_BuildOffsetString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildOffsetString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the RFmxNR_BuildOffsetString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1883,7 +1979,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1891,7 +1987,9 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchUpperOffsetMargin**
 int32 \_\_stdcall RFmxNR\_SEMFetchUpperOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower);
@@ -1903,8 +2001,8 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the [RFmxNR_BuildOffsetString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildOffsetString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the RFmxNR_BuildOffsetString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1914,6 +2012,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |Indicates that the measurement has passed.|
 
+||||
 | :- | :- | :- |
 |margin|float64\*|Returns the margin from the absolute limit mask for upper (positive) offset. Margin is defined as the minimum difference between the spectrum and the limit mask. This value is expressed in dB. |
 |marginFrequency|float64\*|Returns the frequency at which the margin occurs in the upper offset. This value is expressed in Hz. |
@@ -1923,7 +2022,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1931,7 +2030,9 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchUpperOffsetPower**
 int32 \_\_stdcall RFmxNR\_SEMFetchUpperOffsetPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* totalAbsolutePower, float64\* totalRelativePower, float64\* peakAbsolutePower, float64\* peakFrequency, float64\* peakRelativePower);
@@ -1943,8 +2044,8 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the [RFmxNR_BuildOffsetString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildOffsetString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, carrier number, and offset number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/offset0"<br>"signal::sig1/subblock0/offset0"<br>"signal::sig1/result::r1/subblock0/offset0"<br>"result::r1/subblock0/offset0"<br>You can use the RFmxNR_BuildOffsetString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1957,7 +2058,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1965,7 +2066,9 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchComponentCarrierMeasurementArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchComponentCarrierMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absolutePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 relativePower[], int32 arraySize, int32\* actualArraySize);
@@ -1977,8 +2080,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1992,7 +2095,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2000,7 +2103,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchLowerOffsetMarginArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchLowerOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -2012,8 +2117,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2024,6 +2129,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |Indicates that the measurement has passed.|
 
+||||
 | :- | :- | :- |
 |margin|float64[]|Returns an array of the margin from the absolute limit mask for lower (negative) offset. Margin is defined as the minimum difference between the spectrum and the limit mask. This value is expressed in dB. |
 |marginFrequency|float64[]|Returns an array of the frequency at which the margin occurs in the lower offset. This value is expressed in Hz. |
@@ -2034,7 +2140,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2042,7 +2148,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchLowerOffsetPowerArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchLowerOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 totalAbsolutePower[], float64 totalRelativePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 peakRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -2054,8 +2162,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2070,7 +2178,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2078,7 +2186,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchUpperOffsetMarginArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchUpperOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -2090,8 +2200,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2102,6 +2212,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 | :- | :- |
 |RFMXNR\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |Indicates that the measurement has passed.|
 
+||||
 | :- | :- | :- |
 |margin|float64[]|Returns an array of the margin from the absolute limit mask for upper (positive) offset. Margin is defined as the minimum difference between the spectrum and the limit mask. This value is expressed in dB. |
 |marginFrequency|float64[]|Returns an array of the frequency at which the margin occurs in the upper offset. This value is expressed in Hz. |
@@ -2112,7 +2223,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2120,7 +2231,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchUpperOffsetPowerArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchUpperOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 totalAbsolutePower[], float64 totalRelativePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 peakRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -2132,8 +2245,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2148,7 +2261,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2156,7 +2269,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SEMFetchSpectrum**
 int32 \_\_stdcall RFmxNR\_SEMFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], float32 compositeMask[], int32 arraySize, int32\* actualArraySize);
@@ -2167,8 +2282,8 @@ Fetches the spectrum used for SEM measurements.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2182,7 +2297,7 @@ Fetches the spectrum used for SEM measurements.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2190,7 +2305,9 @@ Fetches the spectrum used for SEM measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # TXP
 
@@ -2204,8 +2321,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -2215,7 +2332,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2223,7 +2340,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_TXPFetchPowerTrace**
 int32 \_\_stdcall RFmxNR\_TXPFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 power[], int32 arraySize, int32\* actualArraySize); 
@@ -2235,8 +2354,8 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -2249,7 +2368,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2257,7 +2376,9 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # Pvt
 
@@ -2271,8 +2392,8 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -2282,6 +2403,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 | :- | :- |
 |RFMXNR\_VAL\_PVT\_MEASUREMENT\_STATUS\_PASS (1) |Indicates that the measurement has passed.|
 
+||||
 | :- | :- | :- |
 |absoluteOFFPowerBefore|float64\*|Returns the OFF power in the segment before the captured burst. The segment is defined as one slot prior to a short transient segment and the burst. This value is expressed in dBm. |
 |absoluteOFFPowerAfter|float64\*|Returns the OFF power in the segment after the captured burst. The segment is defined as one slot after the burst and a short transient segment. This value is expressed in dBm. |
@@ -2291,7 +2413,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2299,7 +2421,9 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_PVTFetchMeasurementArray**
 int32 \_\_stdcall RFmxNR\_PVTFetchMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 absoluteOFFPowerBefore[], float64 absoluteOFFPowerAfter[], float64 absoluteONPower[], float64 burstWidth[], int32 arraySize, int32\* actualArraySize);
@@ -2311,8 +2435,8 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2323,6 +2447,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 | :- | :- |
 |RFMXNR\_VAL\_PVT\_MEASUREMENT\_STATUS\_PASS (1) |Indicates that the measurement has passed.|
 
+||||
 | :- | :- | :- |
 |absoluteOFFPowerBefore|float64[]|Returns the OFF power in the segment before the captured burst. The segment is defined as one slot prior to a short transient segment and the burst. This value is expressed in dBm. |
 |absoluteOFFPowerAfter|float64[]|Returns the OFF power in the segment after the captured burst. The segment is defined as one slot after the burst and a short transient segment. This value is expressed in dBm. |
@@ -2333,7 +2458,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2341,7 +2466,9 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_PVTFetchSignalPowerTrace**
 int32 \_\_stdcall RFmxNR\_PVTFetchSignalPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 signalPower[], float32 absoluteLimit[], int32 arraySize, int32\* actualArraySize);
@@ -2353,8 +2480,8 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2368,7 +2495,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2376,7 +2503,9 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_PVTFetchWindowedSignalPowerTrace**
 int32 \_\_stdcall RFmxNR\_PVTFetchWindowedSignalPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 windowedSignalPower[], int32 arraySize, int32\* actualArraySize);
@@ -2388,8 +2517,8 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2402,7 +2531,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2410,7 +2539,9 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # Build String
 
@@ -2441,7 +2572,7 @@ Creates the subblock string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and the result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |subblockNumber|int32|Specifies the number of subblocks that are configured in the non-contiguous carrier aggregation. Set this parameter to 1, which is the default, for single carrier and intra-band contiguous carrier aggregation. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -2461,7 +2592,7 @@ Creates the offset string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |offsetNumber|int32|Specifies the offset number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -2481,7 +2612,7 @@ Creates the carrier string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the [RFmxNR_BuildSubblockString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSubblockString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and subblock number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>"result::r1/subblock0"<br>"signal::sig1/result::r1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
 |carrierNumber|int32|Specifies the carrier number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -2501,7 +2632,7 @@ Creates the bandwidth part string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the [RFmxNR_BuildCarrierString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildCarrierString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
 |bandwidthPartNumber|int32|Specifies the bandwidth part number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -2521,7 +2652,7 @@ Creates the user number string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, and bandwidth part number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0"<br>"signal::sig1/subblock0/carrier0/bwp0"<br>"result::r1/subblock0/carrier0/bwp0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp0"<br>You can use the [RFmxNR_BuildBandwidthPartString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildBandwidthPartString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and bandwidth part number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0"<br>"signal::sig1/subblock0/carrier0/bwp0"<br>"result::r1/subblock0/carrier0/bwp0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp0"<br>You can use the RFmxNR_BuildBandwidthPartString) function to build the selector string.|
 |userNumber|int32|Specifies the user number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -2541,7 +2672,7 @@ Creates the PUSCH string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, bandwidth part number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0/user0"<br>"signal::sig1/subblock0/carrier0/bwp0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp/user0"<br>"result::r1/subblock0/carrier0/bwp0/user0"<br>You can use the [RFmxNR_BuildUserString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildUserString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, bandwidth part number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0/user0"<br>"signal::sig1/subblock0/carrier0/bwp0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp/user0"<br>"result::r1/subblock0/carrier0/bwp0/user0"<br>You can use the RFmxNR_BuildUserString) function to build the selector string.|
 |PUSCHNumber|int32|Specifies the PUSCH number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -2561,7 +2692,7 @@ Creates a PUSCH Cluster string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, bandwidth part number, user number, and pusch number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0/user0/pusch0"<br>"signal::sig1/subblock0/carrier0/bwp0/user0/pusch0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp/user0/pusch0"<br>"result::r1/subblock0/carrier0/bwp0/user0/pusch0"<br>You can use the [RFmxNR_BuildPUSCHString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildPUSCHString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, bandwidth part number, user number, and pusch number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0/user0/pusch0"<br>"signal::sig1/subblock0/carrier0/bwp0/user0/pusch0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp/user0/pusch0"<br>"result::r1/subblock0/carrier0/bwp0/user0/pusch0"<br>You can use the RFmxNR_BuildPUSCHString) function to build the selector string.|
 |PUSCHClusterNumber|int32|Specifies the PUSCH cluster number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -2581,7 +2712,7 @@ Creates the PDSCH string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, bandwidth part number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0/user0"<br>"signal::sig1/subblock0/carrier0/bwp0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp/user0"<br>"result::r1/subblock0/carrier0/bwp0/user0"<br>You can use the [RFmxNR_BuildUserString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildUserString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, bandwidth part number, and user number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0/user0"<br>"signal::sig1/subblock0/carrier0/bwp0/user0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp/user0"<br>"result::r1/subblock0/carrier0/bwp0/user0"<br>You can use the RFmxNR_BuildUserString) function to build the selector string.|
 |PDSCHNumber|int32|Specifies the PDSCH number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -2601,7 +2732,7 @@ Creates a PDSCH Cluster string.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, subblock number, bandwidth part number, user number, and pdsch number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0/user0/pdsch0"<br>"signal::sig1/subblock0/carrier0/bwp0/user0/pdsch0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp/user0/pdsch0"<br>"result::r1/subblock0/carrier0/bwp0/user0/pdsch0"<br>You can use the [RFmxNR_BuildPDSCHString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildPDSCHString.html'\)) function to build the selector string.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, bandwidth part number, user number, and pdsch number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0/bwp0/user0/pdsch0"<br>"signal::sig1/subblock0/carrier0/bwp0/user0/pdsch0"<br>"signal::sig1/result::r1/subblock0/carrier0/bwp/user0/pdsch0"<br>"result::r1/subblock0/carrier0/bwp0/user0/pdsch0"<br>You can use the RFmxNR_BuildPDSCHString) function to build the selector string.|
 |PDSCHClusterNumber|int32|Specifies the PDSCH cluster number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||

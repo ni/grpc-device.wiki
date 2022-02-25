@@ -27,6 +27,7 @@
 |RFMXNR\_VAL\_TRIGGER\_TYPE\_IQ\_POWER\_EDGE (2)|The Reference Trigger is asserted when the signal changes past the level specified by the slope (rising or falling), which is configured using the RFMXNR\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_SLOPE attribute. |
 |RFMXNR\_VAL\_TRIGGER\_TYPE\_SOFTWARE (3)|The Reference Trigger is not asserted until a software trigger occurs. |
 
+|||
 | :- | :- |
 
 # Digital Edge
@@ -55,6 +56,7 @@
 |RFMXNR\_VAL\_PXIE\_DSTARB\_STR (PXIe\_DStarB)|The trigger is received on the PXIe DStar B trigger line. |
 |RFMXNR\_VAL\_TIMER\_EVENT\_STR (TimerEvent)|The trigger is received from the timer event. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_DIGITAL\_EDGE\_TRIGGER\_EDGE**
@@ -70,6 +72,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_DIGITAL\_EDGE\_FALLING\_EDGE (1)|The trigger asserts on the falling edge of the signal. |
 
+|||
 | :- | :- |
 
 # IQ Power Edge
@@ -103,6 +106,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE (1)|The IQ Power Edge Level attribute specifies the absolute power. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_SLOPE**
@@ -118,6 +122,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE (1)|The trigger asserts when the signal power is falling. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_TRIGGER\_DELAY**
@@ -143,6 +148,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_TRIGGER\_MINIMUM\_QUIET\_TIME\_MODE\_AUTO (1)|The measurement computes the minimum quiet time used for triggering. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_TRIGGER\_MINIMUM\_QUIET\_TIME\_DURATION**

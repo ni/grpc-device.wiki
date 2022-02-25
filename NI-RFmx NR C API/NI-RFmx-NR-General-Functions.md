@@ -11,7 +11,7 @@ int32 \_\_stdcall RFmxNR\_Initialize (char resourceName[], char optionString[], 
 ## **Purpose**
 Creates an RFmx session to the device you specify through the **resourceName** parameter, and returns a **handleOut** that identifies this device in all subsequent RFmx functions.
 
-This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_Initialize function.
+This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_Initialize) function.
 ## **Parameters**
 
 |*Input*|||
@@ -31,6 +31,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |![](emv3lfsh.001.png)|**Note** To simulate a device using the NI 5622 (25 MHz) digitizer, set the *Digitizer* field to 5622\_25MHz\_DDC and the *Simulate* field to 1. You can set the *Digitizer* field to 5622\_25MHz\_DDC only when using the NI 5665. |
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |isNewSession|int32\*|Returns RFMXNR\_VAL\_TRUE if the function created a new session, or RFMXNR\_VAL\_FALSE if the function returned a reference to an existing session.|
 |*Output*|||
@@ -40,7 +41,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -48,12 +49,14 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_InitializeFromNIRFSASession**
 int32 \_\_stdcall RFmxNR\_InitializeFromNIRFSASession (uInt32 NIRFSASession, niRFmxInstrHandle \*handleOut); 
 ## **Purpose**
-Creates an RFmx session from an existing NI-RFSA session. This function resets all the NI-RFSA attributes to their default values and stops export of all external signals and events. This function takes in an active NI-RFSA instrument handle and returns an RFmx Handle Out that identifies the device in all the subsequent RFmx functions. This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_InitializeFromNIRFSASession function. 
+Creates an RFmx session from an existing NI-RFSA session. This function resets all the NI-RFSA attributes to their default values and stops export of all external signals and events. This function takes in an active NI-RFSA instrument handle and returns an RFmx Handle Out that identifies the device in all the subsequent RFmx functions. This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_InitializeFromNIRFSASession) function. 
 ## **Parameters**
 
 |*Input*|||
@@ -67,7 +70,7 @@ Creates an RFmx session from an existing NI-RFSA session. This function resets a
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -75,7 +78,9 @@ Creates an RFmx session from an existing NI-RFSA session. This function resets a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_SelectMeasurements**
 int32 \_\_stdcall RFmxNR\_SelectMeasurements (niRFmxInstrHandle instrumentHandle, char selectorString[], uInt32 measurements, int32 enableAllTraces);
@@ -86,15 +91,15 @@ Enables all the measurements that you specify in the **measurement** parameter a
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>"signal::sig1"<br>You can use the [RFmxNR_BuildSignalString](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_BuildSignalString.html'\)) function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>"signal::sig1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
 |measurements|uInt32|Specifies the measurements to perform. You can specify one or more of the following measurements. |
 |enableAllTraces|int32|Specifies whether to enable all traces for the selected measurement. |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -102,25 +107,27 @@ Enables all the measurements that you specify in the **measurement** parameter a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_Initiate**
 int32 \_\_stdcall RFmxNR\_Initiate (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[]);
 ## **Purpose**
-Initiates all enabled measurements. Call this function after configuring the signal and measurement. This function asynchronously launches measurements in the background and immediately returns to the caller program. You can fetch measurement results using the Fetch functions or result attributes in the attribute node. To get the status of measurements, use the [RFmxNR_WaitforMeasurementComplete](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_WaitforMeasurementComplete.html'\)) function or [RFmxNR_CheckMeasurementStatus](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_CheckMeasurementStatus.html'\)) function.
+Initiates all enabled measurements. Call this function after configuring the signal and measurement. This function asynchronously launches measurements in the background and immediately returns to the caller program. You can fetch measurement results using the Fetch functions or result attributes in the attribute node. To get the status of measurements, use the RFmxNR_WaitforMeasurementComplete) function or RFmxNR_CheckMeasurementStatus) function.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
-|selectorString|char[]|Specifies the signal name and result name. The result name can either be specified through this input or the **resultName** parameter. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name in this parameter, either the result name specified by the **resultName** parameter or the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
+|selectorString|char[]|Specifies the signal name and result name. The result name can either be specified through this input or the **resultName** parameter. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name in this parameter, either the result name specified by the **resultName** parameter or the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string).|
 |resultName|char[]|Specifies the name to be associated with measurement results. Provide a unique name, such as "r1" to enable fetching of multiple measurement results and traces. This input accepts the result name with or without the "result::" prefix. <br>Example:<br>"result::r1"<br>"r1"|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -128,7 +135,9 @@ Initiates all enabled measurements. Call this function after configuring the sig
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_GetError**
 int32 \_\_stdcall RFmxNR\_GetError (niRFmxInstrHandle instrumentHandle, int32\* errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -140,7 +149,7 @@ If the error description, including the terminating NULL byte, is larger than th
 
 If you want to call this function just to get the required buffer size, you must pass 0 for **errorDescriptionBufferSize** and NULL for the **errorDescription** buffer.
 
-|![](emv3lfsh.001.png)|**Note**  Use the RFmxNR_GetErrorString function if the RFmxNR\_GetError function does not return an error message.|
+|![](emv3lfsh.001.png)|**Note**  Use the RFmxNR_GetErrorString) function if the RFmxNR\_GetError function does not return an error message.|
 | :- | :- |
 ## **Parameters**
 
@@ -170,7 +179,7 @@ If you want to call this function just to get the required buffer size, you must
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
 |errorCode|int32\*|Returns the error code for the session or execution thread. If you pass 0 for the **errorDescriptionBufferSize** parameter, you can pass NULL for the **errorCode** parameter.|
 |errorDescriptionBufferSize|int32|Passes the number of bytes in the char array you specify in the **errorDescription** parameter.<br><br>If the error description, including the terminating NULL byte, contains more bytes than you indicate in this parameter, the function copies **errorDescriptionBufferSize** – 1 bytes into the buffer, places an ASCII NULL byte at the end of the buffer, and returns the size of the buffer that you must pass to get the entire value. For example, if the value is "123456" and the buffer size is 4, the function places "123" into the buffer and returns 7.|
 |errorDescription|char[]|Returns the error description for the session or execution thread. If there is no description, this function returns an empty string.<br><br>The buffer must contain at least as many elements as the value you specify with the **errorDescriptionBufferSize** parameter. |
@@ -178,7 +187,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -186,32 +195,35 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 
 # **RFmxNR\_Close**
 int32 \_\_stdcall RFmxNR\_Close (niRFmxInstrHandle instrumentHandle, int32 forceDestroy);
 ## **Purpose**
 Closes the RFmx session.
 
-This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_Close function.
+This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_Close) function.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize function.|
+|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
 |forceDestroy|int32|Specifies whether to destroy the RFmx session.|
 
 |RFMXNR\_VAL\_FALSE (0)|Destroys the RFmx session. Call the RFmxNR\_Close function a number of times equal to the number of times you obtained a reference to the RFmx session.|
 | :- | :- |
 |RFMXNR\_VAL\_TRUE (1)|Destroys the RFmx session. You do not have to call the RFmxNR\_Close function multiple times. Destroying the RFmx session invalidates all references to the session.|
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the [RFmxNR_GetError](javascript:LaunchMergedHelp\('rfmxnr.chm', 'rfmxnrcvi.chm', 'cviRFmxNR_GetError.html'\)) function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxNR_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -219,5 +231,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
 | :- | :- | :- |
+||||
 

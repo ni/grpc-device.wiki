@@ -49,6 +49,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the RFMXNR\_ATTR\_TXP\_AVERAGING\_COUNT for the number of acquisitions over which the measurement is averaged. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_TXP\_AVERAGING\_COUNT**

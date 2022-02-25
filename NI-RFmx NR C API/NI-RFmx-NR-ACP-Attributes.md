@@ -78,6 +78,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_CHANNEL\_CONFIGURATION\_TYPE\_CUSTOM (1)|The user can manually configure integration bandwidth and offset frequencies for the ACP measurement. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_SUBBLOCK\_INTEGRATION\_BANDWIDTH**
@@ -170,6 +171,7 @@
 |RFMXNR\_VAL\_ACP\_OFFSET\_SIDEBAND\_POSITIVE (1)|Configures an upper offset segment to the right of the rightmost carrier. |
 |RFMXNR\_VAL\_ACP\_OFFSET\_SIDEBAND\_BOTH (2)|Configures both the negative and the positive offset segments. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_OFFSET\_INTEGRATION\_BANDWIDTH**
@@ -195,6 +197,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_RBW\_FILTER\_AUTO\_BANDWIDTH\_TRUE (1)|The measurement computes the RBW. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_RBW\_FILTER\_BANDWIDTH**
@@ -219,6 +222,7 @@
 |RFMXNR\_VAL\_ACP\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|An RBW filter with a Gaussian response is applied. |
 |RFMXNR\_VAL\_ACP\_RBW\_FILTER\_TYPE\_FLAT (2)|An RBW filter with a flat response is applied. |
 
+|||
 | :- | :- |
 
 # Sweep Time
@@ -236,6 +240,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement uses a sweep time of 1 ms. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_SWEEP\_TIME\_INTERVAL**
@@ -259,6 +264,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ (1)|Indicates that the absolute power is expressed in dBm/Hz. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_MEASUREMENT\_METHOD**
@@ -275,6 +281,7 @@
 |RFMXNR\_VAL\_ACP\_MEASUREMENT\_METHOD\_DYNAMIC\_RANGE (1)|The ACP measurement acquires the spectrum using the hardware-specific optimizations for different frequency bands. Use this method to get the best dynamic range. Supported Devices: PXIe 5665/5668R |
 |RFMXNR\_VAL\_ACP\_MEASUREMENT\_METHOD\_SEQUENTIAL\_FFT (2)|The ACP measurement acquires all the samples specified by the RFMXNR\_ATTR\_ACP\_SWEEP\_TIME\_INTERVAL attribute and divides them in to smaller chunks of equal size defined by the RFMXNR\_ATTR\_ACP\_SEQUENTIAL\_FFT\_SIZE attribute. FFT is computed for each chunk. The resultant FFTs are averaged to get the spectrum used to compute the ACP. If the total acquired samples is not an integer multiple of the FFT size, the remaining samples at the end of the acquisition are not used. Use this method to optimize for speed. The accuracy of results may be reduced when using this measurement method. |
 
+|||
 | :- | :- |
 
 # Noise Calibration
@@ -292,6 +299,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_NOISE\_CALIBRATION\_MODE\_AUTO (1)|When you set the RFMXNR\_ATTR\_ACP\_NOISE\_COMPENSATION\_ENABLED attribute to RFMXNR\_VAL\_ACP\_NOISE\_COMPENSATION\_ENABLED\_TRUE, RFmx sets Input Isolation Enabled attribute to Enabled and calibrates the instrument noise in the current state of the instrument. Next, RFmx resets the Input Isolation Enabled attribute and performs the ACP measurement, including compensation for the noise contribution of the instrument. RFmx skips noise calibration in this mode if valid noise calibration data is already cached. When you set the RFMXNR\_ATTR\_ACP\_NOISE\_COMPENSATION\_ENABLED attribute to RFMXNR\_VAL\_ACP\_NOISE\_COMPENSATION\_ENABLED\_FALSE, RFmx does not calibrate instrument noise and performs the ACP measurement without compensating for the noise contribution of the instrument. |
 
+|||
 | :- | :- |
 
 # Noise Compensation
@@ -309,6 +317,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1)|Enables noise compensation. Supported Devices: PXIe-5663/5665/5668R, PXIe-5830/5831/5832 |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_NOISE\_COMPENSATION\_TYPE**
@@ -324,6 +333,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_NOISE\_COMPENSATION\_TYPE\_ANALYZER\_ONLY (1)|Compensates only for analyzer noise only. |
 
+|||
 | :- | :- |
 
 # ACP Averaging
@@ -341,6 +351,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_AVERAGING\_ENABLED\_TRUE (1)|The ACP measurement uses the value of the RFMXNR\_ATTR\_ACP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the ACP measurement is averaged. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_AVERAGING\_COUNT**
@@ -367,6 +378,7 @@
 |RFMXNR\_VAL\_ACP\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXNR\_VAL\_ACP\_AVERAGING\_TYPE\_MINIMUM (4)|The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_MEASUREMENT\_MODE**
@@ -382,6 +394,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_MEASUREMENT\_MODE\_CALIBRATE\_NOISE\_FLOOR (1)|Performs manual noise calibration of the signal analyzer for the ACP measurement. |
 
+|||
 | :- | :- |
 
 # FFT
@@ -405,6 +418,7 @@
 |RFMXNR\_VAL\_ACP\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Spectral leakage is reduced using Blackman-Harris window type. |
 |RFMXNR\_VAL\_ACP\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Spectral leakage is reduced using Kaiser-Bessel window type. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_FFT\_OVERLAP\_MODE**
@@ -421,6 +435,7 @@
 |RFMXNR\_VAL\_ACP\_FFT\_OVERLAP\_MODE\_AUTOMATIC (1)|Measurement sets the overlap based on the value you have set for the RFMXNR\_ATTR\_ACP\_FFT\_WINDOW attribute. When you set the RFMXNR\_ATTR\_ACP\_FFT\_WINDOW attribute to any value other than RFMXNR\_VAL\_ACP\_FFT\_WINDOW\_NONE, the number of overlapped samples between consecutive chunks is set to 50% of the value of the RFMXNR\_ATTR\_ACP\_SEQUENTIAL\_FFT\_SIZE attribute. When you set the RFMXNR\_ATTR\_ACP\_FFT\_WINDOW attribute to RFMXNR\_VAL\_ACP\_FFT\_WINDOW\_NONE, the chunks are not overlapped and the overlap is set to 0%. |
 |RFMXNR\_VAL\_ACP\_FFT\_OVERLAP\_MODE\_USER\_DEFINED (2)|Measurement uses the overlap that you specify in the RFMXNR\_ATTR\_ACP\_FFT\_OVERLAP attribute. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_FFT\_OVERLAP**
@@ -446,6 +461,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_IF\_OUTPUT\_POWER\_OFFSET\_AUTO\_TRUE (1)|The measurement automatically computes an IF output power level offset for the offset channels to improve the dynamic range of the ACP measurement. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_NEAR\_IF\_OUTPUT\_POWER\_OFFSET**
@@ -485,6 +501,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACP\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_ACP\_ALL\_TRACES\_ENABLED**

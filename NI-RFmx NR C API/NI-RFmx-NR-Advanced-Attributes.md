@@ -18,6 +18,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_ACQUISITION\_BANDWIDTH\_OPTIMIZATION\_ENABLED\_TRUE (1)|RFmx positions the acquisition center frequency to acquire the least bandwidth based on the configuration and span needed for the measurement. This helps in reducing the amount of data to process for the measurement, thus improving the speed. However this might cause the LO to be positioned at a non-dc subcarrier position, hence the measurement sensitive to it should have this attribute disabled. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_TRANSMITTER\_ARCHITECTURE**
@@ -33,6 +34,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_TRANSMITTER\_ARCHITECTURE\_LO\_PER\_SUBBLOCK (1)|The Subblock IQ Origin Offset Mean (dBc) and the Subblock In-Band Emission Margin (dB) are calculated as the LO per Subblock, the Carrier IQ Origin Offset Mean (dBc), and the In-Band Emission Margin (dB) will be NaN. In the case of a single carrier, the measurement returns the same value of IQ Origin Offset and In-Band Emission Margin for both components carrier and subblock results. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PHASE\_COMPENSATION**
@@ -49,6 +51,7 @@
 |RFMXNR\_VAL\_PHASE\_COMPENSATION\_AUTO (1)|Phase compensation is applied on the signal using value of Center Frequency attribute as the phase compensation frequency. |
 |RFMXNR\_VAL\_PHASE\_COMPENSATION\_USER\_DEFINED (2)|Phase compensation is applied on the signal using value of RFMXNR\_ATTR\_PHASE\_COMPENSATION\_FREQUENCY attribute. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_REFERENCE\_GRID\_ALIGNMENT\_MODE**
@@ -64,6 +67,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_REFERENCE\_GRID\_ALIGNMENT\_MODE\_AUTO (1)|The subcarrier spacing of the reference resource grid is determined by the largest subcarrier spacing among the configured bandwidthparts and the SSB. The grid start of each bandwidthpart and the SSB is computed by minimizing k0 to {0, +6} subcarriers. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_GRID\_SIZE\_MODE**
@@ -79,6 +83,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_GRID\_SIZE\_MODE\_AUTO (1)|The grid size is set equal to the maximum transmission bandwidth specified by the 3GPP specification. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_LIMITED\_CONFIGURATION\_CHANGE**
@@ -98,5 +103,6 @@
 |RFMXNR\_VAL\_LIMITED\_CONFIGURATION\_CHANGE\_FREQUENCY\_AND\_REFERENCE\_LEVEL (4)|Signal configuration, other than center frequency, reference level, and external attenuation, is locked after first Commit of the named signal configuration. Thereafter only Center Frequency, RFMXNR\_ATTR\_REFERENCE\_LEVEL, and RFMXNR\_ATTR\_EXTERNAL\_ATTENUATION attribute value changes will be considered by subsequent driver Commits or Initiates of this signal. If you have configured this signal to use an IQ Power Edge Trigger, NI recommends you set the RFMXNR\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE to RFMXNR\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_RELATIVE so that the trigger level is automatically adjusted as you adjust the reference level. Refer to the Limitations of the Limited Configuration Change Attribute topic for more details about the limitations of using this mode. |
 |RFMXNR\_VAL\_LIMITED\_CONFIGURATION\_CHANGE\_SELECTED\_PORTS\_FREQUENCY\_AND\_REFERENCE\_LEVEL (5)|Signal configuration, other than selected ports, center frequency, reference level, external attenuation, and RFInstr configuration, is locked after first Commit or Initiate of the named signal configuration. Thereafter only Selected Ports, Center Frequency, RFMXNR\_ATTR\_REFERENCE\_LEVEL, and RFMXNR\_ATTR\_EXTERNAL\_ATTENUATION attribute value changes will be considered by subsequent driver Commits or Initiates of this signal. If you have configured this signal to use an IQ Power Edge Trigger, NI recommends you set the RFMXNR\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE to Relative so that the trigger level is automatically adjusted as you adjust the reference level. Refer to the Limitations of the Limited Configuration Change Attribute topic for more details about the limitations of using this mode. |
 
+|||
 | :- | :- |
 

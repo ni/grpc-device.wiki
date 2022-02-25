@@ -124,6 +124,7 @@
 |RFMXNR\_VAL\_DOWNLINK\_TEST\_MODEL\_TM3\_2 (6)|Specifies a TM3.2 NR test model. |
 |RFMXNR\_VAL\_DOWNLINK\_TEST\_MODEL\_TM3\_3 (7)|Specifies a TM3.3 NR test model. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_DOWNLINK\_TEST\_MODEL\_DUPLEX\_SCHEME**
@@ -139,6 +140,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_DOWNLINK\_TEST\_MODEL\_DUPLEX\_SCHEME\_TDD (1)|Specifies that the duplexing technique is time-division duplexing. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_RATED\_TRP**
@@ -186,6 +188,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_COMPONENT\_CARRIER\_ALLOCATED\_TRUE (1)|One or more resource elements are allocated for the component carrier. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_COMPONENT\_CARRIER\_RADIO\_ACCESS\_TYPE**
@@ -201,6 +204,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_COMPONENT\_CARRIER\_RADIO\_ACCESS\_TYPE\_EUTRA (1)|Specifies that the carrier is E-UTRA. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_CELL\_ID**
@@ -266,6 +270,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_BANDWIDTH\_PART\_CYCLIC\_PREFIX\_MODE\_EXTENDED (1)|The number of symbols in the slot is 12. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_GRID\_START**
@@ -341,6 +346,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_TRANSFORM\_PRECODING\_ENABLED\_TRUE (1)|Transform precoding is enabled. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_NUMBER\_OF\_RESOURCE\_BLOCK\_CLUSTERS**
@@ -385,6 +391,7 @@
 |RFMXNR\_VAL\_PUSCH\_MODULATION\_TYPE\_QAM1024 (5)|Specifies a 1024 QAM modulation scheme. |
 |RFMXNR\_VAL\_PUSCH\_MODULATION\_TYPE\_PSK8 (100)|Specifies a 8 PSK modulation scheme. |
 
+|||
 | :- | :- |
 
 # Pusch Dmrs
@@ -410,6 +417,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_DMRS\_POWER\_MODE\_USER\_DEFINED (1)|The value of PUSCH DMRS Pwr is specified by you. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_DMRS\_POWER**
@@ -443,6 +451,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_DMRS\_SCRAMBLING\_ID\_MODE\_USER\_DEFINED (1)|The value of PUSCH DMRS Scrambling ID is specified by you. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_DMRS\_SCRAMBLING\_ID**
@@ -476,6 +485,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_DMRS\_GROUP\_HOPPING\_ENABLED\_TRUE (1)|Group hopping is enabled. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_DMRS\_SEQUENCE\_HOPPING\_ENABLED**
@@ -491,6 +501,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_DMRS\_SEQUENCE\_HOPPING\_ENABLED\_TRUE (1)|The measurement calculates the base sequence number for each slot according to 3GPP specification. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_DMRS\_PUSCH\_ID\_MODE**
@@ -506,6 +517,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_DMRS\_PUSCH\_ID\_MODE\_USER\_DEFINED (1)|The value of PUSCH DMRS PUSCH ID is specified by you. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_DMRS\_PUSCH\_ID**
@@ -531,6 +543,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_DMRS\_CONFIGURATION\_TYPE\_TYPE2 (1)|Two consecutive DMRS subcarriers alternate with four consecutive data subcarriers. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_MAPPING\_TYPE**
@@ -546,6 +559,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_MAPPING\_TYPE\_TYPE\_B (1)|The first DMRS symbol index in a slot is the first active PUSCH symbol. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_DMRS\_TYPE\_A\_POSITION**
@@ -569,6 +583,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_DMRS\_DURATION\_DOUBLE\_SYMBOL (2)|There are one or more sets of two consecutive DMRS symbols in the slot. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_DMRS\_ADDITIONAL\_POSITIONS**
@@ -594,6 +609,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_PTRS\_ENABLED\_TRUE (1)|The PUSCH PTRS contains PTRS signals. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_PTRS\_ANTENNA\_PORTS**
@@ -617,6 +633,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PUSCH\_PTRS\_POWER\_MODE\_USER\_DEFINED (1)|The PTRS RE power scaling is given by the value of RFMXNR\_ATTR\_PUSCH\_PTRS\_POWER attribute. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PUSCH\_PTRS\_POWER**
@@ -738,6 +755,7 @@
 |RFMXNR\_VAL\_PDSCH\_MODULATION\_TYPE\_QAM1024 (5)|Specifies a 1024 QAM modulation scheme. |
 |RFMXNR\_VAL\_PDSCH\_MODULATION\_TYPE\_PSK8 (100)|Specifies an 8 PSK modulation scheme. |
 
+|||
 | :- | :- |
 
 # Pdsch Dmrs
@@ -763,6 +781,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PDSCH\_DMRS\_POWER\_MODE\_USER\_DEFINED (1)|The value of PDSCH DMRS power is specified by you. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PDSCH\_DMRS\_POWER**
@@ -796,6 +815,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PDSCH\_DMRS\_SCRAMBLING\_ID\_MODE\_USER\_DEFINED (1)|The value of PDSCH DMRS Scrambling ID is specified by you. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PDSCH\_DMRS\_SCRAMBLING\_ID**
@@ -829,6 +849,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PDSCH\_DMRS\_CONFIGURATION\_TYPE\_TYPE2 (1)|Two consecutive DMRS subcarriers alternate with four consecutive data subcarriers. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PDSCH\_MAPPING\_TYPE**
@@ -844,6 +865,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PDSCH\_MAPPING\_TYPE\_TYPE\_B (1)|The first DMRS symbol index in a slot is 0. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PDSCH\_DMRS\_TYPE\_A\_POSITION**
@@ -867,6 +889,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PDSCH\_DMRS\_DURATION\_DOUBLE\_SYMBOL (2)|There are one or more sets of two consecutive DMRS symbols in the slot. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PDSCH\_DMRS\_ADDITIONAL\_POSITIONS**
@@ -892,6 +915,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PDSCH\_PTRS\_ENABLED\_TRUE (1)|Detection of PTRS in the transmitted signal is enabled. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_PDSCH\_PTRS\_ANTENNA\_PORTS**
@@ -915,6 +939,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_PDSCH\_PTRS\_POWER\_MODE\_USER\_DEFINED (1)|The PTRS RE power scaling is given by the value of RFMXNR\_ATTR\_PDSCH\_PTRS\_POWER attribute. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_EPRE\_RATIO\_PORT**
@@ -986,5 +1011,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_PDSCH\_PRESENT\_IN\_SSB\_RESOURCE\_BLOCK\_TRUE (1)|Any RBs occupied by SS/PBCH resources are not allocated on all symbols in this slot. |
 
+|||
 | :- | :- |
 

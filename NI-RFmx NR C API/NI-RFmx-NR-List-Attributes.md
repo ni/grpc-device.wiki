@@ -27,6 +27,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_LIST\_STEP\_TIMER\_UNIT\_TIME (6)|List Step Timer Duration and List Step Timer Offset are specified in seconds. Specify the List Step Timer Duration and List Step Timer Offset in multiples of 1 ms \* (15 kHz/minimum subcarrier spacing of all carriers). All slots within this notional time duration are analysed. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_LIST\_STEP\_TIMER\_DURATION**

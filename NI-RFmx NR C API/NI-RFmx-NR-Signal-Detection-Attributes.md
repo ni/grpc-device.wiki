@@ -13,5 +13,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_AUTO\_RESOURCE\_BLOCK\_DETECTION\_ENABLED\_TRUE (1)|The values of modulation type, number of resource block clusters, resource block offsets, and number of resource blocks are auto-detected by the measurement. |
 
+|||
 | :- | :- |
 

@@ -48,6 +48,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_OBW\_SPAN\_AUTO\_TRUE (1)|Indicates that the measurement will auto compute the span based on the configuration. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_OBW\_SPAN**
@@ -73,6 +74,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_OBW\_RBW\_FILTER\_AUTO\_BANDWIDTH\_TRUE (1)|The measurement computes the RBW. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_OBW\_RBW\_FILTER\_BANDWIDTH**
@@ -97,6 +99,7 @@
 |RFMXNR\_VAL\_OBW\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|An RBW filter with a Gaussian response is applied. |
 |RFMXNR\_VAL\_OBW\_RBW\_FILTER\_TYPE\_FLAT (2)|An RBW filter with a flat response is applied. |
 
+|||
 | :- | :- |
 
 # Sweep Time
@@ -114,6 +117,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_OBW\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement calculates the sweep time internally. For DL, the sweep time is calculated based on the value of the RFMXNR\_ATTR\_OBW\_RBW\_FILTER\_BANDWIDTH attribute, and for UL, it uses a sweep time of 1 ms. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_OBW\_SWEEP\_TIME\_INTERVAL**
@@ -139,6 +143,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_OBW\_AVERAGING\_ENABLED\_TRUE (1)|The OBW measurement uses the value of the RFMXNR\_ATTR\_OBW\_AVERAGING\_COUNT attribute as the number of acquisitions over which the OBW measurement is averaged. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_OBW\_AVERAGING\_COUNT**
@@ -165,6 +170,7 @@
 |RFMXNR\_VAL\_OBW\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXNR\_VAL\_OBW\_AVERAGING\_TYPE\_MINIMUM (4)|The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
+|||
 | :- | :- |
 
 # FFT
@@ -188,6 +194,7 @@
 |RFMXNR\_VAL\_OBW\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Spectral leakage is reduced using Blackman-Harris window type. |
 |RFMXNR\_VAL\_OBW\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Spectral leakage is reduced using Kaiser-Bessel window type. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_OBW\_AMPLITUDE\_CORRECTION\_TYPE**
@@ -203,6 +210,7 @@
 | :- | :- |
 |RFMXNR\_VAL\_OBW\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
+|||
 | :- | :- |
 
 # **RFMXNR\_ATTR\_OBW\_ALL\_TRACES\_ENABLED**
