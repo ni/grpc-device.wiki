@@ -212,6 +212,32 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFMX-BLUETOOTH-Advanced-Attributes">Advanced Attributes</a></li>
                         </ul>
                 </details>
+                <!--  --------------NI-RFmx NR details block---------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-NR-C-Function-Reference">NI-RFmx NR</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-General-Functions">General Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Configuration-Functions">Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Set-And-Get-Attributes-Functions">Set And Get Attributes Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Fetch-Results-Functions">Fetch Results Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Utility-Functions">Utility Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Build-String-Functions">Build String Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Advanced-Functions">Advanced Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-General-Attributes">General Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Trigger-Attributes">Trigger Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Signal-Detection-Attributes">Signal Detection Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Component-Carrier-Attributes">Component Carrier Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-List-Attributes">List Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Modacc-Attributes">Modacc Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-ACP-Attributes">ACP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-CHP-Attributes">CHP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-OBW-Attributes">OBW Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-SEM-Attributes">SEM Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-TXP-Attributes">TXP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Pvt-Attributes">Pvt Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Advanced-Attributes">Advanced Attributes</a></li>
+                        </ul>
+                </details>
                 <!--  --------------NI-RFmx Instr details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-Instruments-C-Function-Reference">NI-RFmx Instr</a></summary>
