@@ -1,3 +1,7 @@
+### gRPC API differences from C API
+- [NI RFmx NR API Differences](NI-RFmx-NR-API-Differences)
+
+## C API Functions
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-General-Functions)
   - [RFmxNR\_Initialize](https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-General-Functions#RFmxNR_Initialize)
   - [RFmxNR\_InitializeFromNIRFSASession](https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-General-Functions#RFmxNR_InitializeFromNIRFSASession)
