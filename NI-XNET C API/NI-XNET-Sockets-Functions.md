@@ -174,8 +174,8 @@ The nxaddrinfo structure contains the following fields:
 |struct nxsockaddr ai\_addr|Host address|
 |char ai\_canonname;|Cannonical name of the host|
 |struct nxaddrinfo ai\_next;|Pointer to next item in the linked list (or null).|
-struct nxaddrinfo \*\*res
 
+**struct nxaddrinfo \*\*res**:
 Creates a pointer to a new nxaddrinfo structure with the information requested after successful completion of the function.
 ## **Outputs**
 ### **Return Value**

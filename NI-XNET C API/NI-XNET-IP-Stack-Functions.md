@@ -17,7 +17,7 @@ nxIpStackRef\_t stackRef);
 **nxIpStackRef\_t stackRef**: The reference to the IP Stack to clear. This session reference is returned from nxIpStackCreate.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 # **nxIpStackCreate**
@@ -36,7 +36,7 @@ nxIpStackRef\_t \* stackRef);
 **nxIpStackRef\_t stackRef**: 
 The reference to the created IP Stack. This session reference is used with subsequent functions for the IP Stack (for example, to obtain runtime info), TCP Socket, and UDP Socket.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error. If an error is returned, nxgetlasterrorstr can be used to obtain detailed information about potential problems with the IP Stack configuration.
 ## **Description**
@@ -53,7 +53,7 @@ nxVirtualInterface\_t\* firstVirtualInterface);
 **nxVirtualInterface\_t\* firstVirtualInterface**: The pointer to the virtual interface returned from nxIpStackGetInfo.
 ## **Outputs**
 ### **Return Values**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 # **nxIpStackGetInfo**
@@ -70,11 +70,10 @@ nxVirtualInterface\_t\*\* firstVirtualInterface);
 **infoID**: Always pass nxIPSTACK\_INFO\_ID to this parameter. This identifies the struct typedefs to return.
 ## **Outputs**
 ### **Return Values**
-nxVirtualInterface\_t\*\* firstVirtualInterface
-
+**nxVirtualInterface\_t\*\* firstVirtualInterface**: 
 A struct with a pointer to the virtual interface. Use next pointers to go from one virtual interface to the next.
 
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -91,7 +90,7 @@ nxIpStackRef\_t \* stackRef);
 ## **Outputs**
 **nxIpStackRef\_t \* stackRef**: Returns the reference to the opened IP Stack. Pass this value to other functions that use an IP Stack reference.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -105,8 +104,7 @@ uint32\_t formatType, char\*\* info);
 ## **Inputs**
 **nxIPSTACK\_INFO\_STR\_FORMAT\_JSON or nxIPSTACK\_INFO\_STR\_FORMAT\_TEXT**: XNET IP Stack information in JSON plain text format.
 
-**Note**  To parse the JSON string, use the schema in the following directory as an example for reference: C:\Users\Public\Documents\National Instruments\NI-XNET\Documentation\xnetStackInfoExampleSimple.json|
-| :- | :- |
+**Note**  To parse the JSON string, use the schema in the following directory as an example for reference: C:\Users\Public\Documents\National Instruments\NI-XNET\Documentation\xnetStackInfoExampleSimple.json
 ## **Outputs**
 **info**: A pointer to the string containing the XNET IP Stacks information.
 ### **Return Values**
@@ -138,12 +136,11 @@ i32 timeoutMs);
 - string that represents the decimal value of ifIndex
 - unicast IP address from the IP address list
 
-i32 timeoutMs
-
+**i32 timeoutMs**: 
 The time, in milliseconds, that the function waits to complete before returning a timeout error. The default is 60,000 ms. Pass a value of -1 to wait indefinitely.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**

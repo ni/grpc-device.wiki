@@ -57,67 +57,67 @@
   - [**Interface:Ethernet:Time Sync:Protocol Enabled?**](#interfaceethernettime-syncprotocol-enabled)
   - [**Interface:Ethernet:Time Sync:BMCA Enabled?**](#interfaceethernettime-syncbmca-enabled)
   - [**Interface:Ethernet:Time Sync:Offset From Master**](#interfaceethernettime-syncoffset-from-master)
-  - [**Interface:Ethernet:Time Sync:Clock ID**](#Interface:Ethernet:Time%20Sync:Clock%20ID)
-  - [**Interface:Ethernet:Time Sync:Clock Class**](#Interface:Ethernet:Time%20Sync:Clock%20Class)
-  - [**Interface:Ethernet:Time Sync:Clock Accuracy**](#Interface:Ethernet:Time%20Sync:Clock%20Accuracy)
-  - [**Interface:Ethernet:Time Sync:Clock Offset Scaled Log Variance**](#Interface:Ethernet:Time%20Sync:Clock%20Offset%20Scaled%20Log%20Variance)
-  - [**Interface:Ethernet:Time Sync:Priority1**](#Interface:Ethernet:Time%20Sync:Priority1)
-  - [**Interface:Ethernet:Time Sync:Priority2**](#Interface:Ethernet:Time%20Sync:Priority2)
-  - [**Interface:Ethernet:Time Sync:Steps to Grandmaster**](#Interface:Ethernet:Time%20Sync:Steps%20to%20Grandmaster)
-  - [**Interface:Ethernet:Time Sync:Grandmaster Clock ID**](#Interface:Ethernet:Time%20Sync:Grandmaster%20Clock%20ID)
-  - [**Interface:Ethernet:Time Sync:Grandmaster Clock Class**](#Interface:Ethernet:Time%20Sync:Grandmaster%20Clock%20Class)
-  - [**Interface:Ethernet:Time Sync:Grandmaster Clock Accuracy**](#Interface:Ethernet:Time%20Sync:Grandmaster%20Clock%20Accuracy)
-  - [**Interface:Ethernet:Time Sync:Grandmaster Clock Offset Scaled Log Variance**](#Interface:Ethernet:Time%20Sync:Grandmaster%20Clock%20Offset%20Scaled%20Log%20Variance)
-  - [**Interface:Ethernet:Time Sync:Grandmaster Priority1**](#Interface:Ethernet:Time%20Sync:Grandmaster%20Priority1)
-  - [**Interface:Ethernet:Time Sync:Grandmaster Priority2**](#Interface:Ethernet:Time%20Sync:Grandmaster%20Priority2)
-  - [**Interface:Ethernet:Time Sync:Adjust Network Time**](#Interface:Ethernet:Time%20Sync:Adjust%20Network%20Time)
-  - [**Interface:Ethernet:Time Sync:Port:Port State Configured**](#Interface:Ethernet:Time%20Sync:Port:Port%20State%20Configured)
-  - [**Interface:Ethernet:Time Sync:Port:Port State**](#Interface:Ethernet:Time%20Sync:Port:Port%20State)
-  - [**Interface:Ethernet:Time Sync:Port:Propagation Delay**](#Interface:Ethernet:Time%20Sync:Port:Propagation%20Delay)
-  - [**Interface:Ethernet:Time Sync:Port:Propagation Delay Configured**](#Interface:Ethernet:Time%20Sync:Port:Propagation%20Delay%20Configured)
-  - [**Interface:Ethernet:Time Sync:Port:Propagation Delay Threshold**](#Interface:Ethernet:Time%20Sync:Port:Propagation%20Delay%20Threshold)
-  - [**Interface:Ethernet:Time Sync:Port:Pdelay Enabled?**](#Interface:Ethernet:Time%20Sync:Port:Pdelay%20Enabled?)
-  - [**Interface:Ethernet:Time Sync:Port:Log Pdelay\_Req Interval Configured**](#Interface:Ethernet:Time%20Sync:Port:Log%20Pdelay_Req%20Interval%20Configured)
-  - [**Interface:Ethernet:Time Sync:Port:Log Pdelay\_Req Interval**](#Interface:Ethernet:Time%20Sync:Port:Log%20Pdelay_Req%20Interval)
-  - [**Interface:Ethernet:Time Sync:Port:Log Sync Interval Configured**](#Interface:Ethernet:Time%20Sync:Port:Log%20Sync%20Interval%20Configured)
-  - [**Interface:Ethernet:Time Sync:Port:Log Sync Interval**](#Interface:Ethernet:Time%20Sync:Port:Log%20Sync%20Interval)
-  - [**Interface:Ethernet:Time Sync:Port:Sync Receipt Timeout**](#Interface:Ethernet:Time%20Sync:Port:Sync%20Receipt%20Timeout)
-  - [**Interface:Ethernet:Time Sync:Port:Log Announce Interval Configured**](#Interface:Ethernet:Time%20Sync:Port:Log%20Announce%20Interval%20Configured)
-  - [**Interface:Ethernet:Time Sync:Port:Log Announce Interval**](#Interface:Ethernet:Time%20Sync:Port:Log%20Announce%20Interval)
-  - [**Interface:Ethernet:Time Sync:Port:Announce Transmit Enabled?**](#Interface:Ethernet:Time%20Sync:Port:Announce%20Transmit%20Enabled?)
-  - [**Interface:Ethernet:Time Sync:Port:Announce Receipt Timeout**](#Interface:Ethernet:Time%20Sync:Port:Announce%20Receipt%20Timeout)
-  - [**Interface:Ethernet:Time Sync:Port:AS Capable?**](#Interface:Ethernet:Time%20Sync:Port:AS%20Capable?)
-  - [**Interface:Ethernet:Time Sync:Port:Synced?**](#Interface:Ethernet:Time%20Sync:Port:Synced?)
-  - [**Interface:Ethernet:Time Sync:Port:Sync Stat**](#Interface:Ethernet:Time%20Sync:Port:Sync%20Stat)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Counter Names**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Counter%20Names)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Counter Values**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Counter%20Values)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Sync Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Rx%20Sync%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Announce Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Rx%20Announce%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Pdelay Request Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Rx%20Pdelay%20Request%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Sync Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Tx%20Sync%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Announce Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Tx%20Announce%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Pdelay Request Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Tx%20Pdelay%20Request%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Counter Names**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Counter%20Names)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Counter Values**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Counter%20Values)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Sync Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Rx%20Sync%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Announce Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Rx%20Announce%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Pdelay Request Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Rx%20Pdelay%20Request%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Sync Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Tx%20Sync%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Announce Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Tx%20Announce%20Count)
-  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Pdelay Request Count**](#Interface:Ethernet:Time%20Sync:Port:Statistics:Tx%20Pdelay%20Request%20Count)
-  - [**Interface:LIN:Break Delimiter Length**](#Interface:LIN:Break%20Delimiter%20Length)
-  - [**Interface:LIN:Break Length**](#Interface:LIN:Break%20Length)
-  - [**Interface:LIN:DiagP2min**](#Interface:LIN:DiagP2min)
-  - [**Interface:LIN:DiagSTmin**](#Interface:LIN:DiagSTmin)
-  - [**Interface:LIN:Master?**](#Interface:LIN:Master?)
-  - [**Interface:LIN:No Response Frames to Input Stream?**](#Interface:LIN:No%20Response%20Frames%20to%20Input%20Stream?)
-  - [**Interface:LIN:Checksum to Input Stream?**](#Interface:LIN:Checksum%20to%20Input%20Stream?)
-  - [**Interface:LIN:Output Stream Slave Response List By NAD**](#Interface:LIN:Output%20Stream%20Slave%20Response%20List%20By%20NAD)
-  - [**Interface:LIN:Schedule Names**](#Interface:LIN:Schedule%20Names)
-  - [**Interface:LIN:Sleep**](#Interface:LIN:Sleep)
-  - [**Interface:LIN:Start Allowed without Bus Power?**](#Interface:LIN:Start%20Allowed%20without%20Bus%20Power?)
-  - [**Interface:LIN:Termination**](#Interface:LIN:Termination)
-  - [**Interface:Source Terminal:Start Trigger**](#Interface:Source%20Terminal:Start%20Trigger)
+  - [**Interface:Ethernet:Time Sync:Clock ID**](#interfaceethernettime-syncclock-id)
+  - [**Interface:Ethernet:Time Sync:Clock Class**](#interfaceethernettime-syncclock-class)
+  - [**Interface:Ethernet:Time Sync:Clock Accuracy**](#interfaceethernettime-syncclock-accuracy)
+  - [**Interface:Ethernet:Time Sync:Clock Offset Scaled Log Variance**](#interfaceethernettime-syncclock-offset-scaled-log-variance)
+  - [**Interface:Ethernet:Time Sync:Priority1**](#interfaceethernettime-syncpriority1)
+  - [**Interface:Ethernet:Time Sync:Priority2**](#interfaceethernettime-syncpriority2)
+  - [**Interface:Ethernet:Time Sync:Steps to Grandmaster**](#interfaceethernettime-syncsteps-to-grandmaster)
+  - [**Interface:Ethernet:Time Sync:Grandmaster Clock ID**](#interfaceethernettime-syncgrandmaster-clock-id)
+  - [**Interface:Ethernet:Time Sync:Grandmaster Clock Class**](#interfaceethernettime-syncgrandmaster-clock-class)
+  - [**Interface:Ethernet:Time Sync:Grandmaster Clock Accuracy**](#interfaceethernettime-syncgrandmaster-clock-accuracy)
+  - [**Interface:Ethernet:Time Sync:Grandmaster Clock Offset Scaled Log Variance**](#interfaceethernettime-syncgrandmaster-clock-offset-scaled-log-variance)
+  - [**Interface:Ethernet:Time Sync:Grandmaster Priority1**](#interfaceethernettime-syncgrandmaster-priority1)
+  - [**Interface:Ethernet:Time Sync:Grandmaster Priority2**](#interfaceethernettime-syncgrandmaster-priority2)
+  - [**Interface:Ethernet:Time Sync:Adjust Network Time**](#interfaceethernettime-syncadjust-network-time)
+  - [**Interface:Ethernet:Time Sync:Port:Port State Configured**](#interfaceethernettime-syncportport-state-configured)
+  - [**Interface:Ethernet:Time Sync:Port:Port State**](#interfaceethernettime-syncportport-state)
+  - [**Interface:Ethernet:Time Sync:Port:Propagation Delay**](#interfaceethernettime-syncportpropagation-delay)
+  - [**Interface:Ethernet:Time Sync:Port:Propagation Delay Configured**](#interfaceethernettime-syncportpropagation-delay-configured)
+  - [**Interface:Ethernet:Time Sync:Port:Propagation Delay Threshold**](#interfaceethernettime-syncportpropagation-delay-threshold)
+  - [**Interface:Ethernet:Time Sync:Port:Pdelay Enabled?**](#interfaceethernettime-syncportpdelay-enabled)
+  - [**Interface:Ethernet:Time Sync:Port:Log Pdelay\_Req Interval Configured**](#interfaceethernettime-syncportlog-pdelay_Req-interval-configured)
+  - [**Interface:Ethernet:Time Sync:Port:Log Pdelay\_Req Interval**](#interfaceethernettime-syncportlog-pdelay_Req-interval)
+  - [**Interface:Ethernet:Time Sync:Port:Log Sync Interval Configured**](#interfaceethernettime-syncportlog-sync-interval-configured)
+  - [**Interface:Ethernet:Time Sync:Port:Log Sync Interval**](#interfaceethernettime-syncportlog-sync-interval)
+  - [**Interface:Ethernet:Time Sync:Port:Sync Receipt Timeout**](#interfaceethernettime-syncportsync-receipt-timeout)
+  - [**Interface:Ethernet:Time Sync:Port:Log Announce Interval Configured**](#interfaceethernettime-syncportlog-announce-interval-configured)
+  - [**Interface:Ethernet:Time Sync:Port:Log Announce Interval**](#interfaceethernettime-syncportlog-announce-interval)
+  - [**Interface:Ethernet:Time Sync:Port:Announce Transmit Enabled?**](#interfaceethernettime-syncportannounce-transmit-enabled)
+  - [**Interface:Ethernet:Time Sync:Port:Announce Receipt Timeout**](#interfaceethernettime-syncportannounce-receipt-timeout)
+  - [**Interface:Ethernet:Time Sync:Port:AS Capable?**](#interfaceethernettime-syncportas-capable)
+  - [**Interface:Ethernet:Time Sync:Port:Synced?**](#interfaceethernettime-syncportsynced)
+  - [**Interface:Ethernet:Time Sync:Port:Sync Stat**](#interfaceethernettime-syncportsync-stat)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Counter Names**](#interfaceethernettime-syncportstatisticscounter-names)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Counter Values**](#interfaceethernettime-syncportstatisticscounter-values)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Sync Count**](#interfaceethernettime-syncportstatisticsrx-sync-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Announce Count**](#interfaceethernettime-syncportstatisticsrx-announce-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Pdelay Request Count**](#interfaceethernettime-syncportstatisticsrx-pdelay-request-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Sync Count**](#interfaceethernettime-syncportstatisticstx-sync-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Announce Count**](#interfaceethernettime-syncportstatisticstx-announce-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Pdelay Request Count**](#interfaceethernettime-syncportstatisticstx-pdelay-request-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Counter Names**](#interfaceethernettime-syncportstatisticscounter-names)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Counter Values**](#interfaceethernettime-syncportstatisticscounter-values)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Sync Count**](#interfaceethernettime-syncportstatisticsrx-sync-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Announce Count**](#interfaceethernettime-syncportstatisticsrx-announce-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Rx Pdelay Request Count**](#interfaceethernettime-syncportstatisticsrx-pdelay-request-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Sync Count**](#interfaceethernettime-syncportstatisticstx-sync-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Announce Count**](#interfaceethernettime-syncportstatisticstx-announce-count)
+  - [**Interface:Ethernet:Time Sync:Port:Statistics:Tx Pdelay Request Count**](#interfaceethernettime-syncportstatisticstx-pdelay-request-count)
+  - [**Interface:LIN:Break Delimiter Length**](#interfacelinbreak-delimiter-length)
+  - [**Interface:LIN:Break Length**](#interfacelinbreak-length)
+  - [**Interface:LIN:DiagP2min**](#interfacelindiagp2min)
+  - [**Interface:LIN:DiagSTmin**](#interfacelindiagstmin)
+  - [**Interface:LIN:Master?**](#interfacelinmaster)
+  - [**Interface:LIN:No Response Frames to Input Stream?**](#interfacelinno-response-frames-to-input-stream)
+  - [**Interface:LIN:Checksum to Input Stream?**](#interfacelinchecksum-to-input-stream)
+  - [**Interface:LIN:Output Stream Slave Response List By NAD**](#interfacelinoutput-stream-slave-response-list-by-nad)
+  - [**Interface:LIN:Schedule Names**](#interfacelinschedule-names)
+  - [**Interface:LIN:Sleep**](#interfacelinsleep)
+  - [**Interface:LIN:Start Allowed without Bus Power?**](#interfacelinstart-allowed-without-bus-power)
+  - [**Interface:LIN:Termination**](#interfacelintermination)
+  - [**Interface:Source Terminal:Start Trigger**](#interfacesource-terminalstart-trigger)
 # **Interface:64bit Baud Rate**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -129,24 +129,20 @@ XNET Session
 nxPropSession\_IntfBaudRate64
 ## **Description**
 
-**Note**  You can modify this property only when the interface is stopped.|
-| :- | :- |
+**Note**  You can modify this property only when the interface is stopped.
 
 
-**Note**  This property replaces the former 32-bit property. You still can use the baud rate values used with the 32-bit property. The custom 64-bit baud rate setting requires using values greater than 32 bit.|
-| :- | :- |
+**Note**  This property replaces the former 32-bit property. You still can use the baud rate values used with the 32-bit property. The custom 64-bit baud rate setting requires using values greater than 32 bit.
 The Interface:64bit Baud Rate property sets the CAN, FlexRay, or LIN interface baud rate. The default value for this interface property is the same as the cluster's baud rate in the database. Your application can set this interface baud rate to override the value in the database, or when no database is used.
 ## **CAN**
 When the upper nibble (0xF0000000) is clear, this is a numeric baud rate (for example, 500000).
 
 NI-XNET CAN hardware currently accepts the following numeric baud rates: 33333, 40000, 50000, 62500, 80000, 83333, 100000, 125000, 160000, 200000, 250000, 400000, 500000, 800000, and 1000000.
 
-**Note**  The 33333 baud rate is supported with single-wire transceivers only.|
-| :- | :- |
+**Note**  The 33333 baud rate is supported with single-wire transceivers only.
 
 
-**Note**  Baud rates greater than 125000 are supported with high-speed transceivers only.|
-| :- | :- |
+**Note**  Baud rates greater than 125000 are supported with high-speed transceivers only.
 When the upper nibble of the lower 32 bit is set to 0xA (that is, 0xA0000000), the remaining bits provide fields for more custom CAN communication baud rate programming. The fields are shown in the following table:
 
 |** |**63..32**|**31..28**|**27..0**|
@@ -259,8 +255,7 @@ XNET Session
 nxPropSession\_IntfBusErrToInStrm
 ## **Description**
 
-**Note**  Only CAN and LIN interfaces currently support this property.|
-| :- | :- |
+**Note**  Only CAN and LIN interfaces currently support this property.
 The nxPropSession\_IntfBusErrToInStrm property configures the hardware to place a CAN or LIN bus error frame into the Stream Input queue after it is generated. A bus error frame is generated when the hardware detects a bus error. For more information about the bus error frame, refer to Special Frames.
 # **Interface:Echo Transmit?**
 
@@ -276,8 +271,7 @@ The Interface:Echo Transmit? property determines whether Frame Input or Signal I
 
 When this property is true, and a frame transmit is complete for an Output session, the frame is echoed to the Input session. Frame Input sessions can use the Flags field to differentiate frames received from the bus and frames the interface transmits. When using nxReadFrame with the raw frame format, you can parse the Flags field manually by reviewing the Raw Frame Format section. Signal Input sessions cannot differentiate the origin of the incoming data.
 
-**Note**  Echoed frames are placed into the input sessions only after the frame transmit is complete. If there are bus problems (for example, no listener) such that the frame did not transmit, the frame is not received.|
-| :- | :- |
+**Note**  Echoed frames are placed into the input sessions only after the frame transmit is complete. If there are bus problems (for example, no listener) such that the frame did not transmit, the frame is not received.
 
 # **Interface:I/O Name**
 
@@ -308,8 +302,8 @@ XNET Session
 nxPropSession\_IntfOutStrmList
 ## **Description**
 
-**Note**  Only CAN and LIN interfaces currently support this property.|
-| :- | :- |
+**Note**  Only CAN and LIN interfaces currently support this property.
+
 The Output Stream List property provides a list of frames for use with the replay feature (Interface:Output Stream Timing property set to nxOutStrmTimng\_ReplayExclusive or nxOutStrmTimng\_ReplayInclusive). In Replay Exclusive mode, the hardware transmits only frames that do not appear in the list. In Replay Inclusive mode, the hardware transmits only frames that appear in the list. For a LIN interface, the header of each frame written to stream output is transmitted, and the Exclusive or Inclusive mode controls the response transmission. Using these modes, you can either emulate an ECU (Replay Inclusive, where the list contains the frames the ECU transmits) or test an ECU (Replay Exclusive, where the list contains the frames the ECU transmits), or some other combination.
 
 This property's data type is an array of database handles to frames. If you are not using a database file or prefer to specify the frames using CAN arbitration IDs or LIN unprotected IDs, you can use Interface:Output Stream List By ID instead of this property.
@@ -324,8 +318,8 @@ XNET Session
 nxPropSession\_IntfOutStrmListById
 ## **Description**
 
-**Note**  Only CAN and LIN interfaces currently support this property.|
-| :- | :- |
+**Note**  Only CAN and LIN interfaces currently support this property.
+
 The Output Stream List By ID property provides a list of frames for use with the replay feature Interface:Output Stream Timing property set to nxOutStrmTimng\_ReplayExclusive or nxOutStrmTimng\_ReplayInclusive).
 
 This property serves the same purpose as Interface:Output Stream List, in that it provides a list of frames for replay filtering. This property provides an alternate format for you to specify the frames by their CAN arbitration ID or LIN unprotected ID. The property's data type is an array of unsigned 32-bit integer (U32). Each integer represents a CAN or LIN frame's identifier, using the same encoding as the Raw Frame Format.
@@ -350,12 +344,11 @@ The Output Stream Timing property configures how the hardware transmits frames q
 |nxOutStrmTimng\_ReplayInclusive|2|Hardware evaluates the frame timestamps and attempts to maintain the original transmission times as the timestamp stored in the frame indicates. The hardware transmits only frames that *do* appear in the list (specified via the Interface:Output Stream List property).|
 
 
-**Note**  For Replay modes, the actual transmission time is based on the relative time difference between the first dequeued frame and the time contained in the dequeued frame.|
-| :- | :- |
+**Note**  For Replay modes, the actual transmission time is based on the relative time difference between the first dequeued frame and the time contained in the dequeued frame.
 
 
-**Note**  Replay modes are not supported on the PXIe-8521.|
-| :- | :- |
+**Note**  Replay modes are not supported on the PXIe-8521.
+
 When in one of the Replay modes, the frame list is specified via the Interface:Output Stream List property (for CAN and LIN only). This property contains an array of database frame references. Its default value is an empty array.
 
 The Replay modes enable you to emulate an ECU (nxOutStrmTimng\_ReplayInclusive, where the list contains the frames the ECU transmits) or test an ECU (nxOutStrmTimng\_ReplayExclusive, where the list contains the frames the ECU transmits), or some other combination. You can replay all frames by using nxOutStrmTimng\_ReplayExclusive without setting any list.
@@ -371,8 +364,9 @@ A frame whose timestamp goes backwards relative to the previous timestamp, but s
 When a frame with an nxFrameType\_Special\_Delay frame type is received, the hardware delays for the requested time. The next frame to be dequeued is treated as a new first frame and transmitted immediately. You can use a Delay Frame with a time of 0 to restart time quickly. If you replay a logfile of frames repeatedly, you can insert a Delay Frame at the start of each replay to insert a delay between each iteration through the file.
 
 When a frame with an nxFrameType\_Special\_StartTrigger frame type is received, the hardware treats this frame as a new first frame and uses the absolute time associated with this frame as the new start time. Subsequent frames are compared to this new start time to determine the transmission time. Using a Start Trigger is especially useful when synchronizing with data acquisition products so that you can replay the first frame at the correct time relative to the start trigger for accurate synchronized replay.
-**Note**  Ethernet devices do not support Start Trigger frames. See Synchronized Replay for more information about synchronizing replay across XNET devices.|
-| :- | :- |
+**Note**  Ethernet devices do not support Start Trigger frames. See Synchronized Replay for more information about synchronizing replay across XNET devices.
+
+
 ## **Loss of Network Synchronization (Ethernet Only)**
 When Network Time is used for the replay timescale, it is possible for devices to lose time synchronization while the replay streams are started and actively running -- if a device loses connectivity to the time sync master, for example. Additionally, the time sync master can instantaneously cause a large time discontinuity while replay streams are started, by snapping network time either forward or backward. This would cause the time sync slaves to momentarily lose synchronization while snapping and synchronizing with the new network time, jumping in time either into the past or the future.
 
@@ -490,8 +484,8 @@ XNET Session
 nxPropSession\_IntfCANLstnOnly
 ## **Description**
 
-**Note**  You can modify this property only when the interface is stopped.|
-| :- | :- |
+**Note**  You can modify this property only when the interface is stopped.
+
 The Listen Only? property configures whether the CAN interface transmits any information to the CAN bus.
 
 When this property is false, the interface can transmit CAN frames and acknowledge received CAN frames. 
@@ -508,12 +502,12 @@ XNET Session
 nxPropSession\_IntfCANPendTxOrder
 ## **Description**
 
-**Note**  You can modify this property only when the interface is stopped.|
-| :- | :- |
+**Note**  You can modify this property only when the interface is stopped.
 
 
-**Note**  Setting this property causes the internal queue to be flushed. If you start a session, queue frames, and then stop the session and change this mode, some frames may be lost. Set this property to the desired value once; do not constantly change modes.|
-| :- | :- |
+**Note**  Setting this property causes the internal queue to be flushed. If you start a session, queue frames, and then stop the session and change this mode, some frames may be lost. Set this property to the desired value once; do not constantly change modes.
+
+
 The Pending Transmit Order property configures how the CAN interface manages the internal queue of frames. More than one frame may desire to transmit at the same time. NI-XNET stores the frames in an internal queue and transmits them onto the CAN bus when the bus is idle.
 
 This property modifies how NI-XNET handles this queue of frames. The following table lists the accepted values:
@@ -536,12 +530,12 @@ XNET Session
 nxPropSession\_IntfCANSingShot
 ## **Description**
 
-**Note**  You can modify this property only when the interface is stopped.|
-| :- | :- |
+**Note**  You can modify this property only when the interface is stopped.
 
 
-**Note**  Setting this property causes the internal queue to be flushed. If you start a session, queue frames, and then stop the session and change this mode, some frames may be lost. Set this property to the desired value once; do not constantly change modes.|
-| :- | :- |
+**Note**  Setting this property causes the internal queue to be flushed. If you start a session, queue frames, and then stop the session and change this mode, some frames may be lost. Set this property to the desired value once; do not constantly change modes.
+
+
 The Single Shot Transmit? property configures whether the CAN interface retries failed transmissions. 
 
 When this property is false, failed transmissions retry as specified by the CAN protocol (ISO 11898-1, *6.11 Automatic Retransmission*). If a CAN frame is not transmitted successfully, the interface attempts to retransmit the frame as soon as the bus is idle again. This retransmit process continues until the frame is successfully transmitted.
@@ -558,8 +552,9 @@ XNET Session
 nxPropSession\_IntfCANTerm 
 ## **Description**
 
-**Notes**  You can modify this property only when the interface is stopped.<br><br>This property does not take effect until the interface is started.|
-| :- | :- |
+**Notes**  You can modify this property only when the interface is stopped.<br><br>This property does not take effect until the interface is started.
+
+
 The Termination property configures the onboard termination of the NI-XNET interface CAN connector (port). The enumeration is generic and supports two values: Off and On. However, different CAN hardware has different termination requirements, and the Off and On values have different meanings, as described below.
 ### **High-Speed CAN**
 High-Speed CAN networks are typically terminated on the bus itself instead of within a node. However, NI-XNET allows you to configure termination within the node to simplify testing. If your bus already has the correct amount of termination, leave this property in the default state of Off. However, if you require termination, set this property to On.
@@ -636,8 +631,9 @@ XNET Session
 nxPropSession\_IntfCANTcvrType
 ## **Description**
 
-**Note**  You can modify this property only when the interface is stopped.|
-| :- | :- |
+**Note**  You can modify this property only when the interface is stopped.
+
+
 For XNET hardware that provides a software-selectable transceiver, the Transceiver Type property allows you to set the transceiver type. Use the XNET Interface CAN.Tranceiver Capability property to determine whether your hardware supports a software-selectable transceiver.
 
 You also can use this property to determine the currently configured transceiver type.
@@ -676,12 +672,13 @@ nxPropSession\_IntfCanTxIoMode
 ## **Description**
 This property specifies the I/O Mode the interface uses when transmitting a CAN frame. By default, it is the same as the XNET Cluster CAN:I/O Mode property. However, even if the interface is in CAN FD+BRS mode, you can force it to transmit frames in the standard CAN format. For this purpose, set this property to CAN.
 
-**Note**  This property is not supported in CAN FD+BRS ISO mode. If you are using ISO CAN FD mode, you define the transmit I/O mode in the database with the I/O Mode property of the frame. (When a database is not used (for example, in frame stream mode), define the transmit I/O mode with the frame type field of the frame data.) Note that ISO CAN FD mode is the default mode for CAN FD in NI-XNET.|
-| :- | :- |
+**Note**  This property is not supported in CAN FD+BRS ISO mode. If you are using ISO CAN FD mode, you define the transmit I/O mode in the database with the I/O Mode property of the frame. (When a database is not used (for example, in frame stream mode), define the transmit I/O mode with the frame type field of the frame data.) Note that ISO CAN FD mode is the default mode for CAN FD in NI-XNET.
 
 
-**Note**  This property affects only the transmission of frames. Even if you set the transmit I/O mode to CAN, the interface still can receive frames in FD modes (if the XNET Cluster CAN:I/O Mode property is configured in an FD mode).|
-| :- | :- |
+
+**Note**  This property affects only the transmission of frames. Even if you set the transmit I/O mode to CAN, the interface still can receive frames in FD modes (if the XNET Cluster CAN:I/O Mode property is configured in an FD mode).
+
+
 The Transmit I/O mode may not exceed the mode set by the XNET Cluster CAN:I/O Mode property.
 # **Interface:CAN:FD ISO Mode**
 
@@ -697,16 +694,13 @@ This property is valid only when the interface is in CAN FD(+BRS) mode. It speci
 
 When you use a CAN FD database (DBC or FIBEX file created with NI-XNET), you can specify the ISO CAN FD mode when creating an alias name for the database. An alias is created automatically when you open a new database in the NI-XNET Database Editor. The specified ISO CAN FD mode is used as default, which you can change in the session using this property.
 
-**Note**  In ISO CAN FD mode, for every transmitted frame, you can specify in the database or frame header whether a frame must be sent in CAN 2.0, CAN FD, or CAN FD+BRS mode. In the frame type field of the frame header, received frames indicate whether they have been sent with CAN 2.0, CAN FD, or CAN FD+BRS. You cannot use the Interface:CAN:Transmit I/O Mode property in ISO CAN FD mode, as the frame defines the transmit mode.|
-| :- | :- |
+**Note**  In ISO CAN FD mode, for every transmitted frame, you can specify in the database or frame header whether a frame must be sent in CAN 2.0, CAN FD, or CAN FD+BRS mode. In the frame type field of the frame header, received frames indicate whether they have been sent with CAN 2.0, CAN FD, or CAN FD+BRS. You cannot use the Interface:CAN:Transmit I/O Mode property in ISO CAN FD mode, as the frame defines the transmit mode.
 
 
-**Note**  In Non-ISO CAN FD mode, CAN data frames are received at CAN data typed frames, which is either CAN 2.0, CAN FD, or CAN FD+BRS, but you cannot distinguish the standard in which the frame has been transmitted.|
-| :- | :- |
+**Note**  In Non-ISO CAN FD mode, CAN data frames are received at CAN data typed frames, which is either CAN 2.0, CAN FD, or CAN FD+BRS, but you cannot distinguish the standard in which the frame has been transmitted.
 
 
-**Note**  You also can set the mode to Legacy ISO mode. In this mode, the behavior is the same as in Non-ISO CAN FD mode (Interface:CAN:Transmit I/O Mode is working, and received frames have the CAN data type). But the interface is working in ISO CAN FD mode, so you can communicate with other ISO CAN FD devices. Use this mode only for compatibility with existing applications.|
-| :- | :- |
+**Note**  You also can set the mode to Legacy ISO mode. In this mode, the behavior is the same as in Non-ISO CAN FD mode (Interface:CAN:Transmit I/O Mode is working, and received frames have the CAN data type). But the interface is working in ISO CAN FD mode, so you can communicate with other ISO CAN FD devices. Use this mode only for compatibility with existing applications.
 
 # **Interface:CAN:Enable Edge Filter**
 
@@ -810,12 +804,10 @@ This property is an enumerated list of values, as described in the following tab
 |nxEnetJumboFrames\_9018Bytes|1|Jumbo frames up to 9018 bytes can be received on the monitor path. Jumbo frames up to 9018 bytes can be transmitted or received on the OS stack path.|
 
 
-**Note**  The network interface must independently be configured for jumbo frames in the OS in order to use jumbo frames through the OS stack.|
-| :- | :- |
+**Note**  The network interface must independently be configured for jumbo frames in the OS in order to use jumbo frames through the OS stack.
 
 
-**Note**  Jumbo frames are not supported on the Endpoint path.|
-| :- | :- |
+**Note**  Jumbo frames are not supported on the Endpoint path.
 
 # **Interface:Ethernet:MAC Address**
 
@@ -912,8 +904,9 @@ nxPropSession\_IntfEnetOutStrmTimescale
 ## **Description**
 Defines which timescale (Local Time or Network Time) is used for Output Stream Timing. This configures which timestamp the hardware uses when evaluating whether to output a frame.
 
-**Note**  This property is Ethernet-specific; it does not apply to CAN or LIN protocols.|
-| :- | :- |
+**Note**  This property is Ethernet-specific; it does not apply to CAN or LIN protocols.
+
+
 This property is an enumerated type with the following possible values:
 
 |**Enumeration**|**Value**|
@@ -922,8 +915,8 @@ This property is an enumerated type with the following possible values:
 |Network Time|1|
 
 
-**Note**  This property cannot be changed after the output stream is started.|
-| :- | :- |
+**Note**  This property cannot be changed after the output stream is started.
+
 
 # **Interface:Ethernet:PHY Power Mode**
 
@@ -945,12 +938,12 @@ This property is a ring (enumerated list) with the following values:
 |Sleep|1|The PHY is in a low power sleep mode.|
 
 
-**Note**  The sleep/wake capability is based on the OPEN Alliance TC10 Sleep/Wake 2.0 specification and is only supported on the PXIe-8523. The port must be configured for a link speed of 100 Mbps and a port mode of Direct to use the sleep/wake capability.|
-| :- | :- |
+**Note**  The sleep/wake capability is based on the OPEN Alliance TC10 Sleep/Wake 2.0 specification and is only supported on the PXIe-8523. The port must be configured for a link speed of 100 Mbps and a port mode of Direct to use the sleep/wake capability.
 
 
-**Note**  If an interface is in Sleep mode and then configured in a way that does not support the sleep/wake capability, the interface will automatically wake up.|
-| :- | :- |
+
+**Note**  If an interface is in Sleep mode and then configured in a way that does not support the sleep/wake capability, the interface will automatically wake up.
+
 
 # **Interface:Ethernet:PHY State**
 
@@ -1018,11 +1011,11 @@ This property is a ring (enumerated list) with the following values:
 |Enabled|1|The sleep capability is enabled for this interface.|
 Use the System Configuration property XNET:Interface:Ethernet:Sleep Capability Configured to enable the sleep capability. However, if the sleep capability is not supported by the interface configuration (e.g., the interface is configured for 1000 Mbps), querying the Sleep Capability property will always return 0 (Disabled / Not Available).
 
-**Note**  The sleep/wake capability is based on the OPEN Alliance TC10 Sleep/Wake 2.0 specification. and is only supported on the PXIe-8523. The port must be configured for a link speed of 100 Mbps and a port mode of Direct to use the sleep/wake capability.|
-| :- | :- |
+**Note**  The sleep/wake capability is based on the OPEN Alliance TC10 Sleep/Wake 2.0 specification. and is only supported on the PXIe-8523. The port must be configured for a link speed of 100 Mbps and a port mode of Direct to use the sleep/wake capability.
 
-**Note**  If an interface is in Sleep mode and then configured in a way that does not support the sleep/wake capability, the interface will automatically wake up.|
-| :- | :- |
+
+**Note**  If an interface is in Sleep mode and then configured in a way that does not support the sleep/wake capability, the interface will automatically wake up.
+
 
 # **Interface:Ethernet:Trigger PPS Synced?**
 
@@ -1205,8 +1198,8 @@ This property configures the time synchronization protocol that the clock is usi
 |nxEnetTimeProtocol\_IEEE8021as|0|IEEE Standard 802.1AS-2011: Timing and Synchronization for Time-Sensitive Applications in Bridged Local Area Networks.|
 
 
-**Note**  This property currently supports only one protocol; in future releases, it may be expanded to support additional protocols.|
-| :- | :- |
+**Note**  This property currently supports only one protocol; in future releases, it may be expanded to support additional protocols.
+
 
 # **Interface:Ethernet:Time Sync:Protocol Enabled?**
 
@@ -1506,8 +1499,7 @@ When this clock is a slave (not the grandmaster), a write of this property has n
 
 This property corresponds to the lastGmPhaseChange parameter of the ClockSourceTime.invoke function, specified in the IEEE Std 802.1AS-2011.
 
-**Note**  This property can also be written when Protocol Enabled? Is false.|
-| :- | :- |
+**Note**  This property can also be written when Protocol Enabled? Is false.
 
 # **Interface:Ethernet:Time Sync:Port:Port State Configured**
 
@@ -1829,8 +1821,8 @@ For the Protocol of IEEE Std 802.1AS-2011, this property is true when AS Capable
 
 In the IEEE 1588-2008 standard (on which IEEE Std 802.1AS-2011 is based), this Synced? flag is analogous to transition out of the UNCALIBRATED state. For 802.1AS, behavior similar to this property is specified as the AVB\_Sync state of the Avnu Automotive Ethernet AVB Functional and Interoperability Specification.
 
-**Note**  Time synchronization occurs independently from start of the interface. For example, you can read and write Ethernet frames when time sync is not enabled, or when the time sync protocol is not synced.|
-| :- | :- |
+**Note**  Time synchronization occurs independently from start of the interface. For example, you can read and write Ethernet frames when time sync is not enabled, or when the time sync protocol is not synced.
+
 
 # **Interface:Ethernet:Time Sync:Port:Statistics:Counter Names**
 
@@ -2044,7 +2036,7 @@ XNET Session
 nxPropSession\_IntfLINMaster
 ## **Description**
 
-|![Note](sgp3dzvn.002.png)|**Note**  You can set this property only when the interface is stopped.|
+**Note**  You can set this property only when the interface is stopped.|
 | :- | :- |
 This Boolean property specifies the NI-XNET LIN interface role on the network: master (true) or slave (false).
 
@@ -2156,7 +2148,7 @@ The following table lists the accepted values:
 | :-: | :-: |
 |nxLINTerm\_Off|0|
 |nxLINTerm\_On|1|
-Per the LIN 2.1 standard, the Master ECU has a ~1 k![](sgp3dzvn.007.png) termination resistor between Vbat and Vbus. Therefore, use this property only if you are using your interface as the master and do not already have external termination.
+Per the LIN 2.1 standard, the Master ECU has a ~1 ktermination resistor between Vbat and Vbus. Therefore, use this property only if you are using your interface as the master and do not already have external termination.
 
 For more information about LIN cabling and termination, refer to NI-XNET LIN Hardware.
 # **Interface:LIN:No Response Frames to Input Stream?**

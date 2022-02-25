@@ -155,7 +155,9 @@ The following table lists all valid combinations of source terminal and destinat
 |TimeTrigger||X|X|X|X|X|X|
 |NetworkTimePPS||X|X|X|X|X|X|
 |NetworkTime1MHz||X|X|X|X|X|X|
-|1Valid only on PXI hardware.<br>2Valid only on FlexRay hardware.<br>3Valid only on Ethernet hardware.<br>4Not valid on Ethernet hardware.||||||||
+
+1Valid only on PXI hardware.<br>2Valid only on FlexRay hardware.<br>3Valid only on Ethernet hardware.<br>4Not valid on Ethernet hardware.
+
 ### **Source Terminals**
 The following table describes the valid source terminals.
 
@@ -446,13 +448,14 @@ The List syntax depends on the mode:
 
 |**Mode**|**List Syntax**|
 | :-: | :-: |
-|nxMode\_SignalInSinglePoint, nxMode\_SignalOutSinglePoint|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *<Signal>*</p><p>- *<Frame>.<Signal>*</p><p>- *<Cluster>.<Frame>.<Signal>*</p><p>- *<PDU>.<Signal>*</p><p>- *<Cluster>.<PDU>.<Signal>*</p><p>List may also contain one or more trigger signals. For information about trigger signals, refer to Signal Output Single-Point Mode or Signal Input Single-Point Mode.</p>|
-|nxMode\_SignalInWaveform, nxMode\_SignalOutWaveform|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *<Signal>*</p><p>- *<Frame>.<Signal>*</p><p>- *<Cluster>.<Frame>.<Signal>*</p><p>- *<PDU>.<Signal>*</p><p>- *<Cluster>.<PDU>.<Signal>*</p>|
-|nxMode\_SignalInXY,<br>nxMode\_SignalOutXY|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *<Signal>*</p><p>- *<Frame>.<Signal>*</p><p>- *<Cluster>.<Frame>.<Signal>*</p><p>- *<PDU>.<Signal>*</p><p>- *<Cluster>.<PDU>.<Signal>*</p>|
+|nxMode\_SignalInSinglePoint, nxMode\_SignalOutSinglePoint|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *\<Signal\>*</p><p>- *\<Frame\>.\<Signal\>*</p><p>- *<Cluster\>.<Frame\>.<Signal\>*</p><p>- *<PDU\>.<Signal\>*</p><p>- *<Cluster\>.<PDU\>.<Signal\>*</p><p>List may also contain one or more trigger signals. For information about trigger signals, refer to Signal Output Single-Point Mode or Signal Input Single-Point Mode.</p>|
+|nxMode\_SignalInWaveform, nxMode\_SignalOutWaveform|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *<Signal\>*</p><p>- *<Frame\>.<Signal\>*</p><p>- *<Cluster\>.<Frame>.<Signal\>*</p><p>- *<PDU\>.<Signal\>*</p><p>- *<Cluster\>.<PDU\>.<Signal\>*</p>|
+|nxMode\_SignalInXY,<br>nxMode\_SignalOutXY|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *<Signal\>*</p><p>- *<Frame\>.<Signal\>*</p><p>- *<Cluster\>.<Frame\>.<Signal\>*</p><p>- *<PDU\>.<Signal\>*</p><p>- *<Cluster\>.<PDU\>.<Signal\>*</p>|
 |nxMode\_FrameInStream, nxMode\_FrameOutStream|List is empty (" ").|
-|nxMode\_FrameInQueued, nxMode\_FrameOutQueued|<p>List contains only one XNET Frame or PDU name. Only one name is supported. Each name must be one of the following options, whichever uniquely identifies a frame within the database given in the DatabaseName parameter: </p><p>- *<Frame>*</p><p>- *<Cluster>.<Frame>*</p><p>- *<PDU>*</p><p>- *<Cluster>.<PDU>*</p>|
-|nxMode\_FrameInSinglePoint, nxMode\_FrameOutSinglePoint|<p>List contains one or more XNET Frame or PDU names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a frame within the database given in the DatabaseName parameter: </p><p>- *<Frame>*</p><p>- *<Cluster>.<Frame>*</p><p>- *<PDU>*</p><p>- *<Cluster>.<PDU>*</p>|
-|nxMode\_SignalConversionSinglePoint|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *<Signal>*</p><p>- *<Frame>.<Signal>*</p><p>- *<Cluster>.<Frame>.<Signal>*</p><p>- *<PDU>.<Signal>*</p><p>- *<Cluster>.<PDU>.<Signal>*</p>|
+|nxMode\_FrameInQueued, nxMode\_FrameOutQueued|<p>List contains only one XNET Frame or PDU name. Only one name is supported. Each name must be one of the following options, whichever uniquely identifies a frame within the database given in the DatabaseName parameter: </p><p>- *<Frame\>*</p><p>- *<Cluster\>.<Frame\>*</p><p>- *<PDU\>*</p><p>- *<Cluster\>.<PDU\>*</p>|
+|nxMode\_FrameInSinglePoint, nxMode\_FrameOutSinglePoint|<p>List contains one or more XNET Frame or PDU names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a frame within the database given in the DatabaseName parameter: </p><p>- *<Frame\>*</p><p>- *<Cluster\>.<Frame\>*</p><p>- *<PDU\>*</p><p>- *<Cluster\>.<PDU\>*</p>|
+|nxMode\_SignalConversionSinglePoint|<p>List contains one or more XNET Signal names. If more than one name is provided, a comma must separate each name. Each name must be one of the following options, whichever uniquely identifies a signal within the database given in the DatabaseName parameter: </p><p>- *<Signal\>*</p><p>- *<Frame\>.<Signal\>*</p><p>- *<Cluster\>.<Frame\>.<Signal\>*</p><p>- *<PDU\>.<Signal\>*</p><p>- *<Cluster\>.<PDU\>.<Signal\>*</p>|
+
 **const char \* Interface**: The XNET Interface to use for this session. If Mode is nxMode\_SignalConversionSinglePoint, this input is ignored. You can set it to an empty string.
 
 **u32 Mode**: The session mode. It can be one of the following constants defined in nixnet.h: 
@@ -503,6 +506,7 @@ nxSessionRef\_t \* SessionRef);
 |nxMode\_FrameInStream, nxMode\_FrameOutStream|ArrayOfDatabaseRef contains only one XNET Cluster ref.|
 |nxMode\_FrameInQueued, nxMode\_FrameOutQueued|ArrayOfDatabaseRef contains only one XNET Frame or PDU ref.|
 |nxMode\_FrameInSinglePoint, nxMode\_FrameOutSinglePoint|ArrayOfDatabaseRef contains one or more XNET Frame or PDU refs.|
+
 **const char \* Interface**: The XNET Interface to use for this session. 
 
 **u32 Mode**: The session mode. It can be one of the following constants defined in nixnet.h: 
@@ -521,8 +525,7 @@ nxSessionRef\_t \* SessionRef);
 |nxMode\_FrameOutQueued|10|
 |nxMode\_FrameOutSinglePoint|11|
 
-**Note**  You can use the nxMode\_FrameInQueued, nxMode\_FrameInSinglePoint, nxMode\_FrameOutQueued, and nxMode\_FrameOutSinglePoint modes for PDUs also.|
-| :- | :- |
+**Note**  You can use the nxMode\_FrameInQueued, nxMode\_FrameInSinglePoint, nxMode\_FrameOutQueued, and nxMode\_FrameOutSinglePoint modes for PDUs also.
 ## **Outputs**
 **nxSessionRef\_t\* SessionRef**: Returns the handle to the session created. Pass this value to any other NI-XNET API functions.
 ### **Return Value**
@@ -536,8 +539,7 @@ This function creates a session using the referenced database objects from an op
 ## **Purpose**
 Adds a new alias to a database file.
 
-**Note**  You no longer should use this function. nxdbAddAlias64 (which supports baud rate sizes up to 64 bits) has superseded it.|
-| :- | :- |
+**Note**  You no longer should use this function. nxdbAddAlias64 (which supports baud rate sizes up to 64 bits) has superseded it.
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbAddAlias (
 const char \* DatabaseAlias,
@@ -1641,6 +1643,7 @@ StateValue must point to a u32 buffer. It is filled with a communication state D
 | :-: | :- |
 |16–23|<p>Transmit Error Counter </p><p>The transmit error counter begins at 0 when communication starts on the CAN interface. The counter increments when an error is detected for a transmitted frame and decrements when a frame transmits successfully. The counter increases more for an error than it is decreased for success. This ensures that the counter generally increases when a certain ratio of frames (roughly 1/8) encounter errors.</p><p>When communication state transitions to Bus Off, the transmit error counter no longer is valid.</p>|
 |24–31|<p>Receive Error Counter </p><p>The receive error counter begins at 0 when communication starts on the CAN interface. The counter increments when an error is detected for a received frame and decrements when a frame is received successfully. The counter increases more for an error than it is decreased for success. This ensures that the counter generally increases when a certain ratio of frames (roughly 1/8) encounter errors.</p>|
+
 StateID = nxState\_FlexRayComm:
 
 StateValue must point to a u32 buffer. It is filled with a communication state DWORD, which is comprised of several bit fields. You can use macros in nixnet.h to access these bit fields.
@@ -1663,6 +1666,7 @@ StateValue must point to a u32 buffer. It is filled with a communication state D
 |8–12|<p>Passive to Active Count </p><p>Passive to active count returns the number of consecutive even/odd cycle pairs that have occurred with successful clock synchronization.</p><p>This count increments while the FlexRay interface is in POC state Error Passive. If the count reaches the value in the XNET Session Interface:FlexRay:Allow Passive to Active property, the interface POC state transitions to Normal Active.</p><p>In the FlexRay specification, this value is referred to as vAllowPassiveToActive.</p>|
 |13|<p>Channel A Sleep? </p><p>Indicates whether channel A currently is asleep.</p>|
 |14|<p>Channel B Sleep? </p><p>Indicates whether channel B currently is asleep.</p>|
+
 StateID = nxState\_FlexRayStats:
 
 StateValue must point to an nxFlexRayStats\_t buffer (defined in nixnet.h). It is filled with communication statistics values. The values are:
@@ -1725,6 +1729,7 @@ StateValue must point to a u32 array buffer. It is filled with a communication s
 |24–29|<p>Last Error ID </p><p>Returns the frame identifier in which the last error occurred. For a table that describes how this field is populated based on the last error, refer to the Last Error Table.</p>|
 |30|Reserved|
 |31|<p>Transceiver Ready </p><p>Indicates whether the LIN transceiver is powered from the bus.</p><p>True (1) indicates the bus power exists, so it is safe to start communication on the LIN interface.</p><p>If this value is false (0), you cannot start communication successfully. Wire power to the LIN transceiver and run your application again.</p>|
+
 **Schedule DWORD**
 
 
@@ -1870,7 +1875,7 @@ void \* PropertyValue);
 **void \* PropertyValue**: Contains the value to set for the desired property.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -1905,7 +1910,7 @@ void \* PropertyValue);
 **void \* PropertyValue**: Contains the value to set for the desired property.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 # **nxStart**
@@ -1918,8 +1923,7 @@ u32 Scope);
 ## **Inputs**
 **nxSessionRef\_t SessionRef**: The session to start. This session is returned from nxCreateSession. 
 
-u32 Scope
-
+**u32 Scope**: 
 Describes the impact of this operation on the underlying state models for the session and its interface. 
 
 |**Normal (0)**|The session is started followed by starting the interface. This is equivalent to calling nxStart with the Session Only Scope followed by calling nxStart with the Interface Only Scope.|
@@ -1977,6 +1981,7 @@ u32 Scope);
 |**Session Only (1)**|The session is placed in the Stopped state (refer to State Models). If the interface was in the Started or Running state before this function is called, the interface remains in that state and communication continues, but data from this session does not transfer. This Scope generally is not necessary, as the Normal Scope only stops the interface if there are no other running sessions. This operation sends the command to stop the session, but does not wait for the session to be stopped. It is ideal for a real-time application where performance is critical.|
 |**Interface Only (2)**|The underlying interface is placed in the Stopped state (refer to State Models). This prevents all communication on the bus, for all sessions. This allows you modify certain properties that require the interface to be stopped (for example, CAN baud rate). All sessions remain in the Started state. To have multiple sessions stop at exactly the same time, first stop the interface with the Interface Only Scope and then stop each session with either the Normal or Session Only Scope.|
 |**Session Only Blocking (3)**|The session is placed in the Stopped state (refer to State Models). If the interface was in the Started or Running state before this function is called, the interface remains in that state and communication continues, but data from this session does not transfer. This Scope generally is not necessary, as the Normal Scope stops the interface only if there are no other running sessions. This operation waits for the session to stop before completing.|
+
 ### **Return Value**
 **nxStatus\_t**
 
@@ -2140,12 +2145,9 @@ The raw frames are associated to the session's list of frames as follows:
 Writes data to a session of Signal Output Single-Point Mode.
 ## **Format**
 nxStatus\_t nxWriteSignalSinglePoint (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `f64 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer);
+nxSessionRef\_t SessionRef,
+f64 \* ValueBuffer,
+u32 SizeOfValueBuffer);
 ## **Inputs**
 **nxSessionRef\_t SessionRef**: The session to write. This session is returned from nxCreateSession. The session mode must be Signal Output Single-Point. 
 
@@ -2161,7 +2163,7 @@ A trigger signal written a value of 0.0 suppresses writing of its frame's data; 
 
 **u32 SizeOfValueBuffer**: Should be set to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 # **nxWriteSignalWaveform**
@@ -2196,7 +2198,7 @@ Each array element corresponds to a signal configured for the session. The order
 
 **u32 SizeOfValueBuffer**: Should be set to the size (in bytes) of the array passed to ValueBuffer. The number of samples to be written (*N*) per signal is calculated from this size. Set this to (*N*) \* (number of signals in the session) \* sizeof (f64).
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -2248,7 +2250,7 @@ This value is for future expansion; it is not used in the current implementation
 
 **u32 SizeOfNumPairsBuffer**: The size (in bytes) of the array passed to NumPairsBuffer. For each signal in the session, an array element should be provided. If the buffer is too small, an error is returned.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -2267,15 +2269,15 @@ void \* StateValue);
 
 **u32 StateID**: Indicates the state to be written. Possible values are:
 
-**nxState\_LINScheduleChange**: Changes the LIN schedule.
+nxState\_LINScheduleChange: Changes the LIN schedule.
 
-**nxState\_FlexRaySymbol**: Transmits a FlexRay symbol.
+nxState\_FlexRaySymbol: Transmits a FlexRay symbol.
 
-**nxState\_LINDiagnosticScheduleChange**: Changes the LIN diagnostic schedule.
+nxState\_LINDiagnosticScheduleChange: Changes the LIN diagnostic schedule.
 
-**nxState\_EthernetSleep**: Writes a request for the local Ethernet interface and its remote link partner to sleep.
+nxState\_EthernetSleep: Writes a request for the local Ethernet interface and its remote link partner to sleep.
 
-**nxState\_EthernetWake**: Writes a request for the local Ethernet interface and its remote link partner to wake up.
+nxState\_EthernetWake: Writes a request for the local Ethernet interface and its remote link partner to wake up.
 
 The value determines the format to be written to StateValue.
 
@@ -2283,7 +2285,7 @@ The value determines the format to be written to StateValue.
 
 **void \* StateValue**: Writes the desired state. Formats and values are:
 
-**StateID = nxState\_LINScheduleChange**: StateValue must point to a u32 buffer that contains the index to the schedule table that the LIN master executes. The schedule tables are sorted the way they are returned from the database with the XNET Cluster Schedules property.
+StateID = nxState\_LINScheduleChange: StateValue must point to a u32 buffer that contains the index to the schedule table that the LIN master executes. The schedule tables are sorted the way they are returned from the database with the XNET Cluster Schedules property.
 
 According to the LIN protocol, only the master executes schedules, not slaves. If the XNET Session Interface:LIN:Master? property is false (slave), this write function implicitly sets that property to true (master). If the interface currently is running as a slave, this write returns an error, because it cannot change to master while running.
 
@@ -2300,7 +2302,7 @@ StateID = nxState\_EthernetSleep or nxState\_EthernetWake
 StateValue must point to a u32 buffer that contains the value 0.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
