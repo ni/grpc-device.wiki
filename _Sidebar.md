@@ -216,6 +216,7 @@
                 <details>
                         <summary><a href="NI-RFmx-NR-C-Function-Reference">NI-RFmx NR</a></summary>
                         <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-API-Differences">gRPC API Differences From C API</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-General-Functions">General Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Configuration-Functions">Configuration Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Set-And-Get-Attributes-Functions">Set And Get Attributes Functions</a></li>
