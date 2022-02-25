@@ -521,8 +521,7 @@ nxSessionRef\_t \* SessionRef);
 |nxMode\_FrameOutQueued|10|
 |nxMode\_FrameOutSinglePoint|11|
 
-
-|![Note](sgp3dzvn.002.png)|**Note**  You can use the nxMode\_FrameInQueued, nxMode\_FrameInSinglePoint, nxMode\_FrameOutQueued, and nxMode\_FrameOutSinglePoint modes for PDUs also.|
+**Note**  You can use the nxMode\_FrameInQueued, nxMode\_FrameInSinglePoint, nxMode\_FrameOutQueued, and nxMode\_FrameOutSinglePoint modes for PDUs also.|
 | :- | :- |
 ## **Outputs**
 **nxSessionRef\_t\* SessionRef**: Returns the handle to the session created. Pass this value to any other NI-XNET API functions.
@@ -537,7 +536,7 @@ This function creates a session using the referenced database objects from an op
 ## **Purpose**
 Adds a new alias to a database file.
 
-|![Note](sgp3dzvn.002.png)|**Note**  You no longer should use this function. nxdbAddAlias64 (which supports baud rate sizes up to 64 bits) has superseded it.|
+**Note**  You no longer should use this function. nxdbAddAlias64 (which supports baud rate sizes up to 64 bits) has superseded it.|
 | :- | :- |
 ## **Format**
 nxStatus\_t \_NXFUNC nxdbAddAlias (
@@ -1523,65 +1522,42 @@ The data represents a waveform for each signal in the session.
 Reads data from a session of Signal Input XY Mode.
 ## **Format**
 nxStatus\_t nxReadSignalXY (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `nxTimestamp100ns\_t \* TimeLimit,
-
-`   `f64 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer,
-
-`   `nxTimestamp100ns\_t \* TimestampBuffer,
-
-`   `u32 SizeOfTimestampBuffer,
-
-`   `u32 \* NumPairsBuffer,
-
-`   `u32 SizeOfNumPairsBuffer);
+nxSessionRef\_t SessionRef,
+nxTimestamp100ns\_t \* TimeLimit,
+f64 \* ValueBuffer,
+u32 SizeOfValueBuffer,
+nxTimestamp100ns\_t \* TimestampBuffer,
+u32 SizeOfTimestampBuffer,
+u32 \* NumPairsBuffer,
+u32 SizeOfNumPairsBuffer);
 ## **Inputs**
 
-**Note**  In the following, *N* means the maximum number of samples to read per signal. It is calculated from SizeOfValueBuffer and SizeOfTimestampBuffer.|
-| :- | :- |
-nxSessionRef\_t SessionRef
+**Note**  In the following, *N* means the maximum number of samples to read per signal. It is calculated from SizeOfValueBuffer and SizeOfTimestampBuffer.
 
-The session to read. This session is returned from nxCreateSession. The session mode must be Signal Input XY. 
 
-nxTimestamp100ns\_t\* TimeLimit
+**nxSessionRef\_t SessionRef**: The session to read. This session is returned from nxCreateSession. The session mode must be Signal Input XY. 
 
-The timestamp to wait for before returning signal values. nxTimestamp100ns\_t is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
+**nxTimestamp100ns\_t\* TimeLimit**: The timestamp to wait for before returning signal values. nxTimestamp100ns\_t is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
 
 If TimeLimit is valid, nxReadSignalXY waits for the timestamp to occur, then returns available values (up to number to read). If you increment TimeLimit by a fixed number of seconds for each call to nxReadSignalXY, you effectively obtain a moving window of signal values.
 
 The Timeout of other nxRead functions specifies the maximum amount time to wait for a specific (number to read) values. The TimeLimit of nxReadSignalXY does not specify a worst-case timeout value, but rather a specific absolute timestamp to wait for.
 
-u32 SizeOfValueBuffer
+**u32 SizeOfValueBuffer**: The size (in bytes) of the array passed to ValueBuffer. *N* is calculated from this as: *N* = trunc (SizeOfValueBuffer / (sizeof (f64) \* (number of signals in the session))). If both SizeOfValueBuffer and SizeOfTimestampBuffer deliver a valid *N* value (*N* > 0), the smaller of the two values is used to avoid buffer overflows.
 
-The size (in bytes) of the array passed to ValueBuffer. *N* is calculated from this as: *N* = trunc (SizeOfValueBuffer / (sizeof (f64) \* (number of signals in the session))). If both SizeOfValueBuffer and SizeOfTimestampBuffer deliver a valid *N* value (*N* > 0), the smaller of the two values is used to avoid buffer overflows.
+**u32 SizeOfTimestampBuffer**: The size (in bytes) of the array passed to TimestampBuffer. *N* is calculated from this as: *N* = trunc (SizeOfTimestampBuffer / (sizeof (f64) \* (number of signals in the session))). If both SizeOfValueBuffer and SizeOfTimestampBuffer deliver a valid *N* value (*N* > 0), the smaller of the two values is used to avoid buffer overflows.
 
-u32 SizeOfTimestampBuffer
-
-The size (in bytes) of the array passed to TimestampBuffer. *N* is calculated from this as: *N* = trunc (SizeOfTimestampBuffer / (sizeof (f64) \* (number of signals in the session))). If both SizeOfValueBuffer and SizeOfTimestampBuffer deliver a valid *N* value (*N* > 0), the smaller of the two values is used to avoid buffer overflows.
-
-u32 SizeOfNumPairsBuffer
-
-The size (in bytes) of the array passed to NumPairsBuffer. For each signal in the session, an array element should be provided. If the buffer is too small, an error is returned.
+**u32 SizeOfNumPairsBuffer**: The size (in bytes) of the array passed to NumPairsBuffer. For each signal in the session, an array element should be provided. If the buffer is too small, an error is returned.
 ## **Outputs**
-f64\* ValueBuffer
-
-Returns a two-dimensional array of f64 samples. First, *N* samples are reserved for the first signal in the session, then *N* samples for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfValueBuffer to recalculate *N*.
+**f64\* ValueBuffer**: Returns a two-dimensional array of f64 samples. First, *N* samples are reserved for the first signal in the session, then *N* samples for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfValueBuffer to recalculate *N*.
 
 For an example of how this data applies to network traffic, refer to Signal Input XY Mode.
 
-nxTimestamp100ns\_t\* TimestampBuffer
-
-Returns a two-dimensional array of timestamps. First, *N* timestamps are reserved for the first signal in the session, then *N* timestamps for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfTimestampBuffer to recalculate *N*.
+**nxTimestamp100ns\_t\* TimestampBuffer**: Returns a two-dimensional array of timestamps. First, *N* timestamps are reserved for the first signal in the session, then *N* timestamps for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfTimestampBuffer to recalculate *N*.
 
 nxTimestamp100ns\_t is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 UTC.
 
-u32\* NumPairsBuffer
-
-Returns a one-dimensional array of signal/timestamp pair counts, one for each signal in the session. Upon output, the samples and timestamps for signal #(i) in the preceding arrays are valid up to, but not including, index NumPairsBuffer[i] (zero based).
+**u32\* NumPairsBuffer**: Returns a one-dimensional array of signal/timestamp pair counts, one for each signal in the session. Upon output, the samples and timestamps for signal #(i) in the preceding arrays are valid up to, but not including, index NumPairsBuffer[i] (zero based).
 ### **Return Value**
 nxStatus\_t
 
@@ -1593,23 +1569,15 @@ The data represents an XY plot of timestamp/value pairs for each signal in the s
 Reads communication states of an XNET session.
 ## **Format**
 nxStatus\_t nxReadState (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 StateID,
-
-`   `u32 StateSize,
-
-`   `void \* StateValue,
-
-`   `nxStatus\_t \* Fault);
+nxSessionRef\_t SessionRef,
+u32 StateID,
+u32 StateSize,
+void \* StateValue,
+nxStatus\_t \* Fault);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to read. This session is returned from nxCreateSession. 
 
-The session to read. This session is returned from nxCreateSession. 
-
-u32 StateID
-
+**u32 StateID**
 Indicates the state to be read. Possible values are:
 
 |nxState\_TimeCurrent|Current interface time|
@@ -1624,13 +1592,9 @@ Indicates the state to be read. Possible values are:
 |nxState\_J1939Comm|J1939 communication state|
 The value determines the format output as StateValue.
 
-u32 StateSize
-
-Indicates the size of the buffer provided for StateValue.
+**u32 StateSize**: Indicates the size of the buffer provided for StateValue.
 ## **Outputs**
-void \* StateValue
-
-Returns the trigger timestamp value. StateValue must point to a nxTimeLocalNetwork\_t buffer. This struct contains both the local and network timestamps of the first rising edge of the imported Time Trigger since it was armed. The two timestamps are captured atomically.
+**void \* StateValue**: Returns the trigger timestamp value. StateValue must point to a nxTimeLocalNetwork\_t buffer. This struct contains both the local and network timestamps of the first rising edge of the imported Time Trigger since it was armed. The two timestamps are captured atomically.
 
 StateID = nxState\_TimeCommunicating:
 
@@ -1837,17 +1801,13 @@ StateID = nxStateTimeStart2:
 
 StateValue must point to an nxTimeLocalNetwork\_t buffer. It is filled with the time the interface was started in 1 ns increments since 1 January 1970 00:00:00 TAI. If the interface is not started when this read is called, an invalid time is returned (0). Use this StateID with Ethernet devices.
 
-nxStatus\_t\* Fault
-
-Returns a numeric code you can use to obtain a description of the fault. If no fault occurred, the fault code is 0.
+**nxStatus\_t\* Fault**: Returns a numeric code you can use to obtain a description of the fault. If no fault occurred, the fault code is 0.
 
 A fault is an error that occurs asynchronously to the NI-XNET application calls. The fault cause may be related to network communication, but it also can be related to XNET hardware, such as a fault in the onboard processor. Although faults are extremely rare, nxReadState provides a detection method distinct from the status of NI-XNET function calls, yet easy to use alongside the common practice of checking the communication state.
 
 To obtain a fault description, pass the fault code to nxStatusToString.
 ### **Return Value**
-nxStatus\_t
-
-The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
+**nxStatus\_t**: The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
 You can use nxReadState with any XNET session mode.
 
@@ -1859,22 +1819,14 @@ Alternately, to log bus errors, you can set the Interface:Bus Error Frames to In
 Reads the captured timestamp for an imported Time Trigger.
 ## **Format**
 nxStatus\_t \_NXFUNC nxReadStateTimeTrigger (
-
-`                           `nxSessionRef\_t SessionRef,
-
-`                           `f64 Timeout,
-
-`                           `u32 StateSize,
-
-`                           `void \* StateValue);
+nxSessionRef\_t SessionRef,
+f64 Timeout,
+u32 StateSize,
+void \* StateValue);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to read. This session is returned from nxCreateSession.
 
-The session to read. This session is returned from nxCreateSession.
-
-f64 Timeout
-
-The time to wait for the rising edge of Time Trigger. The timeout is a relative time, represented as 64-bit floating-point in units of seconds.
+**f64 Timeout**: The time to wait for the rising edge of Time Trigger. The timeout is a relative time, represented as 64-bit floating-point in units of seconds.
 
 - If timeout is positive, nxReadStateTimeTrigger waits for the rising edge of Time Trigger, then returns the timestamps for that edge. If the edge does not occur prior to the timeout, an error is returned.
 - If timeout is negative, nxReadFrame waits indefinitely for the rising edge of Time Trigger.
@@ -1882,25 +1834,15 @@ The time to wait for the rising edge of Time Trigger. The timeout is a relative 
 
 This input is optional. The default value is 10 seconds.
 
-u32 StateSize
-
-Indicates the size of the buffer provided for StateValue, in bytes. StateSize must be equal to sizeof(nxTimeLocalNetwork\_t).
+**u32 StateSize**: Indicates the size of the buffer provided for StateValue, in bytes. StateSize must be equal to sizeof(nxTimeLocalNetwork\_t).
 ## **Outputs**
-void \* StateValue
+**void \* StateValue**: Returns the trigger timestamp value. StateValue must point to an nxTimeLocalNetwork\_t buffer. This struct contains both the local and network timestamps of the first rising edge of the imported Time Trigger since it was armed. The two timestamps are captured atomically.
 
-Returns the trigger timestamp value. StateValue must point to an nxTimeLocalNetwork\_t buffer. This struct contains both the local and network timestamps of the first rising edge of the imported Time Trigger since it was armed. The two timestamps are captured atomically.
+**nxTimescale\_LocalTime**: Returns the timestamp of first rising edge of the imported Time Trigger since it was armed. The timestamp is an absolute time, using the local timescale. If Time Trigger has not encountered a rising edge since it was armed, **local time trigger** returns zero (an invalid timestamp).
 
-nxTimescale\_LocalTime
+**nxTimescale\_NetworkTime**: Returns the timestamp of first rising edge of the imported Time Trigger since it was armed. The timestamp is an absolute time, using the network timescale. If Time Trigger has not encountered a rising edge since it was armed, **network time trigger** returns zero (an invalid timestamp).
 
-Returns the timestamp of first rising edge of the imported Time Trigger since it was armed. The timestamp is an absolute time, using the local timescale. If Time Trigger has not encountered a rising edge since it was armed, **local time trigger** returns zero (an invalid timestamp).
-
-nxTimescale\_NetworkTime
-
-Returns the timestamp of first rising edge of the imported Time Trigger since it was armed. The timestamp is an absolute time, using the network timescale. If Time Trigger has not encountered a rising edge since it was armed, **network time trigger** returns zero (an invalid timestamp).
-
-IntfEnetTimePortSynced
-
-Contains the value of the nxPropSession_IntfEnetTimePortSynced property at the time that both timestamps are acquired, to specify whether the **network time trigger** timestamp is synchronized to the network (true) or not (false).
+**IntfEnetTimePortSynced**: Contains the value of the nxPropSession_IntfEnetTimePortSynced property at the time that both timestamps are acquired, to specify whether the **network time trigger** timestamp is synchronized to the network (true) or not (false).
 ### **Return Value**
 nxStatus\_t
 
@@ -1914,30 +1856,18 @@ The imported Time Trigger is armed when you invoke nxConnectTerminals, and Time 
 Sets an XNET session property.
 ## **Format**
 nxStatus\_t nxSetProperty (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 PropertyID,
-
-`   `u32 PropertySize,
-
-`   `void \* PropertyValue);
+nxSessionRef\_t SessionRef,
+u32 PropertyID,
+u32 PropertySize,
+void \* PropertyValue);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to set the property for. This session is returned from nxCreateSession. 
 
-The session to set the property for. This session is returned from nxCreateSession. 
+**u32 PropertyID**: The ID of the property to set. The appropriate constants are listed in the Properties section and defined in nixnet.h.
 
-u32 PropertyID
+**u32 PropertySize**: The number of bytes provided for the buffer passed to PropertyValue. This can be a fixed-size (for example, 4 bytes for a u32 property) or variable-sized buffer (for example, for a string property).
 
-The ID of the property to set. The appropriate constants are listed in the Properties section and defined in nixnet.h.
-
-u32 PropertySize
-
-The number of bytes provided for the buffer passed to PropertyValue. This can be a fixed-size (for example, 4 bytes for a u32 property) or variable-sized buffer (for example, for a string property).
-
-void \* PropertyValue
-
-Contains the value to set for the desired property.
+**void \* PropertyValue**: Contains the value to set for the desired property.
 ## **Outputs**
 ### **Return Value**
 nxStatus\_t
@@ -1958,36 +1888,21 @@ XNET System Properties
 Sets a property of a frame or signal within an XNET session.
 ## **Format**
 nxStatus\_t nxSetSubProperty (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 ActiveIndex,
-
-`   `u32 PropertyID,
-
-`   `u32 PropertySize,
-
-`   `void \* PropertyValue);
+nxSessionRef\_t SessionRef,
+u32 ActiveIndex,
+u32 PropertyID,
+u32 PropertySize,
+void \* PropertyValue);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to set the property for. This session is returned from nxCreateSession.
 
-The session to set the property for. This session is returned from nxCreateSession.
+**u32 ActiveIndex**: Identifies the frame or signal within the session. It is the index to the list given in nxCreateSession. 
 
-u32 ActiveIndex
+**u32 PropertyID**: The ID of the property to set. The properties to use with this function are listed in the Frame Properties topic for the session. Within your code, applicable PropertyID values begin with the prefix nxProp\_SessionSub.
 
-Identifies the frame or signal within the session. It is the index to the list given in nxCreateSession. 
+**u32 PropertySize**: The number of bytes provided for the buffer passed to PropertyValue. This can be a fixed-size (for example, 4 bytes for a u32 property) or variable-sized buffer (for example, for a string property).
 
-u32 PropertyID
-
-The ID of the property to set. The properties to use with this function are listed in the Frame Properties topic for the session. Within your code, applicable PropertyID values begin with the prefix nxProp\_SessionSub.
-
-u32 PropertySize
-
-The number of bytes provided for the buffer passed to PropertyValue. This can be a fixed-size (for example, 4 bytes for a u32 property) or variable-sized buffer (for example, for a string property).
-
-void \* PropertyValue
-
-Contains the value to set for the desired property.
+**void \* PropertyValue**: Contains the value to set for the desired property.
 ## **Outputs**
 ### **Return Value**
 nxStatus\_t
@@ -1998,14 +1913,10 @@ The error code the function returns in the event of an error or warning. A value
 Starts communication for the specified XNET session.
 ## **Format**
 nxStatus\_t nxStart (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 Scope);
+nxSessionRef\_t SessionRef,
+u32 Scope);
 ## **Inputs**
-nxSessionRef\_t SessionRef
-
-The session to start. This session is returned from nxCreateSession. 
+**nxSessionRef\_t SessionRef**: The session to start. This session is returned from nxCreateSession. 
 
 u32 Scope
 
@@ -2017,7 +1928,7 @@ Describes the impact of this operation on the underlying state models for the se
 |**Interface Only (2)**|If the underlying interface is not previously started, the interface is placed into the Started state (refer to State Models). After the interface starts communicating, all previously started sessions can transfer data to and from the bus. Starting a previously started interface is considered a no-op.|
 |**Session Only Blocking (3)**|The session is placed in the Started state (refer to State Models). If the interface is in the Stopped state before this function runs, the interface remains in the Stopped state, and no communication occurs with the bus. To have multiple sessions start at exactly the same time, start each session with the Session Only Scope. When you are ready for all sessions to start communicating on the associated interface, call nxStart with the Interface Only Scope. Starting a previously started session is considered a no-op. This operation waits for the session to start before completing.|
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -2036,24 +1947,15 @@ If an output session starts before you write data, or you read an input session 
 Converts a status code returned from a function into a descriptive string.
 ## **Format**
 void \_NXFUNC nxStatusToString (
-
-`   `nxStatus\_t Status,
-
-`   `u32 SizeofString,
-
-`   `char \* StatusDescription);
+nxStatus\_t Status,
+u32 SizeofString,
+char \* StatusDescription);
 ## **Inputs**
-nxStatus\_t Status
+**nxStatus\_t Status**: The status code to be explained.
 
-The status code to be explained.
-
-u32 SizeofString
-
-The size of the string provided to store the explanation of the status code.
+**u32 SizeofString**: The size of the string provided to store the explanation of the status code.
 ## **Outputs**
-char \* StatusDescription
-
-The string in which the explanation of the status code will be stored.
+**char \* StatusDescription**: The string in which the explanation of the status code will be stored.
 ## **Description**
 This function converts a status code returned from a function into a descriptive string.
 
@@ -2063,18 +1965,12 @@ SizeofString is the size allocated for the string. The description is truncated 
 Stops communication for the specified XNET session.
 ## **Format**
 nxStatus\_t nxStop (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 Scope);
+nxSessionRef\_t SessionRef,
+u32 Scope);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to stop. This session is returned from nxCreateSession. 
 
-The session to stop. This session is returned from nxCreateSession. 
-
-u32 Scope
-
-Describes the impact of this operation on the underlying state models for the session and its interface. 
+**u32 Scope**: Describes the impact of this operation on the underlying state models for the session and its interface. 
 
 |**Normal (0)**|The session is stopped. If this is the last session stopped on the interface, the interface is also stopped. If any other sessions are running on the interface, this call is treated just like the Session Only Scope, to avoid disruption of communication on the other sessions.|
 | :- | :- |
@@ -2082,7 +1978,7 @@ Describes the impact of this operation on the underlying state models for the se
 |**Interface Only (2)**|The underlying interface is placed in the Stopped state (refer to State Models). This prevents all communication on the bus, for all sessions. This allows you modify certain properties that require the interface to be stopped (for example, CAN baud rate). All sessions remain in the Started state. To have multiple sessions stop at exactly the same time, first stop the interface with the Interface Only Scope and then stop each session with either the Normal or Session Only Scope.|
 |**Session Only Blocking (3)**|The session is placed in the Stopped state (refer to State Models). If the interface was in the Started or Running state before this function is called, the interface remains in that state and communication continues, but data from this session does not transfer. This Scope generally is not necessary, as the Normal Scope stops the interface only if there are no other running sessions. This operation waits for the session to stop before completing.|
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -2099,15 +1995,12 @@ You can stop each logical unit separately. When a session is stopped, all contai
 Closes a system session.
 ## **Format**
 nxStatus\_t \_NXFUNC nxSystemClose (
-
-`   `nxSessionRef\_t SystemRef);
+nxSessionRef\_t SystemRef);
 ## **Inputs**
-nxSessionRef\_t SystemRef
-
-The reference to the system session to close.
+**nxSessionRef\_t SystemRef**: The reference to the system session to close.
 ## **Outputs**
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -2117,15 +2010,12 @@ This function is used to close a system session.
 Opens a special system session.
 ## **Format**
 nxStatus\_t \_NXFUNC nxSystemOpen (
-
-`   `nxSessionRef\_t \* SystemRef);
+nxSessionRef\_t \* SystemRef);
 ## **Inputs**
 ## **Outputs**
-nxSessionRef\_t \* SystemRef
-
-The reference to the opened system session.
+**nxSessionRef\_t \* SystemRef**: The reference to the opened system session.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -2145,38 +2035,23 @@ The following functions are supported for the system session:
 Waits for a certain condition to occur.
 ## **Format**
 nxStatus\_t \_NXFUNC nxWait (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 Condition,
-
-`   `u32 ParamIn,
-
-`   `f64 Timeout,
-
-`   `u32 \* ParamOut);
+nxSessionRef\_t SessionRef,
+u32 Condition,
+u32 ParamIn,
+f64 Timeout,
+u32 \* ParamOut);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to which the wait is applied.
 
-The session to which the wait is applied.
+**u32 Condition**: Specifies the condition to wait for.
 
-u32 Condition
+**u32 ParamIn**: An optional parameter that provides simple data to qualify the condition.
 
-Specifies the condition to wait for.
-
-u32 ParamIn
-
-An optional parameter that provides simple data to qualify the condition.
-
-f64 Timeout
-
-Specifies the maximum amount of time in seconds to wait.
+**f64 Timeout**: Specifies the maximum amount of time in seconds to wait.
 ## **Outputs**
-u32 \* ParamOut
-
-An optional parameter that provides simple data to qualify the condition that occurred.
+**u32 \* ParamOut**: An optional parameter that provides simple data to qualify the condition that occurred.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -2204,37 +2079,27 @@ This condition is state based. The ParamIn and ParamOut parameters are ignored f
 ### **nxCondition\_EthernetSynced**
 Waits for the clock of the Ethernet interface to successfully synchronize to other clocks in the network. This wait returns when the time synchronization protocol's Synced property becomes true.
 
-**Note**  Time synchronization occurs independently from start of the interface. For example, you can read and write Ethernet frames when time synchronization protocol is not enabled, or when the time sync protocol is not synced.|
-| :- | :- |
+**Note**  Time synchronization occurs independently from start of the interface. For example, you can read and write Ethernet frames when time synchronization protocol is not enabled, or when the time sync protocol is not synced.
 
 # **nxWriteFrame**
 ## **Purpose**
 Writes data to a session as an array of raw bytes.
 ## **Format**
 nxStatus\_t nxWriteFrame (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `void \* Buffer,
-
-`   `u32 NumberOfBytesForFrames,
-
-`   `f64 Timeout);
+nxSessionRef\_t SessionRef,
+void \* Buffer,
+u32 NumberOfBytesForFrames,
+f64 Timeout);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to write. This session is returned from nxCreateSession. The session mode must be Frame Output Stream Mode, Frame Output Queued Mode, or Frame Output Single-Point Mode. 
 
-The session to write. This session is returned from nxCreateSession. The session mode must be Frame Output Stream Mode, Frame Output Queued Mode, or Frame Output Single-Point Mode. 
-
-void \* Buffer
-
-Provides the array of bytes, representing frames to transmit.
+**void \* Buffer**: Provides the array of bytes, representing frames to transmit.
 
 The raw bytes encode one or more frames using the Raw Frame Format. This frame format is the same for read and write of raw data and also is used for log file examples.
 
 If needed, you can write data for a partial frame. For example, if a complete raw frame is 24 bytes, you can write 12 bytes, then write the next 12 bytes. You typically do this when you are reading raw frame data from a logfile and want to avoid iterating through the data to detect the start and end of each frame.
 
-|![Note](sgp3dzvn.002.png)|**Note**  For PDU sessions, the array of bytes represents the payload of the specified PDU only, not that of the entire frame.|
-| :- | :- |
+**Note**  For PDU sessions, the array of bytes represents the payload of the specified PDU only, not that of the entire frame.
 For information about which elements of the raw frame are applicable, refer to Raw Frame Format. 
 
 The data you write is queued up for transmit on the network. Using the default queue configuration for this mode, you can safely write 1536 frames if you have a sufficiently long timeout. To write more data, refer to the XNET Session Number of Values Unused property to determine the actual amount of queue space available for writing.
@@ -2243,13 +2108,10 @@ For an example of how this data applies to network traffic, refer to Frame Outpu
 
 Additionally, you can use nxWriteFrame on any signal or frame input session if it contains CAN Event Remote frames (refer to CAN:TimingType). In this case, it signals an event to transmit those remote frames. The Buffer parameter is ignored, and you can set it to NULL in that case.
 
-u32 NumberOfBytesForFrames
-
+**u32 NumberOfBytesForFrames**: 
 The size (in bytes) of the buffer passed to Buffer. This is used to calculate the number of frames to transmit.
 
-f64 Timeout
-
-The time to wait for the raw data to be queued up for transmit.
+**f64 Timeout**: The time to wait for the raw data to be queued up for transmit.
 
 The timeout is represented as 64-bit floating-point in units of seconds.
 
@@ -2261,7 +2123,7 @@ If Timeout is 0, nxWriteFrame does not wait and immediately returns with a timeo
 
 If the session mode is Frame Output Single-Point, you must set Timeout to 0.0. Because this mode writes the most recent value of each frame, Timeout does not apply.
 ### **Return Value**
-nxStatus\_t
+**nxStatus\_t**
 
 The error code the function returns in the event of an error or warning. A value of 0 indicates success. A positive value indicates a warning. A negative value indicates an error.
 ## **Description**
@@ -2285,13 +2147,9 @@ nxStatus\_t nxWriteSignalSinglePoint (
 
 `   `u32 SizeOfValueBuffer);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to write. This session is returned from nxCreateSession. The session mode must be Signal Output Single-Point. 
 
-The session to write. This session is returned from nxCreateSession. The session mode must be Signal Output Single-Point. 
-
-f64 \* ValueBuffer
-
-Provides a one-dimensional array of signal values. Each signal value is scaled, 64-bit floating point.
+**f64 \* ValueBuffer**: Provides a one-dimensional array of signal values. Each signal value is scaled, 64-bit floating point.
 
 Each array element corresponds to a signal configured for the session. The order of signals in the array corresponds to the order in the session list.
 
@@ -2301,9 +2159,7 @@ For an example of how this data applies to network traffic, refer to Signal Outp
 
 A trigger signal written a value of 0.0 suppresses writing of its frame's data; writing a value not equal to 0.0 enables it. For more information about trigger signals, refer to Signal Output Single-Point Mode.
 
-u32 SizeOfValueBuffer
-
-Should be set to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
+**u32 SizeOfValueBuffer**: Should be set to the size (in bytes) of the array passed to ValueBuffer. If this is too small to fit one element for each signal in the session, an error is returned.
 ### **Return Value**
 nxStatus\_t
 
@@ -2313,22 +2169,14 @@ The error code the function returns in the event of an error or warning. A value
 Writes data to a session of Signal Output Waveform Mode. The data represents a waveform of resampled values for each signal in the session.
 ## **Format**
 nxStatus\_t nxWriteSignalWaveform (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `f64 Timeout,
-
-`   `f64 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer);
+nxSessionRef\_t SessionRef,
+f64 Timeout,
+f64 \* ValueBuffer,
+u32 SizeOfValueBuffer);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to write. This session is returned from nxCreateSession. The session mode must be Signal Output Waveform. 
 
-The session to write. This session is returned from nxCreateSession. The session mode must be Signal Output Waveform. 
-
-f64 Timeout
-
-The time to wait for the data to be queued for transmit. The timeout does not wait for frames to be transmitted on the network (refer to nxWait).
+**f64 Timeout**: The time to wait for the data to be queued for transmit. The timeout does not wait for frames to be transmitted on the network (refer to nxWait).
 
 The timeout is represented as 64-bit floating-point in units of seconds.
 
@@ -2338,9 +2186,7 @@ If Timeout is negative, nxWriteSignalWaveform waits indefinitely for space to be
 
 If Timeout is 0, nxWriteSignalWaveform does not wait and immediately returns an error if all data cannot be queued. Regardless of the timeout used, if a timeout error occurs, none of the data is queued, so you can attempt to call nxWriteSignalWaveform again at a later time with the same data.
 
-f64\* ValueBuffer
-
-Provides a two-dimensional array of f64 samples. First, *N* samples are reserved for the first signal in the session, then *N* samples for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfValueBuffer to recalculate *N*.
+**f64\* ValueBuffer**: Provides a two-dimensional array of f64 samples. First, *N* samples are reserved for the first signal in the session, then *N* samples for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfValueBuffer to recalculate *N*.
 
 The data you write is queued for transmit on the network. Using the default queue configuration for this mode, and assuming a 1000 Hz resample rate, you can safely write 64 elements if you have a sufficiently long timeout. To write more data, refer to the XNET Session Number of Values Unused property to determine the actual amount of queue space available for writing.
 
@@ -2348,9 +2194,7 @@ For an example of how this data applies to network traffic, refer to Signal Outp
 
 Each array element corresponds to a signal configured for the session. The order of signals in the array corresponds to the order in the session list.
 
-u32 SizeOfValueBuffer
-
-Should be set to the size (in bytes) of the array passed to ValueBuffer. The number of samples to be written (*N*) per signal is calculated from this size. Set this to (*N*) \* (number of signals in the session) \* sizeof (f64).
+**u32 SizeOfValueBuffer**: Should be set to the size (in bytes) of the array passed to ValueBuffer. The number of samples to be written (*N*) per signal is calculated from this size. Set this to (*N*) \* (number of signals in the session) \* sizeof (f64).
 ### **Return Value**
 nxStatus\_t
 
@@ -2361,31 +2205,18 @@ The data represents a waveform for each signal in the session.
 ## **Purpose**
 Writes data to a session of Signal Output XY Mode. The data represents a sequence of signal values for transmit using each frame's timing as the database specifies.
 ## **Format**
-nxStatus\_t nxWriteSignalXY (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `f64 Timeout,
-
-`   `f64 \* ValueBuffer,
-
-`   `u32 SizeOfValueBuffer,
-
-`   `nxTimestamp100ns\_t \* TimestampBuffer,
-
-`   `u32 SizeOfTimestampBuffer,
-
-`   `u32 \* NumPairsBuffer,
-
-`   `u32 SizeOfNumPairsBuffer);
+nxStatus\_t nxWriteSignalXY (nxSessionRef\_t SessionRef,
+f64 Timeout,
+f64 \* ValueBuffer,
+u32 SizeOfValueBuffer,
+nxTimestamp100ns\_t \* TimestampBuffer,
+u32 SizeOfTimestampBuffer,
+u32 \* NumPairsBuffer,
+u32 SizeOfNumPairsBuffer);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to write. This session is returned from nxCreateSession. The session mode must be Signal Output XY. 
 
-The session to write. This session is returned from nxCreateSession. The session mode must be Signal Output XY. 
-
-f64 Timeout
-
-The time to wait for the data to be queued for transmit. The timeout does not wait for frames to be transmitted on the network (refer to nxWait).
+**f64 Timeout**: The time to wait for the data to be queued for transmit. The timeout does not wait for frames to be transmitted on the network (refer to nxWait).
 
 The timeout is represented as 64-bit floating-point in units of seconds.
 
@@ -2395,39 +2226,27 @@ If Timeout is negative, nxWriteSignalXY waits indefinitely for space to become a
 
 If Timeout is 0, nxWriteSignalXY does not wait and immediately returns with a timeout error if all data cannot be queued. Regardless of the timeout used, if a timeout error occurs, none of the data is queued, so you can attempt to call nxWriteSignalXY again at a later time with the same data.
 
-f64\* ValueBuffer
-
-Provides a two-dimensional array of f64 samples. First, *N* samples are reserved for the first signal in the session, then *N* samples for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfValueBuffer to recalculate *N*.
+**f64\* ValueBuffer**: Provides a two-dimensional array of f64 samples. First, *N* samples are reserved for the first signal in the session, then *N* samples for the second, and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfValueBuffer to recalculate *N*.
 
 The data you write is queued for transmit on the network. Using the default queue configuration for this mode, you can safely write 64 elements if you have a sufficiently long timeout. To write more data, refer to the XNET Session Number of Values Unused property to determine the actual amount of queue space available for writing.
 
 For an example of how this data applies to network traffic, refer to Signal Output XY Mode.
 
-u32 SizeOfValueBuffer
+**u32 SizeOfValueBuffer**: The size (in bytes) of the array passed to ValueBuffer.
 
-The size (in bytes) of the array passed to ValueBuffer.
-
-nxTimestamp100ns\_t\* TimestampBuffer
-
-Provides a two-dimensional array of timestamps. First, *N* timestamps are reserved for the first signal in the session, then *N* timestamps for the second and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfTimestampBuffer to recalculate *N*.
+**nxTimestamp100ns\_t\* TimestampBuffer**: Provides a two-dimensional array of timestamps. First, *N* timestamps are reserved for the first signal in the session, then *N* timestamps for the second and so on. *N* \* (number of signals in the session) \* sizeof (f64) should be passed in SizeOfTimestampBuffer to recalculate *N*.
 
 nxTimestamp100ns\_t is an absolute timestamp in 100 nanosecond increments. This 64-bit type contains the number of 100 ns intervals that have elapsed since 1 January 1601 00:00:00 Coordinated Universal Time (UTC). In previous releases, this timestamp was called nxTimestamp\_t.
 
 This array is for future expansion; it is not used in the current implementation of NI-XNET. Pass NULL on input.
 
-u32 SizeOfTimestampBuffer
-
-The size (in bytes) of the array passed to TimestampBuffer. 
+**u32 SizeOfTimestampBuffer**: The size (in bytes) of the array passed to TimestampBuffer. 
 
 This value is for future expansion; it is not used in the current implementation of NI-XNET. Pass 0 on input.
 
-u32\* NumPairsBuffer
+**u32\* NumPairsBuffer**: Provides an one-dimensional array of signal/timestamp pair counts, one for each signal in the session. Upon input, the samples and timestamps for signal #(i) in the preceding arrays are valid up to, but not including, index NumPairsBuffer[i] (zero based) and are written up to that point.
 
-Provides an one-dimensional array of signal/timestamp pair counts, one for each signal in the session. Upon input, the samples and timestamps for signal #(i) in the preceding arrays are valid up to, but not including, index NumPairsBuffer[i] (zero based) and are written up to that point.
-
-u32 SizeOfNumPairsBuffer
-
-The size (in bytes) of the array passed to NumPairsBuffer. For each signal in the session, an array element should be provided. If the buffer is too small, an error is returned.
+**u32 SizeOfNumPairsBuffer**: The size (in bytes) of the array passed to NumPairsBuffer. For each signal in the session, an array element should be provided. If the buffer is too small, an error is returned.
 ### **Return Value**
 nxStatus\_t
 
@@ -2439,56 +2258,32 @@ The data represents an XY plot of timestamp/value pairs for each signal in the s
 Writes communication states of an XNET session.
 ## **Format**
 nxStatus\_t nxWriteState (
-
-`   `nxSessionRef\_t SessionRef,
-
-`   `u32 StateID,
-
-`   `u32 StateSize,
-
-`   `void \* StateValue);
+nxSessionRef\_t SessionRef,
+u32 StateID,
+u32 StateSize,
+void \* StateValue);
 ## **Inputs**
-nxSessionRef\_t SessionRef
+**nxSessionRef\_t SessionRef**: The session to write. This session is returned from nxCreateSession.
 
-The session to write. This session is returned from nxCreateSession.
+**u32 StateID**: Indicates the state to be written. Possible values are:
 
-u32 StateID
+**nxState\_LINScheduleChange**: Changes the LIN schedule.
 
-Indicates the state to be written. Possible values are:
+**nxState\_FlexRaySymbol**: Transmits a FlexRay symbol.
 
-nxState\_LINScheduleChange
+**nxState\_LINDiagnosticScheduleChange**: Changes the LIN diagnostic schedule.
 
-Changes the LIN schedule.
+**nxState\_EthernetSleep**: Writes a request for the local Ethernet interface and its remote link partner to sleep.
 
-nxState\_FlexRaySymbol
-
-Transmits a FlexRay symbol.
-
-nxState\_LINDiagnosticScheduleChange
-
-Changes the LIN diagnostic schedule.
-
-nxState\_EthernetSleep
-
-Writes a request for the local Ethernet interface and its remote link partner to sleep.
-
-nxState\_EthernetWake
-
-Writes a request for the local Ethernet interface and its remote link partner to wake up.
+**nxState\_EthernetWake**: Writes a request for the local Ethernet interface and its remote link partner to wake up.
 
 The value determines the format to be written to StateValue.
 
-u32 StateSize
+**u32 StateSize**: Indicates the size of the buffer provided for StateValue.
 
-Indicates the size of the buffer provided for StateValue.
+**void \* StateValue**: Writes the desired state. Formats and values are:
 
-void \* StateValue
-
-Writes the desired state. Formats and values are:
-
-StateID = nxState\_LINScheduleChange
-
-StateValue must point to a u32 buffer that contains the index to the schedule table that the LIN master executes. The schedule tables are sorted the way they are returned from the database with the XNET Cluster Schedules property.
+**StateID = nxState\_LINScheduleChange**: StateValue must point to a u32 buffer that contains the index to the schedule table that the LIN master executes. The schedule tables are sorted the way they are returned from the database with the XNET Cluster Schedules property.
 
 According to the LIN protocol, only the master executes schedules, not slaves. If the XNET Session Interface:LIN:Master? property is false (slave), this write function implicitly sets that property to true (master). If the interface currently is running as a slave, this write returns an error, because it cannot change to master while running.
 
