@@ -247,6 +247,32 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Attributes">Attributes</a></li>
                         </ul>
                 </details>
+				<!--  --------------NI-RFmx LTE details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-LTE-C-Function-Reference">NI-RFmx LTE</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Functions">General Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Configuration-Functions">Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Fetch-Functions">Fetch Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Utility-Functions">Utility Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Build-String-Functions">Build String Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Advanced-Functions">Advanced Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Attributes">General Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Trigger-Attributes">Trigger Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Component-Carrier-Attributes">Component Carrier Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-ModAcc-Attributes">ModAcc Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-ACP-Attributes">ACP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-CHP-Attributes">CHP Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-OBW-Attributes">OBW Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-SEM-Attributes">SEM Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-PVT-Attributes">PVT Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-SlotPhase-Attributes">SlotPhase Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-SlotPower-Attributes">SlotPower Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Advanced-Attributes">Advanced Attributes</a></li>
+                        </ul>
+
+                </details>
                 <!--  --------------NI-RFmx SpecAn details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-SpecAn-C-Function-Reference">NI-RFmx SpecAn</a></summary>
