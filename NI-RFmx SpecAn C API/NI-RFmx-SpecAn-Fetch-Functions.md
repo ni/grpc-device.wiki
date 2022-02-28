@@ -135,23 +135,23 @@
 # **RFmxSpecAn\_ACPFetchTotalCarrierPower**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchTotalCarrierPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* totalCarrierPower); 
 ## **Purpose**
-Fetches the total integrated power of all the active carriers measured when you set the RFMXSPECAN_ATTR_ACP_POWER_UNITS attribute to RFMXSPECAN\_VAL\_ACP\_POWER\_UNITS\_DBM. This function returns the power spectral density based on the power in all the active carriers measured when you set the RFMXSPECAN\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_ACP\_POWER\_UNITS\_DBM\_PER\_HZ.
+Fetches the total integrated power of all the active carriers measured when you set the RFMXSPECAN_ATTR_ACP_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_ACP\_POWER\_UNITS\_DBM. This function returns the power spectral density based on the power in all the active carriers measured when you set the RFMXSPECAN\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_ACP\_POWER\_UNITS\_DBM\_PER\_HZ.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|totalCarrierPower|float64\*|Returns the total integrated power of all the active carriers measured when you set the RFMXSPECAN_ATTR_ACP_POWER_UNITS attribute to RFMXSPECAN\_VAL\_ACP\_POWER\_UNITS\_DBM. This parameter returns the power spectral density based on the power in all the active carriers measured when you set the RFMXSPECAN\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_ACP\_POWER\_UNITS\_DBM\_PER\_HZ. |
+|totalCarrierPower|float64\*|Returns the total integrated power of all the active carriers measured when you set the RFMXSPECAN_ATTR_ACP_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_ACP\_POWER\_UNITS\_DBM. This parameter returns the power spectral density based on the power in all the active carriers measured when you set the RFMXSPECAN\_ATTR\_ACP\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_ACP\_POWER\_UNITS\_DBM\_PER\_HZ. |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -159,7 +159,6 @@ Fetches the total integrated power of all the active carriers measured when you 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_ACPFetchFrequencyResolution**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchFrequencyResolution (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* frequencyResolution); 
@@ -170,8 +169,8 @@ Returns the frequency resolution, in Hz, of the spectrum acquired by the measure
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -180,7 +179,7 @@ Returns the frequency resolution, in Hz, of the spectrum acquired by the measure
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -188,7 +187,6 @@ Returns the frequency resolution, in Hz, of the spectrum acquired by the measure
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_ACPFetchCarrierMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* totalRelativePower, float64\* carrierOffset, float64\* integrationBandwidth); 
@@ -201,20 +199,20 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and carrier number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"carrier0"<br><br>"signal::sig1/carrier0"<br><br>"result::r1/carrier0"<br><br>"signal::sig1/result::r1/carrier0"<br><br>You can use the RFmxSpecAn_BuildCarrierString2.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and carrier number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"carrier0"<br><br>"signal::sig1/carrier0"<br><br>"result::r1/carrier0"<br><br>"signal::sig1/result::r1/carrier0"<br><br>You can use the RFmxSpecAn_BuildCarrierString2) function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|absolutePower|float64\*|Returns the measured carrier power. The carrier power is reported in dBm or dBm/Hz based on the value of the RFMXSPECAN_ATTR_ACP_POWER_UNITS attribute.|
+|absolutePower|float64\*|Returns the measured carrier power. The carrier power is reported in dBm or dBm/Hz based on the value of the RFMXSPECAN_ATTR_ACP_POWER_UNITS) attribute.|
 |totalRelativePower|float64\*|Returns the carrier power, in dB, measured relative to the total carrier power of all active carriers.|
-|carrierOffset|float64\*|Returns the center frequency, in Hz, of the carrier relative to the RFMXSPECAN_ATTR_CENTER_FREQUENCY attribute.|
+|carrierOffset|float64\*|Returns the center frequency, in Hz, of the carrier relative to the RFMXSPECAN_ATTR_CENTER_FREQUENCY) attribute.|
 |integrationBandwidth|float64\*|Returns the frequency range, in Hz, over which the measurement integrates the carrier power.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -222,12 +220,11 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_ACPFetchOffsetMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchOffsetMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* lowerRelativePower, float64\* upperRelativePower, float64\* lowerAbsolutePower, float64\* upperAbsolutePower); 
 ## **Purpose**
-Returns the absolute and relative powers measured in the offset channel. The relative powers are measured relative to the integrated power of the power reference carrier. The relative powers are not measured if you set the RFMXSPECAN_ATTR_ACP_CARRIER_MODE attribute to RFMXSPECAN\_VAL\_ACP\_CARRIER\_MODE\_PASSIVE.
+Returns the absolute and relative powers measured in the offset channel. The relative powers are measured relative to the integrated power of the power reference carrier. The relative powers are not measured if you set the RFMXSPECAN_ATTR_ACP_CARRIER_MODE) attribute to RFMXSPECAN\_VAL\_ACP\_CARRIER\_MODE\_PASSIVE.
 
 Use "offset<*n*>" as the selector string to read results from this function.
 ## **Parameters**
@@ -235,20 +232,20 @@ Use "offset<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2) function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|lowerRelativePower|float64\*|Returns the lower offset channel power, in dB, measured relative to the integrated power of the RFMXSPECAN_ATTR_ACP_RESULTS_LOWER_OFFSET_POWER_REFERENCE_CARRIER attribute.|
-|upperRelativePower|float64\*|Returns the upper offset channel power, in dB, measured relative to the integrated power of the RFMXSPECAN_ATTR_ACP_RESULTS_UPPER_OFFSET_POWER_REFERENCE_CARRIER attribute.|
+|lowerRelativePower|float64\*|Returns the lower offset channel power, in dB, measured relative to the integrated power of the RFMXSPECAN_ATTR_ACP_RESULTS_LOWER_OFFSET_POWER_REFERENCE_CARRIER) attribute.|
+|upperRelativePower|float64\*|Returns the upper offset channel power, in dB, measured relative to the integrated power of the RFMXSPECAN_ATTR_ACP_RESULTS_UPPER_OFFSET_POWER_REFERENCE_CARRIER) attribute.|
 |lowerAbsolutePower|float64\*|Returns the lower offset channel power.|
 |upperAbsolutePower|float64\*|Returns the upper offset channel power.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -256,25 +253,24 @@ Use "offset<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_ACPFetchOffsetMeasurementArray**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchOffsetMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 lowerRelativePower[], float64 upperRelativePower[], float64 lowerAbsolutePower[], float64 upperAbsolutePower[], int32 arraySize, int32\* actualArraySize); 
 ## **Purpose**
-Returns the absolute and relative powers measured in the offset channel. The relative powers are measured relative to the integrated power of the power reference carrier. The relative powers are not measured if you set the RFMXSPECAN_ATTR_ACP_CARRIER_MODE attribute for the reference carrier to RFMXSPECAN\_VAL\_ACP\_CARRIER\_MODE\_PASSIVE.
+Returns the absolute and relative powers measured in the offset channel. The relative powers are measured relative to the integrated power of the power reference carrier. The relative powers are not measured if you set the RFMXSPECAN_ATTR_ACP_CARRIER_MODE) attribute for the reference carrier to RFMXSPECAN\_VAL\_ACP\_CARRIER\_MODE\_PASSIVE.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|lowerRelativePower|float64[]|Returns the array of lower offset channel powers, in dB, measured relative to the integrated power of the RFMXSPECAN_ATTR_ACP_RESULTS_LOWER_OFFSET_POWER_REFERENCE_CARRIER attribute. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
-|upperRelativePower|float64[]|Returns the array of upper offset channel powers, in dB, measured relative to the integrated power of the RFMXSPECAN_ATTR_ACP_RESULTS_UPPER_OFFSET_POWER_REFERENCE_CARRIER attribute. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
+|lowerRelativePower|float64[]|Returns the array of lower offset channel powers, in dB, measured relative to the integrated power of the RFMXSPECAN_ATTR_ACP_RESULTS_LOWER_OFFSET_POWER_REFERENCE_CARRIER) attribute. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
+|upperRelativePower|float64[]|Returns the array of upper offset channel powers, in dB, measured relative to the integrated power of the RFMXSPECAN_ATTR_ACP_RESULTS_UPPER_OFFSET_POWER_REFERENCE_CARRIER) attribute. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |lowerAbsolutePower|float64[]|Returns the array of lower offset channel powers. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |upperAbsolutePower|float64[]|Returns the array of upper offset channel powers. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
@@ -282,7 +278,7 @@ Returns the absolute and relative powers measured in the offset channel. The rel
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -290,7 +286,6 @@ Returns the absolute and relative powers measured in the offset channel. The rel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_ACPFetchSpectrum**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -301,8 +296,8 @@ Fetches the spectrum used for adjacent channel power (ACP) measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -315,7 +310,7 @@ Fetches the spectrum used for adjacent channel power (ACP) measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -323,7 +318,6 @@ Fetches the spectrum used for adjacent channel power (ACP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_ACPFetchRelativePowersTrace**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchRelativePowersTrace( niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 relativePowersTrace[], int32 arraySize, int32\* actualArraySize ); 
@@ -334,8 +328,8 @@ Fetches the relative powers trace for adjacent channel power (ACP) measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |traceIndex|int32|Specifies the index of the trace to fetch. The **traceIndex** can range from 0 to (Number of carriers + 2\*Number of offsets). |
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
@@ -349,7 +343,7 @@ Fetches the relative powers trace for adjacent channel power (ACP) measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -357,7 +351,6 @@ Fetches the relative powers trace for adjacent channel power (ACP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_ACPFetchAbsolutePowersTrace**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchAbsolutePowersTrace( niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 absolutePowersTrace[], int32 arraySize, int32\* actualArraySize ); 
@@ -368,8 +361,8 @@ Fetches the absolute powers trace for the adjacent channel power (ACP) measureme
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |traceIndex|int32|Specifies the index of the trace to fetch. The **traceIndex** can range from 0 to (Number of carriers + 2\*Number of offsets).|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
@@ -383,7 +376,7 @@ Fetches the absolute powers trace for the adjacent channel power (ACP) measureme
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -391,7 +384,6 @@ Fetches the absolute powers trace for the adjacent channel power (ACP) measureme
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # CCDF Fetch
 
@@ -404,12 +396,12 @@ Returns the mean power and peak power for the complementary cumulative distribut
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|meanPower|float64\*|Returns the average power, in dBm, of all the samples. If you set the RFMXSPECAN_ATTR_CCDF_THRESHOLD_ENABLED attribute to RFMXSPECAN\_VAL\_CCDF\_THRESHOLD\_ENABLED\_TRUE, samples above the threshold are measured.|
+|meanPower|float64\*|Returns the average power, in dBm, of all the samples. If you set the RFMXSPECAN_ATTR_CCDF_THRESHOLD_ENABLED) attribute to RFMXSPECAN\_VAL\_CCDF\_THRESHOLD\_ENABLED\_TRUE, samples above the threshold are measured.|
 |meanPowerPercentile|float64\*|Returns the percentage of samples that have more power than the mean power.|
 |peakPower|float64\*|Returns the peak power of the acquired signal, relative to the mean power.|
 |measuredSamplesCount|int32\*|Returns the total number of samples measured.|
@@ -417,7 +409,7 @@ Returns the mean power and peak power for the complementary cumulative distribut
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -425,7 +417,6 @@ Returns the mean power and peak power for the complementary cumulative distribut
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_CCDFFetchBasicPowerProbabilities**
 int32 \_\_stdcall RFmxSpecAn\_CCDFFetchBasicPowerProbabilities (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* tenPercentPower, float64\* onePercentPower, float64\* oneTenthPercentPower, float64\* oneHundredthPercentPower, float64\* oneThousandthPercentPower, float64\* oneTenThousandthPercentPower); 
@@ -436,8 +427,8 @@ Returns complementary cumulative distribution function (CCDF) power probabilitie
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -451,7 +442,7 @@ Returns complementary cumulative distribution function (CCDF) power probabilitie
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -459,7 +450,6 @@ Returns complementary cumulative distribution function (CCDF) power probabilitie
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_CCDFFetchGaussianProbabilitiesTrace**
 int32 \_\_stdcall RFmxSpecAn\_CCDFFetchGaussianProbabilitiesTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 gaussianProbabilities[], int32 arraySize, int32\* actualArraySize); 
@@ -470,8 +460,8 @@ Fetches the Gaussian probabilities trace for the complementary cumulative distri
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -484,7 +474,7 @@ Fetches the Gaussian probabilities trace for the complementary cumulative distri
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -492,7 +482,6 @@ Fetches the Gaussian probabilities trace for the complementary cumulative distri
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_CCDFFetchProbabilitiesTrace**
 int32 \_\_stdcall RFmxSpecAn\_CCDFFetchProbabilitiesTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 probabilities[], int32 arraySize, int32\* actualArraySize); 
@@ -503,8 +492,8 @@ Returns the probabilities trace for the complementary cumulative distribution fu
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -517,7 +506,7 @@ Returns the probabilities trace for the complementary cumulative distribution fu
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -525,7 +514,6 @@ Returns the probabilities trace for the complementary cumulative distribution fu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # CHP Fetch
 
@@ -538,8 +526,8 @@ Fetches the spectrum used for channel power (CHP) measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -552,7 +540,7 @@ Fetches the spectrum used for channel power (CHP) measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -560,7 +548,6 @@ Fetches the spectrum used for channel power (CHP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_CHPFetchCarrierMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_CHPFetchCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* PSD, float64\* relativePower); 
@@ -573,8 +560,8 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>"carrier0"<br><br>"signal::sig1/carrier0"<br><br>"result::r1/carrier0"<br><br>"signal::sig1/result::r1/carrier0"<br><br>You can use the RFmxSpecAn_BuildCarrierString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>"carrier0"<br><br>"signal::sig1/carrier0"<br><br>"result::r1/carrier0"<br><br>"signal::sig1/result::r1/carrier0"<br><br>You can use the RFmxSpecAn_BuildCarrierString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -585,7 +572,7 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -593,7 +580,6 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_CHPFetchTotalCarrierPower**
 int32 \_\_stdcall RFmxSpecAn\_CHPFetchTotalCarrierPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* totalCarrierPower); 
@@ -604,8 +590,8 @@ Returns the total integrated carrier power.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -614,7 +600,7 @@ Returns the total integrated carrier power.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -622,7 +608,6 @@ Returns the total integrated carrier power.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # Fcnt Fetch
 
@@ -635,19 +620,19 @@ Returns the frequency and phase measured using the frequency count (FCnt) measur
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|averageRelativeFrequency|float64\*|Returns the signal frequency relative to the RF center frequency. Only samples above the threshold are used when you set the RFMXSPECAN_ATTR_FCNT_THRESHOLD_ENABLED attribute to RFMXSPECAN\_VAL\_FCNT\_THRESHOLD\_ENABLED\_TRUE. |
+|averageRelativeFrequency|float64\*|Returns the signal frequency relative to the RF center frequency. Only samples above the threshold are used when you set the RFMXSPECAN_ATTR_FCNT_THRESHOLD_ENABLED) attribute to RFMXSPECAN\_VAL\_FCNT\_THRESHOLD\_ENABLED\_TRUE. |
 |averageAbsoluteFrequency|float64\*|Returns the RF signal frequency. Only samples above the threshold are used when you set the RFMXSPECAN\_ATTR\_FCNT\_THRESHOLD\_ENABLED attribute to RFMXSPECAN\_VAL\_FCNT\_THRESHOLD\_ENABLED\_TRUE.|
 |meanPhase|float64\*|Returns the net phase of the vector sum of the I/Q samples used for frequency measurement.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -655,7 +640,6 @@ Returns the frequency and phase measured using the frequency count (FCnt) measur
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_FCntFetchFrequencyTrace**
 int32 \_\_stdcall RFmxSpecAn\_FCntFetchFrequencyTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 frequencyTrace[], int32 arraySize, int32\* actualArraySize); 
@@ -666,8 +650,8 @@ Fetches the frequency trace for the frequency count (FCnt) measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -680,7 +664,7 @@ Fetches the frequency trace for the frequency count (FCnt) measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -688,7 +672,6 @@ Fetches the frequency trace for the frequency count (FCnt) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_FCntFetchPhaseTrace**
 int32 \_\_stdcall RFmxSpecAn\_FCntFetchPhaseTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 phaseTrace[], int32 arraySize, int32\* actualArraySize); 
@@ -699,8 +682,8 @@ Fetches the phase trace for the frequency count (FCnt) measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -713,7 +696,7 @@ Fetches the phase trace for the frequency count (FCnt) measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -721,7 +704,6 @@ Fetches the phase trace for the frequency count (FCnt) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_FCntFetchPowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_FCntFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 powerTrace[], int32 arraySize, int32\* actualArraySize); 
@@ -732,8 +714,8 @@ Fetches the power trace for the frequency count (FCnt) measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -746,7 +728,7 @@ Fetches the power trace for the frequency count (FCnt) measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -754,7 +736,6 @@ Fetches the power trace for the frequency count (FCnt) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_FCntFetchAllanDeviation**
 int32 \_\_stdcall RFmxSpecAn\_FCntFetchAllanDeviation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* allanDeviation);
@@ -765,8 +746,8 @@ Fetches the two-sample deviation of the measured frequency.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -775,7 +756,7 @@ Fetches the two-sample deviation of the measured frequency.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -783,7 +764,6 @@ Fetches the two-sample deviation of the measured frequency.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # Harmonics Fetch
 
@@ -796,8 +776,8 @@ Returns the total harmonics distortion (THD), measured as a percentage of the po
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -808,7 +788,7 @@ Returns the total harmonics distortion (THD), measured as a percentage of the po
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -816,7 +796,6 @@ Returns the total harmonics distortion (THD), measured as a percentage of the po
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_HarmFetchHarmonicMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_HarmFetchHarmonicMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* averageRelativePower, float64\* averageAbsolutePower, float64\* RBW, float64\* frequency); 
@@ -829,8 +808,8 @@ Use "harmonic<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and harmonic number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"harmonic0"<br><br>"signal::sig1/harmonic0"<br><br>"result::r1/harmonic0"<br><br>"signal::sig1/result::r1/harmonic0"<br><br>You can use the RFmxSpecAn_BuildHarmonicString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and harmonic number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"harmonic0"<br><br>"signal::sig1/harmonic0"<br><br>"result::r1/harmonic0"<br><br>"signal::sig1/result::r1/harmonic0"<br><br>You can use the RFmxSpecAn_BuildHarmonicString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -842,7 +821,7 @@ Use "harmonic<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -850,7 +829,6 @@ Use "harmonic<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_HarmFetchHarmonicMeasurementArray**
 int32 \_\_stdcall RFmxSpecAn\_HarmFetchHarmonicMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 averageRelativePower[], float64 averageAbsolutePower[], float64 RBW[], float64 frequency[], int32 arraySize, int32 \*actualArraySize); 
@@ -861,8 +839,8 @@ Returns the array of powers measured at the harmonic frequency.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -876,7 +854,7 @@ Returns the array of powers measured at the harmonic frequency.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -884,7 +862,6 @@ Returns the array of powers measured at the harmonic frequency.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_HarmFetchHarmonicPowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_HarmFetchHarmonicPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 y[], int32 arraySize, int32\* actualArraySize); 
@@ -897,8 +874,8 @@ Use "harmonic<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and harmonic number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"harmonic0"<br><br>"signal::sig1/harmonic0"<br><br>"result::r1/harmonic0"<br><br>"signal::sig1/result::r1/harmonic0"<br><br>You can use the RFmxSpecAn_BuildHarmonicString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and harmonic number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"harmonic0"<br><br>"signal::sig1/harmonic0"<br><br>"result::r1/harmonic0"<br><br>"signal::sig1/result::r1/harmonic0"<br><br>You can use the RFmxSpecAn_BuildHarmonicString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -911,7 +888,7 @@ Use "harmonic<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -919,7 +896,6 @@ Use "harmonic<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # OBW Fetch
 
@@ -932,13 +908,13 @@ Returns the occupied bandwidth (OBW) measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
 |occupiedBandwidth|float64\*|Returns the occupied bandwidth, in hertz (Hz).|
-|averagePower|float64\*|Returns the total integrated power of the averaged spectrum acquired by the OBW measurement when you set the RFMXSPECAN_ATTR_OBW_POWER_UNITS attribute to RFMXSPECAN\_VAL\_OBW\_POWER\_UNITS\_DBM. This function returns the power spectral density when you set the RFMXSPECAN\_ATTR\_OBW\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_OBW\_POWER\_UNITS\_DBM\_PER\_HZ.|
+|averagePower|float64\*|Returns the total integrated power of the averaged spectrum acquired by the OBW measurement when you set the RFMXSPECAN_ATTR_OBW_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_OBW\_POWER\_UNITS\_DBM. This function returns the power spectral density when you set the RFMXSPECAN\_ATTR\_OBW\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_OBW\_POWER\_UNITS\_DBM\_PER\_HZ.|
 |frequencyResolution|float64\*|Returns the frequency bin spacing, in hertz (Hz), of the spectrum acquired by the measurement.|
 |startFrequency|float64\*|Returns the start frequency, in Hz, of the OBW. The OBW is calculated using the following formula: OBW = stop frequency - start frequency.|
 |stopFrequency|float64\*|Returns the stop frequency, in Hz, of the OBW.|
@@ -946,7 +922,7 @@ Returns the occupied bandwidth (OBW) measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -954,7 +930,6 @@ Returns the occupied bandwidth (OBW) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_OBWFetchSpectrumTrace**
 int32 \_\_stdcall RFmxSpecAn\_OBWFetchSpectrumTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -965,8 +940,8 @@ Fetches the spectrum trace used for the OBW measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -979,7 +954,7 @@ Fetches the spectrum trace used for the OBW measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -987,21 +962,20 @@ Fetches the spectrum trace used for the OBW measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # SEM Fetch
 
 # **RFmxSpecAn\_SEMFetchTotalCarrierPower**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchTotalCarrierPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* totalCarrierPower); 
 ## **Purpose**
-Returns the total integrated power, in dBm, of all the enabled carriers measured when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM.
+Returns the total integrated power, in dBm, of all the enabled carriers measured when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1010,7 +984,7 @@ Returns the total integrated power, in dBm, of all the enabled carriers measured
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1018,19 +992,18 @@ Returns the total integrated power, in dBm, of all the enabled carriers measured
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchCompositeMeasurementStatus**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchCompositeMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* compositeMeasurementStatus); 
 ## **Purpose**
-Indicates the overall SEM measurement status based on the measurement limits and the fail criteria that you set in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK attribute for each offset segment.
+Indicates the overall SEM measurement status based on the measurement limits and the fail criteria that you set in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK) attribute for each offset segment.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1040,12 +1013,13 @@ Indicates the overall SEM measurement status based on the measurement limits and
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_COMPOSITE\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1053,7 +1027,6 @@ Indicates the overall SEM measurement status based on the measurement limits and
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchFrequencyResolution**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchFrequencyResolution (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* frequencyResolution); 
@@ -1064,8 +1037,8 @@ Returns the frequency bin spacing, in hertz (Hz), of the spectrum acquired by th
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1074,7 +1047,7 @@ Returns the frequency bin spacing, in hertz (Hz), of the spectrum acquired by th
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1082,7 +1055,6 @@ Returns the frequency bin spacing, in hertz (Hz), of the spectrum acquired by th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchCarrierMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* peakAbsolutePower, float64\* peakFrequency, float64\* totalRelativePower); 
@@ -1095,12 +1067,12 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and carrier number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"carrier0"<br><br>"signal::sig1/carrier0"<br><br>"result::r1/carrier0"<br><br>"signal::sig1/result::r1/carrier0"<br><br>You can use the RFmxSpecAn_BuildCarrierString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and carrier number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"carrier0"<br><br>"signal::sig1/carrier0"<br><br>"result::r1/carrier0"<br><br>"signal::sig1/result::r1/carrier0"<br><br>You can use the RFmxSpecAn_BuildCarrierString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|absolutePower|float64\*|Returns the carrier power. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
+|absolutePower|float64\*|Returns the carrier power. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
 |peakAbsolutePower|float64\*|Returns the peak power in the carrier channel. The power is measured in dBm when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
 |peakFrequency|float64\*|Returns the frequency, in hertz (Hz), at which the peak power occurs in the carrier channel.|
 |totalRelativePower|float64\*|Returns the carrier power, in dB, relative to the total carrier power of all enabled carriers.|
@@ -1108,7 +1080,7 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1116,7 +1088,6 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # SEM Lower Offset
 
@@ -1131,13 +1102,13 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|totalAbsolutePower|float64\*|Returns the lower (negative) offset segment power measured. <br><br>The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. |
-|totalRelativePower|float64\*|Returns the power in the lower (negative) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN_ATTR_SEM_REFERENCE_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. |
+|totalAbsolutePower|float64\*|Returns the lower (negative) offset segment power measured. <br><br>The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. |
+|totalRelativePower|float64\*|Returns the power in the lower (negative) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN_ATTR_SEM_REFERENCE_TYPE) attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. |
 |peakAbsolutePower|float64\*|Returns the peak power measured in the lower (negative) offset segment. The power is measured in dBm when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
 |peakFrequency|float64\*|Returns the frequency, in hertz (Hz), at which the peak power occurred in the offset segment.|
 |peakRelativePower|float64\*|Returns the peak power in the lower (negative) offset segment relative to the integrated or peak power of the reference carrier.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. |
@@ -1145,7 +1116,7 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1153,7 +1124,6 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchLowerOffsetMargin**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchLowerOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower); 
@@ -1166,27 +1136,28 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|measurementStatus|int32\*|Indicates the lower offset measurement status based on measurement limits and the fail criteria that you specify in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK attribute. |
+|measurementStatus|int32\*|Indicates the lower offset measurement status based on measurement limits and the fail criteria that you specify in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK) attribute. |
 
 |RFMXSPECAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_FAIL (0)|Indicates that the measurement has failed. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
+||||
 | :- | :- | :- |
 |margin|float64\*|Returns the margin, in dB, from the limit mask value that you set in the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute. Margin is defined as the maximum difference between the spectrum and the limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSOLUTE, the margin is with reference to the absolute limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_RELATIVE, the margin is with reference to the relative limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSANDREL, the margin is the maximum of the margins referenced to the absolute and relative limit masks.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSORREL, the margin is the minimum of the margins referenced to the absolute and relative limit masks.|
 |marginFrequency|float64\*|Returns the frequency, in hertz (Hz), at which the margin occurred in the lower (negative) offset.|
-|marginAbsolutePower|float64\*|Returns the power, in dBm or dBm/Hz, at which the margin occurred in the lower (negative) offset segment. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
+|marginAbsolutePower|float64\*|Returns the power, in dBm or dBm/Hz, at which the margin occurred in the lower (negative) offset segment. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
 |marginRelativePower|float64\*|Returns the power, in dB, at which the margin occurred in the lower (negative) offset segment relative to the integrated or peak power of the reference carrier.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1194,7 +1165,6 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchLowerOffsetPowerArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchLowerOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 totalAbsolutePower[], float64 totalRelativePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 peakRelativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -1205,14 +1175,14 @@ Returns the arrays of lower offset segment power measurements.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|totalAbsolutePower|float64[]|Returns the array of lower (negative) offset segment powers measured. <br><br>The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
-|totalRelativePower|float64[]|Returns the array of powers in each lower (negative) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN_ATTR_SEM_REFERENCE_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
+|totalAbsolutePower|float64[]|Returns the array of lower (negative) offset segment powers measured. <br><br>The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
+|totalRelativePower|float64[]|Returns the array of powers in each lower (negative) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN_ATTR_SEM_REFERENCE_TYPE) attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
 |peakAbsolutePower|float64[]|Returns the array of peak powers measured in each lower (negative) offset segment. The power is measured in dBm when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |peakFrequency|float64[]|Returns the array of frequencies, in hertz (Hz), at which the peak power occurred in each offset segment. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |peakRelativePower|float64[]|Returns the array of peak powers in the lower (negative) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
@@ -1221,7 +1191,7 @@ Returns the arrays of lower offset segment power measurements.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1229,7 +1199,6 @@ Returns the arrays of lower offset segment power measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchLowerOffsetMarginArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchLowerOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -1240,29 +1209,30 @@ Returns the array of measurement statuses and margins from the limit line measur
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|measurementStatus|int32[]|Returns the array of lower offset measurement statuses based on measurement limits and the fail criteria that you specify in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK attribute. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
+|measurementStatus|int32[]|Returns the array of lower offset measurement statuses based on measurement limits and the fail criteria that you specify in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK) attribute. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
 
 |RFMXSPECAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_FAIL (0)|Indicates that the measurement has failed. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
+||||
 | :- | :- | :- |
 |margin|float64[]|Returns the margin, in dB, from the limit mask value that you set in the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute. Margin is defined as the maximum difference between the spectrum and the limit mask. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSOLUTE, the margin is with reference to the absolute limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_RELATIVE, the margin is with reference to the relative limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSANDREL, the margin is the maximum of the margins referenced to the absolute and relative limit masks.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSORREL, the margin is the minimum of the margins referenced to the absolute and relative limit masks.|
 |marginFrequency|float64[]|Returns the array of frequencies, in hertz (Hz), at which the margin occurred in each lower (negative) offset segment. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
-|marginAbsolutePower|float64[]|Returns the array of powers, in dBm or dBm/Hz, at which the margin occurred in the lower (negative) offset segment. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
+|marginAbsolutePower|float64[]|Returns the array of powers, in dBm or dBm/Hz, at which the margin occurred in the lower (negative) offset segment. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |marginRelativePower|float64[]|Returns the array of powers, in dB, at which the margin occurred in each lower (negative) offset segment relative to the integrated or peak power of the reference carrier. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1270,7 +1240,6 @@ Returns the array of measurement statuses and margins from the limit line measur
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # SEM Upper Offset
 
@@ -1285,13 +1254,13 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|totalAbsolutePower|float64\*|Returns the upper (positive) offset segment power measured. <br><br>The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. |
-|totalRelativePower|float64\*|Returns the power in the upper (positive) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN_ATTR_SEM_REFERENCE_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. |
+|totalAbsolutePower|float64\*|Returns the upper (positive) offset segment power measured. <br><br>The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. |
+|totalRelativePower|float64\*|Returns the power in the upper (positive) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN_ATTR_SEM_REFERENCE_TYPE) attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. |
 |peakAbsolutePower|float64\*|Returns the peak power measured in the upper (positive) offset segment. The power is measured in dBm when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
 |peakFrequency|float64\*|Returns the frequency, in hertz (Hz), at which the peak power occurred in the offset segment.|
 |peakRelativePower|float64\*|Returns the peak power in the upper (positive) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. |
@@ -1299,7 +1268,7 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1307,7 +1276,6 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchUpperOffsetMargin**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchUpperOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower); 
@@ -1320,27 +1288,28 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and offset number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"offset0"<br><br>"signal::sig1/offset0"<br><br>"result::r1/offset0"<br><br>"signal::sig1/result::r1/offset0"<br><br>You can use the RFmxSpecAn_BuildOffsetString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|measurementStatus|int32\*|Indicates the upper offset measurement status based on measurement limits and the fail criteria that you specify in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK attribute. |
+|measurementStatus|int32\*|Indicates the upper offset measurement status based on measurement limits and the fail criteria that you specify in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK) attribute. |
 
 |RFMXSPECAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_FAIL (0)|Indicates that the measurement has failed. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
+||||
 | :- | :- | :- |
-|margin|float64\*|Returns the margin, in dB, from the limit mask value that you set in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK attribute. Margin is defined as the maximum difference between the spectrum and the limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSOLUTE, the margin is with reference to the absolute limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_RELATIVE, the margin is with reference to the relative limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSANDREL, the margin is the maximum of the margins referenced to the absolute and relative limit masks.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSORREL, the margin is the minimum of the margins referenced to the absolute and relative limit masks.|
+|margin|float64\*|Returns the margin, in dB, from the limit mask value that you set in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK) attribute. Margin is defined as the maximum difference between the spectrum and the limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSOLUTE, the margin is with reference to the absolute limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_RELATIVE, the margin is with reference to the relative limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSANDREL, the margin is the maximum of the margins referenced to the absolute and relative limit masks.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSORREL, the margin is the minimum of the margins referenced to the absolute and relative limit masks.|
 |marginFrequency|float64\*|Returns the frequency, in hertz (Hz), at which the margin occurred in the upper (positive) offset.|
-|marginAbsolutePower|float64\*|Returns the power, in dBm or dBm/Hz, at which the margin occurred in the upper (positive) offset segment. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
+|marginAbsolutePower|float64\*|Returns the power, in dBm or dBm/Hz, at which the margin occurred in the upper (positive) offset segment. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ.|
 |marginRelativePower|float64\*|Returns the power, in dB, at which the margin occurred in the upper (positive) offset segment relative to the integrated or peak power of the reference carrier.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1348,7 +1317,6 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchUpperOffsetPowerArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchUpperOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 totalAbsolutePower[], float64 totalRelativePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 peakRelativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -1359,14 +1327,14 @@ Returns the arrays of upper offset segment power measurements.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|totalAbsolutePower|float64[]|Returns the array of upper (positive) offset segment powers measured. <br><br>The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
-|totalRelativePower|float64[]|Returns the array of powers measured in each upper (positive) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN_ATTR_SEM_REFERENCE_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
+|totalAbsolutePower|float64[]|Returns the array of upper (positive) offset segment powers measured. <br><br>The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
+|totalRelativePower|float64[]|Returns the array of powers measured in each upper (positive) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN_ATTR_SEM_REFERENCE_TYPE) attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
 |peakAbsolutePower|float64[]|Returns the array of peak powers measured in each upper (positive) offset segment. The power is measured in dBm when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |peakFrequency|float64[]|Returns the array of frequencies, in hertz (Hz), at which the peak power occurred in each offset segment. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |peakRelativePower|float64[]|Returns the array of peak powers measured in each upper (positive) offset segment relative to the integrated or peak power of the reference carrier. <br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_INTEGRATION, the reference carrier power is the total power in the reference carrier. When you set the RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE attribute to RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK, the reference carrier power is the peak power in the reference carrier. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
@@ -1375,7 +1343,7 @@ Returns the arrays of upper offset segment power measurements.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1383,7 +1351,6 @@ Returns the arrays of upper offset segment power measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchUpperOffsetMarginArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchUpperOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -1394,29 +1361,30 @@ Returns the measurement status and margin from the limit line measured in the up
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|measurementStatus|int32[]|Returns the array of upper offset measurement statuses based on measurement limits and the fail criteria that you specify in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK attribute. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
+|measurementStatus|int32[]|Returns the array of upper offset measurement statuses based on measurement limits and the fail criteria that you specify in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK) attribute. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. |
 
 |RFMXSPECAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_FAIL (0)|Indicates that the measurement has failed. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
+||||
 | :- | :- | :- |
-|margin|float64[]|Returns the array of margins, in dB, from the limit mask value that you set in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK attribute. Margin is defined as the maximum difference between the spectrum and the limit mask. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSOLUTE, the margin is with reference to the absolute limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_RELATIVE, the margin is with reference to the relative limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSANDREL, the margin is the maximum of the margins referenced to the absolute and relative limit masks.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSORREL, the margin is the minimum of the margins referenced to the absolute and relative limit masks.|
+|margin|float64[]|Returns the array of margins, in dB, from the limit mask value that you set in the RFMXSPECAN_ATTR_SEM_OFFSET_LIMIT_FAIL_MASK) attribute. Margin is defined as the maximum difference between the spectrum and the limit mask. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSOLUTE, the margin is with reference to the absolute limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_RELATIVE, the margin is with reference to the relative limit mask.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSANDREL, the margin is the maximum of the margins referenced to the absolute and relative limit masks.<br><br>When you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK attribute to RFMXSPECAN\_VAL\_SEM\_LIMIT\_FAIL\_MASK\_ABSORREL, the margin is the minimum of the margins referenced to the absolute and relative limit masks.|
 |marginFrequency|float64[]|Returns the array of frequencies, in hertz (Hz), at which the margin occurred in each upper (positive) offset. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
-|marginAbsolutePower|float64[]|Returns the array of powers, in dBm or dBm/Hz, at which the margin occurred in each upper (positive) offset segment. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
+|marginAbsolutePower|float64[]|Returns the array of powers, in dBm or dBm/Hz, at which the margin occurred in each upper (positive) offset segment. The power is measured in dBm when you set the RFMXSPECAN_ATTR_SEM_POWER_UNITS) attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM, and in dBm/Hz when you set the RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS attribute to RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |marginRelativePower|float64[]|Returns the array of powers, in dB, at which the margin occurred in each upper (positive) offset segment relative to the integrated or peak power of the reference carrier. You can pass NULL for this parameter if you set the **arraySize** parameter to 0.|
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1424,7 +1392,6 @@ Returns the measurement status and margin from the limit line measured in the up
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchSpectrum**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -1435,8 +1402,8 @@ Fetches the spectrum used for SEM measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -1449,7 +1416,7 @@ Fetches the spectrum used for SEM measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1457,7 +1424,6 @@ Fetches the spectrum used for SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchRelativeMaskTrace**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchRelativeMaskTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 relativeMask[], int32 arraySize, int32\* actualArraySize); 
@@ -1468,8 +1434,8 @@ Fetches the relative mask trace used for SEM measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -1482,7 +1448,7 @@ Fetches the relative mask trace used for SEM measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1490,7 +1456,6 @@ Fetches the relative mask trace used for SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SEMFetchAbsoluteMaskTrace**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchAbsoluteMaskTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 absoluteMask[], int32 arraySize, int32\* actualArraySize); 
@@ -1501,8 +1466,8 @@ Fetches the absolute mask trace used for SEM measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -1515,7 +1480,7 @@ Fetches the absolute mask trace used for SEM measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1523,7 +1488,6 @@ Fetches the absolute mask trace used for SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # Spectrum Fetch
 
@@ -1536,19 +1500,19 @@ Fetches the peak amplitude and frequency at which the peak occurred in the spect
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|peakAmplitude|float64\*|Returns the peak amplitude, of the averaged spectrum. When you set the RFMXSPECAN_ATTR_SPECTRUM_SPAN attribute to 0, this function returns the peak amplitude in the time domain power trace.|
+|peakAmplitude|float64\*|Returns the peak amplitude, of the averaged spectrum. When you set the RFMXSPECAN_ATTR_SPECTRUM_SPAN) attribute to 0, this function returns the peak amplitude in the time domain power trace.|
 |peakFrequency|float64\*|Returns the frequency, in hertz (Hz), at the peak amplitude of the averaged spectrum. This parameter is not valid if you set the RFMXSPECAN\_ATTR\_SPECTRUM\_SPAN attribute to 0.|
 |frequencyResolution|float64\*|Returns the frequency bin spacing, in hertz (Hz), of the spectrum acquired by the measurement. This parameter is not valid if you set the RFMXSPECAN\_ATTR\_SPECTRUM\_SPAN attribute to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1556,7 +1520,6 @@ Fetches the peak amplitude and frequency at which the peak occurred in the spect
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpectrumFetchSpectrum**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -1567,21 +1530,21 @@ Fetches the spectrum used for the Spectrum measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
 |Name|Type|Description|
-|x0|float64\*|Returns the start frequency, in hertz (Hz). When you set the RFMXSPECAN_ATTR_SPECTRUM_SPAN attribute to 0, **x0** returns the start time, in seconds.|
+|x0|float64\*|Returns the start frequency, in hertz (Hz). When you set the RFMXSPECAN_ATTR_SPECTRUM_SPAN) attribute to 0, **x0** returns the start time, in seconds.|
 |dx|float64\*|Returns the frequency bin spacing, in Hz. When you set the RFMXSPECAN\_ATTR\_SPECTRUM\_SPAN attribute to 0, **dx** returns the sample duration, in seconds.|
-|spectrum|float32[]|Returns the averaged power, measured at each frequency bin. When you set the RFMXSPECAN\_ATTR\_SPECTRUM\_SPAN attribute to 0, the averaged power is measured at each sample instance in time. The units of power is as specified using the RFMXSPECAN_ATTR_SPECTRUM_POWER_UNITS attribute. Set the **arraySize** parameter to 0 to get the size of the **y** array. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. If the **y** array is not large enough to hold all the samples, the function returns an error.|
+|spectrum|float32[]|Returns the averaged power, measured at each frequency bin. When you set the RFMXSPECAN\_ATTR\_SPECTRUM\_SPAN attribute to 0, the averaged power is measured at each sample instance in time. The units of power is as specified using the RFMXSPECAN_ATTR_SPECTRUM_POWER_UNITS) attribute. Set the **arraySize** parameter to 0 to get the size of the **y** array. You can pass NULL for this parameter if you set the **arraySize** parameter to 0. If the **y** array is not large enough to hold all the samples, the function returns an error.|
 |actualArraySize|int32\*|Returns the actual size of the output array parameters, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1589,7 +1552,6 @@ Fetches the spectrum used for the Spectrum measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpectrumFetchPowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 power[], int32 arraySize, int32\* actualArraySize); 
@@ -1600,8 +1562,8 @@ Fetches the power trace for the Spectrum measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -1614,7 +1576,7 @@ Fetches the power trace for the Spectrum measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1622,7 +1584,6 @@ Fetches the power trace for the Spectrum measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # Spur Fetch
 
@@ -1637,8 +1598,8 @@ Use "range<*n*>/spur<*k*>" as the selector string to read results from this func
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, range number, and spur number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"range0/spur0"<br><br>"signal::sig1/range0/spur0"<br><br>"result::r1/range0/spur0"<br><br>"signal::sig1/result::r1/range0/spur0"<br><br>You can use the RFmxSpecAn_BuildSpurString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, range number, and spur number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"range0/spur0"<br><br>"signal::sig1/range0/spur0"<br><br>"result::r1/range0/spur0"<br><br>"signal::sig1/result::r1/range0/spur0"<br><br>You can use the RFmxSpecAn_BuildSpurString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1650,7 +1611,7 @@ Use "range<*n*>/spur<*k*>" as the selector string to read results from this func
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1658,7 +1619,6 @@ Use "range<*n*>/spur<*k*>" as the selector string to read results from this func
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpurFetchMeasurementStatus**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus); 
@@ -1669,23 +1629,24 @@ Indicates the overall spurious emission (Spur) measurement status.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
 |measurementStatus|int32\*|Indicates the overall measurement status. |
 
-|RFMXSPECAN\_VAL\_SPUR\_MEASUREMENT\_STATUS\_FAIL (0)|Indicates that the amplitude of the detected spurs is greater than the value of the RFMXSPECAN_ATTR_SPUR_RESULTS_RANGE_ABSOLUTE_LIMIT attribute. |
+|RFMXSPECAN\_VAL\_SPUR\_MEASUREMENT\_STATUS\_FAIL (0)|Indicates that the amplitude of the detected spurs is greater than the value of the RFMXSPECAN_ATTR_SPUR_RESULTS_RANGE_ABSOLUTE_LIMIT) attribute. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the amplitude of the detected spurs is lower than the value of the RFMXSPECAN\_ATTR\_SPUR\_RESULTS\_RANGE\_ABSOLUTE\_LIMIT attribute. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1693,7 +1654,6 @@ Indicates the overall spurious emission (Spur) measurement status.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpurFetchRangeStatus**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchRangeStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* rangeStatus, int32\* detectedSpurs); 
@@ -1706,8 +1666,8 @@ Use "range<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0"<br><br>You can use the RFmxSpecAn_BuildRangeString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0"<br><br>You can use the RFmxSpecAn_BuildRangeString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1717,7 +1677,7 @@ Use "range<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1725,7 +1685,6 @@ Use "range<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpurFetchRangeSpectrumTrace**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchSpurMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 rangeSpectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -1738,8 +1697,8 @@ Use "range<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0"<br><br>You can use the RFmxSpecAn_BuildRangeString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0"<br><br>You can use the RFmxSpecAn_BuildRangeString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1752,7 +1711,7 @@ Use "range<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1760,7 +1719,6 @@ Use "range<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpurFetchRangeStatusArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchRangeStatusArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 rangeStatus[], int32 numberOfDetectedSpurs[], int32 arraySize, int32 \*actualArraySize); 
@@ -1771,8 +1729,8 @@ Fetches the range status for spurious emission (Spur) measurements.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1784,7 +1742,7 @@ Fetches the range status for spurious emission (Spur) measurements.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1792,7 +1750,6 @@ Fetches the range status for spurious emission (Spur) measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpurFetchRangeAbsoluteLimitTrace**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchRangeAbsoluteLimitTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 absoluteLimit[], int32 arraySize, int32\* actualArraySize); 
@@ -1805,8 +1762,8 @@ Use "range<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0"<br><br>You can use the RFmxSpecAn_BuildRangeString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0"<br><br>You can use the RFmxSpecAn_BuildRangeString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -1819,7 +1776,7 @@ Use "range<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1827,7 +1784,6 @@ Use "range<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpurFetchSpurMeasurementArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchSpurMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 spurFrequency[], float64 spurAmplitude[], float64 spurAbsoluteLimit[], float64 spurMargin[], int32 arraySize, int32 \*actualArraySize); 
@@ -1840,8 +1796,8 @@ Use "range<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0"<br><br>You can use the RFmxSpecAn_BuildRangeString2 .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used. Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0"<br><br>You can use the RFmxSpecAn_BuildRangeString2 )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1855,7 +1811,7 @@ Use "range<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1863,7 +1819,6 @@ Use "range<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SpurFetchAllSpurs**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchAllSpurs( niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 spurFrequency[], float64 spurAmplitude[], float64 spurMargin[], float64 spurAbsoluteLimit[], int32 spurRangeIndex[], int32 arraySize, int32 \*actualArraySize ); 
@@ -1874,8 +1829,8 @@ Fetches all the spurs across all ranges.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -1890,7 +1845,7 @@ Fetches all the spurs across all ranges.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1898,7 +1853,6 @@ Fetches all the spurs across all ranges.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # TXP Fetch
 
@@ -1911,12 +1865,12 @@ Returns the powers measured using the TXP measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|averageMeanPower|float64\*|Returns the mean power, in dBm, of the signal. Only the samples above the threshold are used by the measurement when you set the RFMXSPECAN_ATTR_TXP_THRESHOLD_ENABLED attribute to RFMXSPECAN\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE, the mean power is measured on the power trace averaged over multiple acquisitions.|
+|averageMeanPower|float64\*|Returns the mean power, in dBm, of the signal. Only the samples above the threshold are used by the measurement when you set the RFMXSPECAN_ATTR_TXP_THRESHOLD_ENABLED) attribute to RFMXSPECAN\_VAL\_TXP\_THRESHOLD\_ENABLED\_TRUE. When you set the RFMXSPECAN_ATTR_TXP_AVERAGING_ENABLED) attribute to RFMXSPECAN\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE, the mean power is measured on the power trace averaged over multiple acquisitions.|
 |peakToAverageRatio|float64\*|Returns the ratio of the peak power of the signal to the mean power. Only the samples above the threshold are used by the measurement when you set the RFMXSPECAN\_ATTR\_TXP\_THRESHOLD\_ENABLED attribute to RFMXSPECAN\_VAL\_TXP\_THRESHOLD\_ENABLED\_TRUE. When you set the RFMXSPECAN\_ATTR\_TXP\_AVERAGING\_ENABLED attribute to RFMXSPECAN\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE, the mean power is measured on the power trace averaged over multiple acquisitions.|
 |maximumPower|float64\*|Returns the maximum power, in dBm, of the averaged power trace.|
 |minimumPower|float64\*|Returns the minimum power, in dBm, of the averaged power trace.|
@@ -1924,7 +1878,7 @@ Returns the powers measured using the TXP measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1932,7 +1886,6 @@ Returns the powers measured using the TXP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_TXPFetchPowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_TXPFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 power[], int32 arraySize, int32\* actualArraySize); 
@@ -1943,8 +1896,8 @@ Fetches the power trace used for the transmit power (TXP) measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **y** array in the **actualArraySize** parameter. |
 |*Output*|||
@@ -1957,7 +1910,7 @@ Fetches the power trace used for the transmit power (TXP) measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1965,7 +1918,6 @@ Fetches the power trace used for the transmit power (TXP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # AMPM Fetch
 
@@ -1978,8 +1930,8 @@ Fetches the mean linear gain, 1 dB compression point, and mean root mean square 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -1990,7 +1942,7 @@ Fetches the mean linear gain, 1 dB compression point, and mean root mean square 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -1998,7 +1950,6 @@ Fetches the mean linear gain, 1 dB compression point, and mean root mean square 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchError**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchError (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* gainErrorRange, float64\* phaseErrorRange, float64\* meanPhaseError); 
@@ -2009,8 +1960,8 @@ Fetches the gain error range, phase error range, and the mean phase error for th
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -2021,7 +1972,7 @@ Fetches the gain error range, phase error range, and the mean phase error for th
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2029,7 +1980,6 @@ Fetches the gain error range, phase error range, and the mean phase error for th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchCurveFitCoefficients**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchCurveFitCoefficients (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 AMToAMCoefficients[], float32 AMToPMCoefficients[], int32 arraySize, int32\* actualArraySize); 
@@ -2040,8 +1990,8 @@ Fetches the coefficients of the polynomials that approximate the AM-to-AM and AM
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2053,7 +2003,7 @@ Fetches the coefficients of the polynomials that approximate the AM-to-AM and AM
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2061,7 +2011,6 @@ Fetches the coefficients of the polynomials that approximate the AM-to-AM and AM
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchCurveFitResidual**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchCurveFitResidual (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* AMToAMResidual, float64\* AMToPMResidual); 
@@ -2072,8 +2021,8 @@ Fetches the polynomial approximation residuals for the AM-to-AM and AM-to-PM res
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -2083,7 +2032,7 @@ Fetches the polynomial approximation residuals for the AM-to-AM and AM-to-PM res
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2091,7 +2040,6 @@ Fetches the polynomial approximation residuals for the AM-to-AM and AM-to-PM res
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchAMToAMTrace**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchAMToAMTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 referencePowers[], float32 measuredAMToAM[], float32 curveFitAMToAM[], int32 arraySize, int32\* actualArraySize); 
@@ -2102,8 +2050,8 @@ Fetches the AM-to-AM trace where the **inputPowers** array forms the x-axis of t
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2116,7 +2064,7 @@ Fetches the AM-to-AM trace where the **inputPowers** array forms the x-axis of t
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2124,7 +2072,6 @@ Fetches the AM-to-AM trace where the **inputPowers** array forms the x-axis of t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchAMToPMTrace**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchAMToPMTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 referencePowers[], float32 measuredAMToPM[], float32 curveFitAMToPM[], int32 arraySize, int32\* actualArraySize); 
@@ -2135,8 +2082,8 @@ Fetches the AM-to-PM trace where the **inputPowers** array forms the x-axis of t
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2149,7 +2096,7 @@ Fetches the AM-to-PM trace where the **inputPowers** array forms the x-axis of t
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2157,7 +2104,6 @@ Fetches the AM-to-PM trace where the **inputPowers** array forms the x-axis of t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchProcessedReferenceWaveform**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedReferenceWaveform (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, NIComplexSingle processedReferenceWaveform[], int32 arraySize, int32\* actualArraySize); 
@@ -2168,8 +2114,8 @@ Fetches the segment of the reference waveform used to perform the AMPM measureme
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2182,7 +2128,7 @@ Fetches the segment of the reference waveform used to perform the AMPM measureme
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2190,7 +2136,6 @@ Fetches the segment of the reference waveform used to perform the AMPM measureme
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchProcessedReferenceWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2201,8 +2146,8 @@ Fetches the segment of the reference waveform used to perform the AMPM measureme
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2226,8 +2171,8 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2240,7 +2185,7 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2248,7 +2193,6 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2259,8 +2203,8 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2284,8 +2228,8 @@ Fetches the coefficients of the polynomials that approximate the AM-to-AM and AM
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2297,7 +2241,7 @@ Fetches the coefficients of the polynomials that approximate the AM-to-AM and AM
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2305,7 +2249,6 @@ Fetches the coefficients of the polynomials that approximate the AM-to-AM and AM
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchRelativePowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchRelativePowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 relativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -2316,8 +2259,8 @@ Fetches the power of the processed mean acquired waveform relative to the proces
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2330,7 +2273,7 @@ Fetches the power of the processed mean acquired waveform relative to the proces
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2338,7 +2281,6 @@ Fetches the power of the processed mean acquired waveform relative to the proces
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchRelativePhaseTrace**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchRelativePhaseTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 relativePhase[], int32 arraySize, int32\* actualArraySize); 
@@ -2349,8 +2291,8 @@ Fetches the phase of the processed mean acquired waveform relative to the proces
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2363,7 +2305,7 @@ Fetches the phase of the processed mean acquired waveform relative to the proces
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2371,7 +2313,6 @@ Fetches the phase of the processed mean acquired waveform relative to the proces
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # Dpd Fetch
 
@@ -2384,8 +2325,8 @@ Fetches the average gain, in dB, of the device under test (DUT) for the DPD meas
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -2394,7 +2335,7 @@ Fetches the average gain, in dB, of the device under test (DUT) for the DPD meas
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2402,7 +2343,6 @@ Fetches the average gain, in dB, of the device under test (DUT) for the DPD meas
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDFetchNMSE**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchNMSE (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* averageGain); 
@@ -2413,17 +2353,17 @@ Fetches the normalized mean-squared DPD modeling error.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|NMSE|float64\*|Returns the normalized mean-squared DPD modeling error when you set the RFMXSPECAN_ATTR_DPD_NMSE_ENABLED attribute to RFMXSPECAN\_VAL\_DPD\_NMSE\_ENABLED\_TRUE. This value is expressed in dB. |
+|NMSE|float64\*|Returns the normalized mean-squared DPD modeling error when you set the RFMXSPECAN_ATTR_DPD_NMSE_ENABLED) attribute to RFMXSPECAN\_VAL\_DPD\_NMSE\_ENABLED\_TRUE. This value is expressed in dB. |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2431,19 +2371,18 @@ Fetches the normalized mean-squared DPD modeling error.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDFetchLookupTable**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchLookupTable (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 inputPowers[], NIComplexSingle complexGains[], int32 arraySize, int32\* actualArraySize); 
 ## **Purpose**
-Fetches the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
+Fetches the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2455,7 +2394,7 @@ Fetches the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODE
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2463,19 +2402,18 @@ Fetches the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODE
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDFetchLookupTableSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchLookupTableSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 inputPowers[], float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
 ## **Purpose**
-Fetches the predistortion lookup table when RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
+Fetches the predistortion lookup table when RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2492,14 +2430,14 @@ Fetches the predistortion lookup table when RFMXSPECAN_ATTR_DPD_MODEL attribute 
 # **RFmxSpecAn\_DPDFetchDPDPolynomial**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchDPDPolynomial (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle DPDPolynomial[], int32 arraySize, int32\* actualArraySize); 
 ## **Purpose**
-Fetches the memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
+Fetches the memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2510,7 +2448,7 @@ Fetches the memory polynomial or generalized memory polynomial coefficients when
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2518,19 +2456,18 @@ Fetches the memory polynomial or generalized memory polynomial coefficients when
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDFetchDPDPolynomialSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchDPDPolynomialSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
 ## **Purpose**
-Fetches the memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
+Fetches the memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2552,8 +2489,8 @@ Fetches the segment of the reference waveform used to perform the DPD measuremen
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2566,7 +2503,7 @@ Fetches the segment of the reference waveform used to perform the DPD measuremen
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2574,7 +2511,6 @@ Fetches the segment of the reference waveform used to perform the DPD measuremen
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDFetchProcessedReferenceWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchProcessedReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2585,8 +2521,8 @@ Fetches the segment of the reference waveform used to perform the DPD measuremen
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2610,8 +2546,8 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2624,7 +2560,7 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2632,7 +2568,6 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2643,8 +2578,8 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -2668,17 +2603,17 @@ Fetches the PAPR of the pre-distorted waveform before CFR is applied to it.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|averageGain|float64\*|Returns the PAPR of the pre-distorted waveform before CFR is applied when you set the RFMXSPECAN_ATTR_DPD_APPLY_DPD_CFR_ENABLED attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL, the PAPR of the clipped pre-distorted waveform is returned. The pre-distorted waveform is clipped such that its peak amplitude does not exceed the peak of the input waveform, scaled to DUT average input power, by 6 dB.|
+|averageGain|float64\*|Returns the PAPR of the pre-distorted waveform before CFR is applied when you set the RFMXSPECAN_ATTR_DPD_APPLY_DPD_CFR_ENABLED) attribute to RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_ENABLED\_TRUE. This value is expressed in dB. When you set the RFMXSPECAN_ATTR_DPD_APPLY_DPD_CFR_ENABLED) attribute to RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_ENABLED\_FALSE and the the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE, the PAPR of the pre-distorted waveform is returned. When you set the RFMXSPECAN_ATTR_DPD_APPLY_DPD_CFR_ENABLED) attribute to RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_ENABLED\_FALSE and the the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL, the PAPR of the clipped pre-distorted waveform is returned. The pre-distorted waveform is clipped such that its peak amplitude does not exceed the peak of the input waveform, scaled to DUT average input power, by 6 dB.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2686,7 +2621,6 @@ Fetches the PAPR of the pre-distorted waveform before CFR is applied to it.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # IQ Fetch
 
@@ -2699,8 +2633,8 @@ Fetches the number of records that RFmx has acquired.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |*Output*|||
 |Name|Type|Description|
 |recordsDone|int32\*|Returns the number of records that RFmx has acquired. |
@@ -2708,7 +2642,7 @@ Fetches the number of records that RFmx has acquired.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2716,7 +2650,6 @@ Fetches the number of records that RFmx has acquired.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_IQFetchData**
 int32 \_\_stdcall RFmxSpecAn\_IQFetchData (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 recordToFetch, int64 samplesToRead, float64\* t0, float64\* dt, NIComplexSingle data[], int32 arraySize, int32\* actualArraySize); 
@@ -2733,8 +2666,8 @@ This formula gives you the array size to be allocated to fetch the data. The add
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |recordToFetch|int32|Specifies the record to retrieve. Record numbers are zero-based.|
 |samplesToRead|int64|Specifies the number of samples to fetch. A value of -1 specifies that RFmx fetches all samples.|
@@ -2749,7 +2682,7 @@ This formula gives you the array size to be allocated to fetch the data. The add
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2757,7 +2690,6 @@ This formula gives you the array size to be allocated to fetch the data. The add
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_IQFetchDataSplit**
 int32 \_\_stdcall RFmxSpecAn\_IQFetchDataSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 recordToFetch, int64 samplesToRead, float64\* t0, float64\* dt, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2775,8 +2707,8 @@ This formula gives you the array size to be allocated to fetch the data. The add
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |recordToFetch|int32|Specifies the record to retrieve. Record numbers are zero-based.|
 |samplesToRead|int64|Specifies the number of samples to fetch. A value of -1 specifies that RFmx fetches all samples.|
@@ -2804,20 +2736,21 @@ Configures the source of measurement settings for applying DPD.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |configurationInput|int32|Specifies the mode of configuring parameters for applying DPD.|
 
-|RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT\_MEASUREMENT (0)|Uses the computed DPD polynomial or lookup table for applying DPD on an input waveform using the same RFmx session handle. The configuration parameters for applying DPD such as the RFMXSPECAN_ATTR_DPD_DUT_AVERAGE_INPUT_POWER, DPD polynomial, and lookup table are obtained from the DPD measurement configuration. |
+|RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT\_MEASUREMENT (0)|Uses the computed DPD polynomial or lookup table for applying DPD on an input waveform using the same RFmx session handle. The configuration parameters for applying DPD such as the RFMXSPECAN_ATTR_DPD_DUT_AVERAGE_INPUT_POWER), RFMXSPECAN_ATTR_DPD_MODEL), RFMXSPECAN_ATTR_DPD_MEASUREMENT_SAMPLE_RATE), DPD polynomial, and lookup table are obtained from the DPD measurement configuration. |
 | :- | :- |
-|RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT\_USER (1)|Applies DPD by using a computed DPD polynomial or lookup table on an input waveform. You must set the configuration parameters for applying DPD such as the RFMXSPECAN_ATTR_DPD_APPLY_DPD_USER_DUT_AVERAGE_INPUT_POWER, DPD polynomial, and lookup table. |
+|RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT\_USER (1)|Applies DPD by using a computed DPD polynomial or lookup table on an input waveform. You must set the configuration parameters for applying DPD such as the RFMXSPECAN_ATTR_DPD_APPLY_DPD_USER_DUT_AVERAGE_INPUT_POWER), RFMXSPECAN_ATTR_DPD_APPLY_DPD_USER_DPD_MODEL), RFMXSPECAN_ATTR_DPD_APPLY_DPD_USER_MEASUREMENT_SAMPLE_RATE), DPD polynomial, and lookup table. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2825,19 +2758,18 @@ Configures the source of measurement settings for applying DPD.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDCfgApplyDPDLookupTableCorrectionType**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDLookupTableCorrectionType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 LUTCorrectionType); 
 ## **Purpose**
-Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
+Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |LUTCorrectionType|int32|Specifies the predistortion type when you set the RFMXSPECAN\_ATTR\_DPD\_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE. |
 
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_LOOKUP\_TABLE\_CORRECTION\_TYPE\_MAGNITUDE\_AND\_PHASE (0)|The measurement predistorts the magnitude and phase of the input waveform. |
@@ -2845,12 +2777,13 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL att
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_LOOKUP\_TABLE\_CORRECTION\_TYPE\_MAGNITUDE\_ONLY (1)|The measurement predistorts only the magnitude of the input waveform. |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_LOOKUP\_TABLE\_CORRECTION\_TYPE\_PHASE\_ONLY (2)|The measurement predistorts only the phase of the input waveform. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2858,19 +2791,18 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL att
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDCfgApplyDPDMemoryModelCorrectionType**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDMemoryModelCorrectionType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 memoryModelCorrectionType); 
 ## **Purpose**
-Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
+Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |memoryModelCorrectionType|int32|Specifies the predistortion type when you set the RFMXSPECAN\_ATTR\_DPD\_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL. |
 
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_MEMORY\_MODEL\_CORRECTION\_TYPE\_MAGNITUDE\_AND\_PHASE (0)|The measurement predistorts the magnitude and phase of the input waveform. |
@@ -2878,12 +2810,13 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL att
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_MEMORY\_MODEL\_CORRECTION\_TYPE\_MAGNITUDE\_ONLY (1)|The measurement predistorts only the magnitude of the input waveform. |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_MEMORY\_MODEL\_CORRECTION\_TYPE\_PHASE\_ONLY (2)|The measurement predistorts only the phase of the input waveform. |
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2891,7 +2824,6 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL att
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDApplyDigitalPredistortion**
 int32 \_\_stdcall RFmxSpecAn\_DPDApplyDigitalPredistortion (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0In, float64 dxIn, NIComplexSingle waveformIn[], int32 arraySizeIn, int32 idleDurationPresent, float64 measurementTimeout, float64\* x0Out, float64\* dxOut, NIComplexSingle waveformOut[], int32 arraySizeOut, int32\* actualArraySize, float64\* PAPR, float64\* powerOffset);
@@ -2920,8 +2852,8 @@ MeasurementSampleRate is determined as described in the following table.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |x0In|float64|Specifies the start time, in seconds.|
 |dxIn|float64|Specifies the sample duration, in seconds.|
 |waveformIn|NIComplexSingle[]|Specifies the complex baseband samples, in volts.|
@@ -2932,6 +2864,7 @@ MeasurementSampleRate is determined as described in the following table.
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_IDLE\_DURATION\_PRESENT\_TRUE (1)|The waveform contains an idle duration.|
 
+||||
 | :- | :- | :- |
 |measurementTimeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete. |
 |waveformOut|NIComplexSingle[]|Returns the complex baseband samples, in volts.|
@@ -2947,7 +2880,7 @@ MeasurementSampleRate is determined as described in the following table.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -2955,7 +2888,6 @@ MeasurementSampleRate is determined as described in the following table.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDApplyDigitalPredistortionSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDApplyDigitalPredistortionSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0In, float64 dxIn, float32 waveformInI[], float32 waveformInQ[], int32 arraySizeIn, int32 idleDurationPresent, float64 measurementTimeout, float64\* x0Out, float64\* dxOut, float32 waveformOutI[], float32 waveformOutQ[], int32 arraySizeOut, int32\* actualArraySize, float64\* PAPR, float64\* powerOffset);
@@ -2984,8 +2916,8 @@ MeasurementSampleRate is determined as described in the following table.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |x0In|float64|Specifies the start time, in seconds.|
 |dxIn|float64|Specifies the sample duration, in seconds.|
 |waveformInI|float32[]|Specifies the real part of complex baseband samples, in volts.|
@@ -2997,6 +2929,7 @@ MeasurementSampleRate is determined as described in the following table.
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_IDLE\_DURATION\_PRESENT\_TRUE (1)|The waveform contains an idle duration.|
 
+||||
 | :- | :- | :- |
 |measurementTimeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete. |
 |waveformOutI|float32[]|Returns the real part of complex baseband samples, in volts.|
@@ -3019,14 +2952,14 @@ MeasurementSampleRate is determined as described in the following table.
 # **RFmxSpecAn\_DPDCfgApplyDPDUserLookupTable**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserLookupTable (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 LUTInputPowers[], NIComplexSingle LUTComplexGains[], int32 arraySize); 
 ## **Purpose**
-Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
+Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |LUTInputPowers|float32[]|Specifies the array of lookup table power levels, in dBm. |
 |LUTComplexGains|NIComplexSingle[]|Specifies the array of lookup table complex gain values for magnitude and phase predistortion. |
 |arraySize|int32|Specifies the number of elements in the **LUTInputPowers** and **LUTComplexGains** array.|
@@ -3034,7 +2967,7 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL att
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3042,19 +2975,18 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL att
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDCfgApplyDPDUserLookupTableSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserLookupTableSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 LUTInputPowers[], float32 I[], float32 Q[], int32 arraySize);
 ## **Purpose**
-Configures the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
+Configures the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |LUTInputPowers|float32[]|Specifies the array of lookup table power levels, in dBm. |
 |I|float32[]|Specifies the real part of the array of lookup table complex gain values for magnitude and phase predistortion. |
 |Q|float32[]|Specifies the imaginary part of the array of lookup table complex gain values for magnitude and phase predistortion. |
@@ -3067,21 +2999,21 @@ Configures the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_M
 # **RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomial**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomial (niRFmxInstrHandle instrumentHandle, char selectorString[], NIComplexSingle DPDPolynomial[], int32 arraySize); 
 ## **Purpose**
-Configures the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
+Configures the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |DPDPolynomial|NIComplexSingle[]|Specifies the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN\_ATTR\_DPD\_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.|
 |arraySize|int32|Specifies the size of the **DPDPolynomial** array.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3089,19 +3021,18 @@ Configures the array of memory polynomial or generalized memory polynomial coeff
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomialSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomialSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 I[], float32 Q[], int32 arraySize);
 ## **Purpose**
-Configures the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
+Configures the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |I|float32[]|Specifies the real part of the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN\_ATTR\_DPD\_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL. |
 |Q|float32[]|Specifies the imaginary part of the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN\_ATTR\_DPD\_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL. |
 |arraySize|int32|Specifies the size of I and Q array.|
@@ -3121,21 +3052,21 @@ Fetches an array of peak powers of the lower and upper intermods.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
 |intermodOrder|int32[]|Returns an array of the orders of the intermods. |
-|lowerIntermodPower|float64[]|Returns an array of the peak power values measured around the lower intermod frequency when you set the RFMXSPECAN_ATTR_IM_LOCAL_PEAK_SEARCH_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the lower intermod frequency.|
+|lowerIntermodPower|float64[]|Returns an array of the peak power values measured around the lower intermod frequency when you set the RFMXSPECAN_ATTR_IM_LOCAL_PEAK_SEARCH_ENABLED) attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the lower intermod frequency.|
 |upperIntermodPower|float64[]|Returns an array of the peak power values measured around the upper intermod frequency when you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the upper intermod frequency.|
 |actualArraySize|int32\*|Returns the actual size of the array. If you set the **arraySize** parameter to 0, it returns the required array size.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3143,7 +3074,6 @@ Fetches an array of peak powers of the lower and upper intermods.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_IMFetchSpectrum**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 spectrumIndex, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32 \*actualArraySize); 
@@ -3154,8 +3084,8 @@ Fetches the spectrum trace in IM measurement corresponding to the specified spec
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString .|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the **y** array. Set the **arraySize** parameter to 0 to get the size of the **Spectrum** array in the **actualArraySize** parameter. |
 |spectrumIndex|int32|<p>Specifies the index of the spectrum to fetch. When you set the RFMXSPECAN\_ATTR\_IM\_MEASUREMENT\_METHOD attribute to RFMXSPECAN\_VAL\_IM\_MEASUREMENT\_METHOD\_DYNAMIC\_RANGE or RFMXSPECAN\_VAL\_IM\_MEASUREMENT\_METHOD\_SEGMENTED, each of the tone and intermod has a separate spectrum. You can fetch these spectrums one at a time by using a spectrumIndex. The following list shows the spectrumIndex to use while fetching tones and intermods:</p><p>- Lower tone spectrum: 0</p><p>- Upper tone spectrum: 1</p><p>- Lower intermod<n> spectrum: 2n+2</p><p>- Upper intermod<n> spectrum: 2n+3</p><p>Hence, the spectrumIndex can range from 0 to 2\*(Number of Intermods) + 1. When you set the RFMXSPECAN\_ATTR\_IM\_MEASUREMENT\_METHOD attribute to RFMXSPECAN\_VAL\_IM\_MEASUREMENT\_METHOD\_NORMAL, the IM measurement returns only one spectrum and a spectrumIndex equal to 0 is used to fetch the spectrum. </p>|
@@ -3169,7 +3099,7 @@ Fetches the spectrum trace in IM measurement corresponding to the specified spec
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3177,7 +3107,6 @@ Fetches the spectrum trace in IM measurement corresponding to the specified spec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_IMFetchInterceptPowerArray**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchInterceptPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 intermodOrder[], float64 worstCaseOutputInterceptPower[], float64 lowerOutputInterceptPower[], float64 upperOutputInterceptPower[], int32 arraySize, int32 \*actualArraySize);
@@ -3188,14 +3117,14 @@ Fetches the output intercept powers for the intermod.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
 |intermodOrder|int32[]|Returns an array of the orders of the intermods. |
-|worstCaseOutputInterceptPower|float64[]|Returns an array of the worst case output intercept powers which are equal to the minimum of the values of the RFMXSPECAN_ATTR_IM_RESULTS_UPPER_OUTPUT_INTERCEPT_POWER results. This value is expressed in dBm. |
+|worstCaseOutputInterceptPower|float64[]|Returns an array of the worst case output intercept powers which are equal to the minimum of the values of the RFMXSPECAN_ATTR_IM_RESULTS_UPPER_OUTPUT_INTERCEPT_POWER) and RFMXSPECAN_ATTR_IM_RESULTS_LOWER_OUTPUT_INTERCEPT_POWER) results. This value is expressed in dBm. |
 |lowerOutputInterceptPower|float64[]|Returns an array of the lower output intercept power values. This value is expressed in dBm. |
 |upperOutputInterceptPower|float64[]|Returns an array of the upper output intercept power values. This value is expressed in dBm. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
@@ -3203,7 +3132,7 @@ Fetches the output intercept powers for the intermod.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3211,7 +3140,6 @@ Fetches the output intercept powers for the intermod.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_IMFetchFundamentalMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchFundamentalMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* lowerTonePower, float64\* upperTonePower);
@@ -3222,18 +3150,18 @@ Fetches the peak powers of the two fundamental tones.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
-|lowerTonePower|float64\*|Returns the peak power measured around the lower tone frequency when you set the RFMXSPECAN_ATTR_IM_LOCAL_PEAK_SEARCH_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the lower tone frequency. |
+|lowerTonePower|float64\*|Returns the peak power measured around the lower tone frequency when you set the RFMXSPECAN_ATTR_IM_LOCAL_PEAK_SEARCH_ENABLED) attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the lower tone frequency. |
 |upperTonePower|float64\*|Returns the peak power measured around the upper tone frequency when you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the upper tone frequency. |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3241,7 +3169,6 @@ Fetches the peak powers of the two fundamental tones.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_IMFetchIntermodMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchIntermodMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* intermodOrder, float64\* lowerIntermodPower, float64\* upperIntermodPower);
@@ -3253,19 +3180,19 @@ Use "intermod<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and intermod number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"intermod0"<br>"signal::sig1/intermod0"<br>"result::r1/intermod0"<br>"signal::sig1/result::r1/intermod0"<br>You can use the RFmxSpecAn_BuildIntermodString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and intermod number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"intermod0"<br>"signal::sig1/intermod0"<br>"result::r1/intermod0"<br>"signal::sig1/result::r1/intermod0"<br>You can use the RFmxSpecAn_BuildIntermodString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
 |intermodOrder|int32\*|Returns the order of the intermod. |
-|lowerIntermodPower|float64\*|Returns the peak power measured around the lower intermod frequency when you set the RFMXSPECAN_ATTR_IM_LOCAL_PEAK_SEARCH_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the lower intermod frequency.|
-|upperIntermodPower|float64\*|Returns the peak power measured around the upper intermod frequency when you set the RFMXSPECAN_ATTR_IM_LOCAL_PEAK_SEARCH_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the upper intermod frequency.|
+|lowerIntermodPower|float64\*|Returns the peak power measured around the lower intermod frequency when you set the RFMXSPECAN_ATTR_IM_LOCAL_PEAK_SEARCH_ENABLED) attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the lower intermod frequency.|
+|upperIntermodPower|float64\*|Returns the peak power measured around the upper intermod frequency when you set the RFMXSPECAN_ATTR_IM_LOCAL_PEAK_SEARCH_ENABLED) attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE. This value is expressed in dBm. When you set the RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED attribute to RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_FALSE, the measurement returns the power at the upper intermod frequency.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3273,7 +3200,6 @@ Use "intermod<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_IMFetchInterceptPower**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchInterceptPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* intermodOrder, float64\* worstCaseOutputInterceptPower, float64\* lowerOutputInterceptPower, float64\* upperOutputInterceptPower);
@@ -3285,20 +3211,20 @@ Use "intermod<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and intermod number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"intermod0"<br>"signal::sig1/intermod0"<br>"result::r1/intermod0"<br>"signal::sig1/result::r1/intermod0"<br>You can use the RFmxSpecAn_BuildIntermodString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and intermod number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"intermod0"<br>"signal::sig1/intermod0"<br>"result::r1/intermod0"<br>"signal::sig1/result::r1/intermod0"<br>You can use the RFmxSpecAn_BuildIntermodString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
 |intermodOrder|int32\*|Returns the order of the intermod. |
-|worstCaseOutputInterceptPower|float64\*|Returns the worst case output intercept power which is equal to the minimum of the values of the RFMXSPECAN_ATTR_IM_RESULTS_UPPER_OUTPUT_INTERCEPT_POWER results. This value is expressed in dBm. |
+|worstCaseOutputInterceptPower|float64\*|Returns the worst case output intercept power which is equal to the minimum of the values of the RFMXSPECAN_ATTR_IM_RESULTS_UPPER_OUTPUT_INTERCEPT_POWER) and RFMXSPECAN_ATTR_IM_RESULTS_LOWER_OUTPUT_INTERCEPT_POWER) results. This value is expressed in dBm. |
 |lowerOutputInterceptPower|float64\*|Returns the lower output intercept power. This value is expressed in dBm. |
 |upperOutputInterceptPower|float64\*|Returns the upper output intercept power. This value is expressed in dBm. |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3306,7 +3232,6 @@ Use "intermod<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # NF Fetch
 
@@ -3319,21 +3244,21 @@ Fetches the DUT noise figure, noise temperature and gain results.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|DUTNoiseFigure|float64[]|Returns an array of the noise figures of the DUT measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST attribute. This value is expressed in dB. |
-|DUTNoiseTemperature|float64[]|Returns an array of the equivalent thermal noise temperatures of the DUT measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST attribute. This value is expressed in kelvin. |
-|DUTGain|float64[]|Returns an array of the available gains of the DUT measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST attribute. This value is expressed in dB. |
+|DUTNoiseFigure|float64[]|Returns an array of the noise figures of the DUT measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST) attribute. This value is expressed in dB. |
+|DUTNoiseTemperature|float64[]|Returns an array of the equivalent thermal noise temperatures of the DUT measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST) attribute. This value is expressed in kelvin. |
+|DUTGain|float64[]|Returns an array of the available gains of the DUT measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST) attribute. This value is expressed in dB. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3341,7 +3266,6 @@ Fetches the DUT noise figure, noise temperature and gain results.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_NFFetchYFactors**
 int32 \_\_stdcall RFmxSpecAn\_NFFetchYFactors (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 measurementYFactor[], float64 calibrationYFactor[], int32 arraySize, int32 \*actualArraySize);
@@ -3352,20 +3276,20 @@ Returns the measurement Y-factor and calibration Y-factor values.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|measurementYFactor|float64[]|Returns the array of measurement Y-Factor values measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_Y\_FACTOR. |
-|calibrationYFactor|float64[]|Returns the array of calibration Y-Factor values measured at the frequencies specified by the RFMXSPECAN\_ATTR\_NF\_FREQUENCY\_LIST attribute. This value is expressed in dB. This function returns a valid result only when you set the RFMXSPECAN_ATTR_NF_MEASUREMENT_METHOD attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_Y\_FACTOR. |
+|measurementYFactor|float64[]|Returns the array of measurement Y-Factor values measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST) attribute. This value is expressed in dB. This function returns a valid result only when you set the RFMXSPECAN_ATTR_NF_MEASUREMENT_METHOD) attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_Y\_FACTOR. |
+|calibrationYFactor|float64[]|Returns the array of calibration Y-Factor values measured at the frequencies specified by the RFMXSPECAN\_ATTR\_NF\_FREQUENCY\_LIST attribute. This value is expressed in dB. This function returns a valid result only when you set the RFMXSPECAN_ATTR_NF_MEASUREMENT_METHOD) attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_Y\_FACTOR. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3373,7 +3297,6 @@ Returns the measurement Y-factor and calibration Y-factor values.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_NFFetchYFactorPowers**
 int32 \_\_stdcall RFmxSpecAn\_NFFetchYFactorPowers (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 hotPower[], float64 coldPower[], int32 arraySize, int32 \*actualArraySize);
@@ -3384,20 +3307,20 @@ Fetches the hot and cold powers measured when the Y-Factor based noise figure (N
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|hotPower|float64[]|Returns an array of powers measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_Y\_FACTOR. |
-|coldPower|float64[]|Returns an array of powers measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_Y\_FACTOR. |
+|hotPower|float64[]|Returns an array of powers measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST) attribute, when the noise source is enabled. This value is expressed in dBm. A valid result is returned only when you set the RFMXSPECAN_ATTR_NF_MEASUREMENT_METHOD) attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_Y\_FACTOR. |
+|coldPower|float64[]|Returns an array of powers measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST) attribute, when the noise source is disabled. This value is expressed in dBm. A valid result is returned only when you set the RFMXSPECAN_ATTR_NF_MEASUREMENT_METHOD) attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_Y\_FACTOR. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3405,7 +3328,6 @@ Fetches the hot and cold powers measured when the Y-Factor based noise figure (N
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_NFFetchAnalyzerNoiseFigure**
 int32 \_\_stdcall RFmxSpecAn\_NFFetchAnalyzerNoiseFigure (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 analyzerNoiseFigure[], int32 arraySize, int32 \*actualArraySize);
@@ -3416,19 +3338,19 @@ Fetches the noise figure of the analyzer.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|analyzerNoiseFigure|float64[]|Returns an array of the noise figure values of the analyzer measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST attribute. This value is expressed in dB. |
+|analyzerNoiseFigure|float64[]|Returns an array of the noise figure values of the analyzer measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST) attribute. This value is expressed in dB. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3436,7 +3358,6 @@ Fetches the noise figure of the analyzer.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_NFFetchColdSourcePower**
 int32 \_\_stdcall RFmxSpecAn\_NFFetchColdSourcePower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 coldSourcePower[], int32 arraySize, int32 \*actualArraySize);
@@ -3447,19 +3368,19 @@ Fetches the power measured by the analyzer when the cold source based noise figu
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
-|coldSourcePower|float64[]|Returns the array of powers measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_COLD\_SOURCE. |
+|coldSourcePower|float64[]|Returns the array of powers measured at the frequencies specified by the RFMXSPECAN_ATTR_NF_FREQUENCY_LIST) attribute. This value is expressed in dBm. A valid result is returned only when you set the RFMXSPECAN_ATTR_NF_MEASUREMENT_METHOD) attribute to RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_COLD\_SOURCE. |
 |actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3467,7 +3388,6 @@ Fetches the power measured by the analyzer when the cold source based noise figu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # Phasenoise Fetch
 
@@ -3480,8 +3400,8 @@ Fetches the carrier measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -3491,7 +3411,7 @@ Fetches the carrier measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3499,7 +3419,6 @@ Fetches the carrier measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_PhaseNoiseFetchSpotNoise**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseFetchSpotNoise (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 spotPhaseNoise[], int32 arraySize, int32\* actualArraySize);
@@ -3510,8 +3429,8 @@ Fetches the spot noise.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -3522,7 +3441,7 @@ Fetches the spot noise.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3530,7 +3449,6 @@ Fetches the spot noise.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_PhaseNoiseFetchIntegratedNoise**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseFetchIntegratedNoise (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 integratedPhaseNoise[], float64 residualPMInRadian[], float64 residualPMInDegree[], float64 residualFM[], float64 jitter[], int32 arraySize, int32\* actualArraySize);
@@ -3541,8 +3459,8 @@ Fetches the integrated noise measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -3557,7 +3475,7 @@ Fetches the integrated noise measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3565,7 +3483,6 @@ Fetches the integrated noise measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_PhaseNoiseFetchMeasuredLogPlotTrace**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseFetchMeasuredLogPlotTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 frequency[], float32 measuredPhaseNoise[], int32 arraySize, int32\* actualArraySize);
@@ -3576,8 +3493,8 @@ Fetches the log plot trace.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -3589,7 +3506,7 @@ Fetches the log plot trace.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3597,7 +3514,6 @@ Fetches the log plot trace.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_PhaseNoiseFetchSmoothedLogPlotTrace**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseFetchSmoothedLogPlotTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 frequency[], float32 smoothedPhaseNoise[], int32 arraySize, int32\* actualArraySize);
@@ -3608,8 +3524,8 @@ Fetches the smoothened log plot trace.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -3621,7 +3537,7 @@ Fetches the smoothened log plot trace.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3629,7 +3545,6 @@ Fetches the smoothened log plot trace.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # PAVT Fetch
 
@@ -3643,8 +3558,8 @@ Use "segment<*n*>" as the selector string to read results from this function.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name, result name, and segment number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. The default value is "segment0". <br>Example:<br>"segment0"<br>"signal::sig1/segment0"<br>"result::r1/segment0"<br>"signal::sig1/result::r1/segment0"<br>You can use the RFmxSpecAn_BuildSegmentString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, and segment number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. The default value is "segment0". <br>Example:<br>"segment0"<br>"signal::sig1/segment0"<br>"result::r1/segment0"<br>"signal::sig1/result::r1/segment0"<br>You can use the RFmxSpecAn_BuildSegmentString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |*Output*|||
 |Name|Type|Description|
@@ -3656,7 +3571,7 @@ Use "segment<*n*>" as the selector string to read results from this function.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3664,7 +3579,6 @@ Use "segment<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_PAVTFetchPhaseAndAmplitudeArray**
 int32 \_\_stdcall RFmxSpecAn\_PAVTFetchPhaseAndAmplitudeArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRelativePhase[], float64 meanRelativeAmplitude[], float64 meanAbsolutePhase[], float64 meanAbsoluteAmplitude[], int32 arraySize, int32\* actualArraySize);
@@ -3675,8 +3589,8 @@ Fetches an array of mean values of phase and amplitude of the segments.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. The default value is "segment0".<br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. The default value is "segment0".<br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
@@ -3690,7 +3604,7 @@ Fetches an array of mean values of phase and amplitude of the segments.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3698,7 +3612,6 @@ Fetches an array of mean values of phase and amplitude of the segments.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_PAVTFetchPhaseTrace**
 int32 \_\_stdcall RFmxSpecAn\_PAVTFetchPhaseTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 phase[], int32 arraySize, int32\* actualArraySize);
@@ -3709,8 +3622,8 @@ Fetches the phase trace for the measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |traceIndex|int32|Specifies the index of the trace to fetch. The traceIndex can range from 0 to (Number of carriers + 2\*Number of offsets).|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
@@ -3724,7 +3637,7 @@ Fetches the phase trace for the measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -3732,7 +3645,6 @@ Fetches the phase trace for the measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_PAVTFetchAmplitudeTrace**
 int32 \_\_stdcall RFmxSpecAn\_PAVTFetchAmplitudeTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 amplitude[], int32 arraySize, int32\* actualArraySize);
@@ -3743,8 +3655,8 @@ Fetches the amplitude trace for the measurement.
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
 |traceIndex|int32|Specifies the index of the trace to fetch. The traceIndex can range from 0 to (Number of carriers + 2\*Number of offsets).|
 |arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
@@ -3758,13 +3670,10 @@ Fetches the amplitude trace for the measurement.
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
-

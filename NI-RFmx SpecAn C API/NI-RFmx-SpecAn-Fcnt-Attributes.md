@@ -61,8 +61,6 @@
 |RFMXSPECAN\_VAL\_FCNT\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 |RFMXSPECAN\_VAL\_FCNT\_RBW\_FILTER\_TYPE\_RRC (6)|The RRC filter with the roll-off specified by RFMXSPECAN\_ATTR\_FCNT\_RBW\_FILTER\_RRC\_ALPHA attribute is used as the RBW filter. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_FCNT\_RBW\_FILTER\_RRC\_ALPHA**
 
 |**Data Type:**|float64|
@@ -86,8 +84,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_FCNT\_THRESHOLD\_ENABLED\_TRUE (1)|The samples above the threshold level specified in the RFMXSPECAN\_ATTR\_FCNT\_THRESHOLD\_LEVEL attribute are considered for the FCnt measurement. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_FCNT\_THRESHOLD\_TYPE**
 
 |**Data Type:**|int32|
@@ -100,8 +96,6 @@
 |RFMXSPECAN\_VAL\_FCNT\_THRESHOLD\_TYPE\_RELATIVE (0)|The threshold is relative to the peak power of the acquired samples. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_FCNT\_THRESHOLD\_TYPE\_ABSOLUTE (1)|The threshold is the absolute power, in dBm. |
-
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_FCNT\_THRESHOLD\_LEVEL**
 
@@ -126,8 +120,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_FCNT\_AVERAGING\_ENABLED\_TRUE (1)|The FCnt measurement uses the RFMXSPECAN\_ATTR\_FCNT\_AVERAGING\_COUNT attribute as the number of acquisitions over which the FCnt measurement is averaged. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_FCNT\_AVERAGING\_COUNT**
 
 |**Data Type:**|int32|
@@ -150,8 +142,6 @@
 |RFMXSPECAN\_VAL\_FCNT\_AVERAGING\_TYPE\_MAXIMUM (3)|The maximum instantaneous signal phase difference over multiple acquisitions is used for the frequency measurement. |
 |RFMXSPECAN\_VAL\_FCNT\_AVERAGING\_TYPE\_MINIMUM (4)|The minimum instantaneous signal phase difference over multiple acquisitions is used for the frequency measurement. |
 |RFMXSPECAN\_VAL\_FCNT\_AVERAGING\_TYPE\_MINMAX (7)|The maximum instantaneous signal phase difference over multiple acquisitions is used for the frequency measurement. The sign of the phase difference is ignored to find the maximum instantaneous value. |
-
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_FCNT\_ALL\_TRACES\_ENABLED**
 
@@ -202,4 +192,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the two-sample deviation of the measured frequency.<br><br>You do not need to use a selector string to read this result for default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br>Get Function: RFmxSpecAn\_FCntGetResultsAllanDeviation|
-

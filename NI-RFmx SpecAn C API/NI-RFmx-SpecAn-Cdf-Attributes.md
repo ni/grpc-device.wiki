@@ -72,8 +72,6 @@
 |RFMXSPECAN\_VAL\_CCDF\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 |RFMXSPECAN\_VAL\_CCDF\_RBW\_FILTER\_TYPE\_RRC (6)|The RRC filter with the roll-off specified by the RFMXSPECAN\_ATTR\_CCDF\_RBW\_FILTER\_RRC\_ALPHA attribute is used as the RBW filter. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_CCDF\_RBW\_FILTER\_RRC\_ALPHA**
 
 |**Data Type:**|float64|
@@ -97,8 +95,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_CCDF\_THRESHOLD\_ENABLED\_TRUE (1)|The samples above the threshold level specified in the RFMXSPECAN\_ATTR\_CCDF\_THRESHOLD\_LEVEL attribute are considered for the CCDF measurement. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_CCDF\_THRESHOLD\_TYPE**
 
 |**Data Type:**|int32|
@@ -111,8 +107,6 @@
 |RFMXSPECAN\_VAL\_CCDF\_THRESHOLD\_TYPE\_RELATIVE (0)|The threshold is relative to the peak power of the acquired samples. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_CCDF\_THRESHOLD\_TYPE\_ABSOLUTE (1)|The threshold is the absolute power, in dBm. |
-
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_CCDF\_THRESHOLD\_LEVEL**
 
@@ -219,4 +213,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeI32|
 |**Description:**|Returns the total number of samples measured. The total number of samples includes only the samples above the threshold, when you set the RFMXSPECAN\_ATTR\_CCDF\_THRESHOLD\_ENABLED attribute to RFMXSPECAN\_VAL\_CCDF\_THRESHOLD\_ENABLED\_TRUE.<br><br>You do not need to use a selector string to read this result for default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br>Get Function: RFmxSpecAn\_CCDFGetResultsMeasuredSampleCount|
-

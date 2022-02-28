@@ -59,8 +59,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_PHASENOISE\_RANGE\_DEFINITION\_AUTO (1)|Measurement computes offset sub-ranges by dividing the user configured offset range into multiple decade sub-ranges. The range is specified by the RFMXSPECAN\_ATTR\_PHASENOISE\_START\_FREQUENCY and the RFMXSPECAN\_ATTR\_PHASENOISE\_STOP\_FREQUENCY attributes. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_PHASENOISE\_START\_FREQUENCY**
 
 |**Data Type:**|float64|
@@ -154,8 +152,6 @@
 |RFMXSPECAN\_VAL\_PHASENOISE\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Useful as a good general purpose window, having side lobe rejection greater than 90 dB and having a moderately wide main lobe. |
 |RFMXSPECAN\_VAL\_PHASENOISE\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Separates two tones with frequencies close to each other but with widely-differing amplitudes. |
 
-| :- | :- |
-
 # Phasenoise Smoothing
 
 # **RFMXSPECAN\_ATTR\_PHASENOISE\_SMOOTHING\_TYPE**
@@ -172,8 +168,6 @@
 |RFMXSPECAN\_VAL\_PHASENOISE\_SMOOTHING\_TYPE\_LINEAR (1)|Performs linear moving average filtering on the measured phase noise log plot trace. |
 |RFMXSPECAN\_VAL\_PHASENOISE\_SMOOTHING\_TYPE\_LOGARITHMIC (2)|Performs logarithmic moving average filtering on the measured phase noise log plot trace. |
 |RFMXSPECAN\_VAL\_PHASENOISE\_SMOOTHING\_TYPE\_MEDIAN (3)|Performs moving median filtering on the measured phase noise log plot trace. |
-
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_PHASENOISE\_SMOOTHING\_PERCENTAGE**
 
@@ -209,8 +203,6 @@
 |RFMXSPECAN\_VAL\_PHASENOISE\_INTEGRATED\_NOISE\_RANGE\_DEFINITION\_MEASUREMENT (1)|The complete log plot frequency range, considered as a single range, is used for computing integrated measurements. |
 |RFMXSPECAN\_VAL\_PHASENOISE\_INTEGRATED\_NOISE\_RANGE\_DEFINITION\_CUSTOM (2)|The measurement range(s) specified by RFMXSPECAN\_ATTR\_PHASENOISE\_INTEGRATED\_NOISE\_START\_FREQUENCY attribute and the RFMXSPECAN\_ATTR\_PHASENOISE\_INTEGRATED\_NOISE\_STOP\_FREQUENCY attribute is used for computing integrated measurements. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_PHASENOISE\_INTEGRATED\_NOISE\_START\_FREQUENCY**
 
 |**Data Type:**|float64 []|
@@ -242,8 +234,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_PHASENOISE\_SPUR\_REMOVAL\_ENABLED\_TRUE (1)|Enables spur removal on the log plot trace. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_PHASENOISE\_SPUR\_REMOVAL\_PEAK\_EXCURSION**
 
 |**Data Type:**|float64|
@@ -266,8 +256,6 @@
 |RFMXSPECAN\_VAL\_PHASENOISE\_CANCELLATION\_ENABLED\_FALSE (0)|Disables phase noise cancellation. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_PHASENOISE\_CANCELLATION\_ENABLED\_TRUE (1)|Enables phase noise cancellation. |
-
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_PHASENOISE\_CANCELLATION\_THRESHOLD**
 
@@ -352,4 +340,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64Array|
 |**Description:**|Returns the jitter in seconds.<br><br>You do not need to use a selector string to read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>Get Function: RFmxSpecAn\_PhaseNoiseGetResultsJitter|
-

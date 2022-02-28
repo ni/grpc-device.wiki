@@ -79,8 +79,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_ENABLED\_TRUE (1)|Enables measurement of Spurs in the frequency range. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_SPUR\_RANGE\_START\_FREQUENCY**
 
 |**Data Type:**|float64|
@@ -112,8 +110,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_RBW\_AUTO\_TRUE (1)|The measurement computes the RBW. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_SPUR\_RANGE\_RBW\_FILTER\_BANDWIDTH**
 
 |**Data Type:**|float64|
@@ -136,8 +132,6 @@
 |RFMXSPECAN\_VAL\_SPUR\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|An RBW filter with a Gaussian response is applied. |
 |RFMXSPECAN\_VAL\_SPUR\_RBW\_FILTER\_TYPE\_FLAT (2)|An RBW filter with a flat response is applied. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_SPUR\_RANGE\_RBW\_FILTER\_BANDWIDTH\_DEFINITION**
 
 |**Data Type:**|int32|
@@ -151,8 +145,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_BIN\_WIDTH (2)|Defines the RBW in terms of the spectrum bin width computed using FFT when you set the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_RBW\_FILTER\_TYPE attribute to FFT Based. |
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_ENBW (3)|Defines the RBW in terms of the ENBW bandwidth of the RBW filter. When you set the Spur RBW Filter Type attribute to FFT Based, RBW is the ENBW bandwidth of the window specified by the RFMXSPECAN\_ATTR\_SPUR\_FFT\_WINDOW attribute. |
-
-| :- | :- |
 
 # Spur VBW Filter
 
@@ -168,8 +160,6 @@
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_VBW\_FILTER\_AUTO\_BANDWIDTH\_FALSE (0)|Specify the video bandwidth in the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_VBW\_FILTER\_BANDWIDTH attribute. The Spur VBW to RBW Ratio attribute is disregarded in this mode. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_VBW\_FILTER\_AUTO\_BANDWIDTH\_TRUE (1)|Specify video bandwidth in terms of the VBW to RBW ratio. The value of the video bandwidth is then computed by using the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_VBW\_FILTER\_VBW\_TO\_RBW\_RATIO attribute and the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_RBW\_FILTER\_BANDWIDTH attribute. The value of the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_VBW\_FILTER\_BANDWIDTH attribute is disregarded in this mode. |
-
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SPUR\_RANGE\_VBW\_FILTER\_BANDWIDTH**
 
@@ -202,8 +192,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement calculates the sweep time based on the value of the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_RBW\_FILTER\_BANDWIDTH attribute. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_SPUR\_RANGE\_SWEEP\_TIME\_INTERVAL**
 
 |**Data Type:**|float64|
@@ -233,8 +221,6 @@
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_DETECTOR\_TYPE\_AVERAGE\_VOLTAGE (6)|The average voltage of all the samples in the bucket is detected. |
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_DETECTOR\_TYPE\_AVERAGE\_LOG (7)|The average log of all the samples in the bucket is detected. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_SPUR\_RANGE\_DETECTOR\_POINTS**
 
 |**Data Type:**|int32|
@@ -257,8 +243,6 @@
 |RFMXSPECAN\_VAL\_SPUR\_ABSOLUTE\_LIMIT\_MODE\_MANUAL (0)|The line specified by the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_ABSOLUTE\_LIMIT\_START and RFMXSPECAN\_ATTR\_SPUR\_RANGE\_ABSOLUTE\_LIMIT\_STOP attribute values as the two ends is considered as the threshold. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_ABSOLUTE\_LIMIT\_MODE\_COUPLE (1)|The two ends of the line are coupled to the value of the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_ABSOLUTE\_LIMIT\_START attribute. |
-
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SPUR\_RANGE\_ABSOLUTE\_LIMIT\_START**
 
@@ -323,8 +307,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_AVERAGING\_ENABLED\_TRUE (1)|The Spur measurement uses the RFMXSPECAN\_ATTR\_SPUR\_AVERAGING\_COUNT attribute as the number of acquisitions over which the Spur measurement is averaged. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_SPUR\_AVERAGING\_COUNT**
 
 |**Data Type:**|int32|
@@ -349,8 +331,6 @@
 |RFMXSPECAN\_VAL\_SPUR\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXSPECAN\_VAL\_SPUR\_AVERAGING\_TYPE\_MINIMUM (4)|The least power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
-| :- | :- |
-
 # Spur FFT
 
 # **RFMXSPECAN\_ATTR\_SPUR\_FFT\_WINDOW**
@@ -372,8 +352,6 @@
 |RFMXSPECAN\_VAL\_SPUR\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Useful as a good general purpose window, having side lobe rejection greater than 90 dB and having a moderately wide main lobe. |
 |RFMXSPECAN\_VAL\_SPUR\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Separates two tones with frequencies close to each other but with widely-differing amplitudes. |
 
-| :- | :- |
-
 # **RFMXSPECAN\_ATTR\_SPUR\_TRACE\_RANGE\_INDEX**
 
 |**Data Type:**|int32|
@@ -394,8 +372,6 @@
 |RFMXSPECAN\_VAL\_SPUR\_AMPLITUDE\_CORRECTION\_TYPE\_RF\_CENTER\_FREQUENCY (0)|All the frequency bins in the spectrum are compensated with a single external attenuation value that corresponds to the RF center frequency. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
-
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SPUR\_ALL\_TRACES\_ENABLED**
 
@@ -428,8 +404,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_MEASUREMENT\_STATUS\_PASS (1)|All detected spurs in the range are lower than the value of the Spur Results Spur Abs Limit attribute. |
 
-| :- | :- |
-
 # Spur Results Range
 
 # **RFMXSPECAN\_ATTR\_SPUR\_RESULTS\_RANGE\_MEASUREMENT\_STATUS**
@@ -444,8 +418,6 @@
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_STATUS\_FAIL (0)|The amplitude of the detected spurs is greater than the value of the RFMXSPECAN\_ATTR\_SPUR\_RESULTS\_RANGE\_ABSOLUTE\_LIMIT attribute. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPUR\_RANGE\_STATUS\_PASS (1)|The amplitude of the detected spurs is lower than the value of the RFMXSPECAN\_ATTR\_SPUR\_RESULTS\_RANGE\_ABSOLUTE\_LIMIT attribute. |
-
-| :- | :- |
 
 # Spur Results Range Spur
 
@@ -488,4 +460,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the threshold used to calculate the margin of the detected spurious emissions (Spur). This value is expressed in dBm. The measurement calculates the threshold using the absolute limit line specified by the RFMXSPECAN\_ATTR\_SPUR\_RANGE\_ABSOLUTE\_LIMIT\_MODE attribute. <br><br>Use 'range(n)/spur(k)' as the selector string to read this result.<br><br><br><br>Supported devices: PXIe-5665/5668<br><br>Get Function: RFmxSpecAn\_SpurGetResultsRangeAbsoluteLimit|
-
