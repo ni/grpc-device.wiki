@@ -285,23 +285,6 @@
                         <ul>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Functions">General Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Configuration-Functions">Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-ACP-Configuration-Functions">ACP Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-CCDF-Configuration-Functions">CCDF Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-CHP-Configuration-Functions">CHP Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Fcnt-Configuration-Functions">Fcnt Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Harmonics-Configuration-Functions">Harmonics Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-OBW-Configuration-Functions">OBW Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-SEM-Configuration-Functions">SEM Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Spectrum-Configuration-Functions">Spectrum Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Spur-Configuration-Functions">Spur Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-TXP-Configuration-Functions">TXP Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-AMPM-Configuration-Functions">AMPM Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-DFD-Configuration-Functions">DFD Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-IQ-Configuration-Functions">IQ Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-IM-Configuration-Functions">IM Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-NF-Configuration-Functions">NF Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Phasenoise-Configuration-Functions">Phasenoise Configuration Functions</a></li>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-PAVT-Configuration-Functions">PAVT Configuration Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Read-Functions">Read Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Fetch-Functions">Fetch Functions</a></li>
