@@ -34,9 +34,6 @@ Configures the frequency range, in hertz (Hz), around the center frequency, to a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgFrequencyStartStop**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgFrequencyStartStop (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 startFrequency, float64 stopFrequency); 
@@ -63,9 +60,6 @@ Configures the start frequency and stop frequency for the spectrum measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgPowerUnits**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgPowerUnits (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 spectrumPowerUnits); 
@@ -105,9 +99,6 @@ Configures the units for the absolute power.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType); 
@@ -152,9 +143,6 @@ Configures the resolution bandwidth (RBW) filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgSweepTime**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval); 
@@ -188,9 +176,6 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -235,9 +220,6 @@ Configures averaging for the spectrum measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgFFT**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgFFT (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 FFTWindow, float64 FFTPadding); 
@@ -277,9 +259,6 @@ Configures window and FFT to obtain a spectrum for the spectrum measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgNoiseCompensationEnabled**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgNoiseCompensationEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 noiseCompensationEnabled);
@@ -312,9 +291,6 @@ Configures compensation of the spectrum for the inherent noise floor of the sign
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgDetector**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgDetector (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 detectorType, int32 detectorPoints);
@@ -354,9 +330,6 @@ Configures the detector settings, including detector type and the number of poin
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumCfgVBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumCfgVBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 VBWAuto, float64 VBW, float64 VBWToRBWRatio);
@@ -391,9 +364,6 @@ Configures the VBW settings including VBW Auto, VBW(Hz) and VBW to RBW ratio.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumValidateNoiseCalibrationData**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumValidateNoiseCalibrationData (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* noiseCalibrationDataValid);
@@ -420,8 +390,3 @@ Indicates whether calibration data is valid for the configuration specified by t
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

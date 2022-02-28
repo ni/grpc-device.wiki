@@ -33,9 +33,6 @@ Configures the frequency range, in Hz, around the center frequency, to acquire f
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPCfgIntegrationBandwidth**
 int32 \_\_stdcall RFmxSpecAn\_CHPCfgIntegrationBandwidth (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 integrationBandwidth); 
@@ -63,9 +60,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPCfgRRCFilter**
 int32 \_\_stdcall RFmxSpecAn\_CHPCfgRRCFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RRCFilterEnabled, float64 RRCAlpha); 
@@ -101,9 +95,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPCfgNumberOfCarriers**
 int32 \_\_stdcall RFmxSpecAn\_CHPCfgNumberOfCarriers (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfCarriers); 
@@ -129,9 +120,6 @@ Configures the number of carriers for a channel power (CHP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPCfgCarrierOffset**
 int32 \_\_stdcall RFmxSpecAn\_CHPCfgCarrierOffset (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 carrierFrequency); 
@@ -157,9 +145,6 @@ Configures the center frequency of the carrier, relative to the RF center freque
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPValidateNoiseCalibrationData**
 int32 \_\_stdcall RFmxSpecAn\_CHPValidateNoiseCalibrationData (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* noiseCalibrationDataValid);
@@ -187,9 +172,6 @@ Indicates whether calibration data is valid for the configuration specified by t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPCfgRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_CHPCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType); 
@@ -234,9 +216,6 @@ Configures the resolution bandwidth (RBW) filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPCfgSweepTime**
 int32 \_\_stdcall RFmxSpecAn\_CHPCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval); 
@@ -270,9 +249,6 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_CHPCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -317,9 +293,6 @@ Configures averaging for the channel power (CHP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPCfgFFT**
 int32 \_\_stdcall RFmxSpecAn\_CHPCfgFFT (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 FFTWindow, float64 FFTPadding); 
@@ -358,8 +331,3 @@ Configures window and FFT to obtain a spectrum for the channel power (CHP) measu
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

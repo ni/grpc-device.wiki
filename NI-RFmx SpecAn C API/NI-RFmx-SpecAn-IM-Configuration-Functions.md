@@ -42,9 +42,6 @@ Configures whether you can specify the tones and intermod frequencies as either 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgFundamentalTones**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgFundamentalTones (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 lowerToneFrequency, float64 upperToneFrequency);
@@ -71,9 +68,6 @@ Configures the frequencies of the upper and lower frequencies in a two-tone inpu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgAutoIntermodsSetup**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgAutoIntermodsSetup (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 autoIntermodsSetupEnabled, int32 maximumIntermodOrder);
@@ -107,9 +101,6 @@ Configures whether the measurement computes the intermod frequencies or uses man
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgMeasurementMethod**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgMeasurementMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 measurementMethod);
@@ -143,9 +134,6 @@ Configures the method for performing the IM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgNumberOfIntermods**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgNumberOfIntermods (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfIntermods);
@@ -171,9 +159,6 @@ Configures the number of intermods to measure when you set the RFMXSpecAn_ATTR_I
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgIntermod**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgIntermod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 intermodOrder, float64 lowerIntermodFrequency, float64 upperIntermodFrequency, int32 intermodSide, int32 intermodEnabled);
@@ -219,9 +204,6 @@ Use "intermod<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType);
@@ -266,9 +248,6 @@ Configures the RBW filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgSweepTime**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -302,9 +281,6 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType);
@@ -349,9 +325,6 @@ Configures averaging for the IM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMCfgFFT**
 int32 \_\_stdcall RFmxSpecAn\_IMCfgFFT (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 FFTWindow, float64 FFTPadding);
@@ -391,9 +364,6 @@ Configures the window and FFT to obtain a spectrum for the IM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # IM Array Apis
 
@@ -440,8 +410,3 @@ Configures the intermod order, intermod side, lower intermod frequency, and uppe
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

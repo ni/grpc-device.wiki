@@ -51,9 +51,6 @@ Configures a carrier channel with offset channels on both sides of the carrier a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgNumberOfCarriers**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgNumberOfCarriers (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfCarriers); 
@@ -79,9 +76,6 @@ Configures the number of carriers for the adjacent channel power (ACP) measureme
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgCarrierMode**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgCarrierMode (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 carrierMode); 
@@ -116,9 +110,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgCarrierFrequency**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgCarrierFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 carrierFrequency); 
@@ -146,9 +137,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgCarrierIntegrationBandwidth**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgCarrierIntegrationBandwidth (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 integrationBandwidth); 
@@ -176,9 +164,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgCarrierRRCFilter**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgCarrierRRCFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RRCFilterEnabled, float64 RRCAlpha); 
@@ -214,9 +199,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgNumberOfOffsets**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgNumberOfOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfOffsets); 
@@ -242,9 +224,6 @@ Configures the number of offsets for the adjacent channel power (ACP) measuremen
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffset**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgOffset (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetFrequency, int32 offsetSideband, int32 offsetEnabled); 
@@ -289,9 +268,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffsetIntegrationBandwidth**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgOffsetIntegrationBandwidth (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 integrationBandwidth); 
@@ -319,9 +295,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffsetPowerReference**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgOffsetPowerReference (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 offsetReferenceCarrier, int32 offsetReferenceSpecific); 
@@ -359,9 +332,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffsetRelativeAttenuation**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgOffsetRelativeAttenuation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeAttenuation); 
@@ -389,9 +359,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffsetRRCFilter**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgOffsetRRCFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RRCFilterEnabled, float64 RRCAlpha); 
@@ -427,9 +394,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgPowerUnits**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgPowerUnits (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 powerUnits); 
@@ -462,9 +426,6 @@ Configures the units for the absolute power.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgMeasurementMethod**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgMeasurementMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 measurementMethod); 
@@ -498,9 +459,6 @@ Configures the method for performing the adjacent channel power (ACP) measuremen
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgNoiseCompensationEnabled**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgNoiseCompensationEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 noiseCompensationEnabled); 
@@ -533,9 +491,6 @@ Configures compensation of the channel powers for the inherent noise floor of th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPValidateNoiseCalibrationData**
 int32 \_\_stdcall RFmxSpecAn\_ACPValidateNoiseCalibrationData (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* noiseCalibrationDataValid);
@@ -563,9 +518,6 @@ Indicates whether calibration data is valid for the configuration specified by t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType); 
@@ -610,9 +562,6 @@ Configures the resolution bandwidth (RBW) filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgSweepTime**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval); 
@@ -646,9 +595,6 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -693,9 +639,6 @@ Configures averaging for the adjacent channel power (ACP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgFFT**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgFFT (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 FFTWindow, float64 FFTPadding); 
@@ -735,9 +678,6 @@ Configures window and FFT to obtain a spectrum for the adjacent channel power (A
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffsetFrequencyDefinition**
 int32 \_\_stdcall ACPCfgOffsetFrequencyDefinition (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 offsetFrequencyDefinition); 
@@ -772,9 +712,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # ACP Array Apis
 
@@ -820,9 +757,6 @@ Configures an offset channel on one or both sides of carrier with center-to-cent
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffsetPowerReferenceArray**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgOffsetPowerReferenceArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 offsetPowerReferenceCarrier[], int32 offsetPowerReferenceSpecific[], int32 numberOfElements); 
@@ -859,9 +793,6 @@ Configures the power reference to use for measuring the relative power of the of
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffsetRelativeAttenuationArray**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgOffsetRelativeAttenuationArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeAttenuation[], int32 numberOfElements); 
@@ -888,9 +819,6 @@ Configures the attenuation, in dB, relative to the external attenuation.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPCfgOffsetRRCFilterArray**
 int32 \_\_stdcall RFmxSpecAn\_ACPCfgOffsetRRCFilterArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RRCFilterEnabled[], float64 RRCAlpha[], int32 numberOfElements); 
@@ -924,8 +852,3 @@ Configures the RRC channel filter to be applied on the offset channel before mea
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

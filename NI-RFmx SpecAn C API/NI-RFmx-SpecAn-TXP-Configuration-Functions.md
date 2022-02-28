@@ -28,9 +28,6 @@ Specifies the acquisition time, in seconds, for the transmit power (TXP) measure
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_TXPCfgRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_TXPCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 RBW, int32 RBWFilterType, float64 RRCAlpha); 
@@ -69,9 +66,6 @@ Configures the resolution bandwidth (RBW) filter to measure the power of the sig
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_TXPCfgThreshold**
 int32 \_\_stdcall RFmxSpecAn\_TXPCfgThreshold (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 thresholdEnabled, float64 thresholdLevel, int32 thresholdType); 
@@ -113,9 +107,6 @@ Configures the threshold level for the samples that need to be considered for th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_TXPCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_TXPCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -160,9 +151,6 @@ Configures averaging for the transmit power (TXP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_TXPCfgVBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_TXPCfgVBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 VBWAuto, float64 VBW, float64 VBWToRBWRatio);
@@ -196,8 +184,3 @@ Configures VBW settings including the VBW mode, video bandwidth (VBW), and the V
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

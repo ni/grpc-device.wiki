@@ -40,9 +40,6 @@ Specifies how the measurement computes offset subranges.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgAutoRange**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgAutoRange (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 startFrequency, float64 stopFrequency, float64 RBWPercentage);
@@ -70,9 +67,6 @@ Configures the offset range and the RBW percentage when you set the RFMXSpecAn_A
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgNumberOfRanges**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgNumberOfRanges (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfRanges);
@@ -98,9 +92,6 @@ Configures the number of offset ranges when you set the RFMXSpecAn_ATTR_PHASENOI
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgRangeArray**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgRangeArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 rangeStartFrequency[], float64 rangeStopFrequency[], float64 rangeRBWPercentage[], int32 rangeAveragingCount[], int32 numberOfElements);
@@ -130,9 +121,6 @@ Configures an array of the offset range, RBW percentage and averaging count when
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgAveragingMultiplier**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgAveragingMultiplier (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingMultiplier);
@@ -158,9 +146,6 @@ Configures the averaging multiplier.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgSmoothing**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgSmoothing (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 smoothingType, float64 smoothingPercentage);
@@ -196,9 +181,6 @@ Configures the smoothing type and smoothing percentage used to smoothen the meas
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgSpotNoiseFrequencyList**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgSpotNoiseFrequencyList (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 frequencyList[], int32 arraySize);
@@ -225,9 +207,6 @@ Configures a list of frequencies at which the phase noise values are to be read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgIntegratedNoise**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgIntegratedNoise (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 integratedNoiseRangeDefinition, float64 integratedNoiseStartFrequency[], float64 integratedNoiseStopFrequency[], int32 arraySize);
@@ -256,9 +235,6 @@ Configures the integrated noise ranges. The smoothed log plot trace is used when
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgSpurRemoval**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgSpurRemoval (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 spurRemovalEnabled, float64 peakExcursion);
@@ -292,9 +268,6 @@ Configures enabling or disabling of the spur removal and the peak excursion to u
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseCfgCancellation**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseCfgCancellation (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 cancellationEnabled, float64 cancellationThreshold, float32 frequency[], float32 referencePhaseNoise[], int32 arraySize);
@@ -330,8 +303,3 @@ Configures the enabling or disabling of the phase noise cancellation, threshold 
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

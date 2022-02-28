@@ -27,9 +27,6 @@ Configures the acquisition time, in seconds, for the frequency count (FCnt) meas
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_FCntCfgRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_FCntCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 RBW, int32 RBWFilterType, float64 RRCAlpha); 
@@ -68,9 +65,6 @@ Configures the resolution bandwidth (RBW) filter to be applied before measuring 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_FCntCfgThreshold**
 int32 \_\_stdcall RFmxSpecAn\_FCntCfgThreshold (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 thresholdEnabled, float64 thresholdLevel, int32 thresholdType); 
@@ -112,9 +106,6 @@ Configures the threshold level for the samples that need to be considered for th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_FCntCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_FCntCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -157,8 +148,3 @@ Configures averaging for the frequency count (FCnt) measurement.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

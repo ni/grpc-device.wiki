@@ -30,9 +30,6 @@ Configures the frequency range, in Hz, around the center frequency, to acquire f
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_OBWCfgBandwidthPercentage**
 int32 \_\_stdcall RFmxSpecAn\_OBWCfgBandwidthPercentage (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 bandwidthPercentage); 
@@ -58,9 +55,6 @@ Configures the percentage of the total power that is contained in the occupied b
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_OBWCfgPowerUnits**
 int32 \_\_stdcall RFmxSpecAn\_OBWCfgPowerUnits (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 powerUnits); 
@@ -93,9 +87,6 @@ Configures the units for the absolute power.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_OBWCfgRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_OBWCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType); 
@@ -140,9 +131,6 @@ Configures the resolution bandwidth (RBW) filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_OBWCfgSweepTime**
 int32 \_\_stdcall RFmxSpecAn\_OBWCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval); 
@@ -176,9 +164,6 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_OBWCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_OBWCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -223,9 +208,6 @@ Configures averaging for the occupied bandwidth (OBW) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_OBWCfgFFT**
 int32 \_\_stdcall RFmxSpecAn\_OBWCfgFFT (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 FFTWindow, float64 FFTPadding); 
@@ -264,8 +246,3 @@ Configures window and FFT to obtain a spectrum for the occupied bandwidth (OBW) 
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

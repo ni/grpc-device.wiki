@@ -50,9 +50,6 @@ Configures the number of carriers for the spectral emission mask (SEM) measureme
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgCarrierEnabled**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgCarrierEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 carrierEnabled); 
@@ -87,9 +84,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgCarrierFrequency**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgCarrierFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 carrierFrequency); 
@@ -117,9 +111,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgCarrierChannelBandwidth**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgCarrierFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[],float64 carrierChannelBandwidth); 
@@ -147,9 +138,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgCarrierIntegrationBandwidth**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgCarrierIntegrationBandwidth (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 integrationBandwidth); 
@@ -177,9 +165,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgCarrierRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgCarrierRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType); 
@@ -226,9 +211,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgCarrierRRCFilter**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgCarrierRRCFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RRCFilterEnabled, float64 RRCAlpha); 
@@ -264,9 +246,6 @@ Use "carrier<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgNumberOfOffsets**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgNumberOfOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfOffsets); 
@@ -292,9 +271,6 @@ Configures the number of offset segments for the spectral emission mask (SEM) me
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetFrequency**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetStartFrequency, float64 offsetStopFrequency, int32 offsetEnabled, int32 offsetSideband); 
@@ -340,9 +316,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType); 
@@ -389,9 +362,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetBandwidthIntegral**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetBandwidthIntegral (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 bandwidthIntegral); 
@@ -419,9 +389,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetRelativeAttenuation**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetRelativeAttenuation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeAttenuation); 
@@ -449,9 +416,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetLimitFailMask**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetLimitFailMask (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 limitFailMask); 
@@ -488,9 +452,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetAbsoluteLimit**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetAbsoluteLimit (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 absoluteLimitMode, float64 absoluteLimitStart, float64 absoluteLimitStop); 
@@ -527,9 +488,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetFrequencyDefinition**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetFrequencyDefinition (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 offsetFrequencyDefinition); 
@@ -566,9 +524,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetRelativeLimit**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetRelativeLimit (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 relativeLimitMode, float64 relativeLimitStart, float64 relativeLimitStop); 
@@ -605,9 +560,6 @@ Use "offset<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgPowerUnits**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgPowerUnits (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 powerUnits); 
@@ -640,9 +592,6 @@ Configures the units for the absolute power.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgReferenceType**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgReferenceType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 referenceType); 
@@ -675,9 +624,6 @@ Configures whether the power reference is the integrated power or the peak power
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgSweepTime**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval); 
@@ -711,9 +657,6 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -758,9 +701,6 @@ Configures averaging for the spectral emission mask (SEM) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgFFT**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgFFT (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 FFTWindow, float64 FFTPadding); 
@@ -800,9 +740,6 @@ Configures the FFT window and padding to obtain a spectrum for the spectral emis
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # SEM Array Apis
 
@@ -849,9 +786,6 @@ Configures the offset frequency start and stop values and specifies whether the 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetRBWFilterArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetRBWFilterArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto[], float64 RBW[], int32 RBWFilterType[], int32 numberOfElements); 
@@ -897,9 +831,6 @@ Configures the resolution bandwidth (RBW) filter of the offset segment.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetRelativeAttenuationArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetRelativeAttenuationArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeAttenuation[], int32 numberOfElements); 
@@ -926,9 +857,6 @@ Configures the attenuation, in dB, relative to the external attenuation.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetAbsoluteLimitArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetAbsoluteLimitArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 absoluteLimitMode[], float64 absoluteLimitStart[], float64 absoluteLimitStop[], int32 numberOfElements); 
@@ -964,9 +892,6 @@ Configures the absolute limit mode and specifies the absolute power limits corre
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMCfgOffsetRelativeLimitArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMCfgOffsetRelativeLimitArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 relativeLimitMode[], float64 relativeLimitStart[], float64 relativeLimitStop[], int32 numberOfElements); 
@@ -1001,8 +926,3 @@ Configures the relative limit mode and specifies the relative power limits corre
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

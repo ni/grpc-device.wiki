@@ -42,9 +42,6 @@ Configures the measurement location type for the segments.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgMeasurementBandwidth**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgMeasurementBandwidth (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurementBandwidth);
@@ -70,9 +67,6 @@ Configures the measurement bandwidth.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgMeasurementIntervalMode**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgMeasurementIntervalMode (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 measurementIntervalMode);
@@ -105,9 +99,6 @@ Configures the measurement interval mode.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgNumberOfSegments**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgNumberOfSegments (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfSegments);
@@ -133,9 +124,6 @@ Configures the number of segments.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgSegmentType**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgSegmentType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 segmentType);
@@ -169,9 +157,6 @@ Configures the segment type.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgSegmentStartTimeStep**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgSegmentStartTimeStep (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfSegments, float64 segment0StartTime, float64 segmentInterval);
@@ -199,9 +184,6 @@ Configures the list of the segment start times based on **segment0StartTime** an
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgSegmentStartTimeList**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgSegmentStartTimeList (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 segmentStartTime[], int32 numberOfElements);
@@ -228,9 +210,6 @@ Configures the list of the segment start times.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgMeasurementInterval**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgMeasurementInterval (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurermentOffset, float64 measurermentLength);
@@ -257,9 +236,6 @@ Configures the measurement offset and measurement length for the segments.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgSegmentMeasurementInterval**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgSegmentMeasurementInterval (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 segmentMeasurementOffset, float64 segmentMeasurementLength);
@@ -286,9 +262,6 @@ Configures the segment measurement offset and length for the segments.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # PAVT Array Apis
 
@@ -325,9 +298,6 @@ Configures an array of segment types.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTCfgSegmentMeasurementIntervalArray**
 int32 \_\_stdcall RFmxSpecAn\_PAVTCfgSegmentMeasurementIntervalArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 segmentMeasurementOffset[], float64 segmentMeasurementLength[], int32 numberOfElements);
@@ -354,8 +324,3 @@ Configures an array of segment measurement offsets and lengths for the segments.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

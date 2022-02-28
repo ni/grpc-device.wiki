@@ -47,9 +47,6 @@ Computes and sets an appropriate reference level based on the expected maximum D
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFClearCalibrationDatabase**
 int32 \_\_stdcall RFmxSpecAn\_NFClearCalibrationDatabase (niRFmxInstrHandle instrumentHandle, char calibrationSetupID[]);
@@ -74,9 +71,6 @@ Clear the noise figure calibration data for Cold Source and Y-Factor method. Cal
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgFrequencyList\_StartStopStep**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgFrequencyList\_StartStopStep (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 startFrequency, float64 stopFrequency, float64 stepSize);
@@ -104,9 +98,6 @@ Configures the list of frequencies at which to perform the noise figure (NF) mea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgFrequencyList\_StartStopPoints**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgFrequencyList\_StartStopPoints (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 startFrequency, float64 stopFrequency, int32 numberOfPoints);
@@ -134,9 +125,6 @@ Configures the list of frequencies at which the noise figure (NF) measurement ha
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgFrequencyList**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgFrequencyList (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 frequencyList[], int32 arraySize);
@@ -163,9 +151,6 @@ Configures the list of frequencies at which to perform the noise figure (NF) mea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgMeasurementBandwidth**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgMeasurementBandwidth (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurementBandwidth);
@@ -191,9 +176,6 @@ Configures the effective noise-bandwidth in which power measurements are perform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgMeasurementInterval**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgMeasurementInterval (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurementInterval);
@@ -219,9 +201,6 @@ Configures the duration for which the signals are acquired at each frequency to 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount);
@@ -255,9 +234,6 @@ Configures averaging for the noise figure (NF) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgMeasurementMethod**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgMeasurementMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 measurementMethod);
@@ -290,9 +266,6 @@ Configures the noise figure (NF) measurement to use either the Y-Factor or the c
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgYFactorMode**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgYFactorMode (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 yFactorMode);
@@ -325,9 +298,6 @@ Configures the Y-Factor based noise figure (NF) measurement to perform the calib
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgYFactorNoiseSourceENR**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgYFactorNoiseSourceENR (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 ENRFrequency[], float64 ENR[], float64 coldTemperature, float64 offTemperature, char noiseSourceName[], int32 arraySize);
@@ -357,9 +327,6 @@ Configures excess noise ratio (ENR) and temperature of the noise source used by 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgYFactorNoiseSourceLoss**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgYFactorNoiseSourceLoss (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 noiseSourceLossCompensationEnabled, float64 noiseSourceLossFrequency[], float64 noiseSourceLoss[], float64 noiseSourceLossTemperature, int32 arraySize);
@@ -389,9 +356,6 @@ Configures the ohmic loss inherent to the noise source used in the Y-Factor meth
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgYFactorNoiseSourceSettlingTime**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgYFactorNoiseSourceSettlingTime (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 settlingTime);
@@ -417,9 +381,6 @@ Configures the time required for the acquisition to wait till the noise source u
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgDUTInputLoss**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgDUTInputLoss (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 DUTInputLossCompensationEnabled, float64 DUTInputLossFrequency[], float64 DUTInputLoss[], float64 DUTInputLossTemperature, int32 arraySize);
@@ -456,9 +417,6 @@ Configures the ohmic loss, as a function of frequency, of the loss elements betw
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgDUTOutputLoss**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgDUTOutputLoss (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 DUTOutputLossCompensationEnabled, float64 DUTOutputLossFrequency[], float64 DUTOutputLoss[], float64 DUTOutputLossTemperature, int32 arraySize);
@@ -495,9 +453,6 @@ Configures the ohmic loss, as a function of frequency, of the loss elements betw
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgCalibrationLoss**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgCalibrationLoss (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 calibrationLossCompensationEnabled, float64 calibrationLossFrequency[], float64 calibrationLoss[], float64 calibrationLossTemperature, int32 arraySize);
@@ -534,9 +489,6 @@ Configures the ohmic loss, as a function of frequency, of the loss elements betw
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgColdSourceMode**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgColdSourceMode (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 coldSourceMode);
@@ -569,9 +521,6 @@ Configures the cold source based noise figure (NF) measurement to perform the ca
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgColdSourceInputTermination**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgColdSourceInputTermination (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 terminationVSWR[], float64 terminationVSWRFrequency[], float64 terminationTemperature, int32 arraySize);
@@ -600,9 +549,6 @@ Configures the characteristics of the microwave termination used as a noise sour
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFCfgColdSourceDUTSParameters**
 int32 \_\_stdcall RFmxSpecAn\_NFCfgColdSourceDUTSParameters (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 DUTSParametersFrequency[], float64 DUTS21[], float64 DUTS12[], float64 DUTS11[], float64 DUTS22[], int32 arraySize);
@@ -633,9 +579,6 @@ Configures the scattering parameters of the DUT as a function of the frequency, 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFValidateCalibrationData**
 int32 \_\_stdcall RFmxSpecAn\_NFValidateCalibrationData( niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* calibrationDataValid );
@@ -665,8 +608,3 @@ Indicates whether calibration data is valid for configuration specified by the s
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

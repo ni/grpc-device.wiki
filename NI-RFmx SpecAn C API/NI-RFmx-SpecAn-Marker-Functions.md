@@ -33,9 +33,6 @@ Configures the number of markers.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerCfgType**
 int32 \_\_stdcall RFmxSpecAn\_MarkerCfgType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 markerType); 
@@ -71,9 +68,6 @@ Use "marker<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerCfgReferenceMarker**
 int32 \_\_stdcall RFmxSpecAn\_MarkerCfgReferenceMarker (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 referenceMarker); 
@@ -101,9 +95,6 @@ Use "marker<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerCfgXLocation**
 int32 \_\_stdcall RFmxSpecAn\_MarkerCfgXLocation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 markerXLocation); 
@@ -131,9 +122,6 @@ Use "marker<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerCfgThreshold**
 int32 \_\_stdcall RFmxSpecAn\_MarkerCfgThreshold (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 thresholdEnabled, float64 threshold); 
@@ -167,9 +155,6 @@ Configures the threshold to use for peak search.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerCfgTrace**
 int32 \_\_stdcall RFmxSpecAn\_MarkerCfgTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 trace); 
@@ -211,9 +196,6 @@ Use "marker<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerCfgPeakExcursion**
 int32 \_\_stdcall RFmxSpecAn\_MarkerCfgPeakExcursion (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 peakExcursionEnabled, float64 peakExcursion); 
@@ -247,9 +229,6 @@ Configures the peak excursion.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerPeakSearch**
 int32 \_\_stdcall RFmxSpecAn\_MarkerPeakSearch (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 \*numberOfPeaks); 
@@ -279,9 +258,6 @@ Use "marker<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerNextPeak**
 int32 \_\_stdcall RFmxSpecAn\_MarkerNextPeak (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 nextPeak, int32 \*nextPeakFound); 
@@ -320,9 +296,6 @@ Use "marker<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_MarkerFetchXY**
 int32 \_\_stdcall RFmxSpecAn\_MarkerFetchXY (niRFmxInstrHandle instrumentHandle, char selectorString[], float64\* markerXLocation, float64\* markerYLocation); 
@@ -350,8 +323,3 @@ Returns the X and Y locations of the marker.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

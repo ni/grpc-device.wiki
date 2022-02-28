@@ -39,9 +39,6 @@ Configures the RF properties of the signal specified by the selector string.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CfgFrequency**
 int32 \_\_stdcall RFmxSpecAn\_CfgFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 centerFrequency); 
@@ -67,9 +64,6 @@ Configures the expected carrier frequency of the RF signal to acquire. The signa
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CfgReferenceLevel**
 int32 \_\_stdcall RFmxSpecAn\_CfgReferenceLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 referenceLevel); 
@@ -95,9 +89,6 @@ Configures the reference level, which represents the maximum expected power of a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AutoLevel**
 int32 \_\_stdcall RFmxSpecAn\_AutoLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 bandwidth, float64 measurementInterval, float64 \*referenceLevel); 
@@ -136,9 +127,6 @@ When using PXIe-5663, 5665, or 5668 devices, NI recommends that you set an appro
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CfgExternalAttenuation**
 int32 \_\_stdcall RFmxSpecAn\_CfgExternalAttenuation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 externalAttenuation); 
@@ -164,9 +152,6 @@ Specifies the attenuation of a switch (or cable) connected to the RF IN connecto
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Trigger
 
@@ -215,9 +200,6 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CfgSoftwareEdgeTrigger**
 int32 \_\_stdcall RFmxSpecAn\_CfgSoftwareEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 triggerDelay, int32 enableTrigger);
@@ -244,9 +226,6 @@ Configures the device to wait for a software trigger and then marks a reference 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CfgDigitalEdgeTrigger**
 int32 \_\_stdcall RFmxSpecAn\_CfgDigitalEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], char digitalEdgeSource[], int32 digitalEdge, float64 triggerDelay, int32 enableTrigger);
@@ -301,9 +280,6 @@ Spectral measurements are sometimes implemented with multiple acquisitions and t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DisableTrigger**
 int32 \_\_stdcall RFmxSpecAn\_DisableTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[]); 
@@ -328,9 +304,6 @@ Configures the device to not wait for a trigger to mark a reference point within
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SendSoftwareEdgeTrigger**
 int32 \_\_stdcall RFmxSpecAn\_SendSoftwareEdgeTrigger (niRFmxInstrHandle instrumentHandle); 
@@ -359,9 +332,6 @@ This function returns an error in the following situations:
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CfgFrequencyReference**
 int32 \_\_stdcall RFmxSpecAn\_CfgFrequencyReference (niRFmxInstrHandle instrumentHandle, char channelName[], char frequencyReferenceSource[], float64 frequencyReferenceFrequency); 
@@ -399,9 +369,6 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CfgRFAttenuation**
 int32 \_\_stdcall RFmxSpecAn\_CfgRFAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 RFAttenuationAuto, float64 RFAttenuationValue);
@@ -437,9 +404,6 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CfgMechanicalAttenuation**
 int32 \_\_stdcall RFmxSpecAn\_CfgMechanicalAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 mechanicalAttenuationAuto, float64 mechanicalAttenuationValue); 
@@ -474,8 +438,3 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

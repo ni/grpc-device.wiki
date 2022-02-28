@@ -48,9 +48,6 @@ Configures the number of ranges.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeFrequency**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 startFrequency, float64 stopFrequency, int32 rangeEnabled); 
@@ -89,9 +86,6 @@ Use "range<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType); 
@@ -140,9 +134,6 @@ Use "range<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeSweepTime**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval); 
@@ -180,9 +171,6 @@ Use "range<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeAbsoluteLimit**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeAbsoluteLimit (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 absoluteLimitMode, float64 absoluteLimitStart, float64 absoluteLimitStop); 
@@ -221,9 +209,6 @@ Use "range<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeRelativeAttenuation**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeRelativeAttenuation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeAttenuation); 
@@ -253,9 +238,6 @@ Use "range<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeNumberOfSpursToReport**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeNumberOfSpursToReport (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfSpursToReport); 
@@ -285,9 +267,6 @@ Use "range<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgTraceRangeIndex**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgTraceRangeIndex (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 traceRangeIndex); 
@@ -315,9 +294,6 @@ Specifies the index of the range used to store and retrieve the spurious emissio
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -364,9 +340,6 @@ Configures averaging for the spurious emission (Spur) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgFFTWindowType**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgFFTWindowType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 FFTWindow); 
@@ -407,9 +380,6 @@ Configures the FFT window to obtain a spectrum for the spurious emission (Spur) 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangePeakCriteria**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangePeakCriteria (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 threshold, float64 excursion); 
@@ -436,9 +406,6 @@ Configures the peak threshold and peak excursion criteria which a peak should me
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeDetector**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeDetector (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 detectorType, int32 detectorPoints);
@@ -480,9 +447,6 @@ Use "range<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeVBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeVBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 VBWAuto, float64 VBW, float64 VBWToRBWRatio);
@@ -518,9 +482,6 @@ Use "range<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Spur Array Apis
 
@@ -560,9 +521,6 @@ Configures the frequency start and stop values and specifies whether to enable m
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeRBWArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeRBWArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto[], float64 RBW[], int32 RBWFilterType[], int32 numberOfElements); 
@@ -610,9 +568,6 @@ Configures the resolution bandwidth (RBW) filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeSweepTimeArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeSweepTimeArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto[], float64 sweepTimeInterval[], int32 numberOfElements); 
@@ -649,9 +604,6 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeAbsoluteLimitArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeAbsoluteLimitArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 absoluteLimitMode[], float64 absoluteLimitStart[], float64 absoluteLimitStop[], int32 numberOfElements); 
@@ -689,9 +641,6 @@ Configures the absolute power limits corresponding to the beginning and end of t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeRelativeAttenuationArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeRelativeAttenuationArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeAttenuation[], int32 numberOfElements); 
@@ -720,9 +669,6 @@ Specifies the attenuation, in dB, relative to the external attenuation.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeNumberOfSpursToReportArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeNumberOfSpursToReportArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfSpursToReport[], int32 numberOfElements); 
@@ -751,9 +697,6 @@ Specifies the number of Spurs that the measurement must report in the frequency 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangePeakCriteriaArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangePeakCriteriaArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 threshold [], float64 excursion [], int32 numberOfElements ); 
@@ -783,9 +726,6 @@ Configures arrays of peak threshold and peak excursion criteria which a peak sho
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeDetectorArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeDetectorArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 detectorType[], int32 detectorPoints[], int32 numberOfElements);
@@ -813,9 +753,6 @@ Configures an array of the detector settings including detector type and the num
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurCfgRangeVBWFilterArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurCfgRangeVBWFilterArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 VBWAuto[], float64 VBW[], float64 VBWToRBWRatio[], int32 numberOfElements);
@@ -850,8 +787,3 @@ Configures an array of the VBW settings, including VBW Auto, VBW, and VBW to RBW
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

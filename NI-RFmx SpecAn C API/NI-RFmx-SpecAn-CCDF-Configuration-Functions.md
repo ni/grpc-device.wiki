@@ -27,9 +27,6 @@ Configures the acquisition time, in seconds, for the complementary cumulative di
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CCDFCfgRBWFilter**
 int32 \_\_stdcall RFmxSpecAn\_CCDFCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 RBW, int32 RBWFilterType, float64 RRCAlpha); 
@@ -68,9 +65,6 @@ Configures the resolution bandwidth (RBW) filter to measure the power statistics
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CCDFCfgNumberOfRecords**
 int32 \_\_stdcall RFmxSpecAn\_CCDFCfgNumberOfRecords (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfRecords); 
@@ -96,9 +90,6 @@ Configures the number of acquisitions used for the complementary cumulative dist
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CCDFCfgThreshold**
 int32 \_\_stdcall RFmxSpecAn\_CCDFCfgThreshold (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 thresholdEnabled, float64 thresholdLevel, int32 thresholdType); 
@@ -139,8 +130,3 @@ Configures the threshold level for the samples that need to be considered for th
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

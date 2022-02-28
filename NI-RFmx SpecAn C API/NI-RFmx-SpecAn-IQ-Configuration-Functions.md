@@ -28,9 +28,6 @@ Configures the acquisition settings for the I/Q measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IQCfgBandwidth**
 int32 \_\_stdcall RFmxSpecAn\_IQCfgBandwidth (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 bandwidthAuto, float64 bandwidth); 
@@ -63,8 +60,3 @@ Configures the bandwidth for the I/Q measurement.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

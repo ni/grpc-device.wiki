@@ -45,9 +45,6 @@ Configures the resolution bandwidth (RBW) filter to be applied on the acquired s
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmCfgFundamentalMeasurementInterval**
 int32 \_\_stdcall RFmxSpecAn\_HarmCfgFundamentalMeasurementInterval (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurementInterval); 
@@ -75,9 +72,6 @@ Configures the acquisition time, in seconds, for acquiring the fundamental signa
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmCfgNumberOfHarmonics**
 int32 \_\_stdcall RFmxSpecAn\_HarmCfgNumberOfHarmonics (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfHarmonics); 
@@ -105,9 +99,6 @@ Configures the number of harmonics, including fundamental, to measure.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmCfgAutoHarmonics**
 int32 \_\_stdcall RFmxSpecAn\_HarmCfgAutoHarmonics (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 autoHarmonicsSetupEnabled); 
@@ -142,9 +133,6 @@ Configures auto configuration of successive harmonics.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmCfgHarmonic**
 int32 \_\_stdcall RFmxSpecAn\_HarmCfgHarmonic (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 harmonicOrder, float64 harmonicBandwidth, int32 harmonicEnabled, float64 harmonicMeasurementInterval); 
@@ -184,9 +172,6 @@ Use "harmonic<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_HarmCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount, int32 averagingType); 
@@ -233,9 +218,6 @@ Configures averaging for the harmonics measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmCfgHarmonicArray**
 int32 \_\_stdcall RFmxSpecAn\_HarmCfgHarmonicArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 harmonicOrder[], float64 harmonicBandwidth[], int32 harmonicEnabled[], float64 harmonicMeasurementInterval[], int32 numberOfElements); 
@@ -273,8 +255,3 @@ Configures the harmonic frequency, acquisition bandwidth, and acquisition time f
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-
