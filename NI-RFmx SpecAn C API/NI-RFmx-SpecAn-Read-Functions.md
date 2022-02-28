@@ -48,9 +48,6 @@ Configures hardware for acquisition, performs measurement on acquired data, and 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # CCDF Read
 
@@ -84,9 +81,6 @@ Configures hardware for acquisition, performs measurement on acquired data, and 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # CHP Read
 
@@ -118,9 +112,6 @@ Configures hardware for acquisition, performs measurement on acquired data, and 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Fcnt Read
 
@@ -153,9 +144,6 @@ Configures hardware for acquisition, performs measurement on acquired data, and 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Harmonics Read
 
@@ -187,9 +175,6 @@ Configures hardware for acquisition, performs measurement on acquired data, and 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # OBW Read
 
@@ -224,9 +209,6 @@ Configures hardware for acquisition, performs measurement on acquired data, and 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Spectrum Read
 
@@ -261,9 +243,6 @@ Configures hardware for acquisition, performs measurement on acquired data, and 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # TXP Read
 
@@ -296,8 +275,3 @@ Configures hardware for acquisition, performs measurement on acquired data, and 
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

@@ -68,8 +68,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_FREQUENCY\_DEFINITION\_ABSOLUTE (1)|The tone and intermod frequencies are absolute frequencies. The measurement ignores the RF center frequency. |
 
-|||
-| :- | :- |
 
 # IM Fundamental
 
@@ -102,8 +100,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_AUTO\_INTERMODS\_SETUP\_ENABLED\_TRUE (1)|The measurement computes the intermod frequencies. The maximum number of intermods that you can measure is based on the value of the RFMXSPECAN\_ATTR\_IM\_MAXIMUM\_INTERMOD\_ORDER attribute. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_MAXIMUM\_INTERMOD\_ORDER**
 
@@ -136,8 +132,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_INTERMOD\_ENABLED\_TRUE (1)|Enables an intermod for the IM measurement. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_INTERMOD\_ORDER**
 
@@ -161,8 +155,6 @@
 |RFMXSPECAN\_VAL\_IM\_INTERMOD\_SIDE\_UPPER (1)|Measures the intermodulation product corresponding to the RFMXSPECAN\_ATTR\_IM\_UPPER\_INTERMOD\_FREQUENCY attribute. |
 |RFMXSPECAN\_VAL\_IM\_INTERMOD\_SIDE\_BOTH (2)|Measures the intermodulation product corresponding to both RFMXSPECAN\_ATTR\_IM\_LOWER\_INTERMOD\_FREQUENCY and RFMXSPECAN\_ATTR\_IM\_UPPER\_INTERMOD\_FREQUENCY attributes. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_LOWER\_INTERMOD\_FREQUENCY**
 
@@ -194,8 +186,6 @@
 |RFMXSPECAN\_VAL\_IM\_MEASUREMENT\_METHOD\_DYNAMIC\_RANGE (1)|The IM measurement acquires a segmented spectrum using the signal analyzer specific optimizations for different frequency bands. The spectrum is acquired in segments, one per tone or intermod frequency to be measured. The span of each acquired spectral segment is equal to the frequency separation between the two input tones, or 1 MHz, whichever is smaller. Use this method to configure the IM measurement and the signal analyzer for maximum dynamic range instead of measurement speed. Supported devices: PXIe-5665/5668. |
 |RFMXSPECAN\_VAL\_IM\_MEASUREMENT\_METHOD\_SEGMENTED (2)|Similar to the Dynamic Range method, this method also acquires a segmented spectrum, except that signal analyzer is not explicitly configured to provide maximum dynamic range. Use this method when the frequency separation of the two input tones is large and the measurement accuracy can be traded off for measurement speed. Supported devices: PXIe-5644/5645/5646/5840/5841/5830/5831/5832, PXIe-5663/5665/5668. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED**
 
@@ -210,8 +200,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_LOCAL\_PEAK\_SEARCH\_ENABLED\_TRUE (1)|The measurement performs a local peak search around the tone and intermod frequencies to return the peak power. |
 
-|||
-| :- | :- |
 
 # IM RBW Filter
 
@@ -228,8 +216,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_RBW\_FILTER\_AUTO\_BANDWIDTH\_TRUE (1)|The measurement computes the RBW. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_RBW\_FILTER\_BANDWIDTH**
 
@@ -253,8 +239,6 @@
 |RFMXSPECAN\_VAL\_IM\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|An RBW filter with a Gaussian response is applied. |
 |RFMXSPECAN\_VAL\_IM\_RBW\_FILTER\_TYPE\_FLAT (2)|An RBW filter with a flat response is applied. |
 
-|||
-| :- | :- |
 
 # IM Sweep Time
 
@@ -271,8 +255,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement computes the sweep time based on the value of the RFMXSPECAN\_ATTR\_IM\_RBW\_FILTER\_BANDWIDTH attribute. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_SWEEP\_TIME\_INTERVAL**
 
@@ -297,8 +279,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_AVERAGING\_ENABLED\_TRUE (1)|The IM measurement uses the RFMXSPECAN\_ATTR\_IM\_AVERAGING\_COUNT attribute as the number of acquisitions over which the IM measurement is averaged. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_AVERAGING\_COUNT**
 
@@ -324,8 +304,6 @@
 |RFMXSPECAN\_VAL\_IM\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXSPECAN\_VAL\_IM\_AVERAGING\_TYPE\_MINIMUM (4)|The least power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
-|||
-| :- | :- |
 
 # IM FFT
 
@@ -348,8 +326,6 @@
 |RFMXSPECAN\_VAL\_IM\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Useful as a good general purpose window, having side lobe rejection greater than 90 dB and having a moderately wide main lobe. |
 |RFMXSPECAN\_VAL\_IM\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Separates two tones with frequencies close to each other but with widely-differing amplitudes. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_FFT\_PADDING**
 
@@ -374,8 +350,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_IF\_OUTPUT\_POWER\_OFFSET\_AUTO\_TRUE (1)|The measurement computes an IF output power level offset for the intermods to improve the dynamic range of the IM measurement. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_NEAR\_IF\_OUTPUT\_POWER\_OFFSET**
 
@@ -414,8 +388,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IM\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An Individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_IM\_NUMBER\_OF\_ANALYSIS\_THREADS**
 
@@ -494,4 +466,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the worst case output intercept power which is equal to the minimum of the values of the IM Results Upper Output Intercept Power and IM Results Lower Output Intercept Power results. This value is expressed in dBm.<br><br>Use 'intermod(n)' as the selector string to read this result.<br><br>Get Function: RFmxSpecAn\_IMGetResultsWorstCaseOutputInterceptPower|
-

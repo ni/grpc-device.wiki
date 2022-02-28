@@ -43,9 +43,6 @@ Specifies the duration, in seconds, of the reference waveform considered for the
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgMeasurementSampleRate**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgMeasurementSampleRate (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sampleRateMode, float64 sampleRate); 
@@ -79,9 +76,6 @@ Configures the acquisition sample rate, in samples per second (S/s), for the DPD
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgSynchronizationMethod**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgSynchronizationMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 synchronizationMethod); 
@@ -114,9 +108,6 @@ Configures the synchronization method used to synchronize the reference waveform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgDUTAverageInputPower**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgDUTAverageInputPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 DUTAverageInputPower); 
@@ -142,9 +133,6 @@ Configures the average power, in dBm, of the signal at the device under test (DU
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgReferenceWaveform**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgReferenceWaveform (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0, float64 dx, NIComplexSingle referenceWaveform[], int32 arraySize, int32 idleDurationPresent, int32 signalType); 
@@ -189,9 +177,6 @@ Configures the complex baseband equivalent of the RF signal applied at the input
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgReferenceWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0, float64 dx, float32 I[], float32 Q[], int32 arraySize, int32 idleDurationPresent, int32 signalType);
@@ -262,9 +247,6 @@ Configures the DPD model used by the DPD measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgLookupTableStepSize**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgLookupTableStepSize (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 stepSize); 
@@ -290,9 +272,6 @@ Configures the step size, in dB, of input power levels in the predistortion look
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgLookupTableAMToAMCurveFit**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgLookupTableAMToAMCurveFit (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 AMToAMCurveFitOrder, int32 AMToAMCurveFitType); 
@@ -327,9 +306,6 @@ Configures the degree of the polynomial and the approximation method used for po
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgLookupTableAMToPMCurveFit**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgLookupTableAMToPMCurveFit (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 AMToPMCurveFitOrder, int32 AMToPMCurveFitType); 
@@ -364,9 +340,6 @@ Configures the degree of the polynomial and the approximation method used for po
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgLookupTableThreshold**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgLookupTableThreshold (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 thresholdEnabled, float64 thresholdLevel, int32 thresholdType); 
@@ -408,9 +381,6 @@ Configures the threshold level for the samples considered for the DPD measuremen
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgLookupTableType**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgLookupTableType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 lookupTableType);
@@ -443,9 +413,6 @@ Configures the type of DPD Lookup Table.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgMemoryPolynomial**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgMemoryPolynomial (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 memoryPolynomialOrder, int32 memoryPolynomialMemoryDepth); 
@@ -472,9 +439,6 @@ Configures the order and memory depth of the DPD polynomial when you set the RFM
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgGeneralizedMemoryPolynomialCrossTerms**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgGeneralizedMemoryPolynomialCrossTerms (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 memoryPolynomialLeadOrder, int32 memoryPolynomialLagOrder, int32 memoryPolynomialLeadMemoryDepth, int32 memoryPolynomialLagMemoryDepth, int32 memoryPolynomialMaximumLead, int32 memoryPolynomialMaximumLag); 
@@ -505,9 +469,6 @@ Configures the cross terms of the generalized memory polynomial when you set the
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgIterativeDPDEnabled**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgIterativeDPDEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 iterativeDPDEnabled); 
@@ -540,9 +501,6 @@ Configures the iterative computation of the DPD polynomial in accordance with th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgPreviousDPDPolynomial**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgPreviousDPDPolynomial (niRFmxInstrHandle instrumentHandle, char selectorString[], NIComplexSingle previousDPDPolynomial[], int32 arraySize); 
@@ -569,9 +527,6 @@ Configures the previous DPD polynomial when you set the RFMXSPECAN_ATTR_DPD_MODE
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgPreviousDPDPolynomialSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgPreviousDPDPolynomialSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 I[], float32 Q[], int32 arraySize);
@@ -624,9 +579,6 @@ Configures averaging for the DPD measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDApplyPreDPDSignalConditioning**
 int32 \_\_stdcall RFmxSpecAn\_DPDApplyPreDPDSignalConditioning (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0In, float64 dxIn, NIComplexSingle waveformIn[], int32 arraySizeIn, int32 idleDurationPresent, float64\* x0Out, float64\* dxOut, NIComplexSingle waveformOut[], int32 arraySizeOut, int32\* actualArraySize, float64\* PAPR);
@@ -701,4 +653,3 @@ Applies crest factor reduction on the input waveform.
 
 |Name|Type|Description|
 | :- | :- | :- |
-

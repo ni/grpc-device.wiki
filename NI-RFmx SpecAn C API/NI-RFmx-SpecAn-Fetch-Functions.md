@@ -159,9 +159,6 @@ Fetches the total integrated power of all the active carriers measured when you 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPFetchFrequencyResolution**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchFrequencyResolution (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* frequencyResolution); 
@@ -190,9 +187,6 @@ Returns the frequency resolution, in Hz, of the spectrum acquired by the measure
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPFetchCarrierMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* totalRelativePower, float64\* carrierOffset, float64\* integrationBandwidth); 
@@ -226,9 +220,6 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPFetchOffsetMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchOffsetMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* lowerRelativePower, float64\* upperRelativePower, float64\* lowerAbsolutePower, float64\* upperAbsolutePower); 
@@ -262,9 +253,6 @@ Use "offset<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPFetchOffsetMeasurementArray**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchOffsetMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 lowerRelativePower[], float64 upperRelativePower[], float64 lowerAbsolutePower[], float64 upperAbsolutePower[], int32 arraySize, int32\* actualArraySize); 
@@ -298,9 +286,6 @@ Returns the absolute and relative powers measured in the offset channel. The rel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPFetchSpectrum**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -333,9 +318,6 @@ Fetches the spectrum used for adjacent channel power (ACP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPFetchRelativePowersTrace**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchRelativePowersTrace( niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 relativePowersTrace[], int32 arraySize, int32\* actualArraySize ); 
@@ -369,9 +351,6 @@ Fetches the relative powers trace for adjacent channel power (ACP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_ACPFetchAbsolutePowersTrace**
 int32 \_\_stdcall RFmxSpecAn\_ACPFetchAbsolutePowersTrace( niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 absolutePowersTrace[], int32 arraySize, int32\* actualArraySize ); 
@@ -405,9 +384,6 @@ Fetches the absolute powers trace for the adjacent channel power (ACP) measureme
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # CCDF Fetch
 
@@ -441,9 +417,6 @@ Returns the mean power and peak power for the complementary cumulative distribut
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CCDFFetchBasicPowerProbabilities**
 int32 \_\_stdcall RFmxSpecAn\_CCDFFetchBasicPowerProbabilities (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* tenPercentPower, float64\* onePercentPower, float64\* oneTenthPercentPower, float64\* oneHundredthPercentPower, float64\* oneThousandthPercentPower, float64\* oneTenThousandthPercentPower); 
@@ -477,9 +450,6 @@ Returns complementary cumulative distribution function (CCDF) power probabilitie
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CCDFFetchGaussianProbabilitiesTrace**
 int32 \_\_stdcall RFmxSpecAn\_CCDFFetchGaussianProbabilitiesTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 gaussianProbabilities[], int32 arraySize, int32\* actualArraySize); 
@@ -512,9 +482,6 @@ Fetches the Gaussian probabilities trace for the complementary cumulative distri
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CCDFFetchProbabilitiesTrace**
 int32 \_\_stdcall RFmxSpecAn\_CCDFFetchProbabilitiesTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 probabilities[], int32 arraySize, int32\* actualArraySize); 
@@ -547,9 +514,6 @@ Returns the probabilities trace for the complementary cumulative distribution fu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # CHP Fetch
 
@@ -584,9 +548,6 @@ Fetches the spectrum used for channel power (CHP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPFetchCarrierMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_CHPFetchCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* PSD, float64\* relativePower); 
@@ -619,9 +580,6 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_CHPFetchTotalCarrierPower**
 int32 \_\_stdcall RFmxSpecAn\_CHPFetchTotalCarrierPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* totalCarrierPower); 
@@ -650,9 +608,6 @@ Returns the total integrated carrier power.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Fcnt Fetch
 
@@ -685,9 +640,6 @@ Returns the frequency and phase measured using the frequency count (FCnt) measur
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_FCntFetchFrequencyTrace**
 int32 \_\_stdcall RFmxSpecAn\_FCntFetchFrequencyTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 frequencyTrace[], int32 arraySize, int32\* actualArraySize); 
@@ -720,9 +672,6 @@ Fetches the frequency trace for the frequency count (FCnt) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_FCntFetchPhaseTrace**
 int32 \_\_stdcall RFmxSpecAn\_FCntFetchPhaseTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 phaseTrace[], int32 arraySize, int32\* actualArraySize); 
@@ -755,9 +704,6 @@ Fetches the phase trace for the frequency count (FCnt) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_FCntFetchPowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_FCntFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 powerTrace[], int32 arraySize, int32\* actualArraySize); 
@@ -790,9 +736,6 @@ Fetches the power trace for the frequency count (FCnt) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_FCntFetchAllanDeviation**
 int32 \_\_stdcall RFmxSpecAn\_FCntFetchAllanDeviation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* allanDeviation);
@@ -821,9 +764,6 @@ Fetches the two-sample deviation of the measured frequency.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Harmonics Fetch
 
@@ -856,9 +796,6 @@ Returns the total harmonics distortion (THD), measured as a percentage of the po
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmFetchHarmonicMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_HarmFetchHarmonicMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* averageRelativePower, float64\* averageAbsolutePower, float64\* RBW, float64\* frequency); 
@@ -892,9 +829,6 @@ Use "harmonic<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmFetchHarmonicMeasurementArray**
 int32 \_\_stdcall RFmxSpecAn\_HarmFetchHarmonicMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 averageRelativePower[], float64 averageAbsolutePower[], float64 RBW[], float64 frequency[], int32 arraySize, int32 \*actualArraySize); 
@@ -928,9 +862,6 @@ Returns the array of powers measured at the harmonic frequency.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_HarmFetchHarmonicPowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_HarmFetchHarmonicPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 y[], int32 arraySize, int32\* actualArraySize); 
@@ -965,9 +896,6 @@ Use "harmonic<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # OBW Fetch
 
@@ -1002,9 +930,6 @@ Returns the occupied bandwidth (OBW) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_OBWFetchSpectrumTrace**
 int32 \_\_stdcall RFmxSpecAn\_OBWFetchSpectrumTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -1037,9 +962,6 @@ Fetches the spectrum trace used for the OBW measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # SEM Fetch
 
@@ -1070,9 +992,6 @@ Returns the total integrated power, in dBm, of all the enabled carriers measured
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchCompositeMeasurementStatus**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchCompositeMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* compositeMeasurementStatus); 
@@ -1108,9 +1027,6 @@ Indicates the overall SEM measurement status based on the measurement limits and
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchFrequencyResolution**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchFrequencyResolution (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* frequencyResolution); 
@@ -1139,9 +1055,6 @@ Returns the frequency bin spacing, in hertz (Hz), of the spectrum acquired by th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchCarrierMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* peakAbsolutePower, float64\* peakFrequency, float64\* totalRelativePower); 
@@ -1175,9 +1088,6 @@ Use "carrier<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # SEM Lower Offset
 
@@ -1214,9 +1124,6 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchLowerOffsetMargin**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchLowerOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower); 
@@ -1258,9 +1165,6 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchLowerOffsetPowerArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchLowerOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 totalAbsolutePower[], float64 totalRelativePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 peakRelativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -1295,9 +1199,6 @@ Returns the arrays of lower offset segment power measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchLowerOffsetMarginArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchLowerOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -1339,9 +1240,6 @@ Returns the array of measurement statuses and margins from the limit line measur
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # SEM Upper Offset
 
@@ -1378,9 +1276,6 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchUpperOffsetMargin**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchUpperOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower); 
@@ -1422,9 +1317,6 @@ Use "offset<*n*>" as the selector string to read parameters from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchUpperOffsetPowerArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchUpperOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 totalAbsolutePower[], float64 totalRelativePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 peakRelativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -1459,9 +1351,6 @@ Returns the arrays of upper offset segment power measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchUpperOffsetMarginArray**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchUpperOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -1503,9 +1392,6 @@ Returns the measurement status and margin from the limit line measured in the up
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchSpectrum**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -1538,9 +1424,6 @@ Fetches the spectrum used for SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchRelativeMaskTrace**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchRelativeMaskTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 relativeMask[], int32 arraySize, int32\* actualArraySize); 
@@ -1573,9 +1456,6 @@ Fetches the relative mask trace used for SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SEMFetchAbsoluteMaskTrace**
 int32 \_\_stdcall RFmxSpecAn\_SEMFetchAbsoluteMaskTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 absoluteMask[], int32 arraySize, int32\* actualArraySize); 
@@ -1608,9 +1488,6 @@ Fetches the absolute mask trace used for SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Spectrum Fetch
 
@@ -1643,9 +1520,6 @@ Fetches the peak amplitude and frequency at which the peak occurred in the spect
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumFetchSpectrum**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -1678,9 +1552,6 @@ Fetches the spectrum used for the Spectrum measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpectrumFetchPowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_SpectrumFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 power[], int32 arraySize, int32\* actualArraySize); 
@@ -1713,9 +1584,6 @@ Fetches the power trace for the Spectrum measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Spur Fetch
 
@@ -1751,9 +1619,6 @@ Use "range<*n*>/spur<*k*>" as the selector string to read results from this func
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurFetchMeasurementStatus**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus); 
@@ -1789,9 +1654,6 @@ Indicates the overall spurious emission (Spur) measurement status.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurFetchRangeStatus**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchRangeStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* rangeStatus, int32\* detectedSpurs); 
@@ -1823,9 +1685,6 @@ Use "range<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurFetchRangeSpectrumTrace**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchSpurMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 rangeSpectrum[], int32 arraySize, int32\* actualArraySize); 
@@ -1860,9 +1719,6 @@ Use "range<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurFetchRangeStatusArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchRangeStatusArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 rangeStatus[], int32 numberOfDetectedSpurs[], int32 arraySize, int32 \*actualArraySize); 
@@ -1894,9 +1750,6 @@ Fetches the range status for spurious emission (Spur) measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurFetchRangeAbsoluteLimitTrace**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchRangeAbsoluteLimitTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 absoluteLimit[], int32 arraySize, int32\* actualArraySize); 
@@ -1931,9 +1784,6 @@ Use "range<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurFetchSpurMeasurementArray**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchSpurMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 spurFrequency[], float64 spurAmplitude[], float64 spurAbsoluteLimit[], float64 spurMargin[], int32 arraySize, int32 \*actualArraySize); 
@@ -1969,9 +1819,6 @@ Use "range<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_SpurFetchAllSpurs**
 int32 \_\_stdcall RFmxSpecAn\_SpurFetchAllSpurs( niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 spurFrequency[], float64 spurAmplitude[], float64 spurMargin[], float64 spurAbsoluteLimit[], int32 spurRangeIndex[], int32 arraySize, int32 \*actualArraySize ); 
@@ -2006,9 +1853,6 @@ Fetches all the spurs across all ranges.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # TXP Fetch
 
@@ -2042,9 +1886,6 @@ Returns the powers measured using the TXP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_TXPFetchPowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_TXPFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 power[], int32 arraySize, int32\* actualArraySize); 
@@ -2077,9 +1918,6 @@ Fetches the power trace used for the transmit power (TXP) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # AMPM Fetch
 
@@ -2112,9 +1950,6 @@ Fetches the mean linear gain, 1 dB compression point, and mean root mean square 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchError**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchError (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* gainErrorRange, float64\* phaseErrorRange, float64\* meanPhaseError); 
@@ -2145,9 +1980,6 @@ Fetches the gain error range, phase error range, and the mean phase error for th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchCurveFitCoefficients**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchCurveFitCoefficients (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 AMToAMCoefficients[], float32 AMToPMCoefficients[], int32 arraySize, int32\* actualArraySize); 
@@ -2179,9 +2011,6 @@ Fetches the coefficients of the polynomials that approximate the AM-to-AM and AM
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchCurveFitResidual**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchCurveFitResidual (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* AMToAMResidual, float64\* AMToPMResidual); 
@@ -2211,9 +2040,6 @@ Fetches the polynomial approximation residuals for the AM-to-AM and AM-to-PM res
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchAMToAMTrace**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchAMToAMTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 referencePowers[], float32 measuredAMToAM[], float32 curveFitAMToAM[], int32 arraySize, int32\* actualArraySize); 
@@ -2246,9 +2072,6 @@ Fetches the AM-to-AM trace where the **inputPowers** array forms the x-axis of t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchAMToPMTrace**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchAMToPMTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 referencePowers[], float32 measuredAMToPM[], float32 curveFitAMToPM[], int32 arraySize, int32\* actualArraySize); 
@@ -2281,9 +2104,6 @@ Fetches the AM-to-PM trace where the **inputPowers** array forms the x-axis of t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchProcessedReferenceWaveform**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedReferenceWaveform (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, NIComplexSingle processedReferenceWaveform[], int32 arraySize, int32\* actualArraySize); 
@@ -2316,9 +2136,6 @@ Fetches the segment of the reference waveform used to perform the AMPM measureme
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchProcessedReferenceWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2376,9 +2193,6 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2435,9 +2249,6 @@ Fetches the coefficients of the polynomials that approximate the AM-to-AM and AM
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchRelativePowerTrace**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchRelativePowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 relativePower[], int32 arraySize, int32\* actualArraySize); 
@@ -2470,9 +2281,6 @@ Fetches the power of the processed mean acquired waveform relative to the proces
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMFetchRelativePhaseTrace**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchRelativePhaseTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 relativePhase[], int32 arraySize, int32\* actualArraySize); 
@@ -2505,9 +2313,6 @@ Fetches the phase of the processed mean acquired waveform relative to the proces
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Dpd Fetch
 
@@ -2538,9 +2343,6 @@ Fetches the average gain, in dB, of the device under test (DUT) for the DPD meas
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDFetchNMSE**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchNMSE (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* averageGain); 
@@ -2569,9 +2371,6 @@ Fetches the normalized mean-squared DPD modeling error.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDFetchLookupTable**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchLookupTable (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 inputPowers[], NIComplexSingle complexGains[], int32 arraySize, int32\* actualArraySize); 
@@ -2603,9 +2402,6 @@ Fetches the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODE
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDFetchLookupTableSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchLookupTableSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 inputPowers[], float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2660,9 +2456,6 @@ Fetches the memory polynomial or generalized memory polynomial coefficients when
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDFetchDPDPolynomialSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchDPDPolynomialSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2718,9 +2511,6 @@ Fetches the segment of the reference waveform used to perform the DPD measuremen
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDFetchProcessedReferenceWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchProcessedReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2778,9 +2568,6 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2834,9 +2621,6 @@ Fetches the PAPR of the pre-distorted waveform before CFR is applied to it.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # IQ Fetch
 
@@ -2866,9 +2650,6 @@ Fetches the number of records that RFmx has acquired.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IQFetchData**
 int32 \_\_stdcall RFmxSpecAn\_IQFetchData (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 recordToFetch, int64 samplesToRead, float64\* t0, float64\* dt, NIComplexSingle data[], int32 arraySize, int32\* actualArraySize); 
@@ -2909,9 +2690,6 @@ This formula gives you the array size to be allocated to fetch the data. The add
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IQFetchDataSplit**
 int32 \_\_stdcall RFmxSpecAn\_IQFetchDataSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 recordToFetch, int64 samplesToRead, float64\* t0, float64\* dt, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2980,9 +2758,6 @@ Configures the source of measurement settings for applying DPD.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgApplyDPDLookupTableCorrectionType**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDLookupTableCorrectionType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 LUTCorrectionType); 
@@ -3016,9 +2791,6 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL) at
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgApplyDPDMemoryModelCorrectionType**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDMemoryModelCorrectionType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 memoryModelCorrectionType); 
@@ -3052,9 +2824,6 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL) at
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDApplyDigitalPredistortion**
 int32 \_\_stdcall RFmxSpecAn\_DPDApplyDigitalPredistortion (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0In, float64 dxIn, NIComplexSingle waveformIn[], int32 arraySizeIn, int32 idleDurationPresent, float64 measurementTimeout, float64\* x0Out, float64\* dxOut, NIComplexSingle waveformOut[], int32 arraySizeOut, int32\* actualArraySize, float64\* PAPR, float64\* powerOffset);
@@ -3119,9 +2888,6 @@ MeasurementSampleRate is determined as described in the following table.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDApplyDigitalPredistortionSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDApplyDigitalPredistortionSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0In, float64 dxIn, float32 waveformInI[], float32 waveformInQ[], int32 arraySizeIn, int32 idleDurationPresent, float64 measurementTimeout, float64\* x0Out, float64\* dxOut, float32 waveformOutI[], float32 waveformOutQ[], int32 arraySizeOut, int32\* actualArraySize, float64\* PAPR, float64\* powerOffset);
@@ -3209,9 +2975,6 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL) at
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgApplyDPDUserLookupTableSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserLookupTableSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 LUTInputPowers[], float32 I[], float32 Q[], int32 arraySize);
@@ -3258,9 +3021,6 @@ Configures the array of memory polynomial or generalized memory polynomial coeff
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomialSplit**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomialSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 I[], float32 Q[], int32 arraySize);
@@ -3314,9 +3074,6 @@ Fetches an array of peak powers of the lower and upper intermods.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMFetchSpectrum**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 spectrumIndex, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32 \*actualArraySize); 
@@ -3350,9 +3107,6 @@ Fetches the spectrum trace in IM measurement corresponding to the specified spec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMFetchInterceptPowerArray**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchInterceptPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 intermodOrder[], float64 worstCaseOutputInterceptPower[], float64 lowerOutputInterceptPower[], float64 upperOutputInterceptPower[], int32 arraySize, int32 \*actualArraySize);
@@ -3386,9 +3140,6 @@ Fetches the output intercept powers for the intermod.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMFetchFundamentalMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchFundamentalMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* lowerTonePower, float64\* upperTonePower);
@@ -3418,9 +3169,6 @@ Fetches the peak powers of the two fundamental tones.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMFetchIntermodMeasurement**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchIntermodMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* intermodOrder, float64\* lowerIntermodPower, float64\* upperIntermodPower);
@@ -3452,9 +3200,6 @@ Use "intermod<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_IMFetchInterceptPower**
 int32 \_\_stdcall RFmxSpecAn\_IMFetchInterceptPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* intermodOrder, float64\* worstCaseOutputInterceptPower, float64\* lowerOutputInterceptPower, float64\* upperOutputInterceptPower);
@@ -3487,9 +3232,6 @@ Use "intermod<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # NF Fetch
 
@@ -3524,9 +3266,6 @@ Fetches the DUT noise figure, noise temperature and gain results.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFFetchYFactors**
 int32 \_\_stdcall RFmxSpecAn\_NFFetchYFactors (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 measurementYFactor[], float64 calibrationYFactor[], int32 arraySize, int32 \*actualArraySize);
@@ -3558,9 +3297,6 @@ Returns the measurement Y-factor and calibration Y-factor values.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFFetchYFactorPowers**
 int32 \_\_stdcall RFmxSpecAn\_NFFetchYFactorPowers (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 hotPower[], float64 coldPower[], int32 arraySize, int32 \*actualArraySize);
@@ -3592,9 +3328,6 @@ Fetches the hot and cold powers measured when the Y-Factor based noise figure (N
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFFetchAnalyzerNoiseFigure**
 int32 \_\_stdcall RFmxSpecAn\_NFFetchAnalyzerNoiseFigure (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 analyzerNoiseFigure[], int32 arraySize, int32 \*actualArraySize);
@@ -3625,9 +3358,6 @@ Fetches the noise figure of the analyzer.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_NFFetchColdSourcePower**
 int32 \_\_stdcall RFmxSpecAn\_NFFetchColdSourcePower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 coldSourcePower[], int32 arraySize, int32 \*actualArraySize);
@@ -3658,9 +3388,6 @@ Fetches the power measured by the analyzer when the cold source based noise figu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # Phasenoise Fetch
 
@@ -3692,9 +3419,6 @@ Fetches the carrier measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseFetchSpotNoise**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseFetchSpotNoise (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 spotPhaseNoise[], int32 arraySize, int32\* actualArraySize);
@@ -3725,9 +3449,6 @@ Fetches the spot noise.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseFetchIntegratedNoise**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseFetchIntegratedNoise (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 integratedPhaseNoise[], float64 residualPMInRadian[], float64 residualPMInDegree[], float64 residualFM[], float64 jitter[], int32 arraySize, int32\* actualArraySize);
@@ -3762,9 +3483,6 @@ Fetches the integrated noise measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseFetchMeasuredLogPlotTrace**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseFetchMeasuredLogPlotTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 frequency[], float32 measuredPhaseNoise[], int32 arraySize, int32\* actualArraySize);
@@ -3796,9 +3514,6 @@ Fetches the log plot trace.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PhaseNoiseFetchSmoothedLogPlotTrace**
 int32 \_\_stdcall RFmxSpecAn\_PhaseNoiseFetchSmoothedLogPlotTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 frequency[], float32 smoothedPhaseNoise[], int32 arraySize, int32\* actualArraySize);
@@ -3830,9 +3545,6 @@ Fetches the smoothened log plot trace.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # PAVT Fetch
 
@@ -3867,9 +3579,6 @@ Use "segment<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTFetchPhaseAndAmplitudeArray**
 int32 \_\_stdcall RFmxSpecAn\_PAVTFetchPhaseAndAmplitudeArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRelativePhase[], float64 meanRelativeAmplitude[], float64 meanAbsolutePhase[], float64 meanAbsoluteAmplitude[], int32 arraySize, int32\* actualArraySize);
@@ -3903,9 +3612,6 @@ Fetches an array of mean values of phase and amplitude of the segments.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTFetchPhaseTrace**
 int32 \_\_stdcall RFmxSpecAn\_PAVTFetchPhaseTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 phase[], int32 arraySize, int32\* actualArraySize);
@@ -3939,9 +3645,6 @@ Fetches the phase trace for the measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_PAVTFetchAmplitudeTrace**
 int32 \_\_stdcall RFmxSpecAn\_PAVTFetchAmplitudeTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 amplitude[], int32 arraySize, int32\* actualArraySize);
@@ -3974,8 +3677,3 @@ Fetches the amplitude trace for the measurement.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

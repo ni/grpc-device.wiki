@@ -35,9 +35,6 @@ Configures the acquisition time, in seconds, for the AMPM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgMeasurementSampleRate**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgMeasurementSampleRate (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sampleRateMode, float64 sampleRate); 
@@ -71,9 +68,6 @@ Configures the acquisition sample rate, in samples per second (S/s), for the AMP
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgSynchronizationMethod**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgSynchronizationMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 synchronizationMethod); 
@@ -106,9 +100,6 @@ Configures the synchronization method used to synchronize the reference waveform
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgDUTAverageInputPower**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgDUTAverageInputPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 DUTAverageInputPower); 
@@ -134,9 +125,6 @@ Configures the average power, in dBm, of the signal at the device under test (DU
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgReferenceWaveform**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgReferenceWaveform (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0, float64 dx, NIComplexSingle referenceWaveform[], int32 arraySize, int32 idleDurationPresent, int32 signalType); 
@@ -181,9 +169,6 @@ Configures the reference waveform and its properties for the AMPM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgReferenceWaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0, float64 dx, float32 I[], float32 Q[], int32 arraySize, int32 idleDurationPresent, int32 signalType);
@@ -253,9 +238,6 @@ Configures reference power used for AM to AM and AM to PM traces.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgAMToAMCurveFit**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgAMToAMCurveFit (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 AMToAMCurveFitOrder, int32 AMToAMCurveFitType); 
@@ -290,9 +272,6 @@ Configures the degree of the polynomial and the cost-function for approximating 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgAMToPMCurveFit**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgAMToPMCurveFit (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 AMToPMCurveFitOrder, int32 AMToPMCurveFitType); 
@@ -327,9 +306,6 @@ Configures the degree of the polynomial and the cost-function, for approximating
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgThreshold**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgThreshold (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 thresholdEnabled, float64 thresholdLevel, int32 thresholdType); 
@@ -371,9 +347,6 @@ Configures the threshold level for the samples that need to be considered for th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount); 
@@ -407,9 +380,6 @@ Configures averaging for the AMPM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxSpecAn\_AMPMCfgCompressionPoints**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgCompressionPoints( niRFmxInstrHandle instrumentHandle, char selectorString[], int32 compressionPointEnabled, float64 compressionLevel[], int32 arraySize ); 
@@ -436,8 +406,3 @@ Configures the threshold level for the samples that need to be considered for th
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-
