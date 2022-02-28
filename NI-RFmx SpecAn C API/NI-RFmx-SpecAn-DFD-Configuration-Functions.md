@@ -4,7 +4,6 @@
   - [**RFmxSpecAn\_DPDCfgSynchronizationMethod**](#RFmxSpecAn_DPDCfgSynchronizationMethod)
   - [**RFmxSpecAn\_DPDCfgDUTAverageInputPower**](#RFmxSpecAn_DPDCfgDUTAverageInputPower)
   - [**RFmxSpecAn\_DPDCfgReferenceWaveform**](#RFmxSpecAn_DPDCfgReferenceWaveform)
-  - [**RFmxSpecAn\_DPDCfgReferenceWaveformSplit**](#RFmxSpecAn_DPDCfgReferenceWaveformSplit)
   - [**RFmxSpecAn\_DPDCfgDPDModel**](#RFmxSpecAn_DPDCfgDPDModel)
   - [**RFmxSpecAn\_DPDCfgLookupTableStepSize**](#RFmxSpecAn_DPDCfgLookupTableStepSize)
   - [**RFmxSpecAn\_DPDCfgLookupTableAMToAMCurveFit**](#RFmxSpecAn_DPDCfgLookupTableAMToAMCurveFit)
@@ -15,10 +14,8 @@
   - [**RFmxSpecAn\_DPDCfgGeneralizedMemoryPolynomialCrossTerms**](#RFmxSpecAn_DPDCfgGeneralizedMemoryPolynomialCrossTerms)
   - [**RFmxSpecAn\_DPDCfgIterativeDPDEnabled**](#RFmxSpecAn_DPDCfgIterativeDPDEnabled)
   - [**RFmxSpecAn\_DPDCfgPreviousDPDPolynomial**](#RFmxSpecAn_DPDCfgPreviousDPDPolynomial)
-  - [**RFmxSpecAn\_DPDCfgPreviousDPDPolynomialSplit**](#RFmxSpecAn_DPDCfgPreviousDPDPolynomialSplit)
   - [**RFmxSpecAn\_DPDCfgAveraging**](#RFmxSpecAn_DPDCfgAveraging)
   - [**RFmxSpecAn\_DPDApplyPreDPDSignalConditioning**](#RFmxSpecAn_DPDApplyPreDPDSignalConditioning)
-  - [**RFmxSpecAn\_DPDApplyPreDPDSignalConditioningSplit**](#RFmxSpecAn_DPDApplyPreDPDSignalConditioningSplit)
 # **RFmxSpecAn\_DPDCfgMeasurementInterval**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgMeasurementInterval (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurementInterval); 
 ## **Purpose**
@@ -177,43 +174,6 @@ Configures the complex baseband equivalent of the RF signal applied at the input
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-# **RFmxSpecAn\_DPDCfgReferenceWaveformSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDCfgReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0, float64 dx, float32 I[], float32 Q[], int32 arraySize, int32 idleDurationPresent, int32 signalType);
-## **Purpose**
-Configures the complex baseband equivalent of the RF signal applied at the input port of the DUT when performing the DPD measurement.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
-|x0|float64|Specifies the start time, in seconds.|
-|dx|float64|Specifies the sample duration, in seconds.|
-|I|float32[]|Specifies the real part of complex baseband samples, in volts.|
-|Q|float32[]|Specifies the imaginary part of complex baseband samples, in volts.|
-|arraySize|int32|Specifies the size of I and Q array. |
-|idleDurationPresent|int32|Specifies whether the reference waveform contains an idle duration.|
-
-|RFMXSPECAN\_VAL\_DPD\_REFERENCE\_WAVEFORM\_IDLE\_DURATION\_PRESENT\_FALSE (0)|The reference waveform does not contain an idle duration.|
-| :- | :- |
-|RFMXSPECAN\_VAL\_DPD\_REFERENCE\_WAVEFORM\_IDLE\_DURATION\_PRESENT\_TRUE (1)|The reference waveform contains an idle duration.|
-
-||||
-| :- | :- | :- |
-|signalType|int32|Specifies whether the reference waveform is a modulated signal or tones.|
-
-|RFMXSPECAN\_VAL\_DPD\_SIGNAL\_TYPE\_MODULATED (0)|The reference waveform is a cellular or connectivity standard signal. |
-| :- | :- |
-|RFMXSPECAN\_VAL\_DPD\_SIGNAL\_TYPE\_TONES (1)|The reference waveform is a continuous signal of one or more tones.|
-
-||||
-| :- | :- | :- |
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDCfgDPDModel**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgDPDModel (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 DPDModel); 
@@ -528,25 +488,6 @@ Configures the previous DPD polynomial when you set the RFMXSPECAN_ATTR_DPD_MODE
 |Negative Values|Errors|
 
 
-# **RFmxSpecAn\_DPDCfgPreviousDPDPolynomialSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDCfgPreviousDPDPolynomialSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 I[], float32 Q[], int32 arraySize);
-## **Purpose**
-Configures the previous DPD polynomial when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL. Set the Iterative DPD Enabled attribute to **true**, to apply the previous DPD polynomial on the reference waveform, which is used to compute the value of the DPD polynomial for the current iteration.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
-|I|float32[]|Specifies the real part of an array of values for the previous DPD polynomial.|
-|Q|float32[]|Specifies the imaginary part of an array of values for the previous DPD polynomial.|
-|arraySize|int32|Specifies the size of I and Q array.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxSpecAn\_DPDCfgAveraging**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgAveraging (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 averagingEnabled, int32 averagingCount); 
 ## **Purpose**
@@ -605,44 +546,6 @@ Applies crest factor reduction on the input waveform.
 | :- | :- | :- |
 |waveformOut|NIComplexSingle[]|Returns the complex baseband samples, in volts.|
 |arraySizeOut|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|x0Out|float64\*|Returns the start time, in seconds.|
-|dxOut|float64\*|Returns the sample duration, in seconds.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-|PAPR|float64\*|Returns the peak-to-average power ratio of the waveform obtained after applying pre-DPD signal conditioning on the input waveform. This value is expressed in dB. |
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
-# **RFmxSpecAn\_DPDApplyPreDPDSignalConditioningSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDApplyPreDPDSignalConditioningSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0In, float64 dxIn, float32 waveformInI[], float32 waveformInQ[], int32 arraySizeIn, int32 idleDurationPresent, float64\* x0Out, float64\* dxOut, float32 waveformOutI[], float32 waveformOutQ[], int32 arraySizeOut, int32\* actualArraySize, float64\* PAPR);
-## **Purpose**
-Applies crest factor reduction on the input waveform.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
-|x0In|float64|Specifies the start time, in seconds.|
-|dxIn|float64|Specifies the sample duration, in seconds.|
-|waveformInI|float32[]|Specifies the real part of complex baseband samples, in volts.|
-|waveformInQ|float32[]|Specifies the imaginary part of complex baseband samples, in volts.|
-|arraySizeIn|int32|Specifies the size ofWaveformInI and WaveformInQ array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|idleDurationPresent|int32|Specifies whether the waveform contains an idle duration.|
-
-|RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_IDLE\_DURATION\_PRESENT\_FALSE (0)|The waveform does not contain an idle duration.|
-| :- | :- |
-|RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_IDLE\_DURATION\_PRESENT\_TRUE (1)|The waveform contains an idle duration.|
-
-||||
-| :- | :- | :- |
-|waveformOutI|float32[]|Returns the real part of complex baseband samples, in volts.|
-|waveformOutQ|float32[]|Returns the imaginary part of complex baseband samples, in volts.|
-|arraySizeOut|int32|Specifies the size of WaveformOutI and WaveformOutQ array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
 |*Output*|||
 |Name|Type|Description|
 |x0Out|float64\*|Returns the start time, in seconds.|

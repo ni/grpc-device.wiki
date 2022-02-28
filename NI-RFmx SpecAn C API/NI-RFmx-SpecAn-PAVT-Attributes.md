@@ -41,8 +41,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_PAVT\_MEASUREMENT\_LOCATION\_TYPE\_TRIGGER (1)|The measurement is performed across segments obtained in multiple records, where each record is obtained when a trigger is received. The number of segments is equal to the number of triggers (records). |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_PAVT\_MEASUREMENT\_BANDWIDTH**
 
@@ -65,8 +63,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_PAVT\_MEASUREMENT\_INTERVAL\_MODE\_VARIABLE (1)|The time offset from the start of segment and the duration over which the measurement is performed is configured separately for each segment and is given by the RFMXSPECAN\_ATTR\_PAVT\_SEGMENT\_MEASUREMENT\_OFFSET attribute and the RFMXSPECAN\_ATTR\_PAVT\_SEGMENT\_MEASUREMENT\_LENGTH attribute respectively. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_PAVT\_NUMBER\_OF\_SEGMENTS**
 
@@ -90,8 +86,6 @@
 |RFMXSPECAN\_VAL\_PAVT\_SEGMENT\_TYPE\_AMPLITUDE (1)|Amplitude is measured in this segment. |
 |RFMXSPECAN\_VAL\_PAVT\_SEGMENT\_TYPE\_FREQUENCY\_ERROR\_MEASUREMENT (2)|Frequency error is measured in this segment. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_PAVT\_SEGMENT\_START\_TIME**
 
@@ -146,8 +140,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_PAVT\_PHASE\_UNWRAP\_ENABLED\_TRUE (1)|Phase measurement results are unwrapped. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_PAVT\_FREQUENCY\_OFFSET\_CORRECTION\_ENABLED**
 
@@ -162,8 +154,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_PAVT\_FREQUENCY\_OFFSET\_CORRECTION\_ENABLED\_TRUE (1)|Enables the frequency offset correction. The measurement computes and corrects any frequency offset between the reference and the acquired waveforms. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_PAVT\_FREQUENCY\_TRACKING\_ENABLED**
 
@@ -178,8 +168,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_PAVT\_FREQUENCY\_TRACKING\_ENABLED\_TRUE (1)|Enables the drift correction. The measurement corrects and reports the frequency offset per segment. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_PAVT\_ALL\_TRACES\_ENABLED**
 
@@ -230,4 +218,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the mean frequency error of the segment. This value is expressed in Hz<br><br>Use 'segment(n)' as the selector string to read this result.<br><br>Get Function: RFmxSpecAn\_PAVTGetResultsFrequencyErrorMean|
-

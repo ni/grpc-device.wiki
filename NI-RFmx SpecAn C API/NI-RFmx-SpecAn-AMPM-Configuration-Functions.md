@@ -4,7 +4,6 @@
   - [**RFmxSpecAn\_AMPMCfgSynchronizationMethod**](#RFmxSpecAn_AMPMCfgSynchronizationMethod)
   - [**RFmxSpecAn\_AMPMCfgDUTAverageInputPower**](#RFmxSpecAn_AMPMCfgDUTAverageInputPower)
   - [**RFmxSpecAn\_AMPMCfgReferenceWaveform**](#RFmxSpecAn_AMPMCfgReferenceWaveform)
-  - [**RFmxSpecAn\_AMPMCfgReferenceWaveformSplit**](#RFmxSpecAn_AMPMCfgReferenceWaveformSplit)
   - [**RFmxSpecAn\_AMPMCfgReferencePowerType**](#RFmxSpecAn_AMPMCfgReferencePowerType)
   - [**RFmxSpecAn\_AMPMCfgAMToAMCurveFit**](#RFmxSpecAn_AMPMCfgAMToAMCurveFit)
   - [**RFmxSpecAn\_AMPMCfgAMToPMCurveFit**](#RFmxSpecAn_AMPMCfgAMToPMCurveFit)
@@ -169,43 +168,6 @@ Configures the reference waveform and its properties for the AMPM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-# **RFmxSpecAn\_AMPMCfgReferenceWaveformSplit**
-int32 \_\_stdcall RFmxSpecAn\_AMPMCfgReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0, float64 dx, float32 I[], float32 Q[], int32 arraySize, int32 idleDurationPresent, int32 signalType);
-## **Purpose**
-Configures the reference waveform and its attributes for the AMPM measurement.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
-|x0|float64|Specifies the start time, in seconds.|
-|dx|float64|Specifies the sample duration, in seconds.|
-|I|float32[]|Specifies the real part of complex baseband samples, in volts.|
-|Q|float32[]|Specifies the imaginary part of complex baseband samples, in volts.|
-|arraySize|int32|Specifies the size of I and Q array. |
-|idleDurationPresent|int32|Specifies whether the reference waveform contains an idle duration. |
-
-|RFMXSPECAN\_VAL\_AMPM\_REFERENCE\_WAVEFORM\_IDLE\_DURATION\_PRESENT\_FALSE (0)|The reference waveform does not contain an idle duration. |
-| :- | :- |
-|RFMXSPECAN\_VAL\_AMPM\_REFERENCE\_WAVEFORM\_IDLE\_DURATION\_PRESENT\_TRUE (1)|The reference waveform contains an idle duration. |
-
-||||
-| :- | :- | :- |
-|signalType|int32|Specifies whether the reference waveform is a modulated signal or tones. |
-
-|RFMXSPECAN\_VAL\_AMPM\_SIGNAL\_TYPE\_MODULATED (0)|The reference waveform is a cellular or connectivity standard signal. |
-| :- | :- |
-|RFMXSPECAN\_VAL\_AMPM\_SIGNAL\_TYPE\_TONES (1)|The reference waveform is a continuous signal of one or more tones. |
-
-||||
-| :- | :- | :- |
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMCfgReferencePowerType**
 int32 \_\_stdcall RFmxSpecAn\_AMPMCfgReferencePowerType" (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 referencePowerType); 

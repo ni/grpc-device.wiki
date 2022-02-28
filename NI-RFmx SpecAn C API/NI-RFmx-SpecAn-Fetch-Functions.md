@@ -73,9 +73,7 @@
     - [**RFmxSpecAn\_AMPMFetchAMToAMTrace**](#RFmxSpecAn_AMPMFetchAMToAMTrace)
     - [**RFmxSpecAn\_AMPMFetchAMToPMTrace**](#RFmxSpecAn_AMPMFetchAMToPMTrace)
     - [**RFmxSpecAn\_AMPMFetchProcessedReferenceWaveform**](#RFmxSpecAn_AMPMFetchProcessedReferenceWaveform)
-    - [**RFmxSpecAn\_AMPMFetchProcessedReferenceWaveformSplit**](#RFmxSpecAn_AMPMFetchProcessedReferenceWaveformSplit)
     - [**RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveform**](#RFmxSpecAn_AMPMFetchProcessedMeanAcquiredWaveform)
-    - [**RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveformSplit**](#RFmxSpecAn_AMPMFetchProcessedMeanAcquiredWaveformSplit)
     - [**RFmxSpecAn\_AMPMFetchCompressionPoints**](#RFmxSpecAn_AMPMFetchCompressionPoints)
     - [**RFmxSpecAn\_AMPMFetchRelativePowerTrace**](#RFmxSpecAn_AMPMFetchRelativePowerTrace)
     - [**RFmxSpecAn\_AMPMFetchRelativePhaseTrace**](#RFmxSpecAn_AMPMFetchRelativePhaseTrace)
@@ -83,29 +81,21 @@
     - [**RFmxSpecAn\_DPDFetchAverageGain**](#RFmxSpecAn_DPDFetchAverageGain)
     - [**RFmxSpecAn\_DPDFetchNMSE**](#RFmxSpecAn_DPDFetchNMSE)
     - [**RFmxSpecAn\_DPDFetchLookupTable**](#RFmxSpecAn_DPDFetchLookupTable)
-    - [**RFmxSpecAn\_DPDFetchLookupTableSplit**](#RFmxSpecAn_DPDFetchLookupTableSplit)
     - [**RFmxSpecAn\_DPDFetchDPDPolynomial**](#RFmxSpecAn_DPDFetchDPDPolynomial)
-    - [**RFmxSpecAn\_DPDFetchDPDPolynomialSplit**](#RFmxSpecAn_DPDFetchDPDPolynomialSplit)
     - [**RFmxSpecAn\_DPDFetchProcessedReferenceWaveform**](#RFmxSpecAn_DPDFetchProcessedReferenceWaveform)
-    - [**RFmxSpecAn\_DPDFetchProcessedReferenceWaveformSplit**](#RFmxSpecAn_DPDFetchProcessedReferenceWaveformSplit)
     - [**RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveform**](#RFmxSpecAn_DPDFetchProcessedMeanAcquiredWaveform)
-    - [**RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveformSplit**](#RFmxSpecAn_DPDFetchProcessedMeanAcquiredWaveformSplit)
     - [**RFmxSpecAn\_DPDFetchApplyDPDPreCFRPAPR**](#RFmxSpecAn_DPDFetchApplyDPDPreCFRPAPR)
   - [**IQ**](#iq-fetch)
     - [**RFmxSpecAn\_IQGetRecordsDone**](#RFmxSpecAn_IQGetRecordsDone)
     - [**RFmxSpecAn\_IQFetchData**](#RFmxSpecAn_IQFetchData)
-    - [**RFmxSpecAn\_IQFetchDataSplit**](#RFmxSpecAn_IQFetchDataSplit)
   - [**Apply Dpd**](#apply-dpd)
     - [**RFmxSpecAn\_DPDCfgApplyDPDConfigurationInput**](#RFmxSpecAn_DPDCfgApplyDPDConfigurationInput)
     - [**RFmxSpecAn\_DPDCfgApplyDPDLookupTableCorrectionType**](#RFmxSpecAn_DPDCfgApplyDPDLookupTableCorrectionType)
     - [**RFmxSpecAn\_DPDCfgApplyDPDMemoryModelCorrectionType**](#RFmxSpecAn_DPDCfgApplyDPDMemoryModelCorrectionType)
     - [**RFmxSpecAn\_DPDApplyDigitalPredistortion**](#RFmxSpecAn_DPDApplyDigitalPredistortion)
-    - [**RFmxSpecAn\_DPDApplyDigitalPredistortionSplit**](#RFmxSpecAn_DPDApplyDigitalPredistortionSplit)
     - [**User Dpd**](#user-dpd)
       - [**RFmxSpecAn\_DPDCfgApplyDPDUserLookupTable**](#RFmxSpecAn_DPDCfgApplyDPDUserLookupTable)
-      - [**RFmxSpecAn\_DPDCfgApplyDPDUserLookupTableSplit**](#RFmxSpecAn_DPDCfgApplyDPDUserLookupTableSplit)
       - [**RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomial**](#RFmxSpecAn_DPDCfgApplyDPDUserDPDPolynomial)
-      - [**RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomialSplit**](#RFmxSpecAn_DPDCfgApplyDPDUserDPDPolynomialSplit)
   - [**IM**](#im-fetch)
     - [**RFmxSpecAn\_IMFetchIntermodMeasurementArray**](#RFmxSpecAn_IMFetchIntermodMeasurementArray)
     - [**RFmxSpecAn\_IMFetchSpectrum**](#RFmxSpecAn_IMFetchSpectrum)
@@ -2137,31 +2127,6 @@ Fetches the segment of the reference waveform used to perform the AMPM measureme
 |Negative Values|Errors|
 
 
-# **RFmxSpecAn\_AMPMFetchProcessedReferenceWaveformSplit**
-int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the segment of the reference waveform used to perform the AMPM measurement.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|x0|float64\*|Returns the start time, in seconds.|
-|dx|float64\*|Returns the sample duration, in seconds.|
-|I|float32[]|Returns the real part of complex baseband samples, in volts.|
-|Q|float32[]|Returns the imaginary part of complex baseband samples, in volts.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveform**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveform (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, NIComplexSingle processedMeanAcquiredWaveform[], int32 arraySize, int32\* actualArraySize); 
 ## **Purpose**
@@ -2193,31 +2158,6 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-# **RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveformSplit**
-int32 \_\_stdcall RFmxSpecAn\_AMPMFetchProcessedMeanAcquiredWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the averaged acquired waveform, corrected for frequency, phase and DC offsets, used to perform the AMPM measurement.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|x0|float64\*|Returns the start time, in seconds.|
-|dx|float64\*|Returns the sample duration, in seconds.|
-|I|float32[]|Returns the real part of complex baseband samples, in volts.|
-|Q|float32[]|Returns the imaginary part of complex baseband samples, in volts.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AMPMFetchCompressionPoints**
 int32 \_\_stdcall RFmxSpecAn\_AMPMFetchCompressionPoints( niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 inputCompressionPoint[], float64 outputCompressionPoint[], int32 arraySize, int32\* actualArraySize ); 
@@ -2403,30 +2343,6 @@ Fetches the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODE
 |Negative Values|Errors|
 
 
-# **RFmxSpecAn\_DPDFetchLookupTableSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDFetchLookupTableSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 inputPowers[], float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the predistortion lookup table when RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|inputPowers|float32[]|Returns the lookup table power levels, in dBm. |
-|I|float32[]|Returns the real part of the lookup table complex gain values, in dB, for magnitude and phase predistortion. |
-|Q|float32[]|Returns the imaginary part of the lookup table complex gain values, in dB, for magnitude and phase predistortion. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxSpecAn\_DPDFetchDPDPolynomial**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchDPDPolynomial (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle DPDPolynomial[], int32 arraySize, int32\* actualArraySize); 
 ## **Purpose**
@@ -2456,29 +2372,6 @@ Fetches the memory polynomial or generalized memory polynomial coefficients when
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-# **RFmxSpecAn\_DPDFetchDPDPolynomialSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDFetchDPDPolynomialSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Specifies an array of the real part of complex-valued time domain data. This array corresponds to the in-phase (I) data.|
-|Q|float32[]|Specifies an array of the imaginary part of complex-valued time domain data. This array corresponds to the quadrature-phase (Q) data.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDFetchProcessedReferenceWaveform**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchProcessedReferenceWaveform (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, NIComplexSingle processedReferenceWaveform[], int32 arraySize, int32\* actualArraySize); 
@@ -2512,31 +2405,6 @@ Fetches the segment of the reference waveform used to perform the DPD measuremen
 |Negative Values|Errors|
 
 
-# **RFmxSpecAn\_DPDFetchProcessedReferenceWaveformSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDFetchProcessedReferenceWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the segment of the reference waveform used to perform the DPD measurement.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|x0|float64\*|Returns the start time, in seconds.|
-|dx|float64\*|Returns the sample duration, in seconds.|
-|I|float32[]|Returns the real part of complex baseband samples, in volts.|
-|Q|float32[]|Returns the imaginary part of complex baseband samples, in volts.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveform**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveform (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, NIComplexSingle processedMeanAcquiredWaveform[], int32 arraySize, int32\* actualArraySize); 
 ## **Purpose**
@@ -2568,31 +2436,6 @@ Fetches the averaged acquired waveform, corrected for frequency, phase and DC of
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-# **RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveformSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDFetchProcessedMeanAcquiredWaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the averaged acquired waveform, corrected for frequency, phase and DC offsets, used to perform the DPD measurement. 
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|x0|float64\*|Returns the start time, in seconds.|
-|dx|float64\*|Returns the sample duration, in seconds.|
-|I|float32[]|Returns the real part of complex baseband samples, in volts.|
-|Q|float32[]|Returns the imaginary part of complex baseband samples, in volts.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # **RFmxSpecAn\_DPDFetchApplyDPDPreCFRPAPR**
 int32 \_\_stdcall RFmxSpecAn\_DPDFetchApplyDPDPreCFRPAPR(niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* preCFRPAPR); 
@@ -2690,40 +2533,6 @@ This formula gives you the array size to be allocated to fetch the data. The add
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-# **RFmxSpecAn\_IQFetchDataSplit**
-int32 \_\_stdcall RFmxSpecAn\_IQFetchDataSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 recordToFetch, int64 samplesToRead, float64\* t0, float64\* dt, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches I and Q data from a single record in an acquisition.
-
-
-Use the following formula to calculate the array size to be allocated to the data array: 
-
-*arraySize* = *ceil(Sample Rate (S/s)* \* *Acquisition Time (s))* + 10 
-
-This formula gives you the array size to be allocated to fetch the data. The additional 10 samples given in the formula is to provide sufficient buffer to handle coercions in the hardware. Always use the returned actualArraySize parameter to know the exact number of samples in the data array.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString )function to build the selector string).|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|recordToFetch|int32|Specifies the record to retrieve. Record numbers are zero-based.|
-|samplesToRead|int64|Specifies the number of samples to fetch. A value of -1 specifies that RFmx fetches all samples.|
-|arraySize|int32|Specifies the size of I and Q array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|t0|float64\*|Returns the start time of the first sample. The timestamp corresponds to the difference, in seconds, between the first sample returned and the Reference Trigger location. |
-|dt|float64\*|Returns the time interval between data points in the acquired signal. The I/Q data sample rate is the reciprocal of this value.|
-|I|float32[]|Returns the real part of complex-value time domain data array.|
-|Q|float32[]|Returns the imaginary part of complex-value time domain data array.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # Apply Dpd
 
@@ -2889,64 +2698,6 @@ MeasurementSampleRate is determined as described in the following table.
 |Negative Values|Errors|
 
 
-# **RFmxSpecAn\_DPDApplyDigitalPredistortionSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDApplyDigitalPredistortionSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 x0In, float64 dxIn, float32 waveformInI[], float32 waveformInQ[], int32 arraySizeIn, int32 idleDurationPresent, float64 measurementTimeout, float64\* x0Out, float64\* dxOut, float32 waveformOutI[], float32 waveformOutQ[], int32 arraySizeOut, int32\* actualArraySize, float64\* PAPR, float64\* powerOffset);
-## **Purpose**
-Scales the input waveform to the DUT average input power and then predistorts the waveform using the DPD polynomial or the lookup table. To scale the waveform correctly, specify whether the idle duration is present in the waveform.
-
-The maximum size of **waveformOut** array is given by the following equation:
-
-maxOutputSize = MeasurementSampleRate \* dxIn \* arraySizeIn
-
-where
-
-dxIn is the sample duration of the input waveform, in seconds
-
-arraySizeIn is size of the **waveformIn** array
-
-MeasurementSampleRate is determined as described in the following table.
-
-|**Value**|**Condition**|
-| :- | :- |
-|1/sample duration of the reference waveform. **Note:** Reference waveform is the waveform used to compute DPD factors.|When you set the RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT attribute to RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT\_MEASUREMENT and set the RFMXSPECAN\_ATTR\_DPD\_MEASUREMENT\_SAMPLE\_RATE\_MODE attribute to RFMXSPECAN\_VAL\_DPD\_MEASUREMENT\_SAMPLE\_RATE\_MODE\_REFERENCE\_WAVEFORM |
-|RFMXSPECAN\_ATTR\_DPD\_MEASUREMENT\_SAMPLE\_RATE|When you set the RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT attribute to RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT\_MEASUREMENT and set the RFMXSPECAN\_ATTR\_DPD\_MEASUREMENT\_SAMPLE\_RATE\_MODE attribute to RFMXSPECAN\_VAL\_DPD\_MEASUREMENT\_SAMPLE\_RATE\_MODE\_USER |
-|RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_USER\_MEASUREMENT\_SAMPLE\_RATE|When you set the RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT attribute to RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT\_USER |
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
-|x0In|float64|Specifies the start time, in seconds.|
-|dxIn|float64|Specifies the sample duration, in seconds.|
-|waveformInI|float32[]|Specifies the real part of complex baseband samples, in volts.|
-|waveformInQ|float32[]|Specifies the imaginary part of complex baseband samples, in volts.|
-|arraySizeIn|int32|Specifies the size of WaveformInI and WaveformInQ array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|idleDurationPresent|int32|Specifies whether the waveform contains an idle duration.|
-
-|RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_IDLE\_DURATION\_PRESENT\_FALSE (0)|The waveform does not contain an idle duration.|
-| :- | :- |
-|RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_IDLE\_DURATION\_PRESENT\_TRUE (1)|The waveform contains an idle duration.|
-
-||||
-| :- | :- | :- |
-|measurementTimeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete. |
-|waveformOutI|float32[]|Returns the real part of complex baseband samples, in volts.|
-|waveformOutQ|float32[]|Returns the imaginary part of complex baseband samples, in volts.|
-|arraySizeOut|int32|Specifies the size of WaveformOutI and WaveformOutQ array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|x0Out|float64\*|Returns the start time, in seconds.|
-|dxOut|float64\*|Returns the sample duration, in seconds.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-|PAPR|float64\*|Returns the peak-to-average power ratio of the waveform obtained after applying digital predistortion. This value is expressed in dB.|
-|powerOffset|float64\*|Returns the change in the average power in the waveform due to applying digital predistion. This value is expressed in dB.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # User Dpd
 
 # **RFmxSpecAn\_DPDCfgApplyDPDUserLookupTable**
@@ -2976,26 +2727,6 @@ Configures the predistortion type when you set the RFMXSPECAN_ATTR_DPD_MODEL) at
 |Negative Values|Errors|
 
 
-# **RFmxSpecAn\_DPDCfgApplyDPDUserLookupTableSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserLookupTableSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 LUTInputPowers[], float32 I[], float32 Q[], int32 arraySize);
-## **Purpose**
-Configures the predistortion lookup table when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_LOOKUP\_TABLE.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
-|LUTInputPowers|float32[]|Specifies the array of lookup table power levels, in dBm. |
-|I|float32[]|Specifies the real part of the array of lookup table complex gain values for magnitude and phase predistortion. |
-|Q|float32[]|Specifies the imaginary part of the array of lookup table complex gain values for magnitude and phase predistortion. |
-|arraySize|int32|Specifies the size of I and Q array.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomial**
 int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomial (niRFmxInstrHandle instrumentHandle, char selectorString[], NIComplexSingle DPDPolynomial[], int32 arraySize); 
 ## **Purpose**
@@ -3021,25 +2752,6 @@ Configures the array of memory polynomial or generalized memory polynomial coeff
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-# **RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomialSplit**
-int32 \_\_stdcall RFmxSpecAn\_DPDCfgApplyDPDUserDPDPolynomialSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float32 I[], float32 Q[], int32 arraySize);
-## **Purpose**
-Configures the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN_ATTR_DPD_MODEL) attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>""<br>"signal::sig1"<br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
-|I|float32[]|Specifies the real part of the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN\_ATTR\_DPD\_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL. |
-|Q|float32[]|Specifies the imaginary part of the array of memory polynomial or generalized memory polynomial coefficients when you set the RFMXSPECAN\_ATTR\_DPD\_MODEL attribute to RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL or RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL. |
-|arraySize|int32|Specifies the size of I and Q array.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # IM Fetch
 

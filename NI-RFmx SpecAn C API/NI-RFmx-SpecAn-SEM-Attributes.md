@@ -122,8 +122,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_ENABLED\_TRUE (1)|The carrier power is considered as part of the total carrier power. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_CARRIER\_FREQUENCY**
 
@@ -164,8 +162,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_CARRIER\_RBW\_AUTO\_TRUE (1)|The measurement computes the RBW. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_CARRIER\_RBW\_FILTER\_BANDWIDTH**
 
@@ -189,8 +185,6 @@
 |RFMXSPECAN\_VAL\_SEM\_CARRIER\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|The RBW filter has a Gaussian response. |
 |RFMXSPECAN\_VAL\_SEM\_CARRIER\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_CARRIER\_RBW\_FILTER\_BANDWIDTH\_DEFINITION**
 
@@ -205,8 +199,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_CARRIER\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_BIN\_WIDTH (2)|Defines the RBW in terms of the spectrum bin width computed using an FFT when you set the RFMXSPECAN\_ATTR\_SEM\_CARRIER\_RBW\_FILTER\_TYPE attribute to FFT Based. |
 
-|||
-| :- | :- |
 
 # SEM Carrier RRC Filter
 
@@ -223,8 +215,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_RRC\_FILTER\_ENABLED\_TRUE (1)|The measurement applies the RRC filter on the acquired carrier channel before measuring the carrier channel power. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_CARRIER\_RRC\_FILTER\_ALPHA**
 
@@ -257,8 +247,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_OFFSET\_ENABLED\_TRUE (1)|Enables the offset segment for the SEM measurement. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_OFFSET\_START\_FREQUENCY**
 
@@ -290,8 +278,6 @@
 |RFMXSPECAN\_VAL\_SEM\_OFFSET\_SIDEBAND\_POSITIVE (1)|Configures an upper offset segment to the right of the rightmost carrier. |
 |RFMXSPECAN\_VAL\_SEM\_OFFSET\_SIDEBAND\_BOTH (2)|Configures both negative and positive offset segments. |
 
-|||
-| :- | :- |
 
 # SEM Offset RBW Filter
 
@@ -308,8 +294,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_RBW\_AUTO\_TRUE (1)|The measurement computes the RBW. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_OFFSET\_RBW\_FILTER\_BANDWIDTH**
 
@@ -333,8 +317,6 @@
 |RFMXSPECAN\_VAL\_SEM\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|The RBW filter has a Gaussian response. |
 |RFMXSPECAN\_VAL\_SEM\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_OFFSET\_RBW\_FILTER\_BANDWIDTH\_DEFINITION**
 
@@ -349,8 +331,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_OFFSET\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_BIN\_WIDTH (2)|Defines the RBW in terms of the spectrum bin width computed using FFT when you set the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_RBW\_FILTER\_TYPE attribute to FFT Based. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_OFFSET\_BANDWIDTH\_INTEGRAL**
 
@@ -383,8 +363,6 @@
 |RFMXSPECAN\_VAL\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK\_ABSOLUTE (2)|The measurement fails if the power in the segment exceeds the absolute mask. |
 |RFMXSPECAN\_VAL\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK\_RELATIVE (3)|The measurement fails if the power in the segment exceeds the relative mask. |
 
-|||
-| :- | :- |
 
 # SEM Offset Absolute Limit
 
@@ -401,8 +379,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_OFFSET\_ABSOLUTE\_LIMIT\_MODE\_COUPLE (1)|The two ends of the line are coupled to the value of the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_ABSOLUTE\_LIMIT\_START attribute. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_OFFSET\_ABSOLUTE\_LIMIT\_START**
 
@@ -435,8 +411,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_OFFSET\_RELATIVE\_LIMIT\_MODE\_COUPLE (1)|The two ends of the line are coupled to the value of the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_RELATIVE\_LIMIT\_START attribute. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_OFFSET\_RELATIVE\_LIMIT\_START**
 
@@ -469,8 +443,6 @@
 |RFMXSPECAN\_VAL\_SEM\_CARRIER\_EDGE\_TO\_MEASUREMENT\_BANDWIDTH\_CENTER (2)|The start frequency and stop frequency are defined from the nearest edge of the closest carrier channel bandwidth to the center of the nearest offset segment measurement bandwidth. |
 |RFMXSPECAN\_VAL\_SEM\_CARRIER\_EDGE\_TO\_MEASUREMENT\_BANDWIDTH\_EDGE (3)|The start frequency and stop frequency are defined from the nearest edge of the closest carrier channel bandwidth to the edge of the nearest offset segment measurement bandwidth. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_POWER\_UNITS**
 
@@ -485,8 +457,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_POWER\_UNITS\_DBM\_PER\_HZ (1)|The absolute powers are reported in dBm/Hz. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_REFERENCE\_TYPE**
 
@@ -501,8 +471,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_REFERENCE\_TYPE\_PEAK (1)|The power reference is the peak power of the closest carrier. |
 
-|||
-| :- | :- |
 
 # SEM Sweep Time
 
@@ -519,8 +487,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement calculates the sweep time based on the value of the RFMXSPECAN\_ATTR\_SEM\_OFFSET\_RBW\_FILTER\_BANDWIDTH and RFMXSPECAN\_ATTR\_SEM\_CARRIER\_RBW\_FILTER\_BANDWIDTH attributes. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_SWEEP\_TIME\_INTERVAL**
 
@@ -545,8 +511,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_AVERAGING\_ENABLED\_TRUE (1)|The SEM measurement uses the RFMXSPECAN\_ATTR\_SEM\_AVERAGING\_COUNT attribute as the number of acquisitions over which the SEM measurement is averaged. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_AVERAGING\_COUNT**
 
@@ -572,8 +536,6 @@
 |RFMXSPECAN\_VAL\_SEM\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXSPECAN\_VAL\_SEM\_AVERAGING\_TYPE\_MINIMUM (4)|The least power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
-|||
-| :- | :- |
 
 # SEM FFT
 
@@ -596,8 +558,6 @@
 |RFMXSPECAN\_VAL\_SEM\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Useful as a good general purpose window, having side lobe rejection greater than 90 dB and having a moderately wide main lobe. |
 |RFMXSPECAN\_VAL\_SEM\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Separates two tones with frequencies close to each other but with widely-differing amplitudes. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_FFT\_PADDING**
 
@@ -620,8 +580,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_ALL\_TRACES\_ENABLED**
 
@@ -662,8 +620,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_COMPOSITE\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_RESULTS\_FREQUENCY\_RESOLUTION**
 
@@ -738,8 +694,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_LOWER\_OFFSET\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_RESULTS\_LOWER\_OFFSET\_TOTAL\_ABSOLUTE\_POWER**
 
@@ -852,8 +806,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SEM\_UPPER\_OFFSET\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
-|||
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SEM\_RESULTS\_UPPER\_OFFSET\_TOTAL\_ABSOLUTE\_POWER**
 
@@ -950,4 +902,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeI32|
 |**Description:**|Returns the index of the carrier that was used as the power reference to define the upper (positive) offset segment relative power. The reference carrier is the carrier that has an offset closest to the offset segment. <br><br>Use 'offset(n)' as the selector string to read this result.<br><br><br><br>Get Function: RFmxSpecAn\_SEMGetResultsUpperOffsetPowerReferenceCarrier|
-

@@ -1,6 +1,5 @@
 # Advanced Functions
   - [**RFmxSpecAn\_AnalyzeIQ1Waveform**](#RFmxSpecAn_AnalyzeIQ1Waveform)
-  - [**RFmxSpecAn\_AnalyzeIQ1WaveformSplit**](#RFmxSpecAn_AnalyzeIQ1WaveformSplit)
   - [**RFmxSpecAn\_AnalyzeSpectrum1Waveform**](#RFmxSpecAn_AnalyzeSpectrum1Waveform)
   - [**RFmxSpecAn\_AbortMeasurements**](#RFmxSpecAn_AbortMeasurements)
   - [**RFmxSpecAn\_CreateSignalConfiguration**](#RFmxSpecAn_CreateSignalConfiguration)
@@ -43,30 +42,6 @@ Performs the enabled measurements on the I/Q complex waveform that you specify i
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-
-# **RFmxSpecAn\_AnalyzeIQ1WaveformSplit**
-int32 \_\_stdcall RFmxSpecAn\_AnalyzeIQ1WaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[], float64 x0, float64 dx, float32 I[], float32 Q[], int32 arraySize, int32 reset, int64 reserved);
-## **Purpose**
-Performs the enabled measurements on the I/Q complex waveform that you specify in the **I** and **Q** parameter. Call this function after you configure the signal and measurement attributes. You can fetch measurement results using the Fetch functions or result attributes. Use this function only if the Recommended Acquisition Type attribute value is either **IQ** or **IQorSpectral**.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
-|resultName|char[]|Specifies the name to be associated with measurement results. Provide a unique name, such as "r1" to enable fetching of multiple measurement results and traces. This input accepts the result name with or without the "result::" prefix. <br>Example:<br>""<br>"result::r1"<br>"r1"|
-|x0|float64|Specifies the start time of the input **y** array. This value is expressed in seconds.|
-|dx|float64|Specifies the time interval between the samples in the input **y** array. This value is expressed in seconds. The reciprocal of **dx** indicates the I/Q rate of the input signal.|
-|I|float32[]|Specifies the real part of the array of complex-valued time domain data. The real part of this complex data array correspond to the in-phase (I) data. |
-|Q|float32[]|Specifies the imaginary part of the array of complex-valued time domain data. The imaginary part of this complex data array correspond to the quadrature-phase (Q) data. |
-|arraySize|int32|Specifies the size of I and Q array.|
-|reset|int32|Resets measurement averaging. If you enable averaging, set this parameter to TRUE for the first record and FALSE for the subsequent records. |
-|reserved|int64|Reserved for future use. Any value passed to this parameter will be ignored. |
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # **RFmxSpecAn\_AnalyzeSpectrum1Waveform**
 int32 \_\_stdcall RFmxSpecAn\_AnalyzeSpectrum1Waveform (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[], float64 x0, float64 dx, float32 spectrum[], int32 arraySize, int32 reset, int64 reserved); 
