@@ -100,6 +100,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_CARRIER\_RRC\_FILTER\_ENABLED\_TRUE (1)|The measurement applies the RRC filter on the acquired channel before measuring the channel power. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_CHP\_CARRIER\_RRC\_FILTER\_ALPHA**
 
 |**Data Type:**|float64|
@@ -123,6 +126,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_RBW\_AUTO\_TRUE (1)|The measurement computes the RBW. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_CHP\_RBW\_FILTER\_BANDWIDTH**
 
 |**Data Type:**|float64|
@@ -145,6 +151,9 @@
 |RFMXSPECAN\_VAL\_CHP\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|An RBW filter with a Gaussian response is applied. |
 |RFMXSPECAN\_VAL\_CHP\_RBW\_FILTER\_TYPE\_FLAT (2)|An RBW filter with a flat response is applied. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_CHP\_RBW\_FILTER\_BANDWIDTH\_DEFINITION**
 
 |**Data Type:**|int32|
@@ -157,6 +166,9 @@
 |RFMXSPECAN\_VAL\_CHP\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_3DB (0)|Defines the RBW in terms of the 3 dB bandwidth of the RBW filter. When you set the RFMXSPECAN\_ATTR\_CHP\_RBW\_FILTER\_TYPE attribute to RFMXSPECAN\_VAL\_CHP\_RBW\_FILTER\_TYPE\_FFT\_BASED, RBW is the 3 dB bandwidth of the window specified by the RFMXSPECAN\_ATTR\_CHP\_FFT\_WINDOW attribute. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_BIN\_WIDTH (2)|Defines the RBW in terms of the spectrum bin width computed using an FFT when you set the RFMXSPECAN\_ATTR\_CHP\_RBW\_FILTER\_TYPE attribute to FFT Based. |
+
+|||
+| :- | :- |
 
 # CHP Sweep Time
 
@@ -172,6 +184,9 @@
 |RFMXSPECAN\_VAL\_CHP\_SWEEP\_TIME\_AUTO\_FALSE (0)|The measurement uses the sweep time that you specify in the RFMXSPECAN\_ATTR\_CHP\_SWEEP\_TIME\_INTERVAL attribute. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement calculates the sweep time based on the value of the RFMXSPECAN\_ATTR\_CHP\_RBW\_FILTER\_BANDWIDTH attribute. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_CHP\_SWEEP\_TIME\_INTERVAL**
 
@@ -196,6 +211,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_NOISE\_CALIBRATION\_MODE\_AUTO (1)|When you set the RFMXSPECAN\_ATTR\_CHP\_NOISE\_COMPENSATION\_ENABLED attribute to RFMXSPECAN\_VAL\_CHP\_NOISE\_COMPENSATION\_ENABLED\_TRUE, RFmx sets Input Isolation Enabled to Enabled and calibrates the intrument noise in the current state of the instrument. RFmx then resets the Input Isolation Enabled attribute and performs the CHP measurement, including compensation for noise of the instrument. RFmx skips noise calibration in this mode if valid noise calibration data is already cached. When you set the RFMXSPECAN\_ATTR\_CHP\_NOISE\_COMPENSATION\_ENABLED attribute to RFMXSPECAN\_VAL\_CHP\_NOISE\_COMPENSATION\_ENABLED\_FALSE, RFmx does not calibrate instrument noise and performs only the CHP measurement without compensating for the noise contribution of the instrument. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_CHP\_NOISE\_CALIBRATION\_AVERAGING\_AUTO**
 
 |**Data Type:**|int32|
@@ -208,6 +226,9 @@
 |RFMXSPECAN\_VAL\_CHP\_NOISE\_CALIBRATION\_AVERAGING\_AUTO\_FALSE (0)|RFmx uses the averages that you set for the RFMXSPECAN\_ATTR\_CHP\_NOISE\_CALIBRATION\_AVERAGING\_COUNT attribute. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_NOISE\_CALIBRATION\_AVERAGING\_AUTO\_TRUE (1)|RFmx uses a noise calibration averaging count of 32. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_CHP\_NOISE\_CALIBRATION\_AVERAGING\_COUNT**
 
@@ -232,6 +253,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1)|Enables noise compensation. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_CHP\_NOISE\_COMPENSATION\_TYPE**
 
 |**Data Type:**|int32|
@@ -244,6 +268,9 @@
 |RFMXSPECAN\_VAL\_CHP\_NOISE\_COMPENSATION\_TYPE\_ANALYZER\_AND\_TERMINATION (0)|Compensates for noise from the analyzer and the 50 ohm termination. The measured power values are in excess of the thermal noise floor. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_NOISE\_COMPENSATION\_TYPE\_ANALYZER\_ONLY (1)|Compensates for the analyzer noise only. |
+
+|||
+| :- | :- |
 
 # CHP Averaging
 
@@ -259,6 +286,9 @@
 |RFMXSPECAN\_VAL\_CHP\_AVERAGING\_ENABLED\_FALSE (0)|The measurement is performed on a single acquisition. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_AVERAGING\_ENABLED\_TRUE (1)|The CHP measurement uses the RFMXSPECAN\_ATTR\_CHP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the CHP measurement is averaged. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_CHP\_AVERAGING\_COUNT**
 
@@ -284,6 +314,9 @@
 |RFMXSPECAN\_VAL\_CHP\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXSPECAN\_VAL\_CHP\_AVERAGING\_TYPE\_MINIMUM (4)|The least power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_CHP\_MEASUREMENT\_MODE**
 
 |**Data Type:**|int32|
@@ -296,6 +329,9 @@
 |RFMXSPECAN\_VAL\_CHP\_MEASUREMENT\_MODE\_MEASURE (0)|CHP measurement is performed on the acquired signal. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_MEASUREMENT\_MODE\_CALIBRATE\_NOISE\_FLOOR (1)|Manual noise calibration of the signal analyzer is performed for the CHP measurement. |
+
+|||
+| :- | :- |
 
 # CHP FFT
 
@@ -318,6 +354,9 @@
 |RFMXSPECAN\_VAL\_CHP\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Useful as a good general purpose window, having side lobe rejection greater than 90 dB and having a moderately wide main lobe. |
 |RFMXSPECAN\_VAL\_CHP\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Separates two tones with frequencies close to each other but with widely-differing amplitudes. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_CHP\_FFT\_PADDING**
 
 |**Data Type:**|float64|
@@ -338,6 +377,9 @@
 |RFMXSPECAN\_VAL\_CHP\_AMPLITUDE\_CORRECTION\_TYPE\_RF\_CENTER\_FREQUENCY (0)|All the frequency bins in the spectrum are compensated with a single external attenuation value that corresponds to the RF center frequency. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_CHP\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_CHP\_ALL\_TRACES\_ENABLED**
 
@@ -414,3 +456,4 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the carrier power measured relative to the total carrier power of all carriers. This value is expressed in dB.<br><br>Use 'carrier(n)' as the selector string to read this result.<br><br>Get Function: RFmxSpecAn\_CHPGetResultsCarrierRelativePower|
+

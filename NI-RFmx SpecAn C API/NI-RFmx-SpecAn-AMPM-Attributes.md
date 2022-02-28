@@ -74,6 +74,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_MEASUREMENT\_SAMPLE\_RATE\_MODE\_REFERENCE\_WAVEFORM (1)|The acquisition sample rate is set to match the sample rate of the reference waveform. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_AMPM\_MEASUREMENT\_SAMPLE\_RATE**
 
 |**Data Type:**|float64|
@@ -103,6 +106,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_SIGNAL\_TYPE\_TONES (1)|The reference waveform is a continuous signal comprising of one or more tones. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_AMPM\_SYNCHRONIZATION\_METHOD**
 
 |**Data Type:**|int32|
@@ -115,6 +121,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_SYNCHRONIZATION\_METHOD\_DIRECT (1)|Synchronizes the acquired and reference waveforms assuming that sample rate is sufficient to prevent aliasing in intermediate operations. This method is recommended when the measurement sampling rate is high. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_SYNCHRONIZATION\_METHOD\_ALIAS\_PROTECTED (2)|Synchronizes the acquired and reference waveforms while ascertaining that intermediate operations are not impacted by aliasing. This method is recommended for non-contiguous carriers separated by a large gap, and/or when the measurement sampling rate is low. Refer to AMPM concept help for more information. |
+
+|||
+| :- | :- |
 
 # AMPM Carrier
 
@@ -130,6 +139,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_AUTO\_CARRIER\_DETECTION\_ENABLED\_FALSE (0)|Disables auto detection of carrier offset and carrier bandwidth. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_AUTO\_CARRIER\_DETECTION\_ENABLED\_TRUE (1)|Enables auto detection of carrier offset and carrier bandwidth. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_AMPM\_NUMBER\_OF\_CARRIERS**
 
@@ -187,6 +199,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_AM\_TO\_AM\_CURVE\_FIT\_TYPE\_LEAST\_ABSOLUTE\_RESIDUAL (1)|The measurement minimizes the magnitude of the polynomial approximation error. |
 |RFMXSPECAN\_VAL\_AMPM\_AM\_TO\_AM\_CURVE\_FIT\_TYPE\_BISQUARE (2)|The measurement excludes the effect of data outliers while minimizing the energy of the polynomial approximation error. |
 
+|||
+| :- | :- |
+
 # AMPM AMPM Curve Fit
 
 # **RFMXSPECAN\_ATTR\_AMPM\_AM\_TO\_PM\_CURVE\_FIT\_ORDER**
@@ -211,6 +226,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_AM\_TO\_PM\_CURVE\_FIT\_TYPE\_LEAST\_ABSOLUTE\_RESIDUAL (1)|The measurement minimizes the magnitude of the polynomial approximation error. |
 |RFMXSPECAN\_VAL\_AMPM\_AM\_TO\_PM\_CURVE\_FIT\_TYPE\_BISQUARE (2)|The measurement excludes the effect of data outliers while minimizing the energy of the polynomial approximation error. |
 
+|||
+| :- | :- |
+
 # AMPM Threshold
 
 # **RFMXSPECAN\_ATTR\_AMPM\_THRESHOLD\_ENABLED**
@@ -226,6 +244,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_THRESHOLD\_ENABLED\_TRUE (1)|Samples above the threshold level specified in the RFMXSPECAN\_ATTR\_AMPM\_THRESHOLD\_LEVEL attribute are considered for the AMPM measurement. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_AMPM\_THRESHOLD\_TYPE**
 
 |**Data Type:**|int32|
@@ -238,6 +259,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_THRESHOLD\_TYPE\_RELATIVE (0)|The threshold is relative to the peak power of the acquired samples. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_THRESHOLD\_TYPE\_ABSOLUTE (1)|The threshold is the absolute power, in dBm. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_AMPM\_THRESHOLD\_LEVEL**
 
@@ -260,6 +284,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_FREQUENCY\_OFFSET\_CORRECTION\_ENABLED\_TRUE (1)|The measurement computes and corrects any frequency offset between the reference and the acquired waveforms. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_AMPM\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED**
 
 |**Data Type:**|int32|
@@ -272,6 +299,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_FALSE (0)|Disables IQ origin offset correction. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_TRUE (1)|Enables IQ origin offset correction. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_AMPM\_AM\_TO\_AM\_ENABLED**
 
@@ -286,6 +316,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_AM\_TO\_AM\_ENABLED\_TRUE (1)|Enables the computation of AM to AM results and traces. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_AMPM\_AM\_TO\_PM\_ENABLED**
 
 |**Data Type:**|int32|
@@ -299,6 +332,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_AM\_TO\_PM\_ENABLED\_TRUE (1)|Enables the computation of AM to PM results and traces. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_AMPM\_EVM\_ENABLED**
 
 |**Data Type:**|int32|
@@ -311,6 +347,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_EVM\_ENABLED\_FALSE (0)|Disables EVM computation. NaN is returned as Mean RMS EVM. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_EVM\_ENABLED\_TRUE (1)|Enables EVM computation. |
+
+|||
+| :- | :- |
 
 # AMPM Equalizer
 
@@ -326,6 +365,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_EQUALIZER\_MODE\_OFF (0)|Equalization is not performed. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_EQUALIZER\_MODE\_TRAIN (1)|The equalizer is turned on to compensate for the effect of the channel. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_AMPM\_EQUALIZER\_FILTER\_LENGTH**
 
@@ -350,6 +392,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_AVERAGING\_ENABLED\_TRUE (1)|The AMPM measurement uses the RFMXSPECAN\_ATTR\_AMPM\_AVERAGING\_COUNT attribute as the number of acquisitions over which the signal for the AMPM measurement is averaged. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_AMPM\_AVERAGING\_COUNT**
 
 |**Data Type:**|int32|
@@ -372,6 +417,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_COMPRESSION\_POINT\_ENABLED\_FALSE (0)|Disables computation of compression points. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_COMPRESSION\_POINT\_ENABLED\_TRUE (1)|Enables computation of compression points. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_AMPM\_COMPRESSION\_POINT\_LEVEL**
 
@@ -401,6 +449,9 @@
 |RFMXSPECAN\_VAL\_AMPM\_REFERENCE\_POWER\_TYPE\_INPUT (0)|The instantaneous powers at the input port of device under test (DUT) forms the x-axis of AM to AM and AM to PM traces. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_AMPM\_REFERENCE\_POWER\_TYPE\_OUTPUT (1)|The instantaneous powers at the output port of DUT forms the x-axis of AM to AM and AM to PM traces. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_AMPM\_ALL\_TRACES\_ENABLED**
 
@@ -499,3 +550,4 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the approximation error of the polynomial approximation of the measured AM-to-PM characteristic of the device under test. This value is expressed in degrees.<br><br>You do not need to use a selector string to read this result for default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br>Get Function: RFmxSpecAn\_AMPMGetResultsAMToPMCurveFitResidual|
+

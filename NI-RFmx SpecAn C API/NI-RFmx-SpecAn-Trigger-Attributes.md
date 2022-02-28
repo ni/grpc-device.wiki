@@ -27,6 +27,9 @@
 |RFMXSPECAN\_VAL\_TRIGGER\_TYPE\_IQ\_POWER\_EDGE (2)|The Reference Trigger is asserted when the signal changes past the level specified by the slope (rising or falling), which is configured using the RFMXSPECAN\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_SLOPE attribute. |
 |RFMXSPECAN\_VAL\_TRIGGER\_TYPE\_SOFTWARE (3)|The Reference Trigger is not asserted until a software trigger occurs. |
 
+|||
+| :- | :- |
+
 # Digital Edge
 
 # **RFMXSPECAN\_ATTR\_DIGITAL\_EDGE\_TRIGGER\_SOURCE**
@@ -53,6 +56,9 @@
 |RFMXSPECAN\_VAL\_PXIE\_DSTARB\_STR (PXIe\_DStarB)|The trigger is received on the PXIe DStar B trigger line. |
 |RFMXSPECAN\_VAL\_TIMER\_EVENT\_STR (TimerEvent)|The trigger is received from the timer event. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DIGITAL\_EDGE\_TRIGGER\_EDGE**
 
 |**Data Type:**|int32|
@@ -65,6 +71,9 @@
 |RFMXSPECAN\_VAL\_DIGITAL\_EDGE\_RISING\_EDGE (0)|The trigger asserts on the rising edge of the signal. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DIGITAL\_EDGE\_FALLING\_EDGE (1)|The trigger asserts on the falling edge of the signal. |
+
+|||
+| :- | :- |
 
 # IQ Power Edge
 
@@ -97,6 +106,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE\_ABSOLUTE (1)|The IQ Power Edge Level attribute specifies the absolute power. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_SLOPE**
 
 |**Data Type:**|int32|
@@ -109,6 +121,9 @@
 |RFMXSPECAN\_VAL\_IQ\_POWER\_EDGE\_RISING\_SLOPE (0)|The trigger asserts when the signal power is rising. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE (1)|The trigger asserts when the signal power is falling. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_TRIGGER\_DELAY**
 
@@ -133,6 +148,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_TRIGGER\_MINIMUM\_QUIET\_TIME\_MODE\_AUTO (1)|The measurement computes the minimum quiet time used for triggering. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_TRIGGER\_MINIMUM\_QUIET\_TIME\_DURATION**
 
 |**Data Type:**|float64|
@@ -140,3 +158,4 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxSpecAn\_SetAttributeF64<br>RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Specifies the time duration for which the signal must be quiet before the signal analyzer arms the I/Q power edge trigger. This value is expressed in seconds. If you set the RFMXSPECAN\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_SLOPE attribute to RFMXSPECAN\_VAL\_IQ\_POWER\_EDGE\_RISING\_SLOPE, the signal is quiet below the trigger level. If you set the RFMXSPECAN\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_SLOPE attribute to RFMXSPECAN\_VAL\_IQ\_POWER\_EDGE\_FALLING\_SLOPE, the signal is quiet above the trigger level.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals. <br><br>The default of this attribute is hardware dependent.<br><br>Get Function: RFmxSpecAn\_GetTriggerMinimumQuietTimeDuration<br>Set Function: RFmxSpecAn\_SetTriggerMinimumQuietTimeDuration|
+

@@ -66,6 +66,9 @@ Sets the value of an RFmx string attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeI8**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeI8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal);
@@ -92,6 +95,9 @@ Sets the value of an RFmx 8-bit integer (int8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeU8**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeU8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal); 
@@ -118,6 +124,9 @@ Sets the value of an RFmx 8-bit unsigned integer (uInt8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeI16**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeI16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int16 attrVal);
@@ -144,6 +153,9 @@ Sets the value of an RFmx 16-bit integer (int16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeU16**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeU16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt16 attrVal);
@@ -170,6 +182,9 @@ Sets the value of an RFmx 16-bit unsigned integer (uInt16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeI32**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeI32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal); 
@@ -196,6 +211,9 @@ Sets the value of an RFmx 32-bit integer (int32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeU32**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeU32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal);
@@ -222,6 +240,9 @@ Sets the value of an RFmx 32-bit unsigned integer (uInt32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeI64**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeI64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal);
@@ -248,6 +269,9 @@ Sets the value of an RFmx 64-bit integer (int64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeF64**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeF64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal); 
@@ -274,6 +298,9 @@ Sets the value of an RFmx 64-bit floating point number (float64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeF32**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeF32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 attrVal);
@@ -300,6 +327,9 @@ Sets the value of an RFmx 32-bit floating point number (float32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeI8Array**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeI8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal[], int32 arraySize);
@@ -329,6 +359,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeI32Array**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeI32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal[], int32 arraySize);
@@ -358,6 +391,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeI64Array**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeI64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal[], int32 arraySize);
@@ -387,6 +423,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeU8Array**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeU8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal[], int32 arraySize);
@@ -416,6 +455,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeU32Array**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeU32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal[], int32 arraySize);
@@ -445,6 +487,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeF32Array**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeF32Array(niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 attrVal[], int32 arraySize); 
@@ -472,6 +517,9 @@ Sets the value of an RFmx 32-bit floating point number (float32) array attribute
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeF64Array**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeF64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal[], int32 arraySize);
@@ -501,6 +549,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeNIComplexSingleArray**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeNIComplexSingleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexSingle attrVal[], int32 arraySize);
@@ -530,6 +581,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SetAttributeNIComplexDoubleArray**
 int32 \_\_stdcall RFmxSpecAn\_SetAttributeNIComplexDoubleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexDouble attrVal[], int32 arraySize);
@@ -559,6 +613,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # Get Attributes
 
@@ -592,6 +649,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeI8**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeI8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 \*attrVal);
@@ -620,6 +680,9 @@ Queries the value of an RFmx 8-bit integer (int8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeU8**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeU8 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 \*attrVal); 
@@ -648,6 +711,9 @@ Queries the value of an RFmx 8-bit unsigned integer (uInt8) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeI16**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeI16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int16 \*attrVal);
@@ -676,6 +742,9 @@ Queries the value of an RFmx 16-bit integer (int16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeU16**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeU16 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt16 \*attrVal);
@@ -704,6 +773,9 @@ Queries the value of an RFmx 16-bit unsigned integer (uInt16) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeI32**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeI32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 \*attrVal); 
@@ -732,6 +804,9 @@ Queries the value of an RFmx 32-bit integer (int32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeU32**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeU32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 \*attrVal);
@@ -760,6 +835,9 @@ Queries the value of an RFmx 32-bit unsigned integer (uInt32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeI64**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeI64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 \*attrVal);
@@ -788,6 +866,9 @@ Queries the value of an RFmx 64-bit integer (int64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeF64**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeF64 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 \*attrVal); 
@@ -816,6 +897,9 @@ Queries the value of an RFmx 64-bit floating point number (float64) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeF32**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeF32 (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float32 \*attrVal);
@@ -844,6 +928,9 @@ Queries the value of an RFmx 32-bit floating point number (float32) attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeI8Array**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeI8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int8 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -876,6 +963,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeI32Array**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeI32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int32 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -908,6 +998,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeI64Array**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeI64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, int64 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -940,6 +1033,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeU8Array**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeU8Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt8 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -972,6 +1068,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeU32Array**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeU32Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, uInt32 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1004,6 +1103,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeF32Array**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeF32Array(niRFmxInstrHandle instrumentHandle,char selectorString[], int32 attributeID, float32 attrVal[], int32 arraySize, int32\* actualArraySize); 
@@ -1034,6 +1136,9 @@ Queries the value of an RFmx 32-bit floating point number (float32) array attrib
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeF64Array**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeF64Array (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, float64 attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1066,6 +1171,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeNIComplexSingleArray**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeNIComplexSingleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexSingle attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1098,6 +1206,9 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAttributeNIComplexDoubleArray**
 int32 \_\_stdcall RFmxSpecAn\_GetAttributeNIComplexDoubleArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID, NIComplexDouble attrVal[], int32 arraySize, int32 \*actualArraySize);
@@ -1129,3 +1240,8 @@ If the current value of the attribute, including the terminating NULL byte, is l
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
+
+||||
+| :- | :- | :- |
+||||
+

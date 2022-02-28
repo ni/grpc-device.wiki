@@ -74,6 +74,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_POWER\_UNITS\_VOLTS (7)|The absolute powers are reported in volts. |
 |RFMXSPECAN\_VAL\_SPECTRUM\_POWER\_UNITS\_VOLTS\_SQUARED (8)|The absolute powers are reported in volts2. |
 
+|||
+| :- | :- |
+
 # Spectrum RBW Filter
 
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_RBW\_FILTER\_AUTO\_BANDWIDTH**
@@ -88,6 +91,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_RBW\_AUTO\_FALSE (0)|The measurement uses the RBW that you specify in the RFMXSPECAN\_ATTR\_SPECTRUM\_RBW\_FILTER\_BANDWIDTH attribute. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_RBW\_AUTO\_TRUE (1)|The measurement computes the RBW. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_RBW\_FILTER\_BANDWIDTH**
 
@@ -111,6 +117,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|The RBW filter has a Gaussian response. |
 |RFMXSPECAN\_VAL\_SPECTRUM\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_RBW\_FILTER\_BANDWIDTH\_DEFINITION**
 
 |**Data Type:**|int32|
@@ -126,6 +135,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_BIN\_WIDTH (2)|Defines the RBW in terms of the spectrum bin width computed using FFT when you set the RFMXSPECAN\_ATTR\_SPECTRUM\_RBW\_FILTER\_TYPE attribute to FFT Based. |
 |RFMXSPECAN\_VAL\_SPECTRUM\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_ENBW (3)|Defines the RBW in terms of the ENBW bandwidth of the RBW filter. When you set the RFMXSPECAN\_ATTR\_SPECTRUM\_RBW\_FILTER\_TYPE attribute to FFT Based, RBW is the ENBW bandwidth of the window specified by the RFMXSPECAN\_ATTR\_SPECTRUM\_FFT\_WINDOW attribute. |
 
+|||
+| :- | :- |
+
 # Spectrum VBW Filter
 
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_VBW\_FILTER\_AUTO\_BANDWIDTH**
@@ -140,6 +152,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_VBW\_FILTER\_AUTO\_BANDWIDTH\_False (0)|Specify the video bandwidth in the RFMXSPECAN\_ATTR\_SPECTRUM\_VBW\_FILTER\_BANDWIDTH attribute. The RFMXSPECAN\_ATTR\_SPECTRUM\_VBW\_FILTER\_VBW\_TO\_RBW\_RATIO attribute is disregarded in this mode. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_VBW\_FILTER\_AUTO\_BANDWIDTH\_True (1)|Specify video bandwidth in terms of the VBW to RBW ratio. The value of the video bandwidth is then computed by using the RFMXSPECAN\_ATTR\_SPECTRUM\_VBW\_FILTER\_VBW\_TO\_RBW\_RATIO attribute and the RFMXSPECAN\_ATTR\_SPECTRUM\_RBW\_FILTER\_BANDWIDTH attribute. The value of the RFMXSPECAN\_ATTR\_SPECTRUM\_VBW\_FILTER\_BANDWIDTH attribute is disregarded in this mode. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_VBW\_FILTER\_BANDWIDTH**
 
@@ -172,6 +187,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement calculates the sweep time based on the value of the RFMXSPECAN\_ATTR\_SPECTRUM\_RBW\_FILTER\_BANDWIDTH attribute. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_SWEEP\_TIME\_INTERVAL**
 
 |**Data Type:**|float64|
@@ -201,6 +219,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_DETECTOR\_TYPE\_AVERAGE\_VOLTAGE (6)|The average voltage of all the samples in the bucket is detected. |
 |RFMXSPECAN\_VAL\_SPECTRUM\_DETECTOR\_TYPE\_AVERAGE\_LOG (7)|The average log of all the samples in the bucket is detected. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_DETECTOR\_POINTS**
 
 |**Data Type:**|int32|
@@ -224,6 +245,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_NOISE\_CALIBRATION\_MODE\_AUTO (1)|When you set the RFMXSPECAN\_ATTR\_SPECTRUM\_NOISE\_COMPENSATION\_ENABLED attribute to RFMXSPECAN\_VAL\_SPECTRUM\_NOISE\_COMPENSATION\_ENABLED\_TRUE, RFmx sets the Input Isolation Enabled attribute to Enabled and calibrates the intrument noise in the current state of the instrument. RFmx then resets the Input Isolation Enabled attribute and performs the spectrum measurement, including compensation for noise from the instrument. RFmx skips noise calibration in this mode if valid noise calibration data is already cached. When you set the RFMXSPECAN\_ATTR\_SPECTRUM\_NOISE\_COMPENSATION\_ENABLED attribute to RFMXSPECAN\_VAL\_SPECTRUM\_NOISE\_COMPENSATION\_ENABLED\_FALSE, RFmx does not calibrate instrument noise and performs only the spectrum measurement without compensating for the noise from the instrument. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_NOISE\_CALIBRATION\_AVERAGING\_AUTO**
 
 |**Data Type:**|int32|
@@ -236,6 +260,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_NOISE\_CALIBRATION\_AVERAGING\_AUTO\_FALSE (0)|RFmx uses the averages that you set for the RFMXSPECAN\_ATTR\_SPECTRUM\_NOISE\_CALIBRATION\_AVERAGING\_COUNT attribute. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_NOISE\_CALIBRATION\_AVERAGING\_AUTO\_TRUE (1)|RFmx uses a noise calibration averaging count of 32. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_NOISE\_CALIBRATION\_AVERAGING\_COUNT**
 
@@ -260,6 +287,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1)|Enables compensation of the spectrum for the noise floor of the signal analyzer. The noise floor of the signal analyzer is measured for the RF path used by the Spectrum measurement and cached for future use. If signal analyzer or measurement parameters change, noise floors are measured again. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_NOISE\_COMPENSATION\_TYPE**
 
 |**Data Type:**|int32|
@@ -272,6 +302,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_NOISE\_COMPENSATION\_TYPE\_ANALYZER\_AND\_TERMINATION (0)|Compensates for noise from the analyzer and the 50 ohm termination. The measured power values are in excess of the thermal noise floor. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_NOISE\_COMPENSATION\_TYPE\_ANALYZER\_ONLY (1)|Compensates for the analyzer noise only. |
+
+|||
+| :- | :- |
 
 # Spectrum Averaging
 
@@ -287,6 +320,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_AVERAGING\_ENABLED\_FALSE (0)|The measurement is performed on a single acquisition. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_AVERAGING\_ENABLED\_TRUE (1)|The spectrum measurement uses the RFMXSPECAN\_ATTR\_SPECTRUM\_AVERAGING\_COUNT attribute as the number of acquisitions over which the spectrum measurement is averaged. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_AVERAGING\_COUNT**
 
@@ -312,6 +348,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXSPECAN\_VAL\_SPECTRUM\_AVERAGING\_TYPE\_MINIMUM (4)|The least power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_MEASUREMENT\_MODE**
 
 |**Data Type:**|int32|
@@ -324,6 +363,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_MEASUREMENT\_MODE\_MEASURE (0)|Spectrum measurement is performed on the acquired signal. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_MEASUREMENT\_MODE\_CALIBRATE\_NOISE\_FLOOR (1)|Manual noise calibration of the signal analyzer is performed for the spectrum measurement. |
+
+|||
+| :- | :- |
 
 # Spectrum FFT
 
@@ -346,6 +388,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Useful as a good general purpose window, having side lobe rejection greater than 90 dB and having a moderately wide main lobe. |
 |RFMXSPECAN\_VAL\_SPECTRUM\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Separates two tones with frequencies close to each other but with widely-differing amplitudes. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_FFT\_PADDING**
 
 |**Data Type:**|float64|
@@ -366,6 +411,9 @@
 |RFMXSPECAN\_VAL\_SPECTRUM\_AMPLITUDE\_CORRECTION\_TYPE\_RF\_CENTER\_FREQUENCY (0)|All the frequency bins in the spectrum are compensated with a single external attenuation value that corresponds to the RF center frequency. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_SPECTRUM\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_SPECTRUM\_NUMBER\_OF\_ANALYSIS\_THREADS**
 
@@ -400,3 +448,4 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the frequency bin spacing of the spectrum acquired by the measurement. This value is expressed in Hz. This attribute is not valid if you set the RFMXSPECAN\_ATTR\_SPECTRUM\_SPAN attribute to 0.<br><br>You do not need to use a selector string to read this result for default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br>Get Function: RFmxSpecAn\_SpectrumGetResultsFrequencyResolution|
+

@@ -29,6 +29,9 @@ Commits settings to the hardware. Calling this function is optional. RFmxSpecAn 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_ResetToDefault**
 int32 \_\_stdcall RFmxSpecAn\_ResetToDefault (niRFmxInstrHandle instrumentHandle, char selectorString[]); 
@@ -53,6 +56,9 @@ Resets a signal to the default values.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_InitializeFromNIRFSASession**
 int32 \_\_stdcall RFmxSpecAn\_InitializeFromNIRFSASession (uInt32 NIRFSASession, niRFmxInstrHandle \*handleOut); 
@@ -81,6 +87,9 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_WaitForAcquisitionComplete**
 int32 \_\_stdcall RFmxSpecAn\_WaitForAcquisitionComplete (niRFmxInstrHandle instrumentHandle, float64 timeout); 
@@ -107,6 +116,9 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_WaitForMeasurementComplete**
 int32 \_\_stdcall RFmxSpecAn\_WaitForMeasurementComplete (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout); 
@@ -132,6 +144,9 @@ Waits for the specified number of seconds for all the measurements to complete.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_CheckMeasurementStatus**
 int32 \_\_stdcall RFmxSpecAn\_CheckMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 \*isDone); 
@@ -159,6 +174,9 @@ Checks the status of the measurement. Use this function to check for any errors 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_ResetAttribute**
 int32 \_\_stdcall RFmxSpecAn\_ResetAttribute (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 attributeID); 
@@ -183,3 +201,8 @@ Resets an attribute that you specify in the **attributeID** parameter to default
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
+
+||||
+| :- | :- | :- |
+||||
+

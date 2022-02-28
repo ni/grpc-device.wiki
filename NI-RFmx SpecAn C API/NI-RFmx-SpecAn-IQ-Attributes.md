@@ -55,6 +55,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_IQ\_AUTO\_BANDWIDTH\_TRUE (1)|The measurement uses 0.8 \* sample rate as the minimum signal bandwidth. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_IQ\_BANDWIDTH**
 
 |**Data Type:**|float64|
@@ -83,3 +86,7 @@
 |RFMXSPECAN\_VAL\_IQ\_DELETE\_RECORD\_ON\_FETCH\_FALSE (0)|The measurement does not delete the fetched record. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_IQ\_DELETE\_RECORD\_ON\_FETCH\_TRUE (1)|The measurement deletes the fetched record. |
+
+|||
+| :- | :- |
+

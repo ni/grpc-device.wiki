@@ -59,6 +59,9 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_SelectMeasurements**
 int32 \_\_stdcall RFmxSpecAn\_SelectMeasurements (niRFmxInstrHandle instrumentHandle, char selectorString[], uInt32 measurements, int32 enableAllTraces); 
@@ -106,6 +109,9 @@ Enables all the measurements that you specify in the **measurements** parameter 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_Initiate**
 int32 \_\_stdcall RFmxSpecAn\_Initiate (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[]); 
@@ -131,6 +137,9 @@ Initiates all enabled measurements. Call this function after configuring the sig
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_Close**
 int32 \_\_stdcall RFmxSpecAn\_Close (niRFmxInstrHandle instrumentHandle, int32 forceDestroy); 
@@ -164,6 +173,9 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetError**
 int32 \_\_stdcall RFmxSpecAn\_GetError (niRFmxInstrHandle instrumentHandle, int32\* errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -199,6 +211,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetErrorString**
 int32 \_\_stdcall RFmxSpecAn\_GetErrorString (niRFmxInstrHandle instrumentHandle, int32 errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -230,3 +245,8 @@ If you want to call this function just to get the required buffer size, you must
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
+
+||||
+| :- | :- | :- |
+||||
+

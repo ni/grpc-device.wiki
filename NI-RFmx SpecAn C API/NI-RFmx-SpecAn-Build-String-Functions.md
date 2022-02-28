@@ -37,6 +37,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_BuildRangeString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildRangeString2 ( char selectorString[], int32 rangeNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -67,6 +70,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_BuildSpurString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildSpurString2 (char selectorString[], int32 spurNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -97,6 +103,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_BuildOffsetString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildOffsetString2( char selectorString[], int32 offsetNumber, int32 selectorStringOutLength, char selectorStringOut[] ); 
@@ -127,6 +136,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_BuildMarkerString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildMarkerString2 (char selectorString[], int32 markerNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -157,6 +169,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_BuildHarmonicString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildHarmonicString2 (char selectorString[], int32 harmonicNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -187,6 +202,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_BuildCarrierString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildCarrierString2 (char selectorString[], int32 carrierNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -217,6 +235,9 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_BuildIntermodString**
 int32 \_\_stdcall RFmxSpecAn\_BuildIntermodString (char selectorString[], int32 intermodNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -243,6 +264,9 @@ Creates the intermod string to use as the selector string with the IM configurat
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_BuildSegmentString**
 int32 \_\_stdcall RFmxSpecAn\_BuildSegmentString (char selectorString[], int32 segmentNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -270,3 +294,8 @@ Creates a selector string for use with the PAVT configuration or fetch attribute
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
+
+||||
+| :- | :- | :- |
+||||
+

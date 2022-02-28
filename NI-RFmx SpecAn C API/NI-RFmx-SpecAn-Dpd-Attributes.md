@@ -120,6 +120,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_MEASUREMENT\_SAMPLE\_RATE\_MODE\_REFERENCE\_WAVEFORM (1)|The acquisition sample rate is set to match the sample rate of the reference waveform. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_MEASUREMENT\_SAMPLE\_RATE**
 
 |**Data Type:**|float64|
@@ -149,6 +152,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_SIGNAL\_TYPE\_TONES (1)|The reference waveform is a continuous signal comprising one or more tones. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_SYNCHRONIZATION\_METHOD**
 
 |**Data Type:**|int32|
@@ -161,6 +167,9 @@
 |RFMXSPECAN\_VAL\_DPD\_SYNCHRONIZATION\_METHOD\_DIRECT (1)|Synchronizes the acquired and reference waveforms assuming that sample rate is sufficient to prevent aliasing in intermediate operations. This method is recommended when measurement sampling rate is high. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_SYNCHRONIZATION\_METHOD\_ALIAS\_PROTECTED (2)|Synchronizes the acquired and reference waveforms while ascertaining that intermediate operations are not impacted by aliasing. This method is recommended for non-contiguous carriers separated by a large gap, and/or when measurement sampling rate is low. Refer to DPD concept help for more information. |
+
+|||
+| :- | :- |
 
 # Dpd Carrier
 
@@ -176,6 +185,9 @@
 |RFMXSPECAN\_VAL\_DPD\_AUTO\_CARRIER\_DETECTION\_ENABLED\_FALSE (0)|Disables auto detection of carrier offset and carrier bandwidth. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_AUTO\_CARRIER\_DETECTION\_ENABLED\_TRUE (1)|Enables auto detection of carrier offset and carrier bandwidth. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_DPD\_NUMBER\_OF\_CARRIERS**
 
@@ -223,6 +235,9 @@
 |RFMXSPECAN\_VAL\_DPD\_MODEL\_MEMORY\_POLYNOMIAL (1)|This model computes the memory polynomial predistortion coefficients used to linearize systems with moderate memory effects. |
 |RFMXSPECAN\_VAL\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL (2)|This model computes the generalized memory polynomial predistortion coefficients used to linearize systems with significant memory effects. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_TARGET\_GAIN\_TYPE**
 
 |**Data Type:**|int32|
@@ -236,6 +251,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_TARGET\_GAIN\_TYPE\_LINEAR\_REGION\_GAIN (1)|The DPD polynomial or lookup table is computed by assuming that the linearized gain expected from the DUT after applying DPD on the input waveform is equal to the gain provided by the DUT, without DPD, to the parts of the reference waveform that do not drive the DUT into non-linear gain-expansion or compression regions of its input-output characteristics. The measurement computes the linear region gain as the average gain experienced by the parts of the reference waveform that are below a threshold which is computed as shown in the following equation: Linear region threshold (dBm) = Max {-25, Min {reference waveform power} + 6, DUT Average Input Power -15} |
 |RFMXSPECAN\_VAL\_DPD\_TARGET\_GAIN\_TYPE\_PEAK\_INPUT\_POWER\_GAIN (2)|The DPD polynomial or lookup table is computed by assuming that the linearized gain expected from the DUT after applying DPD on the input waveform is equal to the average power gain provided by the DUT, without DPD, to all the samples of the reference waveform for which the magnitude is greater than the peak power in the reference waveform (dBm) - 0.5dB. |
+
+|||
+| :- | :- |
 
 # Dpd Lookup Table
 
@@ -251,6 +269,9 @@
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_TYPE\_LOG (0)|Input powers in the LUT are specified in dBm. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_TYPE\_LINEAR (1)|Input powers in the LUT are specified in watts. |
+
+|||
+| :- | :- |
 
 # Dpd Amam Curve Fit
 
@@ -276,6 +297,9 @@
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_AM\_TO\_AM\_CURVE\_FIT\_TYPE\_LEAST\_ABSOLUTE\_RESIDUAL (1)|Minimizes the magnitude of the polynomial approximation error. |
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_AM\_TO\_AM\_CURVE\_FIT\_TYPE\_BISQUARE (2)|Excludes the effect of data outliers while minimizing the energy of the polynomial approximation error. |
 
+|||
+| :- | :- |
+
 # Dpd AMPM Curve Fit
 
 # **RFMXSPECAN\_ATTR\_DPD\_LOOKUP\_TABLE\_AM\_TO\_PM\_CURVE\_FIT\_ORDER**
@@ -300,6 +324,9 @@
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_AM\_TO\_PM\_CURVE\_FIT\_TYPE\_LEAST\_ABSOLUTE\_RESIDUAL (1)|Minimizes the magnitude of the polynomial approximation error. |
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_AM\_TO\_PM\_CURVE\_FIT\_TYPE\_BISQUARE (2)|Excludes the effect of data outliers while minimizing the energy of the polynomial approximation error. |
 
+|||
+| :- | :- |
+
 # Dpd Threshold
 
 # **RFMXSPECAN\_ATTR\_DPD\_LOOKUP\_TABLE\_THRESHOLD\_ENABLED**
@@ -315,6 +342,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_THRESHOLD\_ENABLED\_TRUE (1)|Only samples above the threshold level which you specify in the RFMXSPECAN\_ATTR\_DPD\_LOOKUP\_TABLE\_THRESHOLD\_LEVEL attribute are considered for the DPD measurement. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_LOOKUP\_TABLE\_THRESHOLD\_TYPE**
 
 |**Data Type:**|int32|
@@ -327,6 +357,9 @@
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_THRESHOLD\_TYPE\_RELATIVE (0)|The threshold is relative to the peak power of the acquired samples. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_LOOKUP\_TABLE\_THRESHOLD\_TYPE\_ABSOLUTE (1)|The threshold is the absolute power, in dBm. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_DPD\_LOOKUP\_TABLE\_THRESHOLD\_LEVEL**
 
@@ -425,6 +458,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_ITERATIVE\_DPD\_ENABLED\_TRUE (1)|RFmx computes the DPD Results DPD Polynomial based on the value of the DPD Previous DPD Polynomial. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_FREQUENCY\_OFFSET\_CORRECTION\_ENABLED**
 
 |**Data Type:**|int32|
@@ -438,6 +474,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_FREQUENCY\_OFFSET\_CORRECTION\_ENABLED\_TRUE (1)|The measurement does not perform frequency offset correction. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED**
 
 |**Data Type:**|int32|
@@ -450,6 +489,9 @@
 |RFMXSPECAN\_VAL\_DPD\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_FALSE (0)|Disables IQ origin offset correction. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_IQ\_ORIGIN\_OFFSET\_CORRECTION\_ENABLED\_TRUE (1)|Enables IQ origin offset correction. |
+
+|||
+| :- | :- |
 
 # Dpd Averaging
 
@@ -465,6 +507,9 @@
 |RFMXSPECAN\_VAL\_DPD\_AVERAGING\_ENABLED\_FALSE (0)|The measurement is performed on a single acquisition. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_AVERAGING\_ENABLED\_TRUE (1)|The DPD measurement uses the RFMXSPECAN\_ATTR\_DPD\_AVERAGING\_COUNT attribute as the number of acquisitions over which the signal for the DPD measurement is averaged. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_DPD\_AVERAGING\_COUNT**
 
@@ -495,6 +540,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_NMSE\_ENABLED\_TRUE (1)|Enables NMSE computation. |
 
+|||
+| :- | :- |
+
 # Pre Dpd
 
 # **RFMXSPECAN\_ATTR\_DPD\_PRE\_DPD\_CFR\_ENABLED**
@@ -510,6 +558,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_PRE\_DPD\_CFR\_ENABLED\_TRUE (1)|Enables the CFR. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_PRE\_DPD\_CFR\_METHOD**
 
 |**Data Type:**|int32|
@@ -523,6 +574,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_PRE\_DPD\_CFR\_METHOD\_PEAK\_WINDOWING (1)|Scales the peaks in the signal using weighted window function to get smooth peaks and achieve the target PAPR. |
 |RFMXSPECAN\_VAL\_DPD\_PRE\_DPD\_CFR\_METHOD\_SIGMOID (2)|Scales the peaks using modified sigmoid transfer function to get smooth peaks and achieve the target PAPR. This method does not support the filter operation. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_DPD\_PRE\_DPD\_CFR\_MAXIMUM\_ITERATIONS**
 
@@ -568,6 +622,9 @@
 |RFMXSPECAN\_VAL\_DPD\_PRE\_DPD\_CFR\_WINDOW\_TYPE\_BLACKMAN\_HARRIS (6)|Uses the Blackman-Harris window function to scale peaks. |
 |RFMXSPECAN\_VAL\_DPD\_PRE\_DPD\_CFR\_WINDOW\_TYPE\_KAISER\_BESSEL (7)|Uses the Kaiser-Bessel window function to scale peaks. |
 
+|||
+| :- | :- |
+
 # Dpd Sigmoid
 
 # **RFMXSPECAN\_ATTR\_DPD\_PRE\_DPD\_CFR\_SHAPING\_FACTOR**
@@ -598,6 +655,9 @@
 |RFMXSPECAN\_VAL\_DPD\_PRE\_DPD\_CFR\_FILTER\_ENABLED\_FALSE (0)|Disables the filter operation when performing CFR. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_PRE\_DPD\_CFR\_FILTER\_ENABLED\_TRUE (1)|Enables filter operation when performing CFR. Filter operation is not supported when you set the RFMXSPECAN\_ATTR\_DPD\_PRE\_DPD\_CFR\_METHOD attribute to RFMXSPECAN\_VAL\_DPD\_PRE\_DPD\_CFR\_METHOD\_SIGMOID. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_DPD\_PRE\_DPD\_CFR\_NUMBER\_OF\_CARRIERS**
 
@@ -654,6 +714,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CONFIGURATION\_INPUT\_USER (1)|Applies DPD by using a computed DPD polynomial or lookup table on an input waveform. You must set the configuration parameters for applying DPD such as the RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_USER\_DUT\_AVERAGE\_INPUT\_POWER, RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_USER\_DPD\_MODEL, RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_USER\_MEASUREMENT\_SAMPLE\_RATE, DPD polynomial, and lookup table. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_LOOKUP\_TABLE\_CORRECTION\_TYPE**
 
 |**Data Type:**|int32|
@@ -668,6 +731,9 @@
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_LOOKUP\_TABLE\_CORRECTION\_TYPE\_MAGNITUDE\_ONLY (1)|The measurement predistorts only the magnitude of the input waveform. |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_LOOKUP\_TABLE\_CORRECTION\_TYPE\_PHASE\_ONLY (2)|The measurement predistorts only the phase of the input waveform. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_MEMORY\_MODEL\_CORRECTION\_TYPE**
 
 |**Data Type:**|int32|
@@ -681,6 +747,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_MEMORY\_MODEL\_CORRECTION\_TYPE\_MAGNITUDE\_ONLY (1)|The measurement predistorts only the magnitude of the input waveform. |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_MEMORY\_MODEL\_CORRECTION\_TYPE\_PHASE\_ONLY (2)|The measurement predistorts only the phase of the input waveform. |
+
+|||
+| :- | :- |
 
 # Crest Factor Reduction
 
@@ -697,6 +766,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_ENABLED\_TRUE (1)|Enables CFR. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_CFR\_METHOD**
 
 |**Data Type:**|int32|
@@ -710,6 +782,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_METHOD\_PEAK\_WINDOWING (1)|Scales the peaks in the signal using weighted window function to get smooth peaks and achieve the target PAPR. |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_METHOD\_SIGMOID (2)|Scales the peaks using modified sigmoid transfer function to get smooth peaks and achieve the target PAPR. This method does not support the filter operation. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_CFR\_MAXIMUM\_ITERATIONS**
 
@@ -731,6 +806,9 @@
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_TARGET\_PAPR\_TYPE\_INPUT\_PAPR (0)|Sets the target PAPR for pre-distorted waveform equal to the PAPR of input waveform. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_TARGET\_PAPR\_TYPE\_CUSTOM (1)|Sets the target PAPR equal to the value that you set for the Apply DPD CFR Target PAPR attribute. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_CFR\_TARGET\_PAPR**
 
@@ -759,6 +837,9 @@
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_WINDOW\_TYPE\_BLACKMAN (5)|Uses the Blackman window function to scale peaks. |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_WINDOW\_TYPE\_BLACKMAN\_HARRIS (6)|Uses the Blackman-Harris window function to scale peaks. |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_CFR\_WINDOW\_TYPE\_KAISER\_BESSEL (7)|Uses the Kaiser-Bessel window function to scale peaks. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_CFR\_WINDOW\_LENGTH**
 
@@ -810,6 +891,9 @@
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_USER\_DPD\_MODEL\_MEMORY\_POLYNOMIAL (1)|This model computes the memory polynomial predistortion coefficients used to linearize systems with moderate memory effects. |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_USER\_DPD\_MODEL\_GENERALIZED\_MEMORY\_POLYNOMIAL (2)|This model computes the generalized memory polynomial predistortion coefficients used to linearize systems with significant memory effects. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_DPD\_APPLY\_DPD\_USER\_MEASUREMENT\_SAMPLE\_RATE**
 
 |**Data Type:**|float64|
@@ -832,6 +916,9 @@
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_USER\_LOOKUP\_TABLE\_TYPE\_LOG (0)|Input powers in the LUT are specified in dBm. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_DPD\_APPLY\_DPD\_USER\_LOOKUP\_TABLE\_TYPE\_LINEAR (1)|Input powers in the LUT are specified in watts. |
+
+|||
+| :- | :- |
 
 # Dpd Apply Memory Polynomial
 
@@ -918,3 +1005,4 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the normalized mean-squared DPD modeling error when you set the RFMXSPECAN\_ATTR\_DPD\_NMSE\_ENABLED attribute to RFMXSPECAN\_VAL\_DPD\_NMSE\_ENABLED\_TRUE. This value is expressed in dB. NaN is returned when the RFMXSPECAN\_ATTR\_DPD\_NMSE\_ENABLED attribute is set to RFMXSPECAN\_VAL\_DPD\_NMSE\_ENABLED\_FALSE.<br><br>You do not need to use a selector string to read this result for default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br>Get Function: RFmxSpecAn\_DPDGetResultsNMSE|
+

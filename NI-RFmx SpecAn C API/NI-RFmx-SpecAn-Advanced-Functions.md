@@ -43,6 +43,9 @@ Performs the enabled measurements on the I/Q complex waveform that you specify i
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_AnalyzeIQ1WaveformSplit**
 int32 \_\_stdcall RFmxSpecAn\_AnalyzeIQ1WaveformSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[], float64 x0, float64 dx, float32 I[], float32 Q[], int32 arraySize, int32 reset, int64 reserved);
@@ -101,6 +104,9 @@ Performs the enabled measurements on the spectrum that you specify in the **spec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_AbortMeasurements**
 int32 \_\_stdcall RFmxSpecAn\_AbortMeasurements (niRFmxInstrHandle instrumentHandle, char selectorString[]); 
@@ -125,6 +131,9 @@ Stops acquisition and measurements associated with signal instance that you spec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_CreateSignalConfiguration**
 int32 \_\_stdcall RFmxSpecAn\_CreateSignalConfiguration (niRFmxInstrHandle instrumentHandle, char signalName[]); 
@@ -149,6 +158,9 @@ Creates a new instance of a signal.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_CloneSignalConfiguration**
 int32 \_\_stdcall RFmxSpecAn\_CloneSignalConfiguration (niRFmxInstrHandle instrumentHandle, char oldSignalName[], char newSignalName[]); 
@@ -174,6 +186,9 @@ Creates a new instance of a signal by copying all the attribute values from an e
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_DeleteSignalConfiguration**
 int32 \_\_stdcall RFmxSpecAn\_DeleteSignalConfiguration (niRFmxInstrHandle instrumentHandle, char signalName[]); 
@@ -198,6 +213,9 @@ Deletes an instance of a signal that you specify in the **signalName** parameter
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_GetAllNamedResultNames**
 int32 \_\_stdcall RFmxSpecAn\_GetAllNamedResultNames( niRFmxInstrHandle instrumentHandle, char selectorString[], char resultNames[], int32 resultNamesBufferSize, int32\* actualResultNamesSize, int32\* defaultResultExists );
@@ -228,6 +246,9 @@ Returns all the named result names of the signal that you specify in the Selecto
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_ClearNamedResult**
 int32 \_\_stdcall RFmxSpecAn\_ClearNamedResult (niRFmxInstrHandle instrumentHandle, char selectorString[]); 
@@ -252,6 +273,9 @@ Clears a result instance specified by the result name in the **selectorString** 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_ClearAllNamedResults**
 int32 \_\_stdcall RFmxSpecAn\_ClearAllNamedResults (niRFmxInstrHandle instrumentHandle, char selectorString[]); 
@@ -276,6 +300,9 @@ Clears all results for the signal that you specify in the **selectorString** par
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
+||||
+| :- | :- | :- |
+||||
 
 # **RFmxSpecAn\_ClearNoiseCalibrationDatabase**
 int32 \_\_stdcall RFmxSpecAn\_ClearNoiseCalibrationDatabase (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -299,3 +326,8 @@ Clears the noise calibration database used for noise compensation.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
+
+||||
+| :- | :- | :- |
+||||
+

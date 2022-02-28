@@ -65,6 +65,9 @@
 |RFMXSPECAN\_VAL\_HARM\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 |RFMXSPECAN\_VAL\_HARM\_RBW\_FILTER\_TYPE\_RRC (6)|The RRC filter with the roll-off specified by the RFMXSPECAN\_ATTR\_HARM\_FUNDAMENTAL\_RBW\_FILTER\_ALPHA attribute is used as the RBW filter. |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_HARM\_FUNDAMENTAL\_RBW\_FILTER\_ALPHA**
 
 |**Data Type:**|float64|
@@ -102,6 +105,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_HARM\_AUTO\_HARMONICS\_SETUP\_ENABLED\_TRUE (1)|The measurement uses the RFMXSPECAN\_ATTR\_HARM\_NUMBER\_OF\_HARMONICS attribute and configuration of the fundamental to configure successive harmonics. Bandwidth of Nth order harmonic = N \* (Bandwidth of fundamental). Measurement interval of Nth order harmonics = (Measurement interval of fundamental)/N |
 
+|||
+| :- | :- |
+
 # Harm Harmonic
 
 # **RFMXSPECAN\_ATTR\_HARM\_HARMONIC\_ENABLED**
@@ -116,6 +122,9 @@
 |RFMXSPECAN\_VAL\_HARM\_HARMONIC\_ENABLED\_FALSE (0)|Disables the harmonic for measurement. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_HARM\_HARMONIC\_ENABLED\_TRUE (1)|Enables the harmonic for measurement. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_HARM\_HARMONIC\_ORDER**
 
@@ -154,6 +163,9 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_HARM\_MEASUREMENT\_METHOD\_DYNAMIC\_RANGE (2)|The harmonics measurement acquires the signal using the hardware-specific features, such as the IF filter and IF gain, for different frequency bands. Use this method to get the best dynamic range. Supported devices: PXIe-5665/5668 |
 
+|||
+| :- | :- |
+
 # **RFMXSPECAN\_ATTR\_HARM\_NOISE\_COMPENSATION\_ENABLED**
 
 |**Data Type:**|int32|
@@ -166,6 +178,9 @@
 |RFMXSPECAN\_VAL\_HARM\_NOISE\_COMPENSATION\_ENABLED\_FALSE (0)|Disables compensation of the average harmonic powers for the noise floor of the signal analyzer. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_HARM\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1)|Enables compensation of the average harmonic powers for the noise floor of the signal analyzer. The noise floor of the signal analyzer is measured for the RF path used by the harmonics measurement and cached for future use. If the signal analyzer or measurement parameters change, noise floors are measured again. Supported devices: PXIe-5663/5665/5668 |
+
+|||
+| :- | :- |
 
 # Harm Averaging
 
@@ -181,6 +196,9 @@
 |RFMXSPECAN\_VAL\_HARM\_AVERAGING\_ENABLED\_FALSE (0)|The measurement is performed on a single acquisition. |
 | :- | :- |
 |RFMXSPECAN\_VAL\_HARM\_AVERAGING\_ENABLED\_TRUE (1)|The Harmonics measurement uses the RFMXSPECAN\_ATTR\_HARM\_AVERAGING\_COUNT attribute as the number of acquisitions over which the Harmonics measurement is averaged. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_HARM\_AVERAGING\_COUNT**
 
@@ -205,6 +223,9 @@
 |RFMXSPECAN\_VAL\_HARM\_AVERAGING\_TYPE\_SCALAR (2)|The square root of the power trace is averaged. |
 |RFMXSPECAN\_VAL\_HARM\_AVERAGING\_TYPE\_MAXIMUM (3)|The maximum instantaneous power in the power trace is retained from one acquisition to the next. |
 |RFMXSPECAN\_VAL\_HARM\_AVERAGING\_TYPE\_MINIMUM (4)|The minimum instantaneous power in the power trace is retained from one acquisition to the next. |
+
+|||
+| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_HARM\_ALL\_TRACES\_ENABLED**
 
@@ -281,3 +302,4 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the resolution bandwidth (RBW) which is used by the harmonic measurement, for the harmonic specified by the selector string. This value is expressed in Hz. <br><br>Use 'harmonic(n)' as the selector string to read this result.<br><br><br><br>Get Function: RFmxSpecAn\_HarmGetResultsHarmonicRBW|
+
