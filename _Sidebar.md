@@ -253,6 +253,16 @@
                         <ul>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Functions">General Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Configuration-Functions">Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Ch-Configuration-Functions">Ch Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-NB-IoT-Configuration-Functions">NB IoT Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-ModAcc-Configuration-Functions">ModAcc Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-ACP-Configuration-Functions">ACP Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-CHP-Configuration-Functions">CHP Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-OBW-Configuration-Functions">OBW Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-SEM-Configuration-Functions">SEM Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-PVT-Configuration-Functions">PVT Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-SlotPhase-Configuration-Functions">SlotPhase Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-SlotPower-Configuration-Functions">SlotPower Configuration Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-ModAcc-Fetch-Functions">ModAcc Fetch Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-ACP-Fetch-Functions">ACP Fetch Functions</a></li>
