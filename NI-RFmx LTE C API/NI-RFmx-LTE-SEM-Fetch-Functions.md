@@ -40,9 +40,7 @@ Returns the sum of powers of all subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchMeasurementStatus**
 int32 \_\_stdcall RFmxLTE\_SEMFetchMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus);
@@ -64,8 +62,6 @@ Returns the overall measurement status based on the standard mask type that you 
 | :- | :- |
 |RFMXLTE\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1) |Indicates that the measurement has passed.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -78,9 +74,7 @@ Returns the overall measurement status based on the standard mask type that you 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchSubblockMeasurement**
 int32 \_\_stdcall RFmxLTE\_SEMFetchSubblockMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockPower, float64\* integrationBandwidth, float64\* frequency);
@@ -112,9 +106,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchComponentCarrierMeasurement**
 int32 \_\_stdcall RFmxLTE\_SEMFetchComponentCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absoluteIntegratedPower, float64\* relativeIntegratedPower);
@@ -145,9 +137,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchLowerOffsetMargin**
 int32 \_\_stdcall RFmxLTE\_SEMFetchLowerOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower);
@@ -189,9 +179,7 @@ Refer to the LTE Uplink Spectral Emission Mask) and LTE Downlink Spectral Emissi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchLowerOffsetPower**
 int32 \_\_stdcall RFmxLTE\_SEMFetchLowerOffsetPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absoluteIntegratedPower, float64\* relativeIntegratedPower, float64\* absolutePeakPower, float64\* peakFrequency, float64\* relativePeakPower);
@@ -226,9 +214,7 @@ Refer to the LTE Uplink Spectral Emission Mask) and LTE Downlink Spectral Emissi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchUpperOffsetMargin**
 int32 \_\_stdcall RFmxLTE\_SEMFetchUpperOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower);
@@ -270,9 +256,7 @@ Refer to the LTE Uplink Spectral Emission Mask) and LTE Downlink Spectral Emissi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchUpperOffsetPower**
 int32 \_\_stdcall RFmxLTE\_SEMFetchUpperOffsetPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absoluteIntegratedPower, float64\* relativeIntegratedPower, float64\* absolutePeakPower, float64\* peakFrequency, float64\* relativePeakPower);
@@ -307,9 +291,7 @@ Refer to the LTE Uplink Spectral Emission Mask) and LTE Downlink Spectral Emissi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchComponentCarrierMeasurementArray**
 int32 \_\_stdcall RFmxLTE\_SEMFetchComponentCarrierMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absoluteIntegratedPower[], float64 relativeIntegratedPower[], int32 arraySize, int32\* actualArraySize);
@@ -342,9 +324,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchLowerOffsetMarginArray**
 int32 \_\_stdcall RFmxLTE\_SEMFetchLowerOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -388,9 +368,7 @@ Refer to the LTE Uplink Spectral Emission Mask) and LTE Downlink Spectral Emissi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchLowerOffsetPowerArray**
 int32 \_\_stdcall RFmxLTE\_SEMFetchLowerOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absoluteIntegratedPower[], float64 relativeIntegratedPower[], float64 absolutePeakPower[], float64 peakFrequency[], float64 relativePeakPower[], int32 arraySize, int32\* actualArraySize);
@@ -427,9 +405,7 @@ Refer to the LTE Uplink Spectral Emission Mask) and LTE Downlink Spectral Emissi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchUpperOffsetMarginArray**
 int32 \_\_stdcall RFmxLTE\_SEMFetchUpperOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -473,9 +449,7 @@ Refer to the LTE Uplink Spectral Emission Mask) and LTE Downlink Spectral Emissi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchUpperOffsetPowerArray**
 int32 \_\_stdcall RFmxLTE\_SEMFetchUpperOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absoluteIntegratedPower[], float64 relativeIntegratedPower[], float64 absolutePeakPower[], float64 peakFrequency[], float64 relativePeakPower[], int32 arraySize, int32\* actualArraySize);
@@ -512,9 +486,7 @@ Refer to the LTE Uplink Spectral Emission Mask) and LTE Downlink Spectral Emissi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMFetchSpectrum**
 int32 \_\_stdcall RFmxLTE\_SEMFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], float32 compositeMask[], int32 arraySize, int32\* actualArraySize);
@@ -548,7 +520,5 @@ Fetches the spectrum used for the SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

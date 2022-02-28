@@ -33,9 +33,6 @@ Fetches the array of phase differences at slot boundaries within measurement int
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxLTE\_SlotPhaseFetchMaximumPhaseDiscontinuity**
 int32 \_\_stdcall RFmxLTE\_SlotPhaseFetchMaximumPhaseDiscontinuity (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* maximumPhaseDiscontinuity);
@@ -65,9 +62,6 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxLTE\_SlotPhaseFetchMaximumPhaseDiscontinuityArray**
 int32 \_\_stdcall RFmxLTE\_SlotPhaseFetchMaximumPhaseDiscontinuityArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 maximumPhaseDiscontinuity[], int32 arraySize, int32\* actualArraySize);
@@ -99,9 +93,6 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxLTE\_SlotPhaseFetchSamplePhaseError**
 int32 \_\_stdcall RFmxLTE\_SlotPhaseFetchSamplePhaseError (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 samplePhaseError[], int32 arraySize, int32\* actualArraySize);
@@ -134,9 +125,6 @@ Fetches the sample phase error trace for the SlotPhase measurement. At each samp
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxLTE\_SlotPhaseFetchSamplePhaseErrorLinearFitTrace**
 int32 \_\_stdcall RFmxLTE\_SlotPhaseFetchSamplePhaseErrorLinearFitTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 samplePhaseErrorLinearFit[], int32 arraySize, int32\* actualArraySize);
@@ -169,7 +157,4 @@ Fetches the sample phase error linear fit trace for the SlotPhase measurement. T
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 

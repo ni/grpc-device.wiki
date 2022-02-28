@@ -135,8 +135,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CYCLIC\_PREFIX\_MODE\_EXTENDED (1)|The CP duration is 16.67 microseconds, and the number of symbols in a slot is 6. |
 
-|||
-| :- | :- |
+
 
 # Cc Downlink Attributes
 
@@ -153,8 +152,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_DOWNLINK\_AUTO\_CELL\_ID\_DETECTION\_ENABLED\_TRUE (1)|The measurement autodetects the cell ID. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_DOWNLINK\_CHANNEL\_CONFIGURATION\_MODE**
 
@@ -169,8 +167,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_DOWNLINK\_CHANNEL\_CONFIGURATION\_MODE\_TEST\_MODEL (2)|You need to select a test model using the RFMXLTE\_ATTR\_DOWNLINK\_TEST\_MODEL attribute, which will configure all the signals and channels automatically according to the 3GPP specification. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_AUTO\_PDSCH\_CHANNEL\_DETECTION\_ENABLED**
 
@@ -185,8 +182,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_PDSCH\_CHANNEL\_DETECTION\_ENABLED\_TRUE (1)|The measurement uses the values of the PDSCH RB Allocation attribute, the corresponding values of PDSCH CW0 Modulation Type, and the PDSCH Power attribute that are auto-detected. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_AUTO\_CONTROL\_CHANNEL\_POWER\_DETECTION\_ENABLED**
 
@@ -201,8 +197,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_CONTROL\_CHANNEL\_POWER\_DETECTION\_ENABLED\_TRUE (1)|The value of the PSS Power, SSS Power, PDCCH Power, PBCH Power, and PCFICH Power attributes are auto-detected and used for the measurement. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_AUTO\_PCFICH\_CFI\_DETECTION\_ENABLED**
 
@@ -217,8 +212,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_PCFICH\_CFI\_DETECTION\_ENABLED\_TRUE (1)|The value of PCFICH CFI attribute used for the measurement is auto-detected. This value is obtained by decoding the PCFICH channel. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MI\_CONFIGURATION**
 
@@ -233,8 +227,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MI\_CONFIGURATION\_STANDARD (1)|Mi parameter is specified by the Table 6.9-1 of 3GPP TS 36.211 specification. |
 
-|||
-| :- | :- |
+
 
 # User Defined
 
@@ -253,8 +246,7 @@
 |RFMXLTE\_VAL\_DOWNLINK\_USER\_DEFINED\_RATIO\_P\_B2 (2)|Specifies a ratio of 3/5 for one antenna port and 3/4 for two or four antenna ports. |
 |RFMXLTE\_VAL\_DOWNLINK\_USER\_DEFINED\_RATIO\_P\_B3 (3)|Specifies a ratio of 2/5 for one antenna port and 1/2 for two or four antenna ports. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PSS\_POWER**
 
@@ -331,8 +323,7 @@
 |RFMXLTE\_VAL\_DOWNLINK\_USER\_DEFINED\_PHICH\_RESOURCE\_ONE (2)|Specifies the PHICH resource value is 1. |
 |RFMXLTE\_VAL\_DOWNLINK\_USER\_DEFINED\_PHICH\_RESOURCE\_TWO (3)|Specifies the PHICH resource value is 2. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PHICH\_DURATION**
 
@@ -346,8 +337,7 @@
 |RFMXLTE\_VAL\_DOWNLINK\_USER\_DEFINED\_PHICH\_DURATION\_NORMAL (0)|Orthogonal sequences of length 4 is used to extract PHICH. |
 | :- | :- |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PHICH\_POWER**
 
@@ -383,8 +373,7 @@
 |RFMXLTE\_VAL\_USER\_DEFINED\_PDSCH\_CW0\_MODULATION\_TYPE\_QAM256 (3)|Specifies a 256-QAM modulation scheme. |
 |RFMXLTE\_VAL\_USER\_DEFINED\_PDSCH\_CW0\_MODULATION\_TYPE\_QAM1024 (4)|Specifies a 1024-QAM modulation scheme. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PDSCH\_RESOURCE\_BLOCK\_ALLOCATION**
 
@@ -423,8 +412,7 @@
 |RFMXLTE\_VAL\_DOWNLINK\_TEST\_MODEL\_TM3\_2 (5)|Specifies an E-UTRA Test Model 3.2. |
 |RFMXLTE\_VAL\_DOWNLINK\_TEST\_MODEL\_TM3\_3 (6)|Specifies an E-UTRA Test Model 3.3. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_AUTO\_RESOURCE\_BLOCK\_DETECTION\_ENABLED**
 
@@ -439,8 +427,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_RESOURCE\_BLOCK\_DETECTION\_ENABLED\_TRUE (1)|The values of the PUSCH Mod Type, PUSCH Num Clusters, PUSCH RB Offset, and PUSCH Num RBs attributes are detected automatically and used for the measurement. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_AUTO\_DMRS\_DETECTION\_ENABLED**
 
@@ -455,8 +442,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_DMRS\_DETECTION\_ENABLED\_TRUE (1)|The values of the DMRS parameters are automatically detected. Measurement returns an error if you set the RFMXLTE\_ATTR\_MODACC\_SYNCHRONIZATION\_MODE attribute to RFMXLTE\_VAL\_MODACC\_SYNCHRONIZATION\_MODE\_FRAME, since it is not possible to get the frame boundary when RFmx detects DMRS parameters automatically. |
 
-|||
-| :- | :- |
+
 
 # Cc Uplink Attributes
 
@@ -473,8 +459,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_UPLINK\_GROUP\_HOPPING\_ENABLED\_TRUE (1)|Calculates the sequence group number for each slot, as defined in the section 5.5.1.3 of 3GPP 36.211 Specification. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_UPLINK\_SEQUENCE\_HOPPING\_ENABLED**
 
@@ -489,8 +474,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_UPLINK\_SEQUENCE\_HOPPING\_ENABLED\_TRUE (1)|Calculates the base sequence number for each slot, as defined in the section 5.5.1.4 of 3GPP 36.211 specification. |
 
-|||
-| :- | :- |
+
 
 # Cc PUSCH Attributes
 
@@ -507,8 +491,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_DMRS\_OCC\_ENABLED\_TRUE (1)|The measurement uses the table 5.5.2.1.1-1 of 3GPP 36.211 specification to decide the value of RFMXLTE\_ATTR\_PUSCH\_N\_DMRS\_2 and [w(0) w(1)] for DMRS signal based on the values you set for the RFMXLTE\_ATTR\_PUSCH\_CYCLIC\_SHIFT\_FIELD and RFMXLTE\_ATTR\_TRANSMIT\_ANTENNA\_TO\_ANALYZE. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PUSCH\_N\_DMRS\_1**
 
@@ -542,8 +525,7 @@
 |RFMXLTE\_VAL\_PUSCH\_MODULATION\_TYPE\_256\_QAM (3)|Specifies a 256-QAM modulation scheme. |
 |RFMXLTE\_VAL\_PUSCH\_MODULATION\_TYPE\_1024\_QAM (4)|Specifies a 1024-QAM modulation scheme. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PUSCH\_NUMBER\_OF\_RESOURCE\_BLOCK\_CLUSTERS**
 
@@ -608,8 +590,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SRS\_ENABLED\_TRUE (1)|Measurement expects signal with SRS transmission. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SRS\_SUBFRAME\_CONFIGURATION**
 
@@ -688,8 +669,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SRS\_MAXIMUM\_UpPTS\_ENABLED\_TRUE (1)|In special subframe, SRS is transmitted in all possible RBs. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SRS\_SUBFRAME1\_N\_RA**
 
@@ -733,8 +713,7 @@
 |RFMXLTE\_VAL\_PSSCH\_MODULATION\_TYPE\_QAM16 (1)|Specifies a 16-QAM modulation scheme. |
 |RFMXLTE\_VAL\_PSSCH\_MODULATION\_TYPE\_QAM64 (2)|Specifies a 64-QAM modulation scheme. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PSSCH\_RESOURCE\_BLOCK\_OFFSET**
 
@@ -793,8 +772,7 @@
 |RFMXLTE\_VAL\_LAA\_UPLINK\_START\_POSITION\_10 (2)|The starting position of symbol 0 in the first subframe of an LAA uplink burst is calculated as per section 5.6 (frame structure type 3) of the 3GPP 36.211 specification. The symbol is partially occupied. |
 |RFMXLTE\_VAL\_LAA\_UPLINK\_START\_POSITION\_11 (3)|The symbol 0 in the first subframe of an LAA uplink burst is completely idle. Symbol 0 is not transmitted in this case. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_LAA\_UPLINK\_ENDING\_SYMBOL**
 
@@ -809,8 +787,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_LAA\_UPLINK\_ENDING\_SYMBOL\_13 (13)|The last subframe of an LAA uplink burst ends at symbol 13. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_LAA\_DOWNLINK\_STARTING\_SYMBOL**
 
@@ -825,8 +802,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_LAA\_DOWNLINK\_STARTING\_SYMBOL\_7 (7)|The first subframe of an LAA downlink burst starts at symbol 7. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_LAA\_DOWNLINK\_NUMBER\_OF\_ENDING\_SYMBOLS**
 
@@ -846,8 +822,7 @@
 |RFMXLTE\_VAL\_LAA\_DOWNLINK\_NUMBER\_OF\_ENDING\_SYMBOLS\_12 (12)|The number of ending symbols in the last subframe of an LAA downlink burst is 12. |
 |RFMXLTE\_VAL\_LAA\_DOWNLINK\_NUMBER\_OF\_ENDING\_SYMBOLS\_14 (14)|The number of ending symbols in the last subframe of an LAA downlink burst is 14. |
 
-|||
-| :- | :- |
+
 
 # Nbiot Attributes
 
@@ -872,8 +847,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_NB\_IOT\_UPLINK\_SUBCARRIER\_SPACING\_3\_75KHZ (1)|The subcarrier spacing is 3.75 kHz. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_AUTO\_NPUSCH\_CHANNEL\_DETECTION\_ENABLED**
 
@@ -888,8 +862,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_NPUSCH\_CHANNEL\_DETECTION\_ENABLED\_TRUE (1)|The measurement uses the values of the NPUSCH Tone Offset, NPUSCHÂ Number of Tones, and NPUSCH Mod Type attributes that are auto-detected. |
 
-|||
-| :- | :- |
+
 
 # Cc NPUSCH Attributes
 
@@ -938,8 +911,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_NPUSCH\_MODULATION\_TYPE\_QPSK (1)|Specifies a QPSK modulation scheme. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_NPUSCH\_DMRS\_BASE\_SEQUENCE\_MODE**
 
@@ -954,8 +926,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_NPUSCH\_DMRS\_BASE\_SEQUENCE\_MODE\_AUTO (1)|The measurement uses the value of RFMXLTE\_ATTR\_NCELL\_ID attribute to compute the NPUSCH DMRS Base Sequence Index as defined in section 10.1.4.1.2 of the 3GPP TS 36.211 specification. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_NPUSCH\_DMRS\_BASE\_SEQUENCE\_INDEX**
 
@@ -986,8 +957,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_NPUSCH\_DMRS\_GROUP\_HOPPING\_ENABLED\_TRUE (1)|Group hopping is enabled. The sequence group number is calculated as defined in section 10.1.4.1.3 of the 3GPP TS 36.211 specification. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_NPUSCH\_DMRS\_DELTA\_SEQUENCE\_SHIFT**
 
@@ -1010,6 +980,5 @@
 | :- | :- |
 |RFMXLTE\_VAL\_EMTC\_ANALYSIS\_ENABLED\_TRUE (1)|Detects the eMTC half duplex pattern, narrow band hopping, and eMTC guard symbols present in the uplink transmission. |
 
-|||
-| :- | :- |
+
 

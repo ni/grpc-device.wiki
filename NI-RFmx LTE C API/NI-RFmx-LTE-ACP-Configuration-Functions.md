@@ -41,8 +41,6 @@ Configures averaging for the ACP measurement.
 |RFMXLTE\_VAL\_ACP\_AVERAGING\_TYPE\_MAXIMUM (3) |The peak power in the spectrum at each frequency bin is retained from one acquisition to the next.|
 |RFMXLTE\_VAL\_ACP\_AVERAGING\_TYPE\_MINIMUM (4) |The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -55,9 +53,7 @@ Configures averaging for the ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgSweepTime**
 int32 \_\_stdcall RFmxLTE\_ACPCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -91,9 +87,7 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgNoiseCompensationEnabled**
 int32 \_\_stdcall RFmxLTE\_ACPCfgNoiseCompensationEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 noiseCompensationEnabled);
@@ -112,8 +106,6 @@ Configures compensation of the channel powers for the inherent noise floor of th
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1) |Enables compensation of the channel powers for the noise floor of the signal analyzer. The noise floor of the signal analyzer is measured for the RF path used by the ACP measurement and cached for future use. If signal analyzer or measurement parameters change, noise floors are remeasured.<br>**supportedDevices:** PXIe-5663/5665/5668, PXIe-5830/5831/5832 |
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -126,9 +118,7 @@ Configures compensation of the channel powers for the inherent noise floor of th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgMeasurementMethod**
 int32 \_\_stdcall RFmxLTE\_ACPCfgMeasurementMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 measurementMethod);
@@ -148,8 +138,6 @@ Configures the method for performing the ACP measurement.
 |RFMXLTE\_VAL\_ACP\_MEASUREMENT\_METHOD\_DYNAMIC\_RANGE (1) |The ACP measurement acquires the spectrum using the hardware-specific optimizations for different frequency bands. Use this method to get the best dynamic range. Supported Devices: PXIe-5665/5668R|
 |RFMXLTE\_VAL\_ACP\_MEASUREMENT\_METHOD\_SEQUENTIAL\_FFT (2) |The ACP measurement acquires I/Q samples specified by the RFMXLTE_ATTR_ACP_SWEEP_TIME_INTERVAL) attribute. These samples are divided into smaller chunks defined by the RFMXLTE_ATTR_ACP_SEQUENTIAL_FFT_SIZE) attribute, and FFT is computed on each of these chunks. The resultant FFTs are averaged to get the spectrum and is used to compute ACP. If the total acquired samples is not an integer multiple of the FFT size, the remaining samples at the end of the acquisition are not used. If the total acquired samples is not an integer multiple of the FFT size, the remaining samples at the end of the acquisition are not used. Use this method to optimize for speed. The accuracy of results may be reduced when using this measurement method.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -162,9 +150,7 @@ Configures the method for performing the ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgConfigurableNumberOfOffsetsEnabled**
 int32 \_\_stdcall RFmxLTE\_ACPCfgConfigurableNumberOfOffsetsEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 configurableNumberOfOffsetsEnabled);
@@ -183,8 +169,6 @@ Configures whether the number of offsets will be computed by the measurement or 
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_CONFIGURABLE\_NUMBER\_OF\_OFFSETS\_ENABLED\_TRUE (1) |Measurement will use the user configured value for number of offsets.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -197,9 +181,7 @@ Configures whether the number of offsets will be computed by the measurement or 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgUTRAAndEUTRAOffsets**
 int32 \_\_stdcall RFmxLTE\_ACPCfgUTRAAndEUTRAOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfUTRAOffsets, int32 numberOfEUTRAOffsets);
@@ -227,9 +209,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgNumberOfUTRAOffsets**
 int32 \_\_stdcall RFmxLTE\_ACPCfgNumberOfUTRAOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfUTRAOffsets);
@@ -256,9 +236,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgNumberOfEUTRAOffsets**
 int32 \_\_stdcall RFmxLTE\_ACPCfgNumberOfEUTRAOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfEUTRAOffsets);
@@ -285,9 +263,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgNumberOfGSMOffsets**
 int32 \_\_stdcall RFmxLTE\_ACPCfgNumberOfGSMOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfGSMOffsets);
@@ -314,9 +290,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgRBWFilter**
 int32 \_\_stdcall RFmxLTE\_ACPCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType);
@@ -345,8 +319,6 @@ Configures the RBW filter.
 |RFMXLTE\_VAL\_ACP\_RBW\_FILTER\_TYPE\_GAUSSIAN (1) |An RBW filter with a Gaussian response is applied.|
 |RFMXLTE\_VAL\_ACP\_RBW\_FILTER\_TYPE\_FLAT (2) |An RBW filter with a flat response is applied.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -359,9 +331,7 @@ Configures the RBW filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPCfgPowerUnits**
 int32 \_\_stdcall RFmxLTE\_ACPCfgPowerUnits (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 powerUnits);
@@ -380,8 +350,6 @@ Configures the units for absolute power.
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ (1) |The absolute powers are reported in dBm/Hz.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -394,9 +362,7 @@ Configures the units for absolute power.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ACPValidateNoiseCalibrationData**
 int32 \_\_stdcall RFmxLTE\_ACPValidateNoiseCalibrationData (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* noiseCalibrationDataValid);
@@ -424,9 +390,7 @@ Indicates whether calibration data is valid for the configuration specified by t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubblockString**
 int32 \_\_stdcall RFmxLTE\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -455,7 +419,5 @@ Creates the subblock string to use as the selector string with the subblock conf
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

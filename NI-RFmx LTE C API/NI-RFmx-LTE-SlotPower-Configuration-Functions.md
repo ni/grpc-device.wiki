@@ -25,7 +25,3 @@ Configures the **measurementOffset** and **measurementLength** parameters of Slo
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
-

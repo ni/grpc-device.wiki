@@ -33,8 +33,7 @@ Configures averaging for the CHP measurement.
 |RFMXLTE\_VAL\_CHP\_AVERAGING\_TYPE\_MAXIMUM (3) |The peak power in the spectrum at each frequency bin is retained from one acquisition to the next.|
 |RFMXLTE\_VAL\_CHP\_AVERAGING\_TYPE\_MINIMUM (4) |The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -47,9 +46,7 @@ Configures averaging for the CHP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CHPCfgSweepTime**
 int32 \_\_stdcall RFmxLTE\_CHPCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -83,9 +80,7 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CHPCfgIntegrationBandwidthType**
 int32 \_\_stdcall RFmxLTE\_CHPCfgIntegrationBandwidthType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 integrationBandwidthType);
@@ -105,8 +100,6 @@ Refer to the LTE Channel Power (CHP)) topic for more information.
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_INTEGRATION\_BANDWIDTH\_TYPE\_CHANNEL\_BANDWIDTH (1) |The IBW includes the guard bands at the edges of the carrier or subblock from the power calculation. |
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -119,9 +112,7 @@ Refer to the LTE Channel Power (CHP)) topic for more information.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CHPCfgRBWFilter**
 int32 \_\_stdcall RFmxLTE\_CHPCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType);
@@ -150,8 +141,6 @@ Configures the RBW filter.
 |RFMXLTE\_VAL\_CHP\_RBW\_FILTER\_TYPE\_GAUSSIAN (1) |An RBW filter with a Gaussian response is applied.|
 |RFMXLTE\_VAL\_CHP\_RBW\_FILTER\_TYPE\_FLAT (2) |An RBW filter with a flat response is applied.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -164,9 +153,7 @@ Configures the RBW filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CHPValidateNoiseCalibrationData**
 int32 \_\_stdcall RFmxLTE\_CHPValidateNoiseCalibrationData (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* noiseCalibrationDataValid);
@@ -194,7 +181,5 @@ Indicates whether calibration data is valid for the configuration specified by t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

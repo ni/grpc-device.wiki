@@ -53,9 +53,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgPUSCHResourceBlocks**
 int32 \_\_stdcall RFmxLTE\_CfgPUSCHResourceBlocks (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 resourceBlockOffset, int32 numberOfResourceBlocks);
@@ -83,9 +81,7 @@ Use "cluster<*l*>" or "carrier<*k*>" or "subblock<*n*>/carrier<*k*>/cluster<*l*>
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNumberOfPUSCHResourceBlockClusters**
 int32 \_\_stdcall RFmxLTE\_CfgNumberOfPUSCHResourceBlockClusters (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfResourceBlockClusters);
@@ -112,9 +108,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubblockString**
 int32 \_\_stdcall RFmxLTE\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -143,9 +137,7 @@ Creates the subblock string to use as the selector string with the subblock conf
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildCarrierString**
 int32 \_\_stdcall RFmxLTE\_BuildCarrierString (char selectorString[], int32 carrierNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -174,9 +166,7 @@ Creates the carrier string to use as the selector string with the SEM and ACP ca
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildClusterString**
 int32 \_\_stdcall RFmxLTE\_BuildClusterString (char selectorString[], int32 clusterNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -205,9 +195,7 @@ Creates a cluster string to use as the selector string with the ModAcc cluster c
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Downlink Configuration
 
@@ -235,9 +223,7 @@ Configures the downlink channel configuration mode.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgDownlinkAutoChannelDetection**
 int32 \_\_stdcall RFmxLTE\_CfgDownlinkAutoChannelDetection (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 autoPDSCHChannelDetectionEnabled, int32 autoControlChannelPowerDetectionEnabled, int32 autoPCFICHCFIDetectionEnabled, int32 reserved);
@@ -287,9 +273,7 @@ Configures whether the values of physical downlink shared channel (PDSCH) parame
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgCellSpecificRatio**
 int32 \_\_stdcall RFmxLTE\_CfgCellSpecificRatio (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 cellSpecificRatio);
@@ -311,8 +295,6 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |RFMXLTE\_VAL\_DOWNLINK\_USER\_DEFINED\_RATIO\_P\_B2 (2) |Specifies a ratio of 3/5 for one antenna port and 3/4 for two or four antenna ports.|
 |RFMXLTE\_VAL\_DOWNLINK\_USER\_DEFINED\_RATIO\_P\_B3 (3) |Specifies a ratio of 2/5 for one antenna port and 1/2 for two or four antenna ports.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -325,9 +307,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgDownlinkSynchronizationSignal**
 int32 \_\_stdcall RFmxLTE\_CfgDownlinkSynchronizationSignal (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 PSSPower, float64 SSSPower);
@@ -355,9 +335,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgPBCH**
 int32 \_\_stdcall RFmxLTE\_CfgPBCH (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 PBCHPower);
@@ -384,9 +362,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgPDCCH**
 int32 \_\_stdcall RFmxLTE\_CfgPDCCH (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 PDCCHPower);
@@ -413,9 +389,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgDownlinkNumberOfSubframes**
 int32 \_\_stdcall RFmxLTE\_CfgDownlinkNumberOfSubframes (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfSubframes);
@@ -442,9 +416,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgPCFICH**
 int32 \_\_stdcall RFmxLTE\_CfgPCFICH (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 CFI, float64 power);
@@ -472,9 +444,7 @@ Use "subframe<*l*>" or "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carri
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgPHICH**
 int32 \_\_stdcall RFmxLTE\_CfgPHICH (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 resource, int32 duration, float64 power);
@@ -503,9 +473,7 @@ Use "subframe<*l*>" or "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carri
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNumberOfPDSCHChannels**
 int32 \_\_stdcall RFmxLTE\_CfgNumberOfPDSCHChannels (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfPDSCHChannels);
@@ -532,9 +500,7 @@ Use "subframe<*l*>" or "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carri
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgPDSCH**
 int32 \_\_stdcall RFmxLTE\_CfgPDSCH (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 CW0ModulationType, char resourceBlockAllocation[], float64 power);
@@ -563,9 +529,7 @@ Use "PDSCH<*m*>" or "subframe<*l*>" or "carrier<*k*>" or "subblock<*n*>" or "sub
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubblockString**
 int32 \_\_stdcall RFmxLTE\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -594,9 +558,7 @@ Creates the subblock string to use as the selector string with the subblock conf
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildCarrierString**
 int32 \_\_stdcall RFmxLTE\_BuildCarrierString (char selectorString[], int32 carrierNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -625,9 +587,7 @@ Creates the carrier string to use as the selector string with the SEM and ACP ca
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubframeString**
 int32 \_\_stdcall RFmxLTE\_BuildSubframeString (char selectorString[], int32 subframeNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -656,9 +616,7 @@ Creates the subframe string to use as the selector string with the configuration
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Sidelink Configuration
 
@@ -681,8 +639,6 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |RFMXLTE\_VAL\_PSSCH\_MODULATION\_TYPE\_QAM16 (1) |Specifies a 16-QAM modulation scheme.|
 |RFMXLTE\_VAL\_PSSCH\_MODULATION\_TYPE\_QAM64 (2) |Specifies a 64-QAM modulation scheme.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -695,9 +651,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgPSSCHResourceBlocks**
 int32 \_\_stdcall RFmxLTE\_CfgPSSCHResourceBlocks (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 resourceBlockOffset, int32 numberOfResourceBlocks);
@@ -725,9 +679,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubblockString**
 int32 \_\_stdcall RFmxLTE\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -756,9 +708,7 @@ Creates the subblock string to use as the selector string with the subblock conf
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildCarrierString**
 int32 \_\_stdcall RFmxLTE\_BuildCarrierString (char selectorString[], int32 carrierNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -787,7 +737,5 @@ Creates the carrier string to use as the selector string with the SEM and ACP ca
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

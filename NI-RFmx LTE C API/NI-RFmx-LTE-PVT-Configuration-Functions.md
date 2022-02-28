@@ -28,9 +28,7 @@ Configures averaging for the power versus time (PVT) measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_PVTCfgMeasurementMethod**
 int32 \_\_stdcall RFmxLTE\_PVTCfgMeasurementMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 measurementMethod);
@@ -57,9 +55,7 @@ Refer to the LTE PVT (Power Vs Time) Measurement topic for more information abou
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_PVTCfgOFFPowerExclusionPeriods**
 int32 \_\_stdcall RFmxLTE\_PVTCfgOFFPowerExclusionPeriods (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 OFFPowerExclusionBefore, float64 OFFPowerExclusionAfter);
@@ -87,7 +83,5 @@ Refer to the LTE PVT (Power Vs Time) Measurement topic for more information abou
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

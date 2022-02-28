@@ -31,9 +31,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNPUSCHFormat**
 int32 \_\_stdcall RFmxLTE\_CfgNPUSCHFormat (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 format);
@@ -60,9 +58,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgAutoNPUSCHChannelDetectionEnabled**
 int32 \_\_stdcall RFmxLTE\_CfgAutoNPUSCHChannelDetectionEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 autoNPUSCHChannelDetectionEnabled);
@@ -81,8 +77,6 @@ Configures whether the values of the RFMXLTE_ATTR_NPUSCH_TONE_OFFSET), NPUSCH Nu
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_NPUSCH\_CHANNEL\_DETECTION\_ENABLED\_TRUE (1) |The measurement uses the values of the RFMXLTE\_ATTR\_NPUSCH\_TONE\_OFFSET, NPUSCHÂ Number of Tones, and RFMXLTE\_ATTR\_NPUSCH\_MODULATION\_TYPE attributes that are auto-detected.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -95,9 +89,7 @@ Configures whether the values of the RFMXLTE_ATTR_NPUSCH_TONE_OFFSET), NPUSCH Nu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNPUSCHTones**
 int32 \_\_stdcall RFmxLTE\_CfgNPUSCHTones (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 toneOffset, int32 numberOfTones, int32 modulationType);
@@ -126,9 +118,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNPUSCHStartingSlot**
 int32 \_\_stdcall RFmxLTE\_CfgNPUSCHStartingSlot (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 startingSlot);
@@ -155,9 +145,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNPUSCHDMRS**
 int32 \_\_stdcall RFmxLTE\_CfgNPUSCHDMRS (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 NPUSCHDMRSBaseSequenceMode, int32 NPUSCHDMRSBaseSequenceIndex, int32 NPUSCHDMRSCyclicShift, int32 NPUSCHDMRSGroupHoppingEnabled, int32 NPUSCHDMRSDeltaSS);
@@ -202,7 +190,5 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

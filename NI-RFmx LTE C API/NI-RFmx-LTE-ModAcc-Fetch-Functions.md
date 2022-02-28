@@ -119,9 +119,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchCompositeEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchCompositeEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMSCompositeEVM[], float64 maximumPeakCompositeEVM[], float64 meanFrequencyError[], int32 peakCompositeEVMSymbolIndex[], int32 peakCompositeEVMSubcarrierIndex[], int32 peakCompositeEVMSlotIndex[], int32 arraySize, int32\* actualArraySize);
@@ -158,9 +156,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchCompositeMagnitudeAndPhaseError**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchCompositeMagnitudeAndPhaseError (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMSCompositeMagnitudeError, float64\* maxPeakCompositeMagnitudeError, float64\* meanRMSCompositePhaseError, float64\* maxPeakCompositePhaseError);
@@ -194,9 +190,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchCompositeMagnitudeAndPhaseErrorArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchCompositeMagnitudeAndPhaseErrorArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMSCompositeMagnitudeError[], float64 maximumPeakCompositeMagnitudeError[], float64 meanRMSCompositePhaseError[], float64 maximumPeakCompositePhaseError[], int32 arraySize, int32\* actualArraySize);
@@ -232,9 +226,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchIQImpairments**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchIQImpairments (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanIQOriginOffset, float64\* meanIQGainImbalance, float64\* meanIQQuadratureError);
@@ -266,9 +258,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchIQImpairmentsArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchIQImpairmentsArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanIQOriginOffset[], float64 meanIQGainImbalance[], float64 meanIQQuadratureError[], int32 arraySize, int32\* actualArraySize);
@@ -302,9 +292,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSubblockIQImpairments**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSubblockIQImpairments (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockMeanIQOriginOffset, float64\* subblockMeanIQGainImbalance, float64\* subblockMeanIQQuadratureError);
@@ -337,9 +325,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCHEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCHEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMSEVM, float64\* meanRMSQPSKEVM, float64\* meanRMS16QAMEVM, float64\* meanRMS64QAMEVM, float64\* meanRMS256QAMEVM);
@@ -373,9 +359,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCHEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCHEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMSEVM[], float64 meanRMSQPSKEVM[], float64 meanRMS16QAMEVM[], float64 meanRMS64QAMEVM[], float64 meanRMS256QAMEVM[], int32 arraySize, int32\* actualArraySize);
@@ -411,9 +395,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH1024QAMEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH1024QAMEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMS1024QAMEVM);
@@ -443,9 +425,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH1024QAMEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH1024QAMEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMS1024QAMEVM[], int32 arraySize, int32\* actualArraySize);
@@ -477,9 +457,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchCSRSEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchCSRSEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMSCSRSEVM);
@@ -509,9 +487,7 @@ Use "offset<*k*>" or "subblock<*n*>/offset<*k*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchCSRSEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchCSRSEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMSCSRSEVM[], int32 arraySize, int32\* actualArraySize);
@@ -543,9 +519,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSynchronizationSignalEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSynchronizationSignalEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMSPSSEVM, float64\* meanRMSSSSEVM);
@@ -576,9 +550,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSynchronizationSignalEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSynchronizationSignalEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMSPSSEVM[], float64 meanRMSSSSEVM[], int32 arraySize, int32\* actualArraySize);
@@ -611,9 +583,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkTransmitPower**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkTransmitPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* RSTransmitPower, float64\* OFDMSymbolTransmitPower, float64\* reserved1, float64\* reserved2);
@@ -646,9 +616,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkTransmitPowerArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkTransmitPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 RSTransmitPower[], float64 OFDMSymbolTransmitPower[], float64 reserved1[], float64 reserved2[], int32 arraySize, int32\* actualArraySize);
@@ -683,9 +651,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkDetectedCellID**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkDetectedCellID (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* detectedCellID);
@@ -715,9 +681,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkDetectedCellIDArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkDetectedCellIDArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 detectedCellID[], int32 arraySize, int32\* actualArraySize);
@@ -749,9 +713,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCHQPSKConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCHQPSKConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QPSKConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -783,9 +745,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH16QAMConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH16QAMConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM16Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -817,9 +777,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH64QAMConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH64QAMConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM64Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -851,9 +809,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH256QAMConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH256QAMConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM256Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -885,9 +841,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH1024QAMConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH1024QAMConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM1024Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -919,9 +873,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchCSRSConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchCSRSConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle CSRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -953,9 +905,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSynchronizationSignalConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSynchronizationSignalConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle SSSConstellation[], NIComplexSingle PSSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -988,9 +938,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkPBCHConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkPBCHConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PBCHConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -1022,9 +970,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkPCFICHConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkPCFICHConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PCFICHConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -1056,9 +1002,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkPDCCHConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkPDCCHConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PDCCHConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -1090,9 +1034,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkPHICHConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkPHICHConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PHICHConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -1124,9 +1066,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchInBandEmissionMargin**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchInBandEmissionMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* inBandEmissionMargin);
@@ -1157,9 +1097,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchInBandEmissionMarginArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchInBandEmissionMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 inBandEmissionMargin[], int32 arraySize, int32\* actualArraySize);
@@ -1192,9 +1130,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSpectralFlatness**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSpectralFlatness (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* range1MaximumToRange1Minimum, float64\* range2MaximumToRange2Minimum, float64\* range1MaximumToRange2Minimum, float64\* range2MaximumToRange1Minimum);
@@ -1227,9 +1163,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSpectralFlatnessArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSpectralFlatnessArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 range1MaximumToRange1Minimum[], float64 range2MaximumToRange2Minimum[], float64 range1MaximumToRange2Minimum[], float64 range2MaximumToRange1Minimum[], int32 arraySize, int32\* actualArraySize);
@@ -1264,9 +1198,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchInBandEmissionTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchInBandEmissionTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 inBandEmission[], float32 inBandEmissionMask[], int32 arraySize, int32\* actualArraySize);
@@ -1302,9 +1234,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSpectralFlatnessTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSpectralFlatnessTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectralFlatness[], float32 spectralFlatnessLowerMask[], float32 spectralFlatnessUpperMask[], int32 arraySize, int32\* actualArraySize);
@@ -1340,9 +1270,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHDataEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHDataEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMSDataEVM, float64\* maximumPeakDataEVM);
@@ -1373,9 +1301,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHDataEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHDataEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMSDataEVM[], float64 maximumPeakDataEVM[], int32 arraySize, int32\* actualArraySize);
@@ -1408,9 +1334,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHDMRSEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHDMRSEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMSDMRSEVM, float64\* maximumPeakDMRSEVM);
@@ -1441,9 +1365,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHDMRSEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHDMRSEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMSDMRSEVM[], float64 maximumPeakDMRSEVM[], int32 arraySize, int32\* actualArraySize);
@@ -1476,9 +1398,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHSymbolPower**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHSymbolPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* PUSCHMeanDataPower, float64\* PUSCHMeanDMRSPower);
@@ -1509,9 +1429,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHSymbolPowerArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHSymbolPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 PUSCHMeanDataPower[], float64 PUSCHMeanDMRSPower[], int32 arraySize, int32\* actualArraySize);
@@ -1544,9 +1462,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHDemodulatedBits**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHDemodulatedBits (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int8 bits[], int32 arraySize, int32\* actualArraySize);
@@ -1578,9 +1494,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchNPUSCHDataEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchNPUSCHDataEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* NPUSCHMeanRMSDataEVM, float64\* NPUSCHMaximumPeakDataEVM);
@@ -1611,9 +1525,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchNPUSCHDMRSEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchNPUSCHDMRSEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* NPUSCHMeanRMSDMRSEVM, float64\* NPUSCHMaximumPeakDMRSEVM);
@@ -1644,9 +1556,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchNPUSCHSymbolPower**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchNPUSCHSymbolPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* NPUSCHMeanDataPower, float64\* NPUSCHMeanDMRSPower);
@@ -1677,9 +1587,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSubblockInBandEmissionMargin**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSubblockInBandEmissionMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockInBandEmissionMargin);
@@ -1711,9 +1619,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSRSEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSRSEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMSSRSEVM, float64\* meanSRSPower);
@@ -1744,9 +1650,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSRSEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSRSEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 meanRMSSRSEVM[], float64 meanSRSPower[], int32 arraySize, int32\* actualArraySize);
@@ -1779,9 +1683,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHConstellationTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle dataConstellation[], int32 dataConstellationArraySize, int32\* dataConstellationActualArraySize, NIComplexSingle DMRSConstellation[], int32 DMRSConstellationArraySize, int32\* DMRSConstellationActualArraySize);
@@ -1816,9 +1718,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchNPUSCHConstellationTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchNPUSCHConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle dataConstellation[], int32 dataConstellationArraySize, int32\* dataConstellationActualArraySize, NIComplexSingle DMRSConstellation[], int32 DMRSConstellationArraySize, int32\* DMRSConstellationActualArraySize);
@@ -1853,9 +1753,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSubblockInBandEmissionTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSubblockInBandEmissionTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 subblockInBandEmission[], float64 subblockInBandEmissionMask[], float64 subblockInBandEmissionRBIndices[], int32 arraySize, int32\* actualArraySize);
@@ -1890,9 +1788,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSRSConstellation**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSRSConstellation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle SRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -1924,9 +1820,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPSSCHDataEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPSSCHDataEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* PSSCHMeanRMSDataEVM, float64\* PSSCHMaximumPeakDataEVM);
@@ -1958,9 +1852,7 @@ When you set the RFMXLTE_ATTR_MODACC_EVM_UNIT) attribute to RFMXLTE\_VAL\_MODACC
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPSSCHDataEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPSSCHDataEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 PSSCHMeanRMSDataEVM[], float64 PSSCHMaximumPeakDataEVM[], int32 arraySize, int32\* actualArraySize);
@@ -1994,9 +1886,7 @@ When you set the RFMXLTE_ATTR_MODACC_EVM_UNIT) attribute to RFMXLTE\_VAL\_MODACC
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPSSCHDMRSEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPSSCHDMRSEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* PSSCHMeanRMSDMRSEVM, float64\* PSSCHMaximumPeakDMRSEVM);
@@ -2028,9 +1918,7 @@ When you set the RFMXLTE_ATTR_MODACC_EVM_UNIT) attribute to RFMXLTE\_VAL\_MODACC
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPSSCHDMRSEVMArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPSSCHDMRSEVMArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 PSSCHMeanRMSDMRSEVM[], float64 PSSCHMaximumPeakDMRSEVM[], int32 arraySize, int32\* actualArraySize);
@@ -2064,9 +1952,7 @@ When you set the RFMXLTE_ATTR_MODACC_EVM_UNIT) attribute to RFMXLTE\_VAL\_MODACC
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPSSCHSymbolPower**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPSSCHSymbolPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* PSSCHMeanDataPower, float64\* PSSCHMeanDMRSPower);
@@ -2097,9 +1983,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPSSCHSymbolPowerArray**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPSSCHSymbolPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 PSSCHMeanDataPower[], float64 PSSCHMeanDMRSPower[], int32 arraySize, int32\* actualArraySize);
@@ -2132,9 +2016,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPSSCHConstellationTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPSSCHConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle dataConstellation[], int32 dataConstellationArraySize, int32\* dataConstellationActualArraySize, NIComplexSingle DMRSConstellation[], int32 DMRSConstellationArraySize, int32\* DMRSConstellationActualArraySize);
@@ -2169,9 +2051,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchEVMPerSubcarrierTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchEVMPerSubcarrierTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 meanRMSEVMPerSubcarrier[], int32 arraySize, int32\* actualArraySize);
@@ -2205,9 +2085,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchMaximumEVMPerSubcarrierTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchMaximumEVMPerSubcarrierTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 maximumEVMPerSubcarrier[], int32 arraySize, int32\* actualArraySize);
@@ -2242,9 +2120,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchEVMPerSlotTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchEVMPerSlotTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMPerSlot[], int32 arraySize, int32\* actualArraySize);
@@ -2278,9 +2154,7 @@ Use "carrier<*k*>" or "subblock<*k*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchMaximumEVMPerSlotTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchMaximumEVMPerSlotTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 maximumEVMPerSlot[], int32 arraySize, int32\* actualArraySize);
@@ -2315,9 +2189,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchEVMPerSymbolTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchEVMPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -2351,9 +2223,7 @@ Use "carrier<*k*>" or "subblock<*k*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchMaximumEVMPerSymbolTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchMaximumEVMPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 maximumEVMPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -2388,9 +2258,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchEVMHighPerSymbolTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchEVMHighPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 EVMHighPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -2424,9 +2292,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchEVMLowPerSymbolTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchEVMLowPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 EVMLowPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -2461,9 +2327,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchRMSMagnitudeErrorPerSymbolTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchRMSMagnitudeErrorPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSMagnitudeErrorPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -2498,9 +2362,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchMaximumMagnitudeErrorPerSymbolTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchMaximumMagnitudeErrorPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 maximumMagnitudeErrorPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -2535,9 +2397,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchRMSPhaseErrorPerSymbolTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchRMSPhaseErrorPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSPhaseErrorPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -2572,9 +2432,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchCSRSConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchCSRSConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2607,9 +2465,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkPBCHConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkPBCHConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2643,9 +2499,7 @@ ON\_DESCRIPTION
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkPCFICHConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkPCFICHConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2678,9 +2532,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkPDCCHConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkPDCCHConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2713,9 +2565,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchDownlinkPHICHConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchDownlinkPHICHConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2748,9 +2598,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchNPUSCHConstellationTraceSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchNPUSCHConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 dataConstellationI[], float32 dataConstellationQ[], int32 dataConstellationArraySize, int32\* dataConstellationActualArraySize, float32 DMRSConstellationI[], float32 DMRSConstellationQ[], int32 DMRSConstellationArraySize, int32\* DMRSConstellationActualArraySize);
@@ -2787,9 +2635,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH1024QAMConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH1024QAMConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2822,9 +2668,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH16QAMConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH16QAMConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2857,9 +2701,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH256QAMConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH256QAMConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2892,9 +2734,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCH64QAMConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCH64QAMConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2927,9 +2767,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPDSCHQPSKConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPDSCHQPSKConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -2962,9 +2800,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPSSCHConstellationTraceSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPSSCHConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 dataConstellationI[], float32 dataConstellationQ[], int32 dataConstellationArraySize, int32\* dataConstellationActualArraySize, float32 DMRSConstellationI[], float32 DMRSConstellationQ[], int32 DMRSConstellationArraySize, int32\* DMRSConstellationActualArraySize);
@@ -3001,9 +2837,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchPUSCHConstellationTraceSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchPUSCHConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 dataConstellationI[], float32 dataConstellationQ[], int32 dataConstellationArraySize, int32\* dataConstellationActualArraySize, float32 DMRSConstellationI[], float32 DMRSConstellationQ[], int32 DMRSConstellationArraySize, int32\* DMRSConstellationActualArraySize);
@@ -3040,9 +2874,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSRSConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSRSConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
@@ -3075,9 +2907,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchSynchronizationSignalConstellationSplit**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchSynchronizationSignalConstellationSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 SSSConstellationI[], float32 SSSConstellationQ[], float32 PSSConstellationI[], float32 PSSConstellationQ[], int32 arraySize, int32\* actualArraySize);
@@ -3112,9 +2942,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccFetchMaximumPhaseErrorPerSymbolTrace**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchMaximumPhaseErrorPerSymbolTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 maximumPhaseErrorPerSymbol[], int32 arraySize, int32\* actualArraySize);
@@ -3149,7 +2977,5 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

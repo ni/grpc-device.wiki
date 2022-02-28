@@ -30,7 +30,4 @@ Fetches the array of Subframe Power and the Subframe Power Delta parameters over
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 

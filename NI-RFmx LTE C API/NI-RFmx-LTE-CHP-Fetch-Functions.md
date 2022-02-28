@@ -31,9 +31,6 @@ Returns the sum of powers in all the subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxLTE\_CHPFetchSubblockMeasurement**
 int32 \_\_stdcall RFmxLTE\_CHPFetchSubblockMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockPower, float64\* integrationBandwidth, float64\* frequency);
@@ -65,9 +62,6 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxLTE\_CHPFetchComponentCarrierMeasurement**
 int32 \_\_stdcall RFmxLTE\_CHPFetchComponentCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* relativePower);
@@ -98,9 +92,6 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxLTE\_CHPFetchComponentCarrierMeasurementArray**
 int32 \_\_stdcall RFmxLTE\_CHPFetchComponentCarrierMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absolutePower[], float64 relativePower[], int32 arraySize, int32\* actualArraySize);
@@ -133,9 +124,6 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 
 # **RFmxLTE\_CHPFetchSpectrum**
 int32 \_\_stdcall RFmxLTE\_CHPFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -168,7 +156,4 @@ Fetches the spectrum used for CHP measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
 

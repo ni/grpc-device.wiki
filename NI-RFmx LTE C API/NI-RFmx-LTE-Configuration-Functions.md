@@ -63,9 +63,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgFrequencyReference**
 int32 \_\_stdcall RFmxLTE\_CfgFrequencyReference (niRFmxInstrHandle instrumentHandle, char channelName[], char frequencyReferenceSource[], float64 frequencyReferenceFrequency); 
@@ -103,9 +101,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgFrequencyEARFCN**
 int32 \_\_stdcall RFmxLTE\_CfgFrequencyEARFCN (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 linkDirection, int32 band, int32 EARFCN);
@@ -141,9 +137,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgReferenceLevel**
 int32 \_\_stdcall RFmxLTE\_CfgReferenceLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 referenceLevel);
@@ -169,9 +163,7 @@ Configures the reference level, which represents the maximum expected power of a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgExternalAttenuation**
 int32 \_\_stdcall RFmxLTE\_CfgExternalAttenuation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 externalAttenuation);
@@ -197,9 +189,7 @@ Specifies the attenuation of a switch or cable connected to the RF IN connector 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgRFAttenuation**
 int32 \_\_stdcall RFmxLTE\_CfgRFAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 RFAttenuationAuto, float64 RFAttenuationValue);
@@ -235,9 +225,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgMechanicalAttenuation**
 int32 \_\_stdcall RFmxLTE\_CfgMechanicalAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 mechanicalAttenuationAuto, float64 mechanicalAttenuationValue); 
@@ -273,9 +261,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_AutoLevel**
 int32 \_\_stdcall RFmxLTE\_AutoLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurementInterval, float64\* referenceLevel);
@@ -312,9 +298,7 @@ When using PXIe-5663/5665/5668R devices, NI recommends that you set an appropria
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Trigger
 
@@ -341,9 +325,7 @@ Configures the device to not wait for a trigger to mark a reference point within
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgDigitalEdgeTrigger**
 int32 \_\_stdcall RFmxLTE\_CfgDigitalEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], char digitalEdgeSource[], int32 digitalEdge, float64 triggerDelay, int32 enableTrigger);
@@ -397,9 +379,7 @@ Configures the device to wait for a digital edge trigger and then marks a refere
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgIQPowerEdgeTrigger**
 int32 \_\_stdcall RFmxLTE\_CfgIQPowerEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], char IQPowerEdgeSource[], int32 IQPowerEdgeSlope, float64 IQPowerEdgeLevel, float64 triggerDelay, int32 triggerMinQuietTimeMode, float64 triggerMinQuietTimeDuration, int32 IQPowerEdgeLevelType, int32 enableTrigger);
@@ -454,9 +434,7 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgSoftwareEdgeTrigger**
 int32 \_\_stdcall RFmxLTE\_CfgSoftwareEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 triggerDelay, int32 enableTrigger);
@@ -483,9 +461,7 @@ Configures the device to wait for a software trigger and then marks a reference 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SendSoftwareEdgeTrigger**
 int32 \_\_stdcall RFmxLTE\_SendSoftwareEdgeTrigger (niRFmxInstrHandle instrumentHandle);
@@ -510,9 +486,7 @@ This function returns an error in the following situations:
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgLinkDirection**
 int32 \_\_stdcall RFmxLTE\_CfgLinkDirection (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 linkDirection);
@@ -532,8 +506,6 @@ Configures the link direction of the signal being measured.
 |RFMXLTE\_VAL\_LINK\_DIRECTION\_UPLINK (1) |The measurement uses 3GPP LTE uplink specification to measure the received signal.|
 |RFMXLTE\_VAL\_LINK\_DIRECTION\_SIDELINK (2) |The measurement uses 3GPP LTE sidelink specification to measure the received signal.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -546,9 +518,7 @@ Configures the link direction of the signal being measured.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgDuplexScheme**
 int32 \_\_stdcall RFmxLTE\_CfgDuplexScheme (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 duplexScheme, int32 uplinkDownlinkConfiguration);
@@ -581,8 +551,6 @@ Configures the duplexing technique of the signal being measured.
 |RFMXLTE\_VAL\_UPLINK\_DOWNLINK\_CONFIGURATION\_5 (5) |The configuration of the LTE frame structure in the TDD duplex mode is 5.|
 |RFMXLTE\_VAL\_UPLINK\_DOWNLINK\_CONFIGURATION\_6 (6) |The configuration of the LTE frame structure in the TDD duplex mode is 6.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -595,9 +563,7 @@ Configures the duplexing technique of the signal being measured.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgeNodeBCategory**
 int32 \_\_stdcall RFmxLTE\_CfgeNodeBCategory (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 eNodeBCategory);
@@ -620,8 +586,6 @@ Configures the eNodeB category of the signal being measured.
 |RFMXLTE\_VAL\_ENODEB\_HOME\_BASE\_STATION (4) |Specifies the eNodeB is Home Base Station.|
 |RFMXLTE\_VAL\_ENODEB\_MEDIUM\_RANGE\_BASE\_STATION (5) |Specifies the eNodeB is Medium Range Base Station.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -634,9 +598,7 @@ Configures the eNodeB category of the signal being measured.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNumberOfDUTAntennas**
 int32 \_\_stdcall RFmxLTE\_CfgNumberOfDUTAntennas (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfDUTAntennas);
@@ -662,9 +624,7 @@ Configures the number of physical antennas used for transmission by the DUT in a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgTransmitAntennaToAnalyze**
 int32 \_\_stdcall RFmxLTE\_CfgTransmitAntennaToAnalyze (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 transmitAntennaToAnalyze);
@@ -690,9 +650,7 @@ Configures the current physical antenna of the DUT in the MIMO setup being teste
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNumberOfSubblocks**
 int32 \_\_stdcall RFmxLTE\_CfgNumberOfSubblocks (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfSubblocks);
@@ -718,9 +676,7 @@ Configures the number of subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgSubblockFrequencyDefinition**
 int32 \_\_stdcall RFmxLTE\_CfgSubblockFrequencyDefinition (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 subblockFrequencyDefinition);
@@ -741,8 +697,6 @@ Refer to the Center Frequency) topic for more information.
 | :- | :- |
 |RFMXLTE\_VAL\_SUBBLOCK\_FREQUENCY\_DEFINITION\_ABSOLUTE (1) |Subblock center frequency is an absolute frequency.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -755,9 +709,7 @@ Refer to the Center Frequency) topic for more information.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgBand**
 int32 \_\_stdcall RFmxLTE\_CfgBand (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 band);
@@ -784,9 +736,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgComponentCarrierSpacing**
 int32 \_\_stdcall RFmxLTE\_CfgComponentCarrierSpacing (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 componentCarrierSpacingType, int32 componentCarrierAtCenterFrequency);
@@ -823,9 +773,7 @@ Refer to the Channel Spacing) and Carrier Frequency Offset Definition and Refere
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgNumberOfComponentCarriers**
 int32 \_\_stdcall RFmxLTE\_CfgNumberOfComponentCarriers (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfComponentCarriers);
@@ -852,9 +800,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgComponentCarrier**
 int32 \_\_stdcall RFmxLTE\_CfgComponentCarrier (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 componentCarrierBandwidth, float64 componentCarrierFrequency, int32 cellID);
@@ -883,9 +829,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgAutoResourceBlockDetectionEnabled**
 int32 \_\_stdcall RFmxLTE\_CfgAutoResourceBlockDetectionEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 autoResourceBlockDetectionEnabled);
@@ -905,8 +849,6 @@ The measurement ignores this function, when you set the RFMXLTE_ATTR_LINK_DIRECT
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_RESOURCE\_BLOCK\_DETECTION\_ENABLED\_TRUE (1) |The values of the RFMXLTE\_ATTR\_PUSCH\_MODULATION\_TYPE, RFMXLTE\_ATTR\_PUSCH\_NUMBER\_OF\_RESOURCE\_BLOCK\_CLUSTERS, RFMXLTE\_ATTR\_PUSCH\_RESOURCE\_BLOCK\_OFFSET, and RFMXLTE\_ATTR\_PUSCH\_NUMBER\_OF\_RESOURCE\_BLOCKS attributes are detected automatically and used for the measurement.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -919,9 +861,7 @@ The measurement ignores this function, when you set the RFMXLTE_ATTR_LINK_DIRECT
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgAutoDMRSDetectionEnabled**
 int32 \_\_stdcall RFmxLTE\_CfgAutoDMRSDetectionEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 autoDMRSDetectionEnabled);
@@ -940,8 +880,6 @@ Configures whether the demodulation reference signal (DMRS) parameters are confi
 | :- | :- |
 |RFMXLTE\_VAL\_AUTO\_DMRS\_DETECTION\_ENABLED\_TRUE (1) |The DMRS parameters are automatically detected. Measurements returns an error if you set the RFMXLTE_ATTR_MODACC_SYNCHRONIZATION_MODE) attribute to RFMXLTE\_VAL\_MODACC\_SYNCHRONIZATION\_MODE\_FRAME because it is not possible to get the frame boundary when RFmx automatically detects the DMRS parameters.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -954,9 +892,7 @@ Configures whether the demodulation reference signal (DMRS) parameters are confi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgDownlinkTestModel**
 int32 \_\_stdcall RFmxLTE\_CfgDownlinkTestModel (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 downlinkTestModel);
@@ -984,8 +920,6 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |RFMXLTE\_VAL\_DOWNLINK\_TEST\_MODEL\_TM3\_2 (5) |Specifies an E-UTRA Test Model 3.2. |
 |RFMXLTE\_VAL\_DOWNLINK\_TEST\_MODEL\_TM3\_3 (6) |Specifies an E-UTRA Test Model 3.3. |
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -998,9 +932,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgDownlinkAutoCellIDDetectionEnabled**
 int32 \_\_stdcall RFmxLTE\_CfgDownlinkAutoCellIDDetectionEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 autoCellIDDetectionEnabled);
@@ -1026,9 +958,7 @@ Configures whether the cell ID is configured by the user or auto-detected by the
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgEMTCAnalysisEnabled**
 int32 \_\_stdcall RFmxLTE\_CfgEMTCAnalysisEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 EMTCAnalysisEnabled);
@@ -1048,8 +978,6 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 | :- | :- |
 |RFMXLTE\_VAL\_EMTC\_ANALYSIS\_ENABLED\_TRUE (1) |Detects the eMTC half duplex pattern, narrow band hopping, and eMTC guard symbols present in the uplink transmission. |
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1062,9 +990,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Lte Array Configuration
 
@@ -1096,9 +1022,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_CfgDownlinkTestModelArray**
 int32 \_\_stdcall RFmxLTE\_CfgDownlinkTestModelArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 downlinkTestModel[], int32 numberOfElements);
@@ -1140,9 +1064,7 @@ Configures the EUTRA test model type for each component carrier within the subbl
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubblockString**
 int32 \_\_stdcall RFmxLTE\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -1171,9 +1093,7 @@ Creates the subblock string to use as the selector string with the subblock conf
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildCarrierString**
 int32 \_\_stdcall RFmxLTE\_BuildCarrierString (char selectorString[], int32 carrierNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -1202,9 +1122,7 @@ Creates the carrier string to use as the selector string with the SEM and ACP ca
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildClusterString**
 int32 \_\_stdcall RFmxLTE\_BuildClusterString (char selectorString[], int32 clusterNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -1233,7 +1151,5 @@ Creates a cluster string to use as the selector string with the ModAcc cluster c
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

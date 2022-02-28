@@ -53,9 +53,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SelectMeasurements**
 int32 \_\_stdcall RFmxLTE\_SelectMeasurements (niRFmxInstrHandle instrumentHandle, char selectorString[], uInt32 measurements, int32 enableAllTraces);
@@ -82,9 +80,7 @@ Enables all the measurements that you specify in the **measurements** parameter 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_Initiate**
 int32 \_\_stdcall RFmxLTE\_Initiate (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[]);
@@ -110,9 +106,7 @@ Initiates all enabled measurements. Call this function after configuring the sig
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_Close**
 int32 \_\_stdcall RFmxLTE\_Close (niRFmxInstrHandle instrumentHandle, int32 forceDestroy);
@@ -132,8 +126,6 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 | :- | :- |
 |RFMXLTE\_VAL\_TRUE (1)|Destroys the RFmx session. You do not have to call the RFmxLTE\_Close function multiple times. Destroying the RFmx session invalidates all references to the session.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -146,9 +138,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_GetError**
 int32 \_\_stdcall RFmxLTE\_GetError (niRFmxInstrHandle instrumentHandle, int32\* errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -183,9 +173,7 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_GetErrorString**
 int32 \_\_stdcall RFmxLTE\_GetErrorString (niRFmxInstrHandle instrumentHandle, int32 errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -217,7 +205,5 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

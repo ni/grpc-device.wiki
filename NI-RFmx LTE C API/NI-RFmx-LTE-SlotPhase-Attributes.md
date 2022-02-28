@@ -30,8 +30,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SLOTPHASE\_SYNCHRONIZATION\_MODE\_SLOT (1)|The slot boundary in the acquired signal is detected, and the measurement is performed over the number of slots specified by the RFMXLTE\_ATTR\_SLOTPHASE\_MEASUREMENT\_LENGTH attribute, starting at the offset from the boundary specified by the RFMXLTE\_ATTR\_SLOTPHASE\_MEASUREMENT\_OFFSET attribute. When the RFMXLTE\_ATTR\_TRIGGER\_TYPE attribute is set to Digital, the measurement expects a trigger at any slot boundary. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SLOTPHASE\_MEASUREMENT\_OFFSET**
 
@@ -62,8 +61,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SLOTPHASE\_EXCLUSION\_PERIOD\_ENABLED\_TRUE (1)|Phase is calculated on truncated slots. The power changes at the slot boundaries are detected by the measurement, and the defined 3GPP specification period is excluded from the slots being measured. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SLOTPHASE\_COMMON\_CLOCK\_SOURCE\_ENABLED**
 
@@ -78,8 +76,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SLOTPHASE\_COMMON\_CLOCK\_SOURCE\_ENABLED\_TRUE (1)|The Sample Clock error is estimated from carrier frequency offset. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SLOTPHASE\_SPECTRUM\_INVERTED**
 
@@ -94,8 +91,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SLOTPHASE\_SPECTRUM\_INVERTED\_TRUE (1)|The measured signal is inverted and the measurement corrects the signal by swapping the I and the Q components. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SLOTPHASE\_ALL\_TRACES\_ENABLED**
 

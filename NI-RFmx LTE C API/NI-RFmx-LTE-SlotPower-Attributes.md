@@ -42,8 +42,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SLOTPOWER\_COMMON\_CLOCK\_SOURCE\_ENABLED\_TRUE (1)|The Sample Clock error is estimated from carrier frequency offset. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SLOTPOWER\_SPECTRUM\_INVERTED**
 
@@ -58,8 +57,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SLOTPOWER\_SPECTRUM\_INVERTED\_TRUE (1)|The measured signal is inverted and the measurement corrects the signal by swapping the I and the Q components. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SLOTPOWER\_ALL\_TRACES\_ENABLED**
 

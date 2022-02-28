@@ -36,8 +36,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_PVT\_MEASUREMENT\_METHOD\_DYNAMIC\_RANGE (1)|The measurement is performed using two acquisitions. Use this method when a higher dynamic range is desirable over the measurement speed. Supported Devices: PXIe-5644/5645/5646, PXIe-5840/5841 |
 
-|||
-| :- | :- |
+
 
 # PVT Averaging
 
@@ -54,8 +53,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_PVT\_AVERAGING\_ENABLED\_TRUE (1)|The PVT measurement uses the value of the RFMXLTE\_ATTR\_PVT\_AVERAGING\_COUNT attribute as the number of acquisitions over which the PVT measurement is averaged. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PVT\_AVERAGING\_COUNT**
 
@@ -78,8 +76,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_PVT\_AVERAGING\_TYPE\_LOG (1)|The power spectrum is averaged in a logarithmic scale. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PVT\_OFF\_POWER\_EXCLUSION\_BEFORE**
 
@@ -128,8 +125,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_PVT\_RESULTS\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_PVT\_RESULTS\_MEAN\_ABSOLUTE\_OFF\_POWER\_BEFORE**
 

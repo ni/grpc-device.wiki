@@ -56,8 +56,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_INTEGRATION\_BANDWIDTH\_TYPE\_CHANNEL\_BANDWIDTH (1)|The IBW includes the guard bands at the edges of the carrier or subblock. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_SUBBLOCK\_INTEGRATION\_BANDWIDTH**
 
@@ -92,8 +91,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_RBW\_FILTER\_AUTO\_BANDWIDTH\_TRUE (1)|The measurement computes the RBW. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_RBW\_FILTER\_BANDWIDTH**
 
@@ -117,8 +115,7 @@
 |RFMXLTE\_VAL\_CHP\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|An RBW filter with a Gaussian response is applied. |
 |RFMXLTE\_VAL\_CHP\_RBW\_FILTER\_TYPE\_FLAT (2)|An RBW filter with a flat response is applied. |
 
-|||
-| :- | :- |
+
 
 # CHP Tweep Time
 
@@ -135,8 +132,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement uses a sweep time of 1 ms. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_SWEEP\_TIME\_INTERVAL**
 
@@ -161,8 +157,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_NOISE\_CALIBRATION\_MODE\_AUTO (1)|When you set the RFMXLTE\_ATTR\_CHP\_NOISE\_COMPENSATION\_ENABLED attribute to RFMXLTE\_VAL\_CHP\_NOISE\_COMPENSATION\_ENABLED\_TRUE, the RFmx sets the Input Isolation Enabled attribute to Enabled and calibrates the instrument noise in the current state of the instrument.The RFmx then resets the Input Isolation Enabled attribute and performs the CHP measurement, including compensation for the noise contribution of the instrument. The RFmx skips noise calibration in this mode if valid noise calibration data is already cached. |
 
-|||
-| :- | :- |
+
 
 # CHP Noisecal Averaging
 
@@ -179,8 +174,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_NOISE\_CALIBRATION\_AVERAGING\_AUTO\_TRUE (1)|The RFmx uses a noise calibration averaging count of 32. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_NOISE\_CALIBRATION\_AVERAGING\_COUNT**
 
@@ -205,8 +199,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1)|Enables noise compensation. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_NOISE\_COMPENSATION\_TYPE**
 
@@ -221,8 +214,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_NOISE\_COMPENSATION\_TYPE\_ANALYZER\_ONLY (1)|Compensates only for analyzer noise. |
 
-|||
-| :- | :- |
+
 
 # CHP Averaging
 
@@ -239,8 +231,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_AVERAGING\_ENABLED\_TRUE (1)|The CHP measurement uses the value of the RFMXLTE\_ATTR\_CHP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the CHP measurement is averaged. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_AVERAGING\_COUNT**
 
@@ -266,8 +257,7 @@
 |RFMXLTE\_VAL\_CHP\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXLTE\_VAL\_CHP\_AVERAGING\_TYPE\_MINIMUM (4)|The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_MEASUREMENT\_MODE**
 
@@ -282,8 +272,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_MEASUREMENT\_MODE\_CALIBRATE\_NOISE\_FLOOR (1)|Manual noise calibration of the signal analyzer is performed for the CHP measurement. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_AMPLITUDE\_CORRECTION\_TYPE**
 
@@ -298,8 +287,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_CHP\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CHP\_ALL\_TRACES\_ENABLED**
 

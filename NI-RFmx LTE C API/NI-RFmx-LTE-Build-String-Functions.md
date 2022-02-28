@@ -31,9 +31,7 @@ Creates selector string for use with configuration or fetch attributes and funct
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubblockString**
 int32 \_\_stdcall RFmxLTE\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -62,9 +60,7 @@ Creates the subblock string to use as the selector string with the subblock conf
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildCarrierString**
 int32 \_\_stdcall RFmxLTE\_BuildCarrierString (char selectorString[], int32 carrierNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -93,9 +89,7 @@ Creates the carrier string to use as the selector string with the SEM and ACP ca
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildOffsetString**
 int32 \_\_stdcall RFmxLTE\_BuildOffsetString (char selectorString[], int32 offsetNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -124,9 +118,7 @@ Creates the offset string to use as the selector string with SEM and ACP offset 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildClusterString**
 int32 \_\_stdcall RFmxLTE\_BuildClusterString (char selectorString[], int32 clusterNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -155,9 +147,7 @@ Creates a cluster string to use as the selector string with the ModAcc cluster c
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubframeString**
 int32 \_\_stdcall RFmxLTE\_BuildSubframeString (char selectorString[], int32 subframeNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -186,9 +176,7 @@ Creates the subframe string to use as the selector string with the configuration
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildPDSCHString**
 int32 \_\_stdcall RFmxLTE\_BuildPDSCHString (char selectorString[], int32 pdschNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -217,7 +205,5 @@ Creates the PDSCH string to use as the selector string with the configuration or
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

@@ -50,8 +50,6 @@ Configures averaging for the SEM measurement.
 |RFMXLTE\_VAL\_SEM\_AVERAGING\_TYPE\_MAXIMUM (3) |The peak power in the spectrum at each frequency bin is retained from one acquisition to the next.|
 |RFMXLTE\_VAL\_SEM\_AVERAGING\_TYPE\_MINIMUM (4) |The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -64,9 +62,7 @@ Configures averaging for the SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgSweepTime**
 int32 \_\_stdcall RFmxLTE\_SEMCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -100,9 +96,7 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgUplinkMaskType**
 int32 \_\_stdcall RFmxLTE\_SEMCfgUplinkMaskType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 uplinkMaskType);
@@ -129,8 +123,6 @@ Configures the standard defined mask type that has to be used in the measurement
 |RFMXLTE\_VAL\_SEM\_UPLINK\_MASK\_TYPE\_NS27 (8) |The measurement selects offset frequencies and limits for the SEM as defined in Table 6.6.2.2.5.4-1 in section 6.6.2.2.5.4 of *3GPP TS 36.521-1* specification. |
 |RFMXLTE\_VAL\_SEM\_UPLINK\_MASK\_TYPE\_NS35 (9) |The measurement selects offset frequencies and limits for the SEM as defined in Table 6.6.2.2.5.5-1 in section 6.6.2.2.5.5 of *3GPP TS 36.521-1* specification. |
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -143,9 +135,7 @@ Configures the standard defined mask type that has to be used in the measurement
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgDownlinkMask**
 int32 \_\_stdcall RFmxLTE\_SEMCfgDownlinkMask (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 downlinkMaskType, float64 deltaFMaximum, float64 aggregatedMaximumPower);
@@ -181,9 +171,7 @@ Configures the **downlinkMaskType**, **deltaF\_max**, and **aggregatedMaximumOut
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgComponentCarrierMaximumOutputPower**
 int32 \_\_stdcall RFmxLTE\_SEMCfgComponentCarrierMaximumOutputPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 componentCarrierMaximumOutputPower);
@@ -210,9 +198,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgNumberOfOffsets**
 int32 \_\_stdcall RFmxLTE\_SEMCfgNumberOfOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfOffsets);
@@ -238,9 +224,7 @@ Configures the number of offset segments for the SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetFrequency**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetStartFrequency, float64 offsetStopFrequency, int32 offsetSideband);
@@ -263,8 +247,6 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to confi
 |RFMXLTE\_VAL\_SEM\_OFFSET\_SIDEBAND\_POSITIVE (1) |Configures an upper offset segment to the right of the rightmost carrier.|
 |RFMXLTE\_VAL\_SEM\_OFFSET\_SIDEBAND\_BOTH (2) |Configures both the negative and the positive offset segments.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -277,9 +259,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to confi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetBandwidthIntegral**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetBandwidthIntegral (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 offsetBandwidthIntegral);
@@ -306,9 +286,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to confi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetRBWFilter**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetRBW, int32 offsetRBWFilterType);
@@ -330,8 +308,6 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to confi
 |RFMXLTE\_VAL\_SEM\_OFFSET\_RBW\_FILTER\_TYPE\_GAUSSIAN (1) |The RBW filter has a Gaussian response.|
 |RFMXLTE\_VAL\_SEM\_OFFSET\_RBW\_FILTER\_TYPE\_FLAT (2) |The RBW filter has a flat response.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -344,9 +320,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to confi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetLimitFailMask**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetLimitFailMask (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 limitFailMask);
@@ -373,9 +347,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to confi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetAbsoluteLimit**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetAbsoluteLimit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetAbsoluteLimitStart, float64 offsetAbsoluteLimitStop);
@@ -403,9 +375,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to confi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetRelativeLimit**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetRelativeLimit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeLimitStart, float64 relativeLimitStop);
@@ -433,9 +403,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildSubblockString**
 int32 \_\_stdcall RFmxLTE\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -464,9 +432,7 @@ Creates the subblock string to use as the selector string with the subblock conf
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_BuildOffsetString**
 int32 \_\_stdcall RFmxLTE\_BuildOffsetString (char selectorString[], int32 offsetNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -495,9 +461,7 @@ Creates the offset string to use as the selector string with SEM and ACP offset 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # SEM Array Configuration
 
@@ -527,9 +491,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetFrequencyArray**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetFrequencyArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetStartFrequency[], float64 offsetStopFrequency[], int32 offsetSideband[], int32 numberOfElements);
@@ -567,9 +529,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetBandwidthIntegralArray**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetBandwidthIntegralArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 offsetBandwidthIntegral[], int32 numberOfElements);
@@ -597,9 +557,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetRBWFilterArray**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetRBWFilterArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetRBW[], int32 offsetRBWFilterType[], int32 numberOfElements);
@@ -636,9 +594,7 @@ Use "subblock<*n*>" as the selector string to configure from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetLimitFailMaskArray**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetLimitFailMaskArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 limitFailMask[], int32 numberOfElements);
@@ -666,9 +622,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetAbsoluteLimitArray**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetAbsoluteLimitArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetAbsoluteLimitStart[], float64 offsetAbsoluteLimitStop[], int32 numberOfElements);
@@ -697,9 +651,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_SEMCfgOffsetRelativeLimitArray**
 int32 \_\_stdcall RFmxLTE\_SEMCfgOffsetRelativeLimitArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeLimitStart[], float64 relativeLimitStop[], int32 numberOfElements);
@@ -728,7 +680,5 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

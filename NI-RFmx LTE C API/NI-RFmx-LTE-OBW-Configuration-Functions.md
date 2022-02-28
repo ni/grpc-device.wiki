@@ -31,8 +31,6 @@ Configures averaging for the OBW measurement.
 |RFMXLTE\_VAL\_OBW\_AVERAGING\_TYPE\_MAXIMUM (3) |The peak power in the spectrum at each frequency bin is retained from one acquisition to the next.|
 |RFMXLTE\_VAL\_OBW\_AVERAGING\_TYPE\_MINIMUM (4) |The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -45,9 +43,7 @@ Configures averaging for the OBW measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_OBWCfgSweepTime**
 int32 \_\_stdcall RFmxLTE\_OBWCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -81,9 +77,7 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_OBWCfgRBWFilter**
 int32 \_\_stdcall RFmxLTE\_OBWCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType);
@@ -112,8 +106,6 @@ Configures the RBW filter.
 |RFMXLTE\_VAL\_OBW\_RBW\_FILTER\_TYPE\_GAUSSIAN (1) |An RBW filter with a Gaussian response is applied.|
 |RFMXLTE\_VAL\_OBW\_RBW\_FILTER\_TYPE\_FLAT (2) |An RBW filter with a flat response is applied.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -126,7 +118,5 @@ Configures the RBW filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

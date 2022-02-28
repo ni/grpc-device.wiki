@@ -99,8 +99,7 @@
 |RFMXLTE\_VAL\_SEM\_UPLINK\_MASK\_TYPE\_NS27 (8)|The measurement selects offset frequencies and limits for the SEM as defined in Table 6.6.2.2.5.4-1 in section 6.6.2.2.5.4 of 3GPP TS 36.521-1 specification. |
 |RFMXLTE\_VAL\_SEM\_UPLINK\_MASK\_TYPE\_NS35 (9)|The measurement selects offset frequencies and limits for the SEM as defined in Table 6.6.2.2.5.5-1 in section 6.6.2.2.5.5 of 3GPP TS 36.521-1 specification. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_DOWNLINK\_MASK\_TYPE**
 
@@ -116,8 +115,7 @@
 |RFMXLTE\_VAL\_SEM\_DOWNLINK\_MASK\_TYPE\_BAND46 (1)|The limits are applied based on Band 46 test requirements. |
 |RFMXLTE\_VAL\_SEM\_DOWNLINK\_MASK\_TYPE\_CUSTOM (5)|You need to configure the RFMXLTE\_ATTR\_SEM\_NUMBER\_OF\_OFFSETS, RFMXLTE\_ATTR\_SEM\_OFFSET\_START\_FREQUENCY, RFMXLTE\_ATTR\_SEM\_OFFSET\_STOP\_FREQUENCY, RFMXLTE\_ATTR\_SEM\_OFFSET\_ABSOLUTE\_LIMIT\_START, RFMXLTE\_ATTR\_SEM\_OFFSET\_ABSOLUTE\_LIMIT\_STOP, RFMXLTE\_ATTR\_SEM\_OFFSET\_RELATIVE\_LIMIT\_START, RFMXLTE\_ATTR\_SEM\_OFFSET\_RELATIVE\_LIMIT\_STOP, RFMXLTE\_ATTR\_SEM\_OFFSET\_SIDEBAND, RFMXLTE\_ATTR\_SEM\_OFFSET\_RBW\_FILTER\_BANDWIDTH, RFMXLTE\_ATTR\_SEM\_OFFSET\_RBW\_FILTER\_TYPE, and RFMXLTE\_ATTR\_SEM\_OFFSET\_BANDWIDTH\_INTEGRAL attributes for each offset. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_SIDELINK\_MASK\_TYPE**
 
@@ -133,8 +131,7 @@
 |RFMXLTE\_VAL\_SEM\_SIDELINK\_MASK\_TYPE\_NS33\_OR\_NS34 (1)|The measurement selects the offset frequencies and limits for the SEM as defined in Table Table 6.6.2.2G.1.5-1 in section 6.6.2 of the 3GPP TS 36.521-1 specification. |
 |RFMXLTE\_VAL\_SEM\_SIDELINK\_MASK\_TYPE\_CUSTOM (5)|You need to configure the RFMXLTE\_ATTR\_SEM\_NUMBER\_OF\_OFFSETS, RFMXLTE\_ATTR\_SEM\_OFFSET\_START\_FREQUENCY, RFMXLTE\_ATTR\_SEM\_OFFSET\_STOP\_FREQUENCY, RFMXLTE\_ATTR\_SEM\_OFFSET\_ABSOLUTE\_LIMIT\_START, RFMXLTE\_ATTR\_SEM\_OFFSET\_ABSOLUTE\_LIMIT\_STOP, RFMXLTE\_ATTR\_SEM\_OFFSET\_SIDEBAND, RFMXLTE\_ATTR\_SEM\_OFFSET\_RBW\_FILTER\_BANDWIDTH, RFMXLTE\_ATTR\_SEM\_OFFSET\_RBW\_FILTER\_TYPE, and RFMXLTE\_ATTR\_SEM\_OFFSET\_BANDWIDTH\_INTEGRAL attributes for each offset. |
 
-|||
-| :- | :- |
+
 
 # SEM Downlink
 
@@ -228,8 +225,7 @@
 |RFMXLTE\_VAL\_SEM\_OFFSET\_SIDEBAND\_POSITIVE (1)|Configures an upper offset segment to the right of the rightmost carrier. |
 |RFMXLTE\_VAL\_SEM\_OFFSET\_SIDEBAND\_BOTH (2)|Configures both the negative and the positive offset segments. |
 
-|||
-| :- | :- |
+
 
 # SEM RBW Filter
 
@@ -255,8 +251,7 @@
 |RFMXLTE\_VAL\_SEM\_OFFSET\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|The RBW filter has a Gaussian response. |
 |RFMXLTE\_VAL\_SEM\_OFFSET\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_OFFSET\_BANDWIDTH\_INTEGRAL**
 
@@ -281,8 +276,7 @@
 |RFMXLTE\_VAL\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK\_ABSOLUTE (2)|Specifies the fail in measurement if the power in the segment exceeds the absolute mask. |
 |RFMXLTE\_VAL\_SEM\_OFFSET\_LIMIT\_FAIL\_MASK\_RELATIVE (3)|Specifies the fail in measurement if the power in the segment exceeds the relative mask. |
 
-|||
-| :- | :- |
+
 
 # SEM Absolute Limit
 
@@ -335,8 +329,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SEM\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement uses a sweep time of 1 ms. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_SWEEP\_TIME\_INTERVAL**
 
@@ -361,8 +354,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SEM\_AVERAGING\_ENABLED\_TRUE (1)|The SEM measurement uses the value of the RFMXLTE\_ATTR\_SEM\_AVERAGING\_COUNT attribute as the number of acquisitions over which the SEM measurement is averaged. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_AVERAGING\_COUNT**
 
@@ -388,8 +380,7 @@
 |RFMXLTE\_VAL\_SEM\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXLTE\_VAL\_SEM\_AVERAGING\_TYPE\_MINIMUM (4)|The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_AMPLITUDE\_CORRECTION\_TYPE**
 
@@ -404,8 +395,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SEM\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_ALL\_TRACES\_ENABLED**
 
@@ -446,8 +436,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SEM\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_RESULTS\_SUBBLOCK\_CENTER\_FREQUENCY**
 
@@ -522,8 +511,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SEM\_LOWER\_OFFSET\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_RESULTS\_LOWER\_OFFSET\_ABSOLUTE\_INTEGRATED\_POWER**
 
@@ -612,8 +600,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SEM\_UPPER\_OFFSET\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SEM\_RESULTS\_UPPER\_OFFSET\_ABSOLUTE\_INTEGRATED\_POWER**
 

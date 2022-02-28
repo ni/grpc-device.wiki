@@ -33,9 +33,7 @@ Refer to the LTE Occupied Bandwidth) topic for more information about OBW measur
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_OBWFetchSpectrum**
 int32 \_\_stdcall RFmxLTE\_OBWFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -68,7 +66,5 @@ Fetches the spectrum used for OBW measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 

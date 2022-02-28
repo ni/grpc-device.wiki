@@ -99,8 +99,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_CONFIGURABLE\_NUMBER\_OF\_OFFSETS\_ENABLED\_TRUE (1)|Measurement will use the user configured value for number of offsets. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_NUMBER\_OF\_UTRA\_OFFSETS**
 
@@ -132,8 +131,7 @@
 |RFMXLTE\_VAL\_ACP\_EUTRA\_OFFSET\_DEFINITION\_CLOSEST (1)|Integration bandwidth is derived from the closest LTE carrier. Offset power reference is set to Closest internally. |
 |RFMXLTE\_VAL\_ACP\_EUTRA\_OFFSET\_DEFINITION\_COMPOSITE (2)|Integration bandwidth is derived from the aggregated sub-block bandwidth. Offset power reference is set as Composite Sub-Block. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_NUMBER\_OF\_GSM\_OFFSETS**
 
@@ -174,8 +172,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_RBW\_FILTER\_AUTO\_BANDWIDTH\_TRUE (1)|The measurement computes the RBW. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_RBW\_FILTER\_BANDWIDTH**
 
@@ -199,8 +196,7 @@
 |RFMXLTE\_VAL\_ACP\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|An RBW filter with a Gaussian response is applied. |
 |RFMXLTE\_VAL\_ACP\_RBW\_FILTER\_TYPE\_FLAT (2)|An RBW filter with a flat response is applied. |
 
-|||
-| :- | :- |
+
 
 # ACP Sweep Time
 
@@ -217,8 +213,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement uses a sweep time of 1 ms. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_SWEEP\_TIME\_INTERVAL**
 
@@ -241,8 +236,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_POWER\_UNITS\_DBM\_BY\_HZ (1)|The absolute powers are reported in dBm/Hz. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_MEASUREMENT\_METHOD**
 
@@ -258,8 +252,7 @@
 |RFMXLTE\_VAL\_ACP\_MEASUREMENT\_METHOD\_DYNAMIC\_RANGE (1)|The ACP measurement acquires the spectrum using the hardware-specific optimizations for different frequency bands. Use this method to get the best dynamic range. Supported Devices: PXIe-5665/5668 |
 |RFMXLTE\_VAL\_ACP\_MEASUREMENT\_METHOD\_SEQUENTIAL\_FFT (2)|The ACP measurement acquires all the samples specified by the RFMXLTE\_ATTR\_ACP\_SWEEP\_TIME\_INTERVAL attribute and divides them in to smaller chunks of equal size defined by the RFMXLTE\_ATTR\_ACP\_SEQUENTIAL\_FFT\_SIZE attribute. FFT is computed for each chunk. The resultant FFTs are averaged to get the spectrum used to compute the ACP. If the total acquired samples is not an integer multiple of the FFT size, the remaining samples at the end of the acquisition are not used. Use this method to optimize for speed. The accuracy of results may be reduced when using this measurement method. |
 
-|||
-| :- | :- |
+
 
 # ACP Noisecal
 
@@ -276,8 +269,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_NOISE\_CALIBRATION\_MODE\_AUTO (1)|When you set the RFMXLTE\_ATTR\_ACP\_NOISE\_COMPENSATION\_ENABLED attribute to RFMXLTE\_VAL\_ACP\_NOISE\_COMPENSATION\_ENABLED\_TRUE, RFmx sets the Input Isolation Enabled attribute to Enabled and calibrates the instrument noise in the current state of the instrument. After that, the RFmx resets Input Isolation Enabled attribute and performs the ACP measurement including compensation for the noise contribution of the instrument. The RFmx skips noise calibration in this mode if valid noise calibration data is already cached. |
 
-|||
-| :- | :- |
+
 
 # ACP Noicecal Averaging
 
@@ -294,8 +286,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_NOISE\_CALIBRATION\_AVERAGING\_AUTO\_TRUE (1)|The RFmx uses the following averaging counts: |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_NOISE\_CALIBRATION\_AVERAGING\_COUNT**
 
@@ -320,8 +311,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1)|Enables compensation of the channel powers for the noise floor of the signal analyzer. The noise floor of the signal analyzer is measured for the RF path used by the ACP measurement and cached for future use. If the signal analyzer or the measurement parameters change, noise floors are remeasured. Supported Devices: PXIe-5663/5665/5668, PXIe-5830/5831/5832 |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_NOISE\_COMPENSATION\_TYPE**
 
@@ -336,8 +326,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_NOISE\_COMPENSATION\_TYPE\_ANALYZER\_ONLY (1)|Compensates for analyzer noise only. |
 
-|||
-| :- | :- |
+
 
 # ACP Averaging
 
@@ -354,8 +343,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_AVERAGING\_ENABLED\_TRUE (1)|The ACP measurement uses the value of the RFMXLTE\_ATTR\_ACP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the ACP measurement is averaged. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_AVERAGING\_COUNT**
 
@@ -381,8 +369,7 @@
 |RFMXLTE\_VAL\_ACP\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXLTE\_VAL\_ACP\_AVERAGING\_TYPE\_MINIMUM (4)|The lowest power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_MEASUREMENT\_MODE**
 
@@ -397,8 +384,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_MEASUREMENT\_MODE\_CALIBRATE\_NOISE\_FLOOR (1)|Manual noise calibration of the signal analyzer is performed for the ACP measurement. |
 
-|||
-| :- | :- |
+
 
 # ACP FFT
 
@@ -415,8 +401,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_FFT\_OVERLAP\_MODE\_AUTOMATIC (1)|Indicates that the RFmx automatically chooses optimal values of the RFMXLTE\_ATTR\_ACP\_FFT\_OVERLAP attribute based on the measurement configuration. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_FFT\_OVERLAP**
 
@@ -441,8 +426,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_IF\_OUTPUT\_POWER\_OFFSET\_AUTO\_TRUE (1)|The measurement automatically computes an IF output power level offset for the offset channels to improve the dynamic range of the ACP measurement. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_NEAR\_IF\_OUTPUT\_POWER\_OFFSET**
 
@@ -481,8 +465,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACP\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ACP\_ALL\_TRACES\_ENABLED**
 

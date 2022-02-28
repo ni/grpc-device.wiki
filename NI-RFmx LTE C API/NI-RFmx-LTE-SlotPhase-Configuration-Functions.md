@@ -33,7 +33,3 @@ Configures the **synchronizationMode**, **measurementOffset**, and **measurement
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
-

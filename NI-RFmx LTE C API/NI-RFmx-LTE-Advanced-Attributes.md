@@ -25,8 +25,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_ACQUISITION\_BANDWIDTH\_OPTIMIZATION\_ENABLED\_TRUE (1)|The RFmx positions the acquisition center frequency to acquire the least bandwidth based on the configuration and span needed for the measurement. This helps in reducing the amount of data to process for the measurement, thus improving the speed. However this might cause the LO to be positioned at a non-dc subcarrier position, hence the measurement sensitive to it should have this attribute disabled. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_TRANSMITTER\_ARCHITECTURE**
 
@@ -41,8 +40,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_TRANSMITTER\_ARCHITECTURE\_LO\_PER\_SUBBLOCK (1)|Additional subblock based results such as Subblock IQ Offset and Subblock In band emission are calculated apart from per carrier results. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_LIMITED\_CONFIGURATION\_CHANGE**
 
@@ -61,8 +59,7 @@
 |RFMXLTE\_VAL\_LIMITED\_CONFIGURATION\_CHANGE\_FREQUENCY\_AND\_REFERENCE\_LEVEL (4)|Signal configuration, other than center frequency, reference level, and external attenuation, is locked after first Commit of the named signal configuration. Thereafter only RFMXLTE\_ATTR\_CENTER\_FREQUENCY, RFMXLTE\_ATTR\_REFERENCE\_LEVEL, and RFMXLTE\_ATTR\_EXTERNAL\_ATTENUATION attribute value changes will be considered by subsequent driver Commits or Initiates of this signal. If you have configured this signal to use an IQ Power Edge Trigger, NI recommends you set the RFMXLTE\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE attribute to Relative so that the trigger level is automatically adjusted as you adjust the reference level. Refer to the Limitations of the Limited Configuration Change Attribute topic for more details about the limitations of using this mode. |
 |RFMXLTE\_VAL\_LIMITED\_CONFIGURATION\_CHANGE\_SELECTED\_PORTS\_FREQUENCY\_AND\_REFERENCE\_LEVEL (5)|Signal configuration, other than Selected Ports, Center frequency, Reference level, and External attenuation, and RFInstr configuration, is locked after first Commit or Initiate of the named signal configuration. Thereafter only RFMXLTE\_ATTR\_SELECTED\_PORTS, RFMXLTE\_ATTR\_CENTER\_FREQUENCY, RFMXLTE\_ATTR\_REFERENCE\_LEVEL, and RFMXLTE\_ATTR\_EXTERNAL\_ATTENUATION attribute value changes will be considered by subsequent driver Commits or Initiates of this signal. If you have configured this signal to use an IQ Power Edge Trigger, NI recommends you set the RFMXLTE\_ATTR\_IQ\_POWER\_EDGE\_TRIGGER\_LEVEL\_TYPE attribute to Relative so that the trigger level is automatically adjusted as you adjust the reference level. Refer to the Limitations of the Limited Configuration Change Attribute topic for more details about the limitations of using this mode. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_CENTER\_FREQUENCY\_FOR\_LIMITS**
 

@@ -118,8 +118,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_MULTICARRIER\_FILTER\_ENABLED\_TRUE (1)|The measurement filters out interference from out of band emissions into the carriers being measured. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_SYNCHRONIZATION\_MODE**
 
@@ -135,8 +134,7 @@
 |RFMXLTE\_VAL\_MODACC\_SYNCHRONIZATION\_MODE\_SLOT (1)|The slot boundary is detected, and the measurement is performed over the RFMXLTE\_ATTR\_MODACC\_MEASUREMENT\_LENGTH attribute starting at the RFMXLTE\_ATTR\_MODACC\_MEASUREMENT\_OFFSET attribute from the slot boundary. When you set the RFMXLTE\_ATTR\_TRIGGER\_TYPE attribute to Digital Edge, the measurement expects a trigger at any slot boundary. |
 |RFMXLTE\_VAL\_MODACC\_SYNCHRONIZATION\_MODE\_MARKER (2)|The measurement expects a marker (trigger) at the frame boundary from the user. The measurement takes advantage of triggered acquisitions to reduce processing resulting in faster measurement time. Measurement is performed over the RFMXLTE\_ATTR\_MODACC\_MEASUREMENT\_LENGTH attribute starting at RFMXLTE\_ATTR\_MODACC\_MEASUREMENT\_OFFSET attribute from the frame boundary. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_MEASUREMENT\_OFFSET**
 
@@ -169,8 +167,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_IQ\_ORIGIN\_OFFSET\_ESTIMATION\_ENABLED\_TRUE (1)|IQ origin offset estimation and correction is enabled. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_IQ\_MISMATCH\_ESTIMATION\_ENABLED**
 
@@ -185,8 +182,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_IQ\_MISMATCH\_ESTIMATION\_ENABLED\_TRUE (1)|IQ mismatch estimation is enabled. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_IQ\_GAIN\_IMBALANCE\_CORRECTION\_ENABLED**
 
@@ -201,8 +197,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_IQ\_GAIN\_IMBALANCE\_CORRECTION\_ENABLED\_TRUE (1)|IQ gain imbalance correction is enabled. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_IQ\_QUADRATURE\_ERROR\_CORRECTION\_ENABLED**
 
@@ -217,8 +212,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_IQ\_QUADRATURE\_ERROR\_CORRECTION\_ENABLED\_TRUE (1)|IQ quadrature error correction is enabled. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_IQ\_TIMING\_SKEW\_CORRECTION\_ENABLED**
 
@@ -233,8 +227,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_IQ\_TIMING\_SKEW\_CORRECTION\_ENABLED\_TRUE (1)|IQ timing skew correction is enabled. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_SPECTRUM\_INVERTED**
 
@@ -249,8 +242,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_SPECTRUM\_INVERTED\_TRUE (1)|The measured signal is inverted and the measurement corrects the signal by swapping the I and the Q components. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_CHANNEL\_ESTIMATION\_TYPE**
 
@@ -265,8 +257,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_CHANNEL\_ESTIMATION\_TYPE\_REFERENCE\_AND\_DATA (1)|Both the DMRS symbol and the data symbol are used to calculate the channel coefficients, as specified by the 3GPP 36.521 specification, Annexe E. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_EVM\_UNIT**
 
@@ -281,8 +272,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_EVM\_UNIT\_DB (1)|The EVM is reported in dB. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_FFT\_WINDOW\_TYPE**
 
@@ -297,8 +287,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_FFT\_WINDOW\_TYPE\_CUSTOM (1)|Only one FFT window position is used for the EVM calculation. FFT window position is specified by RFMXLTE\_ATTR\_MODACC\_FFT\_WINDOW\_OFFSET attribute. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_FFT\_WINDOW\_OFFSET**
 
@@ -329,8 +318,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_COMMON\_CLOCK\_SOURCE\_ENABLED\_TRUE (1)|The Sample Clock error is estimated from carrier frequency offset. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_EVM\_WITH\_EXCLUSION\_PERIOD\_ENABLED**
 
@@ -345,8 +333,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_EVM\_WITH\_EXCLUSION\_PERIOD\_ENABLED\_TRUE (1)|EVM is calculated on truncated slots. The power changes at the slot boundaries are detected by the measurement, and the defined 3GPP specification period is excluded from the slots being measured. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_SPECTRAL\_FLATNESS\_CONDITION**
 
@@ -361,8 +348,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_SPECTRAL\_FLATNESS\_CONDITION\_EXTREME (1)|Uses the frequency range defined in the section 6.5.2.4.5, and table 6.5.2.4.3-2 of 3GPP 36.521 specification. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_IN\_BAND\_EMISSION\_MASK\_TYPE**
 
@@ -377,8 +363,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_IN\_BAND\_EMISSION\_MASK\_TYPE\_RELEASE\_11\_ONWARDS (1)|Specifies the mask type to be used for UE, supporting 3GPP Release 11 and higher specification. |
 
-|||
-| :- | :- |
+
 
 # Modacc Averaging Attributes
 
@@ -395,8 +380,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_AVERAGING\_ENABLED\_TRUE (1)|The measurement is averaged over multiple acquisitions. The number of acquisitions is obtained by the RFMXLTE\_ATTR\_MODACC\_AVERAGING\_COUNT attribute. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_MODACC\_AVERAGING\_COUNT**
 

@@ -71,8 +71,7 @@
 |RFMXLTE\_VAL\_LINK\_DIRECTION\_UPLINK (1)|The measurement uses 3GPP LTE uplink specification to measure the received signal. |
 |RFMXLTE\_VAL\_LINK\_DIRECTION\_SIDELINK (2)|The measurement uses 3GPP LTE sidelink specifications to measure the received signal. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_DUPLEX\_SCHEME**
 
@@ -88,8 +87,7 @@
 |RFMXLTE\_VAL\_DUPLEX\_SCHEME\_TDD (1)|Specifies that the duplexing technique is time-division duplexing. |
 |RFMXLTE\_VAL\_DUPLEX\_SCHEME\_LAA (2)|Specifies that the duplexing technique is license assisted access. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_UPLINK\_DOWNLINK\_CONFIGURATION**
 
@@ -109,8 +107,7 @@
 |RFMXLTE\_VAL\_UPLINK\_DOWNLINK\_CONFIGURATION\_5 (5)|The configuration of the LTE frame structure in the TDD duplex mode is 5. |
 |RFMXLTE\_VAL\_UPLINK\_DOWNLINK\_CONFIGURATION\_6 (6)|The configuration of the LTE frame structure in the TDD duplex mode is 6. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_ENODEB\_CATEGORY**
 
@@ -129,8 +126,7 @@
 |RFMXLTE\_VAL\_ENODEB\_HOME\_BASE\_STATION (4)|Specifies eNodeB is Home Base Station. |
 |RFMXLTE\_VAL\_ENODEB\_MEDIUM\_RANGE\_BASE\_STATION (5)|Specifies eNodeB is Medium Range Base Station. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_SPECIAL\_SUBFRAME\_CONFIGURATION**
 
@@ -177,8 +173,7 @@
 | :- | :- |
 |RFMXLTE\_VAL\_SUBBLOCK\_FREQUENCY\_DEFINITION\_ABSOLUTE (1)|Subblock center frequency is an absolute frequency. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_BAND**
 
@@ -202,8 +197,7 @@
 |RFMXLTE\_VAL\_COMPONENT\_CARRIER\_SPACING\_TYPE\_MINIMUM (1)|Calculates the frequency spacing between component carriers, as defined in section 5.4.1A of the 3GPP TS 36.521 specification, and sets the RFMXLTE\_ATTR\_COMPONENT\_CARRIER\_FREQUENCY attribute. |
 |RFMXLTE\_VAL\_COMPONENT\_CARRIER\_SPACING\_TYPE\_USER (2)|The CC frequency that you configure in the RFMXLTE\_ATTR\_COMPONENT\_CARRIER\_FREQUENCY attribute is used. |
 
-|||
-| :- | :- |
+
 
 # **RFMXLTE\_ATTR\_COMPONENT\_CARRIER\_AT\_CENTER\_FREQUENCY**
 

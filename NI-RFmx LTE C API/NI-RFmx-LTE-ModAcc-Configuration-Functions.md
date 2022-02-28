@@ -38,9 +38,7 @@ Configures averaging for the ModAcc measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccCfgSynchronizationModeAndInterval**
 int32 \_\_stdcall RFmxLTE\_ModAccCfgSynchronizationModeAndInterval (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 synchronizationMode, int32 measurementOffset, int32 measurementLength);
@@ -77,9 +75,7 @@ Refer to the LTE Modulation Accuracy (ModAcc)) topic for more information about 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccCfgEVMUnit**
 int32 \_\_stdcall RFmxLTE\_ModAccCfgEVMUnit (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 EVMUnit);
@@ -98,8 +94,6 @@ Configures the units of the EVM results.
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_EVM\_UNIT\_DB (1) |The EVM is reported in dB. |
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -112,9 +106,7 @@ Configures the units of the EVM results.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccCfgFFTWindowOffset**
 int32 \_\_stdcall RFmxLTE\_ModAccCfgFFTWindowOffset (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 FFTWindowOffset);
@@ -140,9 +132,7 @@ Configures the position of the FFT window that is used to calculate the EVM.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccCfgCommonClockSourceEnabled**
 int32 \_\_stdcall RFmxLTE\_ModAccCfgCommonClockSourceEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 commonClockSourceEnabled);
@@ -162,8 +152,6 @@ The modacc measurement ignores this function, when you set the RFMXLTE_ATTR_LINK
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_COMMON\_CLOCK\_SOURCE\_ENABLED\_TRUE (1) |The Sample Clock error is estimated from carrier frequency offset. |
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -176,9 +164,7 @@ The modacc measurement ignores this function, when you set the RFMXLTE_ATTR_LINK
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccCfgFFTWindowPosition**
 int32 \_\_stdcall RFmxLTE\_ModAccCfgFFTWindowPosition (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 FFTWindowType, float64 FFTWindowOffset, float64 FFTWindowLength);
@@ -214,9 +200,7 @@ Refer to the LTE Modulation Accuracy (ModAcc)) topic for more information about 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxLTE\_ModAccCfgInBandEmissionMaskType**
 int32 \_\_stdcall RFmxLTE\_ModAccCfgInBandEmissionMaskType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 inBandEmissionMaskType);
@@ -235,8 +219,6 @@ Configures the **inBandEmissionMaskType** parameter to be used.
 | :- | :- |
 |RFMXLTE\_VAL\_MODACC\_IN\_BAND\_EMISSION\_MASK\_TYPE\_RELEASE\_11\_ONWARDS (1) |Specifies the mask type to be used for UE, supporting 3GPP Release 11 and higher specification.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -249,7 +231,5 @@ Configures the **inBandEmissionMaskType** parameter to be used.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
