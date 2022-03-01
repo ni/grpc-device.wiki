@@ -70,21 +70,6 @@
   - [**RFmxLTE\_ModAccFetchRMSMagnitudeErrorPerSymbolTrace**](#RFmxLTE_ModAccFetchRMSMagnitudeErrorPerSymbolTrace)
   - [**RFmxLTE\_ModAccFetchMaximumMagnitudeErrorPerSymbolTrace**](#RFmxLTE_ModAccFetchMaximumMagnitudeErrorPerSymbolTrace)
   - [**RFmxLTE\_ModAccFetchRMSPhaseErrorPerSymbolTrace**](#RFmxLTE_ModAccFetchRMSPhaseErrorPerSymbolTrace)
-  - [**RFmxLTE\_ModAccFetchCSRSConstellationSplit**](#RFmxLTE_ModAccFetchCSRSConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchDownlinkPBCHConstellationSplit**](#RFmxLTE_ModAccFetchDownlinkPBCHConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchDownlinkPCFICHConstellationSplit**](#RFmxLTE_ModAccFetchDownlinkPCFICHConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchDownlinkPDCCHConstellationSplit**](#RFmxLTE_ModAccFetchDownlinkPDCCHConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchDownlinkPHICHConstellationSplit**](#RFmxLTE_ModAccFetchDownlinkPHICHConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchNPUSCHConstellationTraceSplit**](#RFmxLTE_ModAccFetchNPUSCHConstellationTraceSplit)
-  - [**RFmxLTE\_ModAccFetchPDSCH1024QAMConstellationSplit**](#RFmxLTE_ModAccFetchPDSCH1024QAMConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchPDSCH16QAMConstellationSplit**](#RFmxLTE_ModAccFetchPDSCH16QAMConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchPDSCH256QAMConstellationSplit**](#RFmxLTE_ModAccFetchPDSCH256QAMConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchPDSCH64QAMConstellationSplit**](#RFmxLTE_ModAccFetchPDSCH64QAMConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchPDSCHQPSKConstellationSplit**](#RFmxLTE_ModAccFetchPDSCHQPSKConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchPSSCHConstellationTraceSplit**](#RFmxLTE_ModAccFetchPSSCHConstellationTraceSplit)
-  - [**RFmxLTE\_ModAccFetchPUSCHConstellationTraceSplit**](#RFmxLTE_ModAccFetchPUSCHConstellationTraceSplit)
-  - [**RFmxLTE\_ModAccFetchSRSConstellationSplit**](#RFmxLTE_ModAccFetchSRSConstellationSplit)
-  - [**RFmxLTE\_ModAccFetchSynchronizationSignalConstellationSplit**](#RFmxLTE_ModAccFetchSynchronizationSignalConstellationSplit)
   - [**RFmxLTE\_ModAccFetchMaximumPhaseErrorPerSymbolTrace**](#RFmxLTE_ModAccFetchMaximumPhaseErrorPerSymbolTrace)
 # **RFmxLTE\_ModAccFetchCompositeEVM**
 int32 \_\_stdcall RFmxLTE\_ModAccFetchCompositeEVM (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* meanRMSCompositeEVM, float64\* maximumPeakCompositeEVM, float64\* meanFrequencyError, int32\* peakCompositeEVMSymbolIndex, int32\* peakCompositeEVMSubcarrierIndex, int32\* peakCompositeEVMSlotIndex);
@@ -2976,6 +2961,3 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-
-

@@ -6,7 +6,6 @@
   - [**RFmxWLAN\_DSSSModAccFetchPeakPowers**](#RFmxWLAN_DSSSModAccFetchPeakPowers)
   - [**RFmxWLAN\_DSSSModAccFetchCustomGatePowersArray**](#RFmxWLAN_DSSSModAccFetchCustomGatePowersArray)
   - [**RFmxWLAN\_DSSSModAccFetchConstellationTrace**](#RFmxWLAN_DSSSModAccFetchConstellationTrace)
-  - [**RFmxWLAN\_DSSSModAccFetchConstellationTraceSplit**](#RFmxWLAN_DSSSModAccFetchConstellationTraceSplit)
   - [**RFmxWLAN\_DSSSModAccFetchEVMPerChipMeanTrace**](#RFmxWLAN_DSSSModAccFetchEVMPerChipMeanTrace)
   - [**RFmxWLAN\_DSSSModAccFetchDecodedHeaderBitsTrace**](#RFmxWLAN_DSSSModAccFetchDecodedHeaderBitsTrace)
   - [**RFmxWLAN\_DSSSModAccFetchDecodedPSDUBitsTrace**](#RFmxWLAN_DSSSModAccFetchDecodedPSDUBitsTrace)
@@ -269,29 +268,6 @@ Fetches the constellation trace for the data field.
 
 
 
-# **RFmxWLAN\_DSSSModAccFetchConstellationTraceSplit**
-int32 \_\_stdcall RFmxWLAN\_DSSSModAccFetchConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of constellation trace for the data field.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxWLAN_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>""<br>"signal::sig1"<br>"result::r1"<br>"signal::sig1/result::r1"<br>You can use the RFmxWLAN_BuildSignalString function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of constellation of the received symbols.|
-|Q|float32[]|Returns the quadrature-phase part of constellation of the received symbols.|
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxWLAN\_DSSSModAccFetchEVMPerChipMeanTrace**
 int32 \_\_stdcall RFmxWLAN\_DSSSModAccFetchEVMPerChipMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 EVMPerChipMean[], int32 arraySize, int32\* actualArraySize);
 ## **Purpose**
@@ -384,6 +360,3 @@ Fetches the decoded PLCP service data unit (PSDU) bits.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-
-

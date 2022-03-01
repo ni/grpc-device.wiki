@@ -24,17 +24,8 @@
     - [**RFmxNR\_ModAccFetchPDSCH1024QAMConstellationTrace**](#RFmxNR_ModAccFetchPDSCH1024QAMConstellationTrace)
     - [**RFmxNR\_ModAccFetchPDSCH8PSKConstellationTrace**](#RFmxNR_ModAccFetchPDSCH8PSKConstellationTrace)
     - [**RFmxNR\_ModAccFetchPDSCHDemodulatedBits**](#RFmxNR_ModAccFetchPDSCHDemodulatedBits)
-    - [**RFmxNR\_ModAccFetchPDSCH16QAMConstellationTraceSplit**](#RFmxNR_ModAccFetchPDSCH16QAMConstellationTraceSplit)
     - [**RFmxNR\_ModAccFetchPDSCH256QAMConstellationTrace**](#RFmxNR_ModAccFetchPDSCH256QAMConstellationTrace)
-    - [**RFmxNR\_ModAccFetchPDSCH256QAMConstellationTraceSplit**](#RFmxNR_ModAccFetchPDSCH256QAMConstellationTraceSplit)
     - [**RFmxNR\_ModAccFetchPDSCH64QAMConstellationTrace**](#RFmxNR_ModAccFetchPDSCH64QAMConstellationTrace)
-    - [**RFmxNR\_ModAccFetchPDSCH64QAMConstellationTraceSplit**](#RFmxNR_ModAccFetchPDSCH64QAMConstellationTraceSplit)
-    - [**RFmxNR\_ModAccFetchPDSCHDMRSConstellationTraceSplit**](#RFmxNR_ModAccFetchPDSCHDMRSConstellationTraceSplit)
-    - [**RFmxNR\_ModAccFetchPDSCHPTRSConstellationTraceSplit**](#RFmxNR_ModAccFetchPDSCHPTRSConstellationTraceSplit)
-    - [**RFmxNR\_ModAccFetchPDSCHQPSKConstellationTraceSplit**](#RFmxNR_ModAccFetchPDSCHQPSKConstellationTraceSplit)
-    - [**RFmxNR\_ModAccFetchPUSCHDataConstellationTraceSplit**](#RFmxNR_ModAccFetchPUSCHDataConstellationTraceSplit)
-    - [**RFmxNR\_ModAccFetchPUSCHDMRSConstellationTraceSplit**](#RFmxNR_ModAccFetchPUSCHDMRSConstellationTraceSplit)
-    - [**RFmxNR\_ModAccFetchPUSCHPTRSConstellationTraceSplit**](#RFmxNR_ModAccFetchPUSCHPTRSConstellationTraceSplit)
   - [**ACP**](#acp)
     - [**RFmxNR\_ACPFetchTotalAggregatedPower**](#RFmxNR_ACPFetchTotalAggregatedPower)
     - [**RFmxNR\_ACPFetchSubblockMeasurement**](#RFmxNR_ACPFetchSubblockMeasurement)
@@ -935,30 +926,6 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 | :- | :- | :- |
 ||||
 
-# **RFmxNR\_ModAccFetchPDSCH16QAMConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH16QAMConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of PDSCH 16 QAM trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of 16 QAM constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of 16 QAM constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxNR\_ModAccFetchPDSCH256QAMConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH256QAMConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM256Constellation[], int32 arraySize, int32\* actualArraySize);
 ## **Purpose**
@@ -993,30 +960,6 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 | :- | :- | :- |
 ||||
 
-# **RFmxNR\_ModAccFetchPDSCH256QAMConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH256QAMConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of PDSCH 256 QAM trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of 256 QAM constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of 256 QAM constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
 # **RFmxNR\_ModAccFetchPDSCH64QAMConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH64QAMConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM64Constellation[], int32 arraySize, int32\* actualArraySize);
 ## **Purpose**
@@ -1050,174 +993,6 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 ||||
 | :- | :- | :- |
 ||||
-
-# **RFmxNR\_ModAccFetchPDSCH64QAMConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH64QAMConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of PDSCH 64 QAM trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of 64 QAM constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of 64 QAM constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
-# **RFmxNR\_ModAccFetchPDSCHDMRSConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHDMRSConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of PDSCH DMRS trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of PDSCH DMRS constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of PDSCH DMRS constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
-# **RFmxNR\_ModAccFetchPDSCHPTRSConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHPTRSConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of PDSCH PTRS trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of PDSCH PTRS constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of PDSCH PTRS constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
-# **RFmxNR\_ModAccFetchPDSCHQPSKConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHQPSKConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of PDSCH QPSK trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of QPSK constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of QPSK constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
-# **RFmxNR\_ModAccFetchPUSCHDataConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHDataConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches in-phase and quadrature-phase part of PUSCH Data Constellation trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of PUSCH data constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of PUSCH data constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
-# **RFmxNR\_ModAccFetchPUSCHDMRSConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHDMRSConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of PUSCH DMRS trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of PDSCH DMRS constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of PDSCH DMRS constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-
-# **RFmxNR\_ModAccFetchPUSCHPTRSConstellationTraceSplit**
-int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHPTRSConstellationTraceSplit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float32 I[], float32 Q[], int32 arraySize, int32\* actualArraySize);
-## **Purpose**
-Fetches the in-phase and quadrature-phase part of PUSCH PTRS trace.
-Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the selector string to read results from this function.
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
-|selectorString|char[]|Specifies a selector string) comprising of the signal name, result name, subblock number, and carrier number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>"result::r1/subblock0/carrier0"<br>"signal::sig1/result::r1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|timeout|float64|Specifies the timeout, in seconds, for fetching the specified measurement. Set this value to an appropriate time, longer than expected for fetching the measurement. A value of -1 specifies that the function waits until the measurement is complete.|
-|arraySize|int32|Specifies the size of the array. Set the **arraySize** parameter to 0 to get the size of all the arrays in the **actualArraySize** parameter.|
-|*Output*|||
-|Name|Type|Description|
-|I|float32[]|Returns the in-phase part of PUSCH PTRS constellation trace. |
-|Q|float32[]|Returns the quadrature-phase part of PUSCH PTRS constellation trace. |
-|actualArraySize|int32\*|Returns the actual size of the array, if you pass NULL to all output array parameters, and set the **arraySize** parameter to 0.|
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
 
 # ACP
 
@@ -2742,4 +2517,3 @@ Creates a PDSCH Cluster string.
 
 |Name|Type|Description|
 | :- | :- | :- |
-
