@@ -113,9 +113,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPeakEVMPerSubcarrierMaximumTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPeakEVMPerSubcarrierMaximumTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 peakEVMPerSubcarrierMaximum[], int32 arraySize, int32\* actualArraySize);
@@ -149,9 +147,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchRMSEVMPerSlotMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchRMSEVMPerSlotMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMPerSlotMean[], int32 arraySize, int32\* actualArraySize);
@@ -185,9 +181,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPeakEVMPerSlotMaximumTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPeakEVMPerSlotMaximumTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 peakEVMPerSlotMaximum[], int32 arraySize, int32\* actualArraySize);
@@ -221,9 +215,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchRMSEVMPerSymbolMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchRMSEVMPerSymbolMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMPerSymbolMean[], int32 arraySize, int32\* actualArraySize);
@@ -257,9 +249,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPeakEVMPerSymbolMaximumTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPeakEVMPerSymbolMaximumTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 peakEVMPerSymbolMaximum[], int32 arraySize, int32\* actualArraySize);
@@ -293,9 +283,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchRMSEVMHighPerSymbolMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchRMSEVMHighPerSymbolMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMHighPerSymbolMean[], int32 arraySize, int32\* actualArraySize);
@@ -329,9 +317,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchRMSEVMLowPerSymbolMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchRMSEVMLowPerSymbolMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 RMSEVMLowPerSymbolMean[], int32 arraySize, int32\* actualArraySize);
@@ -365,9 +351,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchSpectralFlatnessTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchSpectralFlatnessTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectralFlatness[], float32 spectralFlatnessLowerMask[], float32 spectralFlatnessUpperMask[], int32 arraySize, int32\* actualArraySize);
@@ -403,9 +387,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchSubblockInBandEmissionTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchSubblockInBandEmissionTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 subblockInBandEmission[], float64 subblockInBandEmissionMask[], float64 subblockInBandEmissionRBIndices[], int32 arraySize, int32\* actualArraySize);
@@ -439,9 +421,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchInBandEmissionTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchInBandEmissionTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 inBandEmission[], float32 inBandEmissionMask[], int32 arraySize, int32\* actualArraySize);
@@ -476,9 +456,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchIQGainImbalancePerSubcarrierMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchIQGainImbalancePerSubcarrierMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 IQGainImbalancePerSubcarrierMean[], int32 arraySize, int32\* actualArraySize);
@@ -512,9 +490,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchIQQuadratureErrorPerSubcarrierMeanTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchIQQuadratureErrorPerSubcarrierMeanTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 IQQuadratureErrorPerSubcarrierMean[], int32 arraySize, int32\* actualArraySize);
@@ -548,9 +524,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPUSCHDataConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHDataConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PUSCHDataConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -582,9 +556,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPUSCHDMRSConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHDMRSConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PUSCHDMRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -616,9 +588,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPUSCHPTRSConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHPTRSConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PUSCHPTRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -650,9 +620,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPUSCHDemodulatedBits**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPUSCHDemodulatedBits (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int8 bits[], int32 arraySize, int32\* actualArraySize);
@@ -684,9 +652,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCHDMRSConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHDMRSConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PDSCHDMRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -718,9 +684,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCHPTRSConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHPTRSConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PDSCHPTRSConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -752,9 +716,7 @@ Use "user<*k*>" or "carrier<*l*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCHQPSKConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHQPSKConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QPSKConstellation[], int32 arraySize, int32\* actualArraySize);
@@ -786,9 +748,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCH16QAMConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH16QAMConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM16Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -820,9 +780,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCH1024QAMConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH1024QAMConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM1024Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -854,9 +812,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCH8PSKConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH8PSKConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle PSK8Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -888,9 +844,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCHDemodulatedBits**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCHDemodulatedBits (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int8 bits[], int32 arraySize, int32\* actualArraySize);
@@ -922,9 +876,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCH256QAMConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH256QAMConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM256Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -956,9 +908,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccFetchPDSCH64QAMConstellationTrace**
 int32 \_\_stdcall RFmxNR\_ModAccFetchPDSCH64QAMConstellationTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, NIComplexSingle QAM64Constellation[], int32 arraySize, int32\* actualArraySize);
@@ -990,9 +940,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # ACP
 
@@ -1023,9 +971,7 @@ Returns the sum of powers in all the subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPFetchSubblockMeasurement**
 int32 \_\_stdcall RFmxNR\_ACPFetchSubblockMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockPower, float64\* integrationBandwidth, float64\* frequency);
@@ -1056,9 +1002,7 @@ Fetches the power, integration bandwidth, and center frequency of the subblock.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPFetchComponentCarrierMeasurement**
 int32 \_\_stdcall RFmxNR\_ACPFetchComponentCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* relativePower);
@@ -1089,9 +1033,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPFetchComponentCarrierMeasurementArray**
 int32 \_\_stdcall RFmxNR\_ACPFetchComponentCarrierMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absolutePower[], float64 relativePower[], int32 arraySize, int32\* actualArraySize);
@@ -1124,9 +1066,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPFetchOffsetMeasurement**
 int32 \_\_stdcall RFmxNR\_ACPFetchOffsetMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* lowerRelativePower, float64\* upperRelativePower, float64\* lowerAbsolutePower, float64\* upperAbsolutePower);
@@ -1159,9 +1099,7 @@ Use "offset<*k*>" or "subblock<*n*>" or "subblock<*n*>/offset<*k*>" as the selec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPFetchOffsetMeasurementArray**
 int32 \_\_stdcall RFmxNR\_ACPFetchOffsetMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 lowerRelativePower[], float64 upperRelativePower[], float64 lowerAbsolutePower[], float64 upperAbsolutePower[], int32 arraySize, int32\* actualArraySize);
@@ -1197,9 +1135,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPFetchSpectrum**
 int32 \_\_stdcall RFmxNR\_ACPFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -1232,9 +1168,7 @@ Fetches the spectrum used for ACP measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPFetchRelativePowersTrace**
 int32 \_\_stdcall RFmxNR\_ACPFetchRelativePowersTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 relativePowersTrace[], int32 arraySize, int32\* actualArraySize);
@@ -1268,9 +1202,7 @@ Fetches the relative powers trace for ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPFetchAbsolutePowersTrace**
 int32 \_\_stdcall RFmxNR\_ACPFetchAbsolutePowersTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 traceIndex, float64\* x0, float64\* dx, float32 absolutePowersTrace[], int32 arraySize, int32\* actualArraySize);
@@ -1304,9 +1236,7 @@ Fetches the absolute powers trace for ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # CHP
 
@@ -1337,9 +1267,7 @@ Returns the sum of powers in all the subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CHPFetchSubblockPower**
 int32 \_\_stdcall RFmxNR\_CHPFetchSubblockPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockPower);
@@ -1369,9 +1297,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CHPFetchComponentCarrierMeasurement**
 int32 \_\_stdcall RFmxNR\_CHPFetchComponentCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* relativePower);
@@ -1402,9 +1328,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CHPFetchComponentCarrierMeasurementArray**
 int32 \_\_stdcall RFmxNR\_CHPFetchComponentCarrierMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absolutePower[], float64 relativePower[], int32 arraySize, int32\* actualArraySize);
@@ -1437,9 +1361,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CHPFetchSpectrum**
 int32 \_\_stdcall RFmxNR\_CHPFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -1472,9 +1394,7 @@ Fetches the spectrum used for CHP measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # OBW
 
@@ -1509,9 +1429,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_OBWFetchSpectrum**
 int32 \_\_stdcall RFmxNR\_OBWFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], int32 arraySize, int32\* actualArraySize);
@@ -1544,9 +1462,7 @@ Fetches the spectrum used for OBW measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # SEM
 
@@ -1577,9 +1493,7 @@ Returns the sum of powers in all the subblocks.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchMeasurementStatus**
 int32 \_\_stdcall RFmxNR\_SEMFetchMeasurementStatus (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus);
@@ -1615,9 +1529,7 @@ Returns the overall measurement status based on the standard mask type that you 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchSubblockMeasurement**
 int32 \_\_stdcall RFmxNR\_SEMFetchSubblockMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* subblockPower, float64\* integrationBandwidth, float64\* frequency);
@@ -1648,9 +1560,7 @@ Fetches the power, integration bandwidth, and center frequency of the subblock.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchComponentCarrierMeasurement**
 int32 \_\_stdcall RFmxNR\_SEMFetchComponentCarrierMeasurement (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* absolutePower, float64\* peakAbsolutePower, float64\* peakFrequency, float64\* relativePower);
@@ -1683,9 +1593,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchLowerOffsetMargin**
 int32 \_\_stdcall RFmxNR\_SEMFetchLowerOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower);
@@ -1726,9 +1634,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchLowerOffsetPower**
 int32 \_\_stdcall RFmxNR\_SEMFetchLowerOffsetPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* totalAbsolutePower, float64\* totalRelativePower, float64\* peakAbsolutePower, float64\* peakFrequency, float64\* peakRelativePower);
@@ -1762,9 +1668,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchUpperOffsetMargin**
 int32 \_\_stdcall RFmxNR\_SEMFetchUpperOffsetMargin (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32\* measurementStatus, float64\* margin, float64\* marginFrequency, float64\* marginAbsolutePower, float64\* marginRelativePower);
@@ -1805,9 +1709,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchUpperOffsetPower**
 int32 \_\_stdcall RFmxNR\_SEMFetchUpperOffsetPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* totalAbsolutePower, float64\* totalRelativePower, float64\* peakAbsolutePower, float64\* peakFrequency, float64\* peakRelativePower);
@@ -1841,9 +1743,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to read 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchComponentCarrierMeasurementArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchComponentCarrierMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 absolutePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 relativePower[], int32 arraySize, int32\* actualArraySize);
@@ -1878,9 +1778,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchLowerOffsetMarginArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchLowerOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -1923,9 +1821,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchLowerOffsetPowerArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchLowerOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 totalAbsolutePower[], float64 totalRelativePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 peakRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -1961,9 +1857,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchUpperOffsetMarginArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchUpperOffsetMarginArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 margin[], float64 marginFrequency[], float64 marginAbsolutePower[], float64 marginRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -2006,9 +1900,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchUpperOffsetPowerArray**
 int32 \_\_stdcall RFmxNR\_SEMFetchUpperOffsetPowerArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64 totalAbsolutePower[], float64 totalRelativePower[], float64 peakAbsolutePower[], float64 peakFrequency[], float64 peakRelativePower[], int32 arraySize, int32\* actualArraySize);
@@ -2044,9 +1936,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMFetchSpectrum**
 int32 \_\_stdcall RFmxNR\_SEMFetchSpectrum (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 spectrum[], float32 compositeMask[], int32 arraySize, int32\* actualArraySize);
@@ -2080,9 +1970,7 @@ Fetches the spectrum used for SEM measurements.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # TXP
 
@@ -2115,9 +2003,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_TXPFetchPowerTrace**
 int32 \_\_stdcall RFmxNR\_TXPFetchPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 power[], int32 arraySize, int32\* actualArraySize); 
@@ -2151,9 +2037,7 @@ Use "carrier<*k*>" or "subblock<*n*>" or "subblock<*n*>/carrier<*k*>" as the sel
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Pvt
 
@@ -2196,9 +2080,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_PVTFetchMeasurementArray**
 int32 \_\_stdcall RFmxNR\_PVTFetchMeasurementArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, int32 measurementStatus[], float64 absoluteOFFPowerBefore[], float64 absoluteOFFPowerAfter[], float64 absoluteONPower[], float64 burstWidth[], int32 arraySize, int32\* actualArraySize);
@@ -2241,9 +2123,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_PVTFetchSignalPowerTrace**
 int32 \_\_stdcall RFmxNR\_PVTFetchSignalPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 signalPower[], float32 absoluteLimit[], int32 arraySize, int32\* actualArraySize);
@@ -2278,9 +2158,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_PVTFetchWindowedSignalPowerTrace**
 int32 \_\_stdcall RFmxNR\_PVTFetchWindowedSignalPowerTrace (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout, float64\* x0, float64\* dx, float32 windowedSignalPower[], int32 arraySize, int32\* actualArraySize);
@@ -2314,9 +2192,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to rea
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Build String
 

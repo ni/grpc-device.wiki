@@ -94,9 +94,7 @@ Configures the RF attributes of the signal specified by the selector string.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgFrequency**
 int32 \_\_stdcall RFmxNR\_CfgFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 centerFrequency);
@@ -123,9 +121,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgFrequencyReference**
 int32 \_\_stdcall RFmxNR\_CfgFrequencyReference (niRFmxInstrHandle instrumentHandle, char channelName[], char frequencyReferenceSource[], float64 frequencyReferenceFrequency); 
@@ -163,9 +159,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgReferenceLevel**
 int32 \_\_stdcall RFmxNR\_CfgReferenceLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 referenceLevel);
@@ -191,9 +185,7 @@ Configures the reference level which represents the maximum expected power of an
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgExternalAttenuation**
 int32 \_\_stdcall RFmxNR\_CfgExternalAttenuation (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 externalAttenuation);
@@ -219,9 +211,7 @@ Specifies the attenuation of a switch or cable connected to the RF IN connector 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_AutoLevel**
 int32 \_\_stdcall RFmxNR\_AutoLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 measurementInterval, float64\* referenceLevel);
@@ -257,9 +247,7 @@ When using NI-PXIe 5663, NI-PXIe 5665, or NI-PXIe 5668R device, NI recommends th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Trigger
 
@@ -286,9 +274,7 @@ Configures the device to not wait for a trigger to mark a reference point within
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgDigitalEdgeTrigger**
 int32 \_\_stdcall RFmxNR\_CfgDigitalEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], char digitalEdgeSource[], int32 digitalEdge, float64 triggerDelay, int32 enableTrigger);
@@ -343,9 +329,7 @@ Spectral measurements are sometimes implemented with multiple acquisitions and t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgIQPowerEdgeTrigger**
 int32 \_\_stdcall RFmxNR\_CfgIQPowerEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], char IQPowerEdgeSource[], int32 IQPowerEdgeSlope, float64 IQPowerEdgeLevel, float64 triggerDelay, int32 triggerMinQuietTimeMode, float64 triggerMinQuietTimeDuration, int32 IQPowerEdgeLevelType, int32 enableTrigger);
@@ -393,9 +377,7 @@ To trigger on bursty signals, specify a minimum quiet time, which ensures that t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgSoftwareEdgeTrigger**
 int32 \_\_stdcall RFmxNR\_CfgSoftwareEdgeTrigger (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 triggerDelay, int32 enableTrigger);
@@ -422,9 +404,7 @@ Configures the device to wait for a software trigger and then marks a reference 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SendSoftwareEdgeTrigger**
 int32 \_\_stdcall RFmxNR\_SendSoftwareEdgeTrigger (niRFmxInstrHandle instrumentHandle);
@@ -452,9 +432,7 @@ This function returns an error in the following situations:
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfggNodeBCategory**
 int32 \_\_stdcall RFmxNR\_CfggNodeBCategory (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 gNodeBCategory);
@@ -492,9 +470,7 @@ Configures the gNodeB Category of the signal being measured.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgRFAttenuation**
 int32 \_\_stdcall RFmxNR\_CfgRFAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 RFAttenuationAuto, float64 RFAttenuationValue);
@@ -530,9 +506,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CfgMechanicalAttenuation**
 int32 \_\_stdcall RFmxNR\_CfgMechanicalAttenuation (niRFmxInstrHandle instrumentHandle, char channelName[], int32 mechanicalAttenuationAuto, float64 mechanicalAttenuationValue); 
@@ -568,9 +542,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Modacc
 
@@ -605,9 +577,7 @@ Configures the measurement mode for the ModAcc measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccCfgNoiseCompensationEnabled**
 int32 \_\_stdcall RFmxNR\_ModAccCfgNoiseCompensationEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 noiseCompensationEnabled);
@@ -641,9 +611,7 @@ Configures whether to enable EVM noise compensation for the ModAcc measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccClearNoiseCalibrationDatabase**
 int32 \_\_stdcall RFmxNR\_ModAccClearNoiseCalibrationDatabase (niRFmxInstrHandle instrumentHandle);
@@ -667,9 +635,7 @@ Clears the noise calibration database used for EVM noise compensation.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccValidateCalibrationData**
 int32 \_\_stdcall RFmxNR\_ModAccValidateCalibrationData (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* calibrationDataValid);
@@ -697,9 +663,7 @@ Specifies whether calibration data is valid for the configuration specified by t
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ModAccAutoLevel**
 int32 \_\_stdcall RFmxNR\_ModAccAutoLevel (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 timeout);
@@ -736,9 +700,7 @@ When you use this function with the ModAcc Noise Comp Enabled attribute set to *
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # ACP
 
@@ -785,9 +747,7 @@ Configures averaging for the ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgSweepTime**
 int32 \_\_stdcall RFmxNR\_ACPCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -821,9 +781,7 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgNoiseCompensationEnabled**
 int32 \_\_stdcall RFmxNR\_ACPCfgNoiseCompensationEnabled (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 noiseCompensationEnabled);
@@ -856,9 +814,7 @@ Configures compensation of the channel powers for the inherent noise floor of th
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgMeasurementMethod**
 int32 \_\_stdcall RFmxNR\_ACPCfgMeasurementMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 measurementMethod);
@@ -892,9 +848,7 @@ Configures the method for performing the ACP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgNumberOfEUTRAOffsets**
 int32 \_\_stdcall RFmxNR\_ACPCfgNumberOfEUTRAOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfEUTRAOffsets);
@@ -921,9 +875,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgNumberOfUTRAOffsets**
 int32 \_\_stdcall RFmxNR\_ACPCfgNumberOfUTRAOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfUTRAOffsets);
@@ -950,9 +902,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgNumberOfNROffsets**
 int32 \_\_stdcall RFmxNR\_ACPCfgNumberOfNROffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfNROffsets);
@@ -979,9 +929,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgNumberOfENDCOffsets**
 int32 \_\_stdcall RFmxNR\_ACPCfgNumberOfENDCOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfENDCOffsets);
@@ -1007,9 +955,7 @@ Configures the number of ENDC adjacent channels of the subblock.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgRBWFilter**
 int32 \_\_stdcall RFmxNR\_ACPCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType);
@@ -1052,9 +998,7 @@ Configures the resolution bandwidth (RBW) filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPCfgPowerUnits**
 int32 \_\_stdcall RFmxNR\_ACPCfgPowerUnits (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 powerUnits);
@@ -1087,9 +1031,7 @@ Configures the unit for absolute power.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ACPValidateNoiseCalibrationData**
 int32 \_\_stdcall RFmxNR\_ACPValidateNoiseCalibrationData (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* noiseCalibrationDataValid);
@@ -1117,9 +1059,7 @@ Indicates whether the ACP noise calibration data is valid for the configuration 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_BuildSubblockString**
 int32 \_\_stdcall RFmxNR\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -1186,9 +1126,7 @@ Configures averaging for the CHP measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CHPCfgSweepTime**
 int32 \_\_stdcall RFmxNR\_CHPCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -1222,9 +1160,7 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CHPCfgRBWFilter**
 int32 \_\_stdcall RFmxNR\_CHPCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType);
@@ -1267,9 +1203,7 @@ Configures the resolution bandwidth (RBW) filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CHPValidateNoiseCalibrationData**
 int32 \_\_stdcall RFmxNR\_CHPValidateNoiseCalibrationData (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* noiseCalibrationDataValid);
@@ -1297,9 +1231,7 @@ Indicates whether the CHP noise calibration data is valid for the configuration 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # OBW
 
@@ -1346,9 +1278,7 @@ Configures averaging for the OBW measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_OBWCfgSweepTime**
 int32 \_\_stdcall RFmxNR\_OBWCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -1382,9 +1312,7 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_OBWCfgRBWFilter**
 int32 \_\_stdcall RFmxNR\_OBWCfgRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 RBWAuto, float64 RBW, int32 RBWFilterType);
@@ -1427,9 +1355,7 @@ Configures the resolution bandwidth (RBW) filter.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # SEM
 
@@ -1476,9 +1402,7 @@ Configures averaging for the SEM measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgSweepTime**
 int32 \_\_stdcall RFmxNR\_SEMCfgSweepTime (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 sweepTimeAuto, float64 sweepTimeInterval);
@@ -1512,9 +1436,7 @@ Configures the sweep time.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgUplinkMaskType**
 int32 \_\_stdcall RFmxNR\_SEMCfgUplinkMaskType (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 uplinkMaskType);
@@ -1553,9 +1475,7 @@ Configures the standard defined mask type that has to be used in the measurement
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgComponentCarrierRatedOutputPower**
 int32 \_\_stdcall RFmxNR\_SEMCfgComponentCarrierRatedOutputPower (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 componentCarrierRatedOutputPower);
@@ -1582,9 +1502,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgNumberOfOffsets**
 int32 \_\_stdcall RFmxNR\_SEMCfgNumberOfOffsets (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 numberOfOffsets);
@@ -1611,9 +1529,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetFrequency**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetFrequency (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetStartFrequency, float64 offsetStopFrequency, int32 offsetSideband);
@@ -1650,9 +1566,7 @@ Use "offset<*k*>" or "subblock<*n*>" or "subblock<*n*>/offset<*k*>" as the selec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetBandwidthIntegral**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetBandwidthIntegral (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 bandwidthIntegral);
@@ -1679,9 +1593,7 @@ Use "offset<*k*>" or "subblock<*n*>" or "subblock<*n*>/offset<*k*>" as the selec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetRBWFilter**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetRBWFilter (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetRBW, int32 offsetRBWFilterType);
@@ -1717,9 +1629,7 @@ Use "offset<*n*>" or "subblock<*n*>" or "subblock<*n*>/offset<*n*>" as the selec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetLimitFailMask**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetLimitFailMask (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 limitFailMask);
@@ -1746,9 +1656,7 @@ Use "offset<*n*>" or "subblock<*n*>/"offset<*n*>" as the selector string to conf
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetAbsoluteLimit**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetAbsoluteLimit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 absoluteLimitStart, float64 absoluteLimitStop);
@@ -1776,9 +1684,7 @@ Use "offset<*n*>" or "subblock<*n*>/offset<*n*>" as the selector string to confi
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetRelativeLimit**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetRelativeLimit (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeLimitStart, float64 relativeLimitStop);
@@ -1806,9 +1712,7 @@ Use "offset<*n*>" or "subblock<*n*>" or "subblock<*n*>/offset<*n*>" as the selec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Array Vis
 
@@ -1838,9 +1742,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetFrequencyArray**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetFrequencyArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetStartFrequency[], float64 offsetStopFrequency[], int32 offsetSideband[], int32 numberOfElements);
@@ -1878,9 +1780,7 @@ Use "subblock<*n*>" as the selector string to configure or read this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetBandwidthIntegralArray**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetBandwidthIntegralArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 bandwidthIntegral[], int32 numberOfElements);
@@ -1908,9 +1808,7 @@ Use "subblock<*n*>" as the selector string to configure or read this attribute.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetRBWFilterArray**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetRBWFilterArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 offsetRBW[], int32 offsetRBWFilterType[], int32 numberOfElements);
@@ -1947,9 +1845,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetLimitFailMaskArray**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetLimitFailMaskArray (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 limitFailMask[], int32 numberOfElements);
@@ -1977,9 +1873,7 @@ Use "subblock<*n*>" as the selector string to configure or read this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetAbsoluteLimitArray**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetAbsoluteLimitArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 absoluteLimitStart[], float64 absoluteLimitStop[], int32 numberOfElements);
@@ -2008,9 +1902,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SEMCfgOffsetRelativeLimitArray**
 int32 \_\_stdcall RFmxNR\_SEMCfgOffsetRelativeLimitArray (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 relativeLimitStart[], float64 relativeLimitStop[], int32 numberOfElements);
@@ -2039,9 +1931,7 @@ Use "subblock<*n*>" as the selector string to configure this function.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_BuildSubblockString**
 int32 \_\_stdcall RFmxNR\_BuildSubblockString (char selectorString[], int32 subblockNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -2125,9 +2015,7 @@ Configures averaging for the PVT measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_PVTCfgMeasurementMethod**
 int32 \_\_stdcall RFmxNR\_PVTCfgMeasurementMethod (niRFmxInstrHandle instrumentHandle, char selectorString[], int32 measurementMethod);
@@ -2160,9 +2048,7 @@ Configures the measurement method for PVT measurement.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_PVTCfgOFFPowerExclusionPeriods**
 int32 \_\_stdcall RFmxNR\_PVTCfgOFFPowerExclusionPeriods (niRFmxInstrHandle instrumentHandle, char selectorString[], float64 OFFPowerExclusionBefore, float64 OFFPowerExclusionAfter);
@@ -2188,8 +2074,3 @@ Configures the time excluded from the off region before and after the burst.
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

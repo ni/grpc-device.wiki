@@ -49,9 +49,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_InitializeFromNIRFSASession**
 int32 \_\_stdcall RFmxNR\_InitializeFromNIRFSASession (uInt32 NIRFSASession, niRFmxInstrHandle \*handleOut); 
@@ -78,9 +76,7 @@ Creates an RFmx session from an existing NI-RFSA session. This function resets a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_SelectMeasurements**
 int32 \_\_stdcall RFmxNR\_SelectMeasurements (niRFmxInstrHandle instrumentHandle, char selectorString[], uInt32 measurements, int32 enableAllTraces);
@@ -107,9 +103,7 @@ Enables all the measurements that you specify in the **measurement** parameter a
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_Initiate**
 int32 \_\_stdcall RFmxNR\_Initiate (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[]);
@@ -135,9 +129,7 @@ Initiates all enabled measurements. Call this function after configuring the sig
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_GetError**
 int32 \_\_stdcall RFmxNR\_GetError (niRFmxInstrHandle instrumentHandle, int32\* errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -195,9 +187,7 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_Close**
 int32 \_\_stdcall RFmxNR\_Close (niRFmxInstrHandle instrumentHandle, int32 forceDestroy);
@@ -230,8 +220,3 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
-

@@ -39,9 +39,7 @@ Stops acquisition and measurements associated with signal instance that you spec
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # Rfmxnr_analyze
 
@@ -76,9 +74,7 @@ When using the Analysis-Only mode in RFmxNR, the RFmx driver ignores the RFmx ha
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_AnalyzeSpectrum1Waveform**
 int32 \_\_stdcall RFmxNR\_AnalyzeSpectrum1Waveform (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[], float64 x0, float64 dx, float32 spectrum[], int32 arraySize, int32 reset, int64 reserved);
@@ -111,9 +107,7 @@ When using the Analysis-Only mode in RFmxNR, the RFmx driver ignores the RFmx ha
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CreateSignalConfiguration**
 int32 \_\_stdcall RFmxNR\_CreateSignalConfiguration (niRFmxInstrHandle instrumentHandle, char signalName[]);
@@ -138,9 +132,7 @@ Creates a new instance of a signal.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CloneSignalConfiguration**
 int32 \_\_stdcall RFmxNR\_CloneSignalConfiguration (niRFmxInstrHandle instrumentHandle, char oldSignalName[], char newSignalName[]);
@@ -166,9 +158,7 @@ Creates a new instance of a signal by copying all the attribute values from an e
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_DeleteSignalConfiguration**
 int32 \_\_stdcall RFmxNR\_DeleteSignalConfiguration (niRFmxInstrHandle instrumentHandle, char signalName[]);
@@ -193,9 +183,7 @@ Deletes an instance of a signal that you specify in the **signalName** parameter
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # List
 
@@ -223,9 +211,7 @@ Creates a new list instance. Call the RFmxNR_CreateListStep) function to add ste
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_CreateListStep**
 int32 \_\_stdcall RFmxNR\_CreateListStep (niRFmxInstrHandle instrumentHandle, char selectorString[], int32\* createdStepIndex);
@@ -254,9 +240,7 @@ Creates a new list step instance in a list.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_DeleteList**
 int32 \_\_stdcall RFmxNR\_DeleteList (niRFmxInstrHandle instrumentHandle, char listName[]);
@@ -282,9 +266,7 @@ Deletes the list instance and all the list steps that you specify in the **listN
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_BuildListString**
 int32 \_\_stdcall RFmxNR\_BuildListString (char listName[], char resultName[], int32 selectorStringLength, char selectorString[]);
@@ -313,9 +295,7 @@ Creates the list string.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_BuildListStepString**
 int32 \_\_stdcall RFmxNR\_BuildListStepString (char listName[], char resultName[], int32 stepNumber, int32 selectorStringLength, char selectorString[]);
@@ -345,9 +325,7 @@ Creates the list step string.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_GetAllNamedResultNames**
 int32 \_\_stdcall RFmxNR\_GetAllNamedResultNames (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultNames[], int32 resultNamesBufferSize, int32\* actualResultNamesSize, int32\* defaultResultExists);
@@ -378,9 +356,7 @@ Returns the named result names of the signal that you specify in the **selectorS
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ClearNamedResult**
 int32 \_\_stdcall RFmxNR\_ClearNamedResult (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -405,9 +381,7 @@ Clears a result instance specified by the result name in the **selectorString** 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ClearNoiseCalibrationDatabase**
 int32 \_\_stdcall RFmxNR\_ClearNoiseCalibrationDatabase (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -432,9 +406,7 @@ Clears the noise calibration database used for noise compensation.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
-||||
+
 
 # **RFmxNR\_ClearAllNamedResults**
 int32 \_\_stdcall RFmxNR\_ClearAllNamedResults (niRFmxInstrHandle instrumentHandle, char selectorString[]);
@@ -458,7 +430,3 @@ Clears all results for the signal that you specify in the **selectorString** par
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-||||
-| :- | :- | :- |
-||||
