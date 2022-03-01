@@ -243,8 +243,14 @@
                 <details>
                         <summary><a href="NI-RFmx-Instruments-C-Function-Reference">NI-RFmx Instr</a></summary>
                         <ul>
-                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Functions">Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-General-Functions">General Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Configuration-Functions">Configuration Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Set-And-Get-Attributes-Functions">Set And Get Attributes Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Utility">Utility</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Build-String">Build String</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Calibration">Calibration</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Attributes">Attributes</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-Instruments-Advanced-Attributes">Advanced Attributes</a></li>
                         </ul>
                 </details>
 				<!--  --------------NI-RFmx LTE details block------------------- -->
@@ -293,6 +299,7 @@
                 <details>
                         <summary><a href="NI-RFmx-SpecAn-C-Function-Reference">NI-RFmx SpecAn</a></summary>
                         <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-API-Differences">gRPC API Differences From C API</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-General-Functions">General Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Configuration-Functions">Configuration Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Set-And-Get-Attribute-Functions">Set And Get Attribute Functions</a></li>
