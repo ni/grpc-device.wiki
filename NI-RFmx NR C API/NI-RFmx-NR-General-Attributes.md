@@ -76,8 +76,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_LINK\_DIRECTION\_UPLINK (1)|NR measurement uses 3GPP NR uplink specification to measure the received signal. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_GNODEB\_CATEGORY**
 
@@ -97,8 +95,6 @@
 |RFMXNR\_VAL\_GNODEB\_CATEGORY\_FR2\_CATEGORY\_A (6)|The gNodeB type is FR2 Category A. |
 |RFMXNR\_VAL\_GNODEB\_CATEGORY\_FR2\_CATEGORY\_B (7)|The gNodeB type is FR2 Category B. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_GNODEB\_TYPE**
 
@@ -115,8 +111,6 @@
 |RFMXNR\_VAL\_GNODEB\_TYPE\_1O (2)|Type 1-O base station operating at FR1 and OTA requirements apply. |
 |RFMXNR\_VAL\_GNODEB\_TYPE\_2O (3)||
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_TRANSMIT\_ANTENNA\_TO\_ANALYZE**
 
@@ -147,8 +141,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_PIBY2BPSK\_POWER\_BOOST\_ENABLED\_TRUE (1)|Power boost for PI/2 BPSK modulation is enabled. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_DOWNLINK\_CHANNEL\_CONFIGURATION\_MODE**
 
@@ -163,8 +155,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_DOWNLINK\_CHANNEL\_CONFIGURATION\_MODE\_TEST\_MODEL (2)|A Test Model needs to be selected in theDownlink Test Model attribute to configure all the signals and channels automatically, according to the section 4.9.2 of 3GPP 38.141-1/2 specification. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_AUTO\_INCREMENT\_CELL\_ID\_ENABLED**
 
@@ -179,8 +169,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_AUTO\_INCREMENT\_CELL\_ID\_ENABLED\_TRUE (1)|The Cell ID of each CC is auto calculated as specified in section 4.9.2.3 of 3GPP 38.141 specification. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_NUMBER\_OF\_SUBBLOCKS**
 
@@ -203,8 +191,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_SUBBLOCK\_FREQUENCY\_DEFINITION\_ABSOLUTE (1)|Subblock center frequency is an absolute frequency. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_SUBBLOCK\_TRANSMIT\_LO\_FREQUENCY**
 
@@ -235,8 +221,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_FREQUENCY\_RANGE\_RANGE2 (1)|Measurement uses the channel bandwidth and the subcarrier spacing configuration supported in frequency range 2 (above 24 GHz). |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_BAND**
 
@@ -275,8 +259,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_COMPONENT\_CARRIER\_SPACING\_TYPE\_USER (2)|The component carrier frequency that you configure in the RFMXNR\_ATTR\_COMPONENT\_CARRIER\_FREQUENCY attribute is used. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_COMPONENT\_CARRIER\_AT\_CENTER\_FREQUENCY**
 

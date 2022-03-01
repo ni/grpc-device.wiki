@@ -109,8 +109,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_MULTICARRIER\_FILTER\_ENABLED\_TRUE (1)|Measurement filters out unwanted emissions. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_SYNCHRONIZATION\_MODE**
 
@@ -126,8 +124,6 @@
 |RFMXNR\_VAL\_MODACC\_SYNCHRONIZATION\_MODE\_FRAME (5)|The measurement is performed over the RFMXNR\_ATTR\_MODACC\_MEASUREMENT\_LENGTH starting at RFMXNR\_ATTR\_MODACC\_MEASUREMENT\_OFFSET from the frame boundary. If you set the RFMXNR\_ATTR\_TRIGGER\_TYPE attribute to Digital Edge, the measurement expects the digital trigger at the frame boundary. |
 |RFMXNR\_VAL\_MODACC\_SYNCHRONIZATION\_MODE\_SSB\_START\_FRAME (7)|The measurement is performed over the RFMXNR\_ATTR\_MODACC\_MEASUREMENT\_LENGTH starting at RFMXNR\_ATTR\_MODACC\_MEASUREMENT\_OFFSET from the boundary of the frame having SSB. If you set the RFMXNR\_ATTR\_TRIGGER\_TYPE attribute to Digital Edge, the measurement expects the digital trigger from the boundary of the frame having SSB. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_MEASUREMENT\_LENGTH\_UNIT**
 
@@ -143,8 +139,6 @@
 |RFMXNR\_VAL\_MODACC\_MEASUREMENT\_LENGTH\_UNIT\_SUBFRAME (3)|Measurement offset and measurement length are specified in units of subframes. |
 |RFMXNR\_VAL\_MODACC\_MEASUREMENT\_LENGTH\_UNIT\_TIME (6)|Measurement offset and measurement length are specified in seconds. Specify the measurement offset and length in multiples of 1 ms \* (15 kHz/minimum subcarrier spacing of all carriers). All slots within this notional time duration are analysed. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_MEASUREMENT\_OFFSET**
 
@@ -177,8 +171,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_IQ\_IMPAIRMENTS\_MODEL\_RX (1)|The measurement assumes that the I/Q impairments are introduced by a receive DUT. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_IQ\_MISMATCH\_ESTIMATION\_ENABLED**
 
@@ -193,8 +185,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_IQ\_MISMATCH\_ESTIMATION\_ENABLED\_TRUE (1)|IQ Impairments estimation is enabled. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_IQ\_GAIN\_IMBALANCE\_CORRECTION\_ENABLED**
 
@@ -209,8 +199,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_IQ\_GAIN\_IMBALANCE\_CORRECTION\_ENABLED\_TRUE (1)|IQ gain imbalance correction is enabled. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_IQ\_QUADRATURE\_ERROR\_CORRECTION\_ENABLED**
 
@@ -225,8 +213,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_IQ\_QUADRATURE\_ERROR\_CORRECTION\_ENABLED\_TRUE (1)|IQ quadrature error correction is enabled. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_IQ\_TIMING\_SKEW\_CORRECTION\_ENABLED**
 
@@ -241,8 +227,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_IQ\_TIMING\_SKEW\_CORRECTION\_ENABLED\_TRUE (1)|IQ timing skew correction is enabled. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_IQ\_IMPAIRMENTS\_PER\_SUBCARRIER\_ENABLED**
 
@@ -257,8 +241,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_IQ\_IMPAIRMENTS\_PER\_SUBCARRIER\_ENABLED\_TRUE (1)|Indicates that the independent estimation of I/Q impairments for each subcarrier is enabled. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_EVM\_REFERENCE\_DATA\_SYMBOLS\_MODE**
 
@@ -273,8 +255,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_EVM\_REFERENCE\_DATA\_SYMBOLS\_MODE\_REFERENCE\_WAVEFORM (1)|Indicates that reference data symbols for EVM computation are created using the reference waveform. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_SPECTRUM\_INVERTED**
 
@@ -289,8 +269,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_SPECTRUM\_INVERTED\_TRUE (1)|The signal being measured is inverted and measurement will correct it by swapping the I and Q components. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_CHANNEL\_ESTIMATION\_TYPE**
 
@@ -305,8 +283,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_CHANNEL\_ESTIMATION\_TYPE\_REFERENCE\_AND\_DATA (1)|Both demodulation reference (DMRS) and data symbols are used to calculate channel coefficients. This method is as per definition of 3GPP NR specification. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_PHASE\_TRACKING\_ENABLED**
 
@@ -321,8 +297,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_PHASE\_TRACKING\_ENABLED\_TRUE (1)|The phase tracking is done per symbol. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_TIMING\_TRACKING\_ENABLED**
 
@@ -337,8 +311,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_TIMING\_TRACKING\_ENABLED\_TRUE (1)|The time tracking is done per symbol. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_EVM\_UNIT**
 
@@ -353,8 +325,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_EVM\_UNIT\_DB (1)|The EVM is reported in dB. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_FFT\_WINDOW\_TYPE**
 
@@ -369,8 +339,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_FFT\_WINDOW\_TYPE\_CUSTOM (1)|Only one FFT window position is used for the EVM calculation. FFT window position is specified by RFMXNR\_ATTR\_MODACC\_FFT\_WINDOW\_OFFSET attribute. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_FFT\_WINDOW\_OFFSET**
 
@@ -401,8 +369,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_DC\_SUBCARRIER\_REMOVAL\_ENABLED\_TRUE (1)|The DC subcarrier is removed from the EVM results. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_COMMON\_CLOCK\_SOURCE\_ENABLED**
 
@@ -417,8 +383,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_COMMON\_CLOCK\_SOURCE\_ENABLED\_TRUE (1)|The Sample Clock error is estimated from carrier frequency offset. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_SPECTRAL\_FLATNESS\_CONDITION**
 
@@ -433,8 +397,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_SPECTRAL\_FLATNESS\_CONDITION\_EXTREME (1)|Frequency range and maximum ripple defined in the section 6.4.2.4.1, Table 6.4.2.4.1-2 of 3GPP 38.101-1 and section 6.4.2.4.1, Table 6.4.2.4.1-2 of 3GPP 38.101-2 are used. |
 
-|||
-| :- | :- |
 
 # Noise Compensation
 
@@ -451,8 +413,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_NOISE\_COMPENSATION\_ENABLED\_TRUE (1)|Noise compensation is enabled for the measurement. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_NOISE\_COMPENSATION\_INPUT\_POWER\_CHECK\_ENABLED**
 
@@ -467,8 +427,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_NOISE\_COMPENSATION\_INPUT\_POWER\_CHECK\_ENABLED\_TRUE (1)|Enables the input power check at the RFIn port of the signal analyzer. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_NOISE\_COMPENSATION\_REFERENCE\_LEVEL\_COERCION\_LIMIT**
 
@@ -491,8 +449,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_MEASUREMENT\_MODE\_CALIBRATE\_NOISE\_FLOOR (1)|The ModAcc measurement measures the noise floor of the instrument across the frequency determined by the carrier frequency and the channel bandwidth. In this mode, the measurement expects the signal generator to be turned off and checks if there is any signal power detected at RFIn port of the analyzer beyond a certain threshold. All scalar results and traces are invalid in this mode. Even if the instrument noise floor is already calibrated, the measurement performs all the required acquisitions and overwrites any pre-existing noise floor calibration data. |
 
-|||
-| :- | :- |
 
 # Modacc Averaging
 
@@ -509,8 +465,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_AVERAGING\_ENABLED\_TRUE (1)|The measurement is averaged over multiple acquisitions. The number of acquisitions is obtained by the RFMXNR\_ATTR\_MODACC\_AVERAGING\_COUNT attribute. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_AVERAGING\_COUNT**
 
@@ -551,8 +505,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_ATUO\_LEVEL\_ALLOW\_OVERFLOW\_TRUE (1)|Enables searching for the optimum reference levels while allowing ADC overflow. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_MODACC\_ALL\_TRACES\_ENABLED**
 
@@ -950,7 +902,3 @@
 |RFMXNR\_VAL\_MODACC\_RESULTS\_NOISE\_COMPENSATION\_APPLIED\_FALSE (0)|Noise compensation is not applied to the EVM measurement. |
 | :- | :- |
 |RFMXNR\_VAL\_MODACC\_RESULTS\_NOISE\_COMPENSATION\_APPLIED\_TRUE (1)|Noise compensation is applied to the EVM measurement. |
-
-|||
-| :- | :- |
-

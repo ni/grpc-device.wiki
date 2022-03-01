@@ -41,8 +41,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_PVT\_MEASUREMENT\_INTERVAL\_AUTO\_TRUE (1)|Measurement Inteval is computed by the measurement. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_PVT\_MEASUREMENT\_INTERVAL**
 
@@ -65,8 +63,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_PVT\_MEASUREMENT\_METHOD\_DYNAMIC\_RANGE (1)|The measurement is performed using two acquisitions. Use this method when a higher dynamic range is desirable over the measurement speed. |
 
-|||
-| :- | :- |
 
 # Pvt Averaging
 
@@ -83,8 +79,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_PVT\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the value of the RFMXNR\_ATTR\_PVT\_AVERAGING\_COUNT attribute as the number of acquisitions over which the PVT measurement is averaged. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_PVT\_AVERAGING\_COUNT**
 
@@ -107,8 +101,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_PVT\_AVERAGING\_TYPE\_LOG (1)|The power spectrum is averaged in a logarithmic scale. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_PVT\_OFF\_POWER\_EXCLUSION\_BEFORE**
 
@@ -157,8 +149,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_PVT\_MEASUREMENT\_STATUS\_PASS (1)|Indicates that the measurement has passed. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_PVT\_RESULTS\_ABSOLUTE\_OFF\_POWER\_BEFORE**
 
@@ -215,4 +205,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxNR\_GetAttributeF64|
 |**Description:**|Returns the NaN for the uplink direction, while it returns the time offset of the RFMXNR\_ATTR\_PVT\_RESULTS\_PEAK\_WINDOWED\_OFF\_POWER. This value is expressed in seconds.<br><br><br><br>Get Function: RFmxNR\_PVTGetResultsPeakWindowedOFFPowerTime|
-

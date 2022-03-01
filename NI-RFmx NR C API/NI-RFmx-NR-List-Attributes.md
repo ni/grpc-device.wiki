@@ -27,8 +27,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_LIST\_STEP\_TIMER\_UNIT\_TIME (6)|List Step Timer Duration and List Step Timer Offset are specified in seconds. Specify the List Step Timer Duration and List Step Timer Offset in multiples of 1 ms \* (15 kHz/minimum subcarrier spacing of all carriers). All slots within this notional time duration are analysed. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_LIST\_STEP\_TIMER\_DURATION**
 
@@ -45,4 +43,3 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxNR\_SetAttributeF64<br>RFmxNR\_GetAttributeF64|
 |**Description:**|Specifies the offset from the start of the step for which the measurements are computed. The unit for this attribute is specified by RFMXNR\_ATTR\_LIST\_STEP\_TIMER\_UNIT. This attribute is valid only when you set the RFMXNR\_ATTR\_DIGITAL\_EDGE\_TRIGGER\_SOURCE attribute to RFMXNR\_VAL\_TIMER\_EVENT\_STR.<br><br>You need to use a selector string to configure or read this attribute for the list step instance.<br><br>The default value is 0.<br><br>Get Function: RFmxNR\_GetListStepTimerOffset<br>Set Function: RFmxNR\_SetListStepTimerOffset|
-

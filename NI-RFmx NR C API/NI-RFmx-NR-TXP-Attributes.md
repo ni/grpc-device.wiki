@@ -49,8 +49,6 @@
 | :- | :- |
 |RFMXNR\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE (1)|The measurement uses the RFMXNR\_ATTR\_TXP\_AVERAGING\_COUNT for the number of acquisitions over which the measurement is averaged. |
 
-|||
-| :- | :- |
 
 # **RFMXNR\_ATTR\_TXP\_AVERAGING\_COUNT**
 
@@ -93,4 +91,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxNR\_GetAttributeF64|
 |**Description:**|Returns the peak power of the acquired signal.<br><br>When you set the RFMXNR\_ATTR\_TXP\_AVERAGING\_ENABLED to RFMXNR\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE, it returns the mean of the average power computed for each averaging count. <br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is dBm.<br><br>Get Function: RFmxNR\_TXPGetResultsPeakPowerMaximum|
-
