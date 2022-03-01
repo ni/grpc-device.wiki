@@ -18,7 +18,7 @@ On a 32-bit Windows, SFP debug can be enabled/disabled from the RFSA Soft Front 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|resourceName|char[]|Specifies the resource name of the device to initialize. Use comma seperated resource names for initializing MIMO session.<br><br>The following table shows examples of how to specify the resource name.|
+|resourceName|char[]|Specifies the resource name of the device to initialize. Use comma separated resource names for initializing MIMO session.<br><br>The following table shows examples of how to specify the resource name.|
 
 |**Example #**|**Device Type**|**Syntax**|
 | :-: | :-: | :-: |
@@ -26,7 +26,7 @@ On a 32-bit Windows, SFP debug can be enabled/disabled from the RFSA Soft Front 
 |2|myLogicalName|IVI logical name or virtual instrument, name is "myLogicalName"|
 |3|[myRFmxDevice0, myRFmxDevice1.,]|RFmx device, device name is "myRFmxDevice0"|
 
-|||<br><br>For NI-DAQmx devices, the syntax is the device name specified in MAX, as shown in Example 1. Typical default names for NI-DAQmx devices in MAX are Dev1 or PXI1Slot2. You can rename an NI-DAQmx device by right-clicking the name in MAX, selecting **Rename** from the pull-down menu, and entering a new name. You can also pass the name of an IVI logical name configured with the IVI Configuration utility. For additional information about IVI, refer to the IVI section of the *Measurement & Automation Explorer Help*. |
+|||<br><br>For NI-DAQmx devices, the syntax is the device name specified in MAX, as shown in Example 1. Typical default names for NI-DAQmx devices in MAX are Dev1 or PXI1Slot2. You can rename an NI-DAQmx device by right-clicking the name in MAX, selecting **Rename** from the pull-down menu, and entering a new name. You can also pass the name of an IVI logical name configured with the IVI Configuration utility. For additional information about IVI, refer to the [IVI section of the *Measurement & Automation Explorer Help*](https://zone.ni.com/reference/en-XX/help/370430H-01/ivi_max/max_overview/). |
 | :- | :- | :- |
 |optionString|char[]|<p>Sets the initial value of certain attributes for the session.<br><br>The following attributes are used in this parameter:</p><p>- RFmxSetup</p><p>- Simulate</p><p>- AnalysisOnly</p><p><br><br>For more information about attributes used in this parameter, refer to the *NI RF Vector Signal Analyzers Help*.<br><br>The format of this string is "*AttributeName=Value*", where *AttributeName* is the name of the attribute and *Value* is the value to which the attribute is set. For example, you can simulate an PXIe-5663E using either of the following strings:<br><br>"Simulate=1, RFmxSetup=Model:5663E"<br><br>"Simulate=1, RFmxSetup=Model:5601; Digitizer:5622; LO:5652; LOBoardType:PXIe"<br><br>To set multiple attributes, separate their assignments with a comma.</p><p>To use FPGA extensions, specify the custom LabVIEW FPGA bitfile to use with the bitfile specifier within the RFmxSetup string. For example, "RFmxSetup=bitfile:yourbitfile.lvbitx" specifies that RFmx uses yourbitfile.lvbitx as the LabVIEW FPGA bitfile for the session.</p><p>To use AnalysisOnly mode, specify the string as "AnalysisOnly=1" or "AnalysisOnly=1;MaxNumWfms:n", where "n" represents the maximum number of waveforms that can be used for the MIMO measurement. In this mode, user is responsible for waveform acquisition and RFmx driver will perform analysis on user specified IQ waveform(s) or Spectrum(s). Use personality specific Analyze functions to perform measurements. </p>|
 

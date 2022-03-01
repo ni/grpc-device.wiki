@@ -296,7 +296,7 @@
 
 |RFMXINSTR\_VAL\_LO\_INJECTION\_HIGH\_SIDE (0)|Configures the LO signal that the device generates at a frequency higher than the RF signal. This LO frequency is given by the following formula: fLO = fRF + fIF |
 | :- | :- |
-|RFMXINSTR\_VAL\_LO\_INJECTION\_LOW\_SIDE (1)|Configures the LO signal that the device generates at a frequency lower than the RF signal. This LO frequency is given by the following formula: fLO = fRF â€“ fIF |
+|RFMXINSTR\_VAL\_LO\_INJECTION\_LOW\_SIDE (1)|Configures the LO signal that the device generates at a frequency lower than the RF signal. This LO frequency is given by the following formula: fLO = fRF - fIF |
 
 
 # **RFMXINSTR\_ATTR\_LO\_FREQUENCY\_STEP\_SIZE**

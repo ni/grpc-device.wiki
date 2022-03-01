@@ -8,8 +8,9 @@
 # **RFmxInstr\_SelfCalibrate**
 int32 \_\_stdcall RFmxInstr\_SelfCalibrate( niRFmxInstrHandle instrumentHandle, char selectorString[], int32 stepsToOmit ); 
 ## **Purpose**
-Self-calibrates the NI-RFSA device and associated modules that support self-calibration. If self-calibration completes successfully, the new calibration constants are stored immediately in the nonvolatile memory of the module. On a MIMO session, this VI self-calibrates all NI-RFSA devices and associated modules that support self-calibration.
-Refer to the specifications document for your device for more information about how often to self-calibrate. For more information about Self Calibrate, refer to the niRFSA Self Cal function topic for your device in the NI RF Vector Signal Analyzers Help. 
+Self-calibrates the [NI-RFSA](https://github.com/ni/grpc-device/wiki/NI-RFSA-C-Function-Reference) device and associated modules that support self-calibration. If self-calibration completes successfully, the new calibration constants are stored immediately in the nonvolatile memory of the module. On a MIMO session, this VI self-calibrates all NI-RFSA devices and associated modules that support self-calibration.
+Refer to the specifications document for your device for more information about how often to self-calibrate. For more information about Self Calibrate, refer to the [niRFSA Self Cal](https://github.com/ni/grpc-device/wiki/NI-RFSA-Calibration-Functions#niRFSA_SelfCalibrate) 
+function topic for your device in the NI RF Vector Signal Analyzers Help. 
 
 |![](Aspose.Words.3bb933b4-d408-4fa7-9d04-7e8397b23db3.001.png)|**Note** For PXIe-5644/5645/5646, RFmx internally closes the RFSA session, performs self-calibration and opens a new session for the same device. If the RFSA session has been accessed from RFmx, using the RFmxInstr_GetNIRFSASession function before calling the RFmxInstr\_SelfCalibrate function, the RFSA session will become invalid upon calling the RFmxInstr\_SelfCalibrate function. <br>**Supported devices**: PXIe-5663/5663E/5665/5668, PXIe-5644/5645/5646, PXIe-5820/5830/5831/5832/5840/5841 |
 | :- | :- |
@@ -52,7 +53,8 @@ Refer to the specifications document for your device for more information about 
 # **RFmxInstr\_SelfCalibrateRange**
 int32 \_\_stdcall RFmxInstr\_SelfCalibrateRange( niRFmxInstrHandle instrumentHandle, char selectorString[], int32 stepsToOmit, float64 minimumFrequency, float64 maximumFrequency, float64 minimumReferenceLevel, float64 maximumReferenceLevel ); 
 ## **Purpose**
-Self-calibrates all configurations within the specified frequency and reference level limits. If there is an open session for NI-RFSG for your device, it may remain open but cannot be used while this function runs. NI recommends that no external signals are present on the RF In port while the calibration is taking place. For more information about Self Calibrate Range, refer to the niRFSA Self Calibrate Range function topic for your device in the NI RF Vector Signal Analyzers Help. On a MIMO session, this function self-calibrates all NI-RFSA devices and associated modules that support self-calibration. 
+Self-calibrates all configurations within the specified frequency and reference level limits. If there is an open session for NI-RFSG for your device, it may remain open but cannot be used while this function runs. NI recommends that no external signals are present on the RF In port while the calibration is taking place. For more information about Self Calibrate Range, refer to the [niRFSA Self Calibrate Range](https://github.com/ni/grpc-device/wiki/NI-RFSA-Calibration-Functions#niRFSA_SelfCalibrateRange)
+function topic for your device in the NI RF Vector Signal Analyzers Help. On a MIMO session, this function self-calibrates all NI-RFSA devices and associated modules that support self-calibration. 
 
 **Supported devices**: PXIe-5644/5645/5646, PXIe-5820/5830/5831/5832/5840/5841 
 
