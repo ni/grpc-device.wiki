@@ -218,8 +218,9 @@ int32 \_\_stdcall RFmxNR\_AutoLevel (niRFmxInstrHandle instrumentHandle, char se
 ## **Purpose**
 Examines the input signal to calculate the peak power level and sets it as the value of the RFMXNR_ATTR_REFERENCE_LEVEL) attribute. Use this function to calculate an approximate setting for the reference level. 
 The RFmxNR Auto Level function completes the following tasks:
-When using NI-PXIe 5663, NI-PXIe 5665, or NI-PXIe 5668R device, NI recommends that you set an appropriate value for mechanical attenuation before calling the RFmxNR Auto Level function. Setting an appropriate value for mechanical attenuation reduces the number of times the attenuator settings are changed by this function; thus reducing wear and tear, and maximizing the life time of the attenuator. 
+When using NI-PXIe 5663, NI-PXIe 5665, or NI-PXIe 5668R device, NI recommends that you set an appropriate value for mechanical attenuation before calling the RFmxNR Auto Level function. Setting an appropriate value for mechanical attenuation reduces the number of times the attenuator settings are changed by this function, thus reducing wear and tear, and maximizing the life time of the attenuator.
 
+The following steps illustrate how AutoLevel works when a ref_level has been set:
 1. Resets the mixer level, mixer level offset, and IF output power offset. 
 1. Sets the starting reference level to the maximum reference level supported by the device based on the current RF attenuation, mechanical attenuation, and preamplifier enabled settings.
 1. Iterates to adjust the reference level based on the input signal peak power. 
@@ -445,7 +446,7 @@ Configures the gNodeB Category of the signal being measured.
 |Name|Type|Description|
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
 |selectorString|char[]|Specifies a selector string) comprising of the signal name. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>"signal::sig1"<br>You can use the RFmxNR_BuildSignalString) function to build the selector string.|
-|gNodeBCategory|int32|Specifies the downlink gNodeB (Base station) category. Refer to *3GPP 38.104* specification for more information about gNodeB Category. |
+|gNodeBCategory|int32|Specifies the downlink gNodeB (Base station) category. Refer to [3GPP 38.104](https://www.etsi.org/deliver/etsi_ts/138100_138199/138104/15.04.00_60/ts_138104v150400p.pdf) specification for more information about gNodeB Category. |
 
 |RFMXNR\_VAL\_GNODEB\_CATEGORY\_WIDE\_AREA\_BASE\_STATION\_CATEGORY\_A (0) |Specifies that gNodeB is of type Wide Area Base Station - Category A.|
 | :- | :- |
@@ -674,7 +675,7 @@ This function expects:
 Auto level needs to be performed again if the input signal or RFmx configuration changes.
 For repeatable results, you must make sure that the ModAcc measurement is repeatable.
 This function measures EVM at reference levels starting at an integer at least 1 dB above the value you configure for the Reference Level attribute, extending upto 12 dB lower when you set the ModAcc Auto Level Allow Overflow attribute to **false**, and up to 17 dB lower when you set the ModAcc Auto Level Allow Overflow attribute to **true** with a step size of 0.5 dB.
-When you use this function with the ModAcc Noise Comp Enabled attribute set to **true**, you need to make sure that valid noise calibration data is available for the above measurements. 
+When you use this function with the ModAcc Noise Comp Enabled attribute set to **true**, you need to make sure that valid noise calibration data is available for the following measurements. 
 
 - A valid ModAcc measurement configuration
 - Reference Level attribute set to peak power of the signal
@@ -1489,7 +1490,7 @@ Use "carrier<*k*>" or "subblock<*n*>/carrier<*k*>" as the selector string to con
 |Name|Type|Description|
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
 |selectorString|char[]|Specifies a selector string) comprising of the signal name, subblock number and carrier number. If you do not specify the signal name, the default signal instance is used.<br>Example:<br>"subblock0/carrier0"<br>"signal::sig1/subblock0/carrier0"<br>You can use the RFmxNR_BuildCarrierString) function to build the selector string.|
-|componentCarrierRatedOutputPower|float64|Specifies the rated output power (Prated, x), which is used only to choose the limit table for medium range base station, FR2 Category A and FR2 Category B. This value is expressed in dBm. This parameter will be considered when you set the RFMXNR_ATTR_LINK_DIRECTION) attribute to RFMXNR\_VAL\_LINK\_DIRECTION\_DOWNLINK, RFMXNR_ATTR_SEM_DOWNLINK_MASK_TYPE) attribute to RFMXNR\_VAL\_SEM\_DOWNLINK\_MASK\_TYPE\_STANDARD, and RFMXNR_ATTR_GNODEB_CATEGORY) attribute to RFMXNR\_VAL\_GNODEB\_CATEGORY\_MEDIUM\_RANGE\_BASE\_STATION or FR2 Category A or FR2 Category B. For more details please refer to section 6.6.4 and section 9.7.4 of *3GPP 38.104* specification. |
+|componentCarrierRatedOutputPower|float64|Specifies the rated output power (Prated, x), which is used only to choose the limit table for medium range base station, FR2 Category A and FR2 Category B. This value is expressed in dBm. This parameter will be considered when you set the RFMXNR_ATTR_LINK_DIRECTION) attribute to RFMXNR\_VAL\_LINK\_DIRECTION\_DOWNLINK, RFMXNR_ATTR_SEM_DOWNLINK_MASK_TYPE) attribute to RFMXNR\_VAL\_SEM\_DOWNLINK\_MASK\_TYPE\_STANDARD, and RFMXNR_ATTR_GNODEB_CATEGORY) attribute to RFMXNR\_VAL\_GNODEB\_CATEGORY\_MEDIUM\_RANGE\_BASE\_STATION or FR2 Category A or FR2 Category B. For more details please refer to section 6.6.4 and section 9.7.4 of [3GPP 38.104](https://www.etsi.org/deliver/etsi_ts/138100_138199/138104/15.04.00_60/ts_138104v150400p.pdf) specification. |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1728,7 +1729,7 @@ Use "subblock<*n*>" as the selector string to read results from this function.
 |Name|Type|Description|
 |instrumentHandle|niRFmxInstrHandle|Specifies the instrument session. The RFmx driver obtains this parameter from the RFmxNR_Initialize) function.|
 |selectorString|char[]|Specifies a selector string) comprising of the signal name and the subblock number. If you do not specify the signal name, the default signal instance is used. <br>Example:<br>"subblock0"<br>"signal::sig1/subblock0"<br>You can use the RFmxNR_BuildSubblockString) function to build the selector string.|
-|componentCarrierRatedOutputPower|float64[]|Specifies an array of the rated output power (Prated, x), which is used only to choose the limit table for medium range base station. This value is expressed in dBm. This parameter will be considered when you set the RFMXNR_ATTR_LINK_DIRECTION) attribute to RFMXNR\_VAL\_LINK\_DIRECTION\_DOWNLINK, RFMXNR_ATTR_SEM_DOWNLINK_MASK_TYPE) attribute to RFMXNR\_VAL\_SEM\_DOWNLINK\_MASK\_TYPE\_STANDARD, and RFMXNR_ATTR_GNODEB_CATEGORY) attribute to RFMXNR\_VAL\_GNODEB\_CATEGORY\_MEDIUM\_RANGE\_BASE\_STATION. For more details please refer to section 6.6.4 of *3GPP 38.104* specification. |
+|componentCarrierRatedOutputPower|float64[]|Specifies an array of the rated output power (Prated, x), which is used only to choose the limit table for medium range base station. This value is expressed in dBm. This parameter will be considered when you set the RFMXNR_ATTR_LINK_DIRECTION) attribute to RFMXNR\_VAL\_LINK\_DIRECTION\_DOWNLINK, RFMXNR_ATTR_SEM_DOWNLINK_MASK_TYPE) attribute to RFMXNR\_VAL\_SEM\_DOWNLINK\_MASK\_TYPE\_STANDARD, and RFMXNR_ATTR_GNODEB_CATEGORY) attribute to RFMXNR\_VAL\_GNODEB\_CATEGORY\_MEDIUM\_RANGE\_BASE\_STATION. For more details please refer to section 6.6.4 of [3GPP 38.104](https://www.etsi.org/deliver/etsi_ts/138100_138199/138104/15.04.00_60/ts_138104v150400p.pdf) specification. |
 |numberOfElements|int32|Specifies the number of elements in each array.|
 ## **Return Value**
 

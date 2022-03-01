@@ -83,7 +83,7 @@
 | :- | :- |
 |**Access:**|read/write|
 |**Functions:**|RFmxNR\_SetAttributeI32<br>RFmxNR\_GetAttributeI32|
-|**Description:**|Specifies the downlink gNodeB (Base Station) category. Refer to the 3GPP 38.104 specification for more information about gNodeB category.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is Wide Area Base Station - Category A.<br><br>Get Function: RFmxNR\_GetgNodeBCategory<br>Set Function: RFmxNR\_SetgNodeBCategory|
+|**Description:**|Specifies the downlink gNodeB (Base Station) category. Refer to the [3GPP 38.104](https://www.etsi.org/deliver/etsi_ts/138100_138199/138104/15.04.00_60/ts_138104v150400p.pdf) specification for more information about gNodeB category.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is Wide Area Base Station - Category A.<br><br>Get Function: RFmxNR\_GetgNodeBCategory<br>Set Function: RFmxNR\_SetgNodeBCategory|
 |**Values:**||
 
 |RFMXNR\_VAL\_GNODEB\_CATEGORY\_WIDE\_AREA\_BASE\_STATION\_CATEGORY\_A (0)|The gNodeB type is Wide Area Base Station - Category A. |
@@ -102,7 +102,7 @@
 | :- | :- |
 |**Access:**|read/write|
 |**Functions:**|RFmxNR\_SetAttributeI32<br>RFmxNR\_GetAttributeI32|
-|**Description:**|Specifies the downlink gNodeB (Base Station) type. Refer to the 3GPP 38.104 specification for more information about RFMXNR\_ATTR\_GNODEB\_TYPE.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is Type 1-C.<br><br>Get Function: RFmxNR\_GetgNodeBType<br>Set Function: RFmxNR\_SetgNodeBType|
+|**Description:**|Specifies the downlink gNodeB (Base Station) type. Refer to the [3GPP 38.104](https://www.etsi.org/deliver/etsi_ts/138100_138199/138104/15.04.00_60/ts_138104v150400p.pdf) specification for more information about RFMXNR\_ATTR\_GNODEB\_TYPE.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is Type 1-C.<br><br>Get Function: RFmxNR\_GetgNodeBType<br>Set Function: RFmxNR\_SetgNodeBType|
 |**Values:**||
 
 |RFMXNR\_VAL\_GNODEB\_TYPE\_1C (0)|Type 1-C NR base station operating at FR1 and conducted requirements apply. |
