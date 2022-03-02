@@ -1,3 +1,7 @@
+### gRPC API differences from C API
+- [NI RFmx LTE API Differences](NI-RFmx-LTE-API-Differences)
+
+## C API Functions
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Functions)
   - [RFmxLTE\_Initialize](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Functions#RFmxLTE_Initialize)
   - [RFmxLTE\_SelectMeasurements](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Functions#RFmxLTE_SelectMeasurements)
@@ -331,6 +335,7 @@
   - [RFmxLTE\_ClearNamedResult](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Advanced-Functions#RFmxLTE_ClearNamedResult)
   - [RFmxLTE\_ClearAllNamedResults](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Advanced-Functions#RFmxLTE_ClearAllNamedResults)
   - [RFmxLTE\_ClearNoiseCalibrationDatabase](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Advanced-Functions#RFmxLTE_ClearNoiseCalibrationDatabase)
+## C API Attributes
 - [General Attributes](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Attributes)
   - [RFMXLTE\_ATTR\_SELECTED\_PORTS](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Attributes#RFMXLTE_ATTR_SELECTED_PORTS)
   - [RFMXLTE\_ATTR\_CENTER\_FREQUENCY](https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Attributes#RFMXLTE_ATTR_CENTER_FREQUENCY)

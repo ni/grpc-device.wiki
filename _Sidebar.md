@@ -257,6 +257,7 @@
                 <details>
                         <summary><a href="NI-RFmx-LTE-C-Function-Reference">NI-RFmx LTE</a></summary>
                         <ul>
+								<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-API-Differences">gRPC API Differences From C API</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-General-Functions">General Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Configuration-Functions">Configuration Functions</a></li>
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-LTE-Ch-Configuration-Functions">Ch Configuration Functions</a></li>
