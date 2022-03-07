@@ -2036,8 +2036,7 @@ XNET Session
 nxPropSession\_IntfLINMaster
 ## **Description**
 
-**Note**  You can set this property only when the interface is stopped.|
-| :- | :- |
+**Note**  You can set this property only when the interface is stopped.
 This Boolean property specifies the NI-XNET LIN interface role on the network: master (true) or slave (false).
 
 In a LIN network (cluster), there always is a single ECU in the system called the master. The master transmits a schedule of frame headers. Each frame header is a remote request for a specific frame ID. For each header, typically a single ECU in the network (slave) responds by transmitting the requested ID payload. The master ECU can respond to a specific header as well, and thus the master can transmit payload data for the slave ECUs to receive. For more information, refer to Summary of the LIN Standard.
@@ -2120,8 +2119,7 @@ XNET Session
 nxPropSession\_IntfLINAlwStartWoBusPwr
 ## **Description**
 
-**Note**  You can modify this property only when the interface is stopped. |
-| :- | :- |
+**Note**  You can modify this property only when the interface is stopped. 
 The Start Allowed Without Bus Power? property configures whether the LIN interface does not check for bus power present at interface start, or checks and reports an error if bus power is missing.
 
 When this property is true, the LIN interface does not check for bus power present at start, so no error is reported if the interface is started without bus power.
@@ -2138,8 +2136,7 @@ XNET Session
 nxPropSession\_IntfLINTerm
 ## **Description**
 
-**Notes**  You can modify this property only when the interface is stopped.<br><br>This property does not take effect until the interface is started.|
-| :- | :- |
+**Notes**  You can modify this property only when the interface is stopped.<br><br>This property does not take effect until the interface is started.
 The Termination property configures the NI-XNET interface LIN connector (port) onboard termination. The enumeration is generic and supports two values: Off (disabled) and On (enabled).
 
 The following table lists the accepted values:

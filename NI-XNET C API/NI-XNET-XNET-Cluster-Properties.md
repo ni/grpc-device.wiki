@@ -455,8 +455,7 @@ nxPropClst\_FlexRayMaxWoClkCorPas
 ## **Description**
 This property defines the number of consecutive even/odd cycle pairs with missing clock correction terms that cause the controller to transition from the Protocol Operation Control status of Normal Active to Normal Passive. Use this global parameter as a threshold for testing the clock correction failure counter.
 
-**Note**  This property, Max Without Clock Correction Passive, <= Max Without Clock Correction Fatal <= 15.|
-| :- | :- |
+**Note**  This property, Max Without Clock Correction Passive, <= Max Without Clock Correction Fatal <= 15.
 This property corresponds to the global cluster parameter gMaxWithoutClockCorrectionPassive in the *FlexRay Protocol Specification*.
 
 The values for this property are in the range 1–15 even/odd cycle pairs.

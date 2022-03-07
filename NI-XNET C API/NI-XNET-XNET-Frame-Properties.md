@@ -683,8 +683,7 @@ Mapping PDUs to a frame requires setting of three frame properties. All three pr
 
 Values on the same array position are corresponding. For example, PDUs[0], StartBits[0], and UpdateBits[0] define the mapping for the first PDU in the frame.
 
-**Note**  PDUs used in FlexRay I/O are required to have byte-aligned start bits.|
-| :- | :- |
+**Note**  PDUs used in FlexRay I/O are required to have byte-aligned start bits.
 
 # **PDU Update Bits**
 

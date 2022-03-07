@@ -171,8 +171,7 @@ Returns an array of refnums to frames the ECU receives.
 
 This property defines all frames the ECU receives. All frames an ECU receives in a given cluster must be defined in the same cluster.
 
-**Note**  Invalid clusters, frames, and signals are not returned in properties that return XNET I/O Names for the database. Refer to ShowInvalidFromOpen? for more information.|
-| :- | :- |
+**Note**  Invalid clusters, frames, and signals are not returned in properties that return XNET I/O Names for the database. Refer to ShowInvalidFromOpen? for more information.
 
 # **Frames Transmitted**
 
@@ -188,8 +187,7 @@ Returns an array of refnums to frames the ECU transmits.
 
 This property defines all frames the ECU transmits. All frames an ECU transmits in a given cluster must be defined in the same cluster.
 
-**Note**  Invalid clusters, frames, and signals are not returned in properties that return XNET I/O Names for the database. Refer to ShowInvalidFromOpen? for more information.|
-| :- | :- |
+**Note**  Invalid clusters, frames, and signals are not returned in properties that return XNET I/O Names for the database. Refer to ShowInvalidFromOpen? for more information.
 
 # **LIN:Initial NAD**
 
@@ -203,8 +201,7 @@ nxPropECU\_LINInitialNAD
 ## **Description**
 Initial NAD of a LIN slave node. NAD is the address of a slave node and is used in diagnostic services. Initial NAD is replaced by configured NAD with node configuration services. This property must be defined before reading, either by writing to the property or by importing from an LDF.
 
-**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.|
-| :- | :- |
+**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.
 
 # **LIN:Configured NAD**
 
@@ -218,8 +215,7 @@ nxPropECU\_LINConfigNAD
 ## **Description**
 Configured NAD of a LIN slave node. NAD is the address of a slave node and is used in diagnostic services. Initial NAD is replaced by configured NAD with node configuration services. This property must be defined before reading, either by writing to the property or by importing from an LDF.
 
-**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.|
-| :- | :- |
+**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.
 
 # **LIN:Supplier ID**
 
@@ -233,8 +229,7 @@ nxPropECU\_LINSupplierID
 ## **Description**
 Supplier ID is a 16-bit value identifying the supplier of the LIN node (ECU). This property must be defined before reading, either by writing to the property or by importing from an LDF.
 
-**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.|
-| :- | :- |
+**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.
 
 # **LIN:Function ID**
 
@@ -248,8 +243,7 @@ nxPropECU\_LINFunctionID
 ## **Description**
 Function ID is a 16-bit value identifying the function of the LIN node (ECU). This property must be defined before reading, either by writing to the property or by importing from an LDF.
 
-**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.|
-| :- | :- |
+**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.
 
 # **LIN:P2min**
 
@@ -263,8 +257,7 @@ nxPropECU\_LINP2min
 ## **Description**
 The minimum time in seconds between reception of the last frame of the diagnostic request and the response sent by the node. This property must be defined before reading, either by writing to the property or by importing from an LDF.
 
-**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.|
-| :- | :- |
+**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.
 
 # **LIN:STmin**
 
@@ -278,8 +271,7 @@ nxPropECU\_LINSTmin
 ## **Description**
 The minimum time in seconds the node requires to prepare for the next frame of the diagnostic service. This property must be defined before reading, either by writing to the property or by importing from an LDF.
 
-**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.|
-| :- | :- |
+**Caution**  This property is not saved in the FIBEX database. You can import it only from an LDF file.
 
 # **SAE J1939:Preferred Address**
 

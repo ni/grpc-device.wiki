@@ -1317,8 +1317,7 @@ u32 \* PropertySize);
 ## **Outputs**
 **u32 \* PropertySize**: Returns the number of bytes to be provided for the buffer to retrieve the property. Pass a buffer of that size to nxGetProperty.
 
-**Note**  For string properties, the property size returned includes the space for the terminating NULL byte.|
-| :- | :- |
+**Note**  For string properties, the property size returned includes the space for the terminating NULL byte.
 ### **Return Value**
 **nxStatus\_t**
 
@@ -1376,8 +1375,7 @@ u32 \* PropertySize);
 **u32 PropertyID**: The ID of the property desired. The properties to use with this function are listed in the Frame Properties topic for the session. Within your code, applicable PropertyID values begin with the prefix nxProp\_SessionSub.
 ## **Outputs**
 **u32 \* PropertySize**: Returns the number of bytes to be provided for the buffer to retrieve the property. Pass a buffer of that size to nxGetSubProperty.
-**Note**  For string properties, the property size returned includes the space for the terminating NULL byte.|
-| :- | :- |
+**Note**  For string properties, the property size returned includes the space for the terminating NULL byte.
 ### **Return Value**
 **nxStatus\_t**
 
@@ -1416,8 +1414,7 @@ If the session mode is Frame Input Single-Point, you must set Timeout to 0.0. Be
 
 The raw bytes encode one or more frames using the Raw Frame Format. This frame format is the same for read and write of raw data, and it is also used for log file examples.
 The data always returns complete frames.
-**Note**  For PDU sessions, only the payload for the specified PDU is returned in the array of bytes.|
-| :- | :- |
+**Note**  For PDU sessions, only the payload for the specified PDU is returned in the array of bytes.
 For an example of how this data applies to network traffic, refer to Frame Input Stream Mode, Frame Input Queued Mode, or Frame Input Single-Point Mode. 
 
 **u32 \* NumberOfBytesReturned**: Returns the number of valid bytes in the Buffer array.
@@ -1434,8 +1431,7 @@ The raw frames are associated to the session's list of frames as follows:
 - Frame Input Queued Mode: Array of frame values received for the single frame specified in the list.
 - Frame Input Single-Point Mode: Array of single frame values, one for each frame specified in the list.
 
-**Note:**  If an overflow error occurs while multiple input stream sessions are open on the same interface, all input stream sessions must be either stopped or flushed before new data can be received. For more information, refer to **nxFlush**.|
-| :- | :- |
+**Note:**  If an overflow error occurs while multiple input stream sessions are open on the same interface, all input stream sessions must be either stopped or flushed before new data can be received. For more information, refer to **nxFlush**.
 
 # **nxReadSignalSinglePoint**
 ## **Purpose**
@@ -1486,8 +1482,7 @@ u32 SizeOfValueBuffer,
 u32 \* NumberOfValuesReturned);
 ## **Inputs**
 
-**Note**  In the following, *N* means the maximum number of samples to read. It is calculated from SizeOfValueBuffer.|
-| :- | :- |
+**Note**  In the following, *N* means the maximum number of samples to read. It is calculated from SizeOfValueBuffer.
 **nxSessionRef\_t SessionRef**: The session to read. This session is returned from nxCreateSession. The session mode must be Signal Input Waveform. 
 
 **f64 Timeout**: The time to wait for *N* samples to become available.

@@ -93,8 +93,7 @@ Returns the physical port number printed near the connector on the XNET device.
 ## **Remarks**
 The port numbers on an XNET board are physically identified with numbering. Use this property, along with the XNET Device Serial Number property, to associate an XNET interface with a physical (XNET board and port) combination.
 
-**Note**  It is easier to find the physical location of an XNET interface with nxBlink.|
-| :- | :- |
+**Note**  It is easier to find the physical location of an XNET interface with nxBlink.
 
 # **CAN.Transceiver Capability**
 
