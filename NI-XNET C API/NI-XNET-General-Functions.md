@@ -1,4 +1,4 @@
-# Functions
+# General Functions
   - [**nxBlink**](#nxBlink)
   - [**nxClear**](#nxClear)
   - [**nxConnectTerminals**](#nxConnectTerminals)
