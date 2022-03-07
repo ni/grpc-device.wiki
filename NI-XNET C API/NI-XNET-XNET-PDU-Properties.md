@@ -167,4 +167,3 @@ This property is required. If the property does not contain a valid value, and y
 - Use a database file (or alias) to create the session. The file formats require a valid value in the text for this property.
 - Set a value using the nxdbSetProperty function. This is required when you create your own in-memory database (*:memory:*) rather than using a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.

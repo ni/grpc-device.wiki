@@ -133,7 +133,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **Data Type**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -171,7 +170,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **Default Value**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -192,7 +190,6 @@ For all three signal output sessions, this property is used when a frame transmi
 
 For all three signal input sessions, this property is returned for each signal when nxRead is called prior to receiving the first frame.
 
-For more information about when this property is used, refer to the discussion of nxRead/nxWrite for each session mode.
 # **Mux:Dynamic?**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -301,7 +298,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **Scaling Factor**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -355,7 +351,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **Mux:Subframe**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|

@@ -410,7 +410,7 @@ XNET Session
 ## **Property ID**
 nxPropSession\_IntfStartTrigToInStrm
 ## **Description**
-The nxPropSession\_IntfStartTrigToInStrm property configures the hardware to place a start trigger frame into the Stream Input queue after it is generated. A Start Trigger frame is generated when the interface is started. The interface start process is described in Interface Transitions. For more information about the start trigger frame, refer to Special Frames.
+The nxPropSession\_IntfStartTrigToInStrm property configures the hardware to place a start trigger frame into the Stream Input queue after it is generated. A Start Trigger frame is generated when the interface is started. The interface start process is described in Interface Transitions. 
 
 The start trigger frame is especially useful if you plan to log and replay CAN data.
 # **Interface:CAN:External Transceiver Config**
@@ -446,8 +446,7 @@ Where each configuration is a 3-bit value defined as:
 |State Supported|Output1 Value|Output0 Value|
 The Interface:CAN:Transceiver State property changes the transceiver state. Based on the transceiver configuration, if the state is supported, the configuration determines how the two pins are set. If the state is not supported, an error is returned, because you tried to set an invalid configuration. Note that all transceivers must support a Normal state, so the State Supported bit for that configuration is ignored.
 
-Other internal state changes may occur. For example, if you put the transceiver to sleep and a remote wakeup occurs, the transceiver automatically is changed to the normal state. For information about the state machine for the transceiver state, refer to CAN Transceiver State Machine in Additional Topics.
-
+Other internal state changes may occur. For example, if you put the transceiver to sleep and a remote wakeup occurs, the transceiver automatically is changed to the normal state. 
 If nERR Connected is set, the nERR pin into the connector determines a transceiver error. It is active low, meaning a value of 0 on this pin indicates an error. A value of 1 indicates no error. If this line is connected, the NI-XNET driver monitors this line and reports its status via the **Transceiver Error** field of nxReadState (StateID = nxState\_CANComm).
 ## **Examples**
 **TJA1041 (HS)**: To connect to the TJA1041 transceiver, connect Output0 to the nSTB pin and Output1 to the EN pin. The TJA1041 does have an nERR pin, so that should be connected to the nERR input. The TJA1041 supports a power-on state, a sleep state, and a normal state. As this is not a single wire transceiver, it does not support any single wire state. For normal operation, the TJA1041 uses a 1 for both nSTB and EN. For sleep, the TJA1041 uses the standby mode, which uses a 0 for both nSTB and EN. For power-on, the TJA1041 uses a 1 for nSTB and a 0 for EN. The final configuration is 0x80005027.
@@ -564,7 +563,7 @@ High-Speed CAN networks are typically terminated on the bus itself instead of wi
 |Off|Disabled|Termination is disabled.|
 |On|Enabled|Termination (120 Ω) is enabled.|
 ### **Low-Speed/Fault-Tolerant CAN**
-Every node on a Low-Speed CAN network requires termination for each CAN data line (CAN\_H and CAN\_L). This configuration allows the Low-Speed/Fault-Tolerant CAN port to provide fault detection and recovery. Refer to Termination for more information about low-speed termination. In general, if the existing network has an overall network termination of 125 Ω or less, select the default 4.99 kΩ option. Otherwise, you should turn on termination to enable the 1.11 kΩ option.
+Every node on a Low-Speed CAN network requires termination for each CAN data line (CAN\_H and CAN\_L). This configuration allows the Low-Speed/Fault-Tolerant CAN port to provide fault detection and recovery.In general, if the existing network has an overall network termination of 125 Ω or less, select the default 4.99 kΩ option. Otherwise, you should turn on termination to enable the 1.11 kΩ option.
 
 |**Value**|**Meaning**|**Description**|
 | :-: | :-: | :-: |
@@ -651,7 +650,7 @@ The default value for this property depends on your type of hardware. If you hav
 
 This attribute uses the following values:
 ### **High-Speed**
-This configuration enables the High-Speed transceiver. This transceiver supports baud rates of 40 kbaud to 1 Mbaud. When using a High-Speed transceiver, you also can communicate with a CAN FD bus. Refer to NI-XNET Hardware Overview to determine which CAN FD baud rates are supported.
+This configuration enables the High-Speed transceiver. This transceiver supports baud rates of 40 kbaud to 1 Mbaud. When using a High-Speed transceiver, you also can communicate with a CAN FD bus. 
 ### **Low-Speed/Fault-Tolerant**
 This configuration enables the Low-Speed/Fault-Tolerant transceiver. This transceiver supports baud rates of 40–125 kbaud.
 ### **Single Wire**
@@ -2039,7 +2038,7 @@ nxPropSession\_IntfLINMaster
 **Note**  You can set this property only when the interface is stopped.
 This Boolean property specifies the NI-XNET LIN interface role on the network: master (true) or slave (false).
 
-In a LIN network (cluster), there always is a single ECU in the system called the master. The master transmits a schedule of frame headers. Each frame header is a remote request for a specific frame ID. For each header, typically a single ECU in the network (slave) responds by transmitting the requested ID payload. The master ECU can respond to a specific header as well, and thus the master can transmit payload data for the slave ECUs to receive. For more information, refer to Summary of the LIN Standard.
+In a LIN network (cluster), there always is a single ECU in the system called the master. The master transmits a schedule of frame headers. Each frame header is a remote request for a specific frame ID. For each header, typically a single ECU in the network (slave) responds by transmitting the requested ID payload. The master ECU can respond to a specific header as well, and thus the master can transmit payload data for the slave ECUs to receive. 
 
 The default value for this property is false (slave). This means that by default, the interface does not transmit frame headers onto the network. When you use input sessions, you read frames that other ECUs transmit. When you use output sessions, the NI-XNET interface waits for the remote master to send a header for a frame in the output sessions, then the interface responds with data for the requested frame.
 
@@ -2147,7 +2146,6 @@ The following table lists the accepted values:
 |nxLINTerm\_On|1|
 Per the LIN 2.1 standard, the Master ECU has a ~1 ktermination resistor between Vbat and Vbus. Therefore, use this property only if you are using your interface as the master and do not already have external termination.
 
-For more information about LIN cabling and termination, refer to NI-XNET LIN Hardware.
 # **Interface:LIN:No Response Frames to Input Stream?**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -2158,7 +2156,7 @@ XNET Session
 ## **Property ID**
 nxPropSession\_IntfLINNoResponseToInStrm
 ## **Description**
-This property configures the hardware to place a LIN no response frame into the Stream Input queue after it is generated. A no response frame is generated when the hardware detects a header with no response. For more information about the no response frame, refer to .
+This property configures the hardware to place a LIN no response frame into the Stream Input queue after it is generated. A no response frame is generated when the hardware detects a header with no response.
 # **Interface:LIN:Checksum to Input Stream?**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|

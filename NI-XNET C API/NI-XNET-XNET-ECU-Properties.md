@@ -96,7 +96,7 @@ nxPropECU\_FlexRayIsColdstart
 ## **Description**
 Indicates that the ECU is sending a startup frame.
 
-This property is valid only for ECUs connected to a FlexRay bus. It returns true when one of the frames this ECU transmits (refer to the XNET ECU Frames Transmitted property) has the XNET Frame FlexRay:Startup? property set to true. You can determine the frame transmitting the startup using the XNET ECU FlexRay:Startup Frame property. An ECU can send only one startup frame on the FlexRay bus.
+This property is valid only for ECUs connected to a FlexRay bus. It returns true when one of the frames this ECU transmits has the XNET Frame FlexRay:Startup? property set to true. You can determine the frame transmitting the startup using the XNET ECU FlexRay:Startup Frame property. An ECU can send only one startup frame on the FlexRay bus.
 # **FlexRay:Connected Channels**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -171,7 +171,9 @@ Returns an array of refnums to frames the ECU receives.
 
 This property defines all frames the ECU receives. All frames an ECU receives in a given cluster must be defined in the same cluster.
 
-**Note**  Invalid clusters, frames, and signals are not returned in properties that return XNET I/O Names for the database. Refer to ShowInvalidFromOpen? for more information.
+
+**Note**  Invalid clusters, frames, and signals are not returned in properties that return XNET I/O Names for the database. 
+
 
 # **Frames Transmitted**
 
@@ -187,7 +189,9 @@ Returns an array of refnums to frames the ECU transmits.
 
 This property defines all frames the ECU transmits. All frames an ECU transmits in a given cluster must be defined in the same cluster.
 
-**Note**  Invalid clusters, frames, and signals are not returned in properties that return XNET I/O Names for the database. Refer to ShowInvalidFromOpen? for more information.
+
+**Note**  Invalid clusters, frames, and signals are not returned in properties that return XNET I/O Names for the database. 
+
 
 # **LIN:Initial NAD**
 

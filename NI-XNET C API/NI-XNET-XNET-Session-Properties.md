@@ -97,7 +97,7 @@ XNET Session
 ## **Property ID**
 nxPropSession\_Mode
 ## **Description**
-This property returns the session mode. You provided this mode when you created the session. For more information, refer to Session Modes.
+This property returns the session mode. You provided this mode when you created the session. 
 # **Number in List**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -189,7 +189,7 @@ For frame I/O sessions, this property is the number of bytes of frame data store
 
 For standard CAN or LIN frame I/O sessions, each frame uses exactly 24 bytes. You can use this number to convert the Queue Size (in bytes) to/from the number of frame values.
 
-For CAN FD and FlexRay frame I/O sessions, each frame value size can vary depending on the payload length. For more information, refer to Raw Frame Format.
+For CAN FD and FlexRay frame I/O sessions, each frame value size can vary depending on the payload length. 
 
 For Signal I/O XY sessions, you can use signals from more than one frame. Within the implementation, each frame uses a dedicated queue. According to the formulas below, the default queue sizes can be different for each frame. If you read the default Queue Size property for a Signal Input XY session, the largest queue size is returned, so that a call to the appropriate nxRead function of that size can empty all queues. If you read the default Queue Size property for a Signal Output XY session, the smallest queue size is returned, so that a call to the appropriate nxWrite function of that size can succeed when all queues are empty. If you write the Queue Size property for a Signal I/O XY session, that size is used for all frames, so you must ensure that it is sufficient for the frame with the fastest transmit time.
 

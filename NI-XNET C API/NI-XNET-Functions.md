@@ -141,22 +141,31 @@ The following table lists all valid combinations of source terminal and destinat
 
 |**Source**|**Destination**|||||||
 | :-: | :-: | :- | :- | :- | :- | :- | :- |
-||**PXI\_Trig*x***|**FrontPanel0<br>FrontPanel1**|**Start Trigger**|**MasterTimebase**|**Log Trigger**|**TimeTrigger**|**NetworkTimePPS**|
+||**PXI\_Trig*x***|**FrontPanel0<br>FrontPanel1**|**Start Trigger**|**MasterTimebase**|**Log Trigger**|**TimeTrigger**<sup>3</sup>|**NetworkTimePPS**<sup>3</sup>|
 |PXI\_Trig*x*|X|X| ||||
 |FrontPanel0<br>FrontPanel1|X|X|||X|X|
-|PXI\_Star|X|X||X|X|X|X|
-|PXI\_Clk10|X|X|X|||X|X|
+|PXI\_Star<sup>1</sup>|X|X||X|X|X|X|
+|PXI\_Clk10<sup>1</sup>|X|X|X|||X|X|
 |StartTrigger|||X|X|X|X|X|
 |CommTrigger|||X|X|X|X|X|
-|FlexRayStartCycle|||X|X|X|X|X|
-|FlexRayMacrotick|||X|||X|X|
+|FlexRayStartCycle<sup>2</sup>|||X|X|X|X|X|
+|FlexRayMacrotick<sup>2</sup>|||X|||X|X|
 |1MHzTimebase|||X|X|X|X|X|
 |10MHzTimebase||X|X|X|X|X|X|
-|TimeTrigger||X|X|X|X|X|X|
-|NetworkTimePPS||X|X|X|X|X|X|
-|NetworkTime1MHz||X|X|X|X|X|X|
+|TimeTrigger<sup>3</sup>||X|X|X|X|X|X|
+|NetworkTimePPS<sup>3</sup>||X|X|X|X|X|X|
+|NetworkTime1MHz<sup>3</sup>||X|X|X|X|X|X|
 
-1Valid only on PXI hardware.<br>2Valid only on FlexRay hardware.<br>3Valid only on Ethernet hardware.<br>4Not valid on Ethernet hardware.
+
+<sup>1</sup> Valid only on PXI hardware.
+
+<sup>2</sup> Valid only on FlexRay hardware.
+
+<sup>3</sup> Valid only on Ethernet hardware.
+
+<sup>4</sup> Not valid on Ethernet hardware.
+
+
 
 ### **Source Terminals**
 The following table describes the valid source terminals.
@@ -1230,14 +1239,12 @@ With the exception of single-point modes, all sessions use queues to store frame
 
 nxStart and nxStop have no effect on these queues. Use nxFlush to discard all frame queues for this session as well as any pending signal values, if applicable.
 
-|![](sgp3dzvn.002.png)|**Note:**  Prior to NI-XNET 19.0, Signal Input Waveform sessions discarded only underlying frame queues and did not discard pending signal values.|
-| :- | :- |
+**Note:**  Prior to NI-XNET 19.0, Signal Input Waveform sessions discarded only underlying frame queues and did not discard pending signal values.
 For example, if you call nxWrite to write three frames, then immediately call nxStop, then call nxStart a few seconds later, the three frames transmit. If you call nxFlush between nxStopand nxStart, no frames transmit.
 
 As another example, if you receive three frames, then call nxStop, the three frames remains in the queue. If you call nxStart a few seconds later, then call nxRead, you obtain the three frames received earlier, potentially followed by other frames received after calling nxStart. If you call nxFlush between nxStop and nxStart, nxRead returns only frames received after the calling nxStart.
 
-|![](sgp3dzvn.002.png)|**Note:**  If there are multiple input stream sessions open on the same interface when an overflow error occurs, all input stream sessions must be either stopped or flushed before new data can be received.|
-| :- | :- |
+**Note:**  If there are multiple input stream sessions open on the same interface when an overflow error occurs, all input stream sessions must be either stopped or flushed before new data can be received.
 
 # **nxFutureTimeTrigger**
 ## **Purpose**

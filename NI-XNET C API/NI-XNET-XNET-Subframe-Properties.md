@@ -75,7 +75,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **PDU**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|

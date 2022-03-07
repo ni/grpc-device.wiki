@@ -130,7 +130,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **FlexRay:CAS Rx Low Max**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -156,7 +155,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Channels**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -188,7 +187,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Cluster Drift Damping**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -214,7 +213,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Cold Start Attempts**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -240,7 +239,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Cycle**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -268,7 +267,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Dynamic Segment Start**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -309,7 +308,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Latest Guaranteed Dynamic Slot**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -369,7 +368,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Macro Per Cycle**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -397,7 +396,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Macrotick**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -442,7 +441,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Max Without Clock Correction Passive**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -469,7 +468,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **FlexRay:Minislot Action Point Offset**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -497,7 +495,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Minislot**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -529,7 +527,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Network Management Vector Length**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -557,7 +555,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:NIT Start**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -604,7 +602,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Number of Minislots**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -636,7 +634,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **FlexRay:Number of Static Slots**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -666,7 +663,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Offset Correction Start**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -694,7 +691,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Payload Length Dynamic Maximum**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -726,7 +723,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **FlexRay:Payload Length Maximum**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -765,7 +761,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Static Slot**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -799,7 +795,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **FlexRay:Symbol Window Start**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -842,7 +837,6 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
 # **FlexRay:Sync Node Max**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -870,7 +864,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:TSS Transmitter**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -896,7 +890,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Use Wakeup?**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -937,7 +931,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Wakeup Symbol Rx Low**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -963,7 +957,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Wakeup Symbol Rx Window**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -989,7 +983,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Wakeup Symbol Tx Idle**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -1015,7 +1009,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **FlexRay:Wakeup Symbol Tx Low**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|
@@ -1041,7 +1035,7 @@ This property is required. If the property does not contain a valid value, and y
 
   This is needed when you create your own in-memory database (*:memory:*) rather than use a file. The property does not contain a default in this case, so you must set a valid value prior to creating a session.
 
-For more information about using database files and in-memory databases, refer to Databases.
+
 # **64bit Baud Rate**
 
 |**Data Type**|**Direction**|**Required?**|**Default**|

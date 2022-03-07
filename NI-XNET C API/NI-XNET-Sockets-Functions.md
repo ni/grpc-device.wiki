@@ -302,7 +302,7 @@ On success, zero is returned for the standard options. On error, -1 is returned,
 ## **Options**
 IP protocol supports some protocol-specific socket options that can be set with nxsetsockopt and read with nxgetsockopt.
 
-Refer to Socket Options for a list of available options.
+
 # **nxrecv**
 ## **Purpose**
 Used to receive a message from a socket.
