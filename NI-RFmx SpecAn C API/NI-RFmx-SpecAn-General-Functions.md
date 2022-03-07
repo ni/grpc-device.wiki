@@ -10,7 +10,7 @@ int32 \_\_stdcall RFmxSpecAn\_Initialize (char resourceName[], char optionString
 ## **Purpose**
 Creates an RFmx session to the device you specify through the **resourceName** parameter, and returns a **handleOut** that identifies this device in all subsequent RFmx functions.
 
-This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_Initialize function.
+This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_Initialize) function.
 
 ![](bgpswn5m.001.png) Enabling the SFP (Soft Front Panel) debug has a performance impact. For best performance, NI recommends disabling SFP debug.
 
@@ -41,6 +41,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |![](bgpswn5m.001.png)|**Note**  RFmx supports PXIe-4138, PXIe-4139, and PXIe-4139 (40 W) SMUs.|
 | :- | :- |
 
+||||
 | :- | :- | :- |
 |*Output*|||
 |Name|Type|Description|
@@ -50,7 +51,7 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -58,7 +59,6 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_SelectMeasurements**
 int32 \_\_stdcall RFmxSpecAn\_SelectMeasurements (niRFmxInstrHandle instrumentHandle, char selectorString[], uInt32 measurements, int32 enableAllTraces); 
@@ -69,8 +69,8 @@ Enables all the measurements that you specify in the **measurements** parameter 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
 |measurements|uInt32|Specifies the measurement to perform. You can specify one or more of the following measurements.|
 
 |RFMXSPECAN\_VAL\_ACP (1)|Enables adjacent channel power (ACP) measurement.|
@@ -91,13 +91,14 @@ Enables all the measurements that you specify in the **measurements** parameter 
 |RFMXSPECAN\_VAL\_NF (16384)|Enables noise figure (NF) measurement.|
 |RFMXSPECAN\_VAL\_PHASENOISE (32768)|Enables noise figure (NF) measurement.|
 
+||||
 | :- | :- | :- |
 |enableAllTraces|int32|Specifies whether to enable all the traces for the selected measurements.|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -105,25 +106,24 @@ Enables all the measurements that you specify in the **measurements** parameter 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_Initiate**
 int32 \_\_stdcall RFmxSpecAn\_Initiate (niRFmxInstrHandle instrumentHandle, char selectorString[], char resultName[]); 
 ## **Purpose**
-Initiates all enabled measurements. Call this function after configuring the signal and measurement. This function asynchronously launches measurements in the background and immediately returns to the caller program. You can fetch measurement results using the Fetch functions or result attributes. To get the status of measurements, you can use the RFmxSpecAn_CheckMeasurementStatus function.
+Initiates all enabled measurements. Call this function after configuring the signal and measurement. This function asynchronously launches measurements in the background and immediately returns to the caller program. You can fetch measurement results using the Fetch functions or result attributes. To get the status of measurements, you can use the RFmxSpecAn_CheckMeasurementStatus) function.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
-|selectorString|char[]|Specifies a selector string comprising of the signal name and result name. The result name can either be specified through this input or the **resultName** input. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name in this input, either the result name specified by the **resultName** input or the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString function to build the selector string.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
+|selectorString|char[]|Specifies a selector string) comprising of the signal name and result name. The result name can either be specified through this input or the **resultName** input. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name in this input, either the result name specified by the **resultName** input or the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string.|
 |resultName|char[]|Specifies the name to be associated with measurement results. Provide a unique name, such as "r1" to enable fetching of multiple measurement results and traces. This input accepts the result name with or without the "result::" prefix. The default value is "" (empty string), which refers to the default result instance. <br>Example:<br>""<br>"result::r1"<br>"r1"|
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -131,32 +131,32 @@ Initiates all enabled measurements. Call this function after configuring the sig
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_Close**
 int32 \_\_stdcall RFmxSpecAn\_Close (niRFmxInstrHandle instrumentHandle, int32 forceDestroy); 
 ## **Purpose**
 Closes the session to the device.
 
-This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_Close function.
+This function is a wrapper over the RFmx Instruments API, and calls the RFmxInstr_Close) function.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
 |forceDestroy|int32|Specifies whether to destroy the RFmx session.|
 
 |RFMXSPECAN\_VAL\_FALSE (0)|Destroys the RFmx session. Call the RFmxSpecAn\_Close function a number of times equal to the number of times you obtained a reference to the RFmx session.|
 | :- | :- |
 |RFMXSPECAN\_VAL\_TRUE (1)|Destroys the RFmx session. You do not have to call the RFmxSpecAn\_Close function multiple times. Destroying the RFmx session invalidates all references to the session.|
 
+||||
 | :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|status|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -164,7 +164,6 @@ This function is a wrapper over the RFmx Instruments API, and calls the RFmxInst
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_GetError**
 int32 \_\_stdcall RFmxSpecAn\_GetError (niRFmxInstrHandle instrumentHandle, int32\* errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -175,7 +174,7 @@ If the error description, including the terminating NULL byte, is larger than th
 
 If you want to call this function just to get the required buffer size, you must pass 0 for **errorDescriptionBufferSize** and NULL for the **errorDescription** buffer.
 
-|![](bgpswn5m.001.png)|**Note**  Use the [RFmxSpecAn_GetErrorString](#chmtopic486) function if the RFmxSpecAn\_GetError function does not return an error message.|
+|![](bgpswn5m.001.png)|**Note**  Use the RFmxSpecAn_GetErrorString function if the RFmxSpecAn\_GetError function does not return an error message.|
 | :- | :- |
 ## **Parameters**
 
@@ -192,7 +191,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned. <br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -200,7 +199,6 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_GetErrorString**
 int32 \_\_stdcall RFmxSpecAn\_GetErrorString (niRFmxInstrHandle instrumentHandle, int32 errorCode, int32 errorDescriptionBufferSize, char errorDescription[]); 
@@ -215,7 +213,7 @@ If you want to call this function just to get the required buffer size, you must
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize function.|
+|instrumentHandle|niRFmxInstrHandle|Identifies the RFmx session. You can obtain this parameter from the RFmxSpecAn_Initialize) function.|
 |errorCode|int32|Passes the **statusOrRequiredSize** parameter that is returned from any RFmxSpecAn function.|
 |errorDescriptionBufferSize|int32|Passes the number of bytes in the char array you specify in **errorDescription**.<br><br>If the error description, including the terminating NULL byte, contains more bytes than you indicate in this parameter, the function copies **errorDescriptionBufferSize** – 1 bytes into the buffer, places an ASCII NULL byte at the end of the buffer, and returns the size of the buffer that you must pass to get the entire value. For example, if the value is "123456" and the buffer size is 4, the function places "123" into the buffer and returns 7.|
 |*Output*|||
@@ -225,13 +223,10 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
-

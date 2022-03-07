@@ -29,7 +29,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -37,7 +37,6 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_BuildRangeString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildRangeString2 ( char selectorString[], int32 rangeNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -50,7 +49,7 @@ If you want to call this function just to get the required buffer size, you must
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString. |
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string). |
 |rangeNumber|int32|Specifies the range number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0.|
 |*Output*|||
@@ -60,7 +59,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -68,7 +67,6 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_BuildSpurString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildSpurString2 (char selectorString[], int32 spurNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -81,7 +79,7 @@ If you want to call this function just to get the required buffer size, you must
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. You can also pass the **selectorStringOut** parameter of the RFmxSpecAn_BuildRangeString2.|
+|selectorString|char[]|Comprises the signal name, result name, and range number. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. You can also pass the **selectorStringOut** parameter of the RFmxSpecAn_BuildRangeString2) function as an input to this function. The default value is "range0" (empty string). <br><br>Example:<br><br>"range0"<br><br>"signal::sig1/range0"<br><br>"result::r1/range0"<br><br>"signal::sig1/result::r1/range0" <br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
 |spurNumber|int32|Specifies the spur number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -91,7 +89,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -99,7 +97,6 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_BuildOffsetString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildOffsetString2( char selectorString[], int32 offsetNumber, int32 selectorStringOutLength, char selectorStringOut[] ); 
@@ -112,7 +109,7 @@ If you want to call this function just to get the required buffer size, you must
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString. |
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string). |
 |offsetNumber|int32|Specifies the offset number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -122,7 +119,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -130,7 +127,6 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_BuildMarkerString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildMarkerString2 (char selectorString[], int32 markerNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -143,7 +139,7 @@ If you want to call this function just to get the required buffer size, you must
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString. |
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string). |
 |markerNumber|int32|Specifies the marker number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -153,7 +149,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -161,7 +157,6 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_BuildHarmonicString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildHarmonicString2 (char selectorString[], int32 harmonicNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -174,7 +169,7 @@ If you want to call this function just to get the required buffer size, you must
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString. |
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string). |
 |harmonicNumber|int32|Specifies the harmonic number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -184,7 +179,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -192,7 +187,6 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_BuildCarrierString2**
 int32 \_\_stdcall RFmxSpecAn\_BuildCarrierString2 (char selectorString[], int32 carrierNumber, int32 selectorStringOutLength, char selectorStringOut[]); 
@@ -205,7 +199,7 @@ If you want to call this function just to get the required buffer size, you must
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString. |
+|selectorString|char[]|Comprises the signal name and result name. If you do not specify the signal name, the default signal instance is used. If you do not specify the result name, the default result instance is used. <br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>"result::r1"<br><br>"signal::sig1/result::r1" <br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string). |
 |carrierNumber|int32|Specifies the carrier number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0. |
 |*Output*|||
@@ -215,7 +209,7 @@ If you want to call this function just to get the required buffer size, you must
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -223,7 +217,6 @@ If you want to call this function just to get the required buffer size, you must
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_BuildIntermodString**
 int32 \_\_stdcall RFmxSpecAn\_BuildIntermodString (char selectorString[], int32 intermodNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -234,7 +227,7 @@ Creates the intermod string to use as the selector string with the IM configurat
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString.|
+|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
 |intermodNumber|int32|Specifies the intermod number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0.|
 |selectorStringOut|char[]|Returns the selector string created by this function.|
@@ -242,7 +235,7 @@ Creates the intermod string to use as the selector string with the IM configurat
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -250,7 +243,6 @@ Creates the intermod string to use as the selector string with the IM configurat
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-| :- | :- | :- |
 
 # **RFmxSpecAn\_BuildSegmentString**
 int32 \_\_stdcall RFmxSpecAn\_BuildSegmentString (char selectorString[], int32 segmentNumber, int32 selectorStringOutLength, char selectorStringOut[]);
@@ -261,7 +253,7 @@ Creates a selector string for use with the PAVT configuration or fetch attribute
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString.|
+|selectorString|char[]|Comprises the signal name. If you do not specify the signal name, the default signal instance is used.<br><br>Example:<br><br>""<br><br>"signal::sig1"<br><br>You can use the RFmxSpecAn_BuildSignalString) function to build the selector string).|
 |segmentNumber|int32|Specifies the segment number for building the selector string. |
 |selectorStringOutLength|int32|Specifies the length of the string that is returned by the **selectorStringOut** parameter. To get the minimum buffer size required to build the selector string, set the **selectorStringOutLength** parameter to 0.|
 |*Output*|||
@@ -271,13 +263,10 @@ Creates a selector string for use with the PAVT configuration or fetch attribute
 
 |Name|Type|Description|
 | :- | :- | :- |
-|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError function.<br><br>The general meaning of the status code is as follows:|
+|statusOrRequiredSize|int32|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. Examine the status code from each call to an RFmx function to determine if an error has occurred.<br><br>When the **statusOrRequiredSize** return value returns the buffer size, the status code is not returned.<br><br>To obtain a text description of the status code and additional information about the error condition, call the RFmxSpecAn_GetError) function.<br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-
-| :- | :- | :- |
-

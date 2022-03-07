@@ -65,7 +65,6 @@
 |RFMXSPECAN\_VAL\_TXP\_RBW\_FILTER\_TYPE\_FLAT (5)|The measurement does not use any RBW filtering. |
 |RFMXSPECAN\_VAL\_TXP\_RBW\_FILTER\_TYPE\_RRC (6)|The RRC filter with the roll-off specified by the RFMXSPECAN\_ATTR\_TXP\_RBW\_FILTER\_ALPHA attribute is used as the RBW filter. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_TXP\_RBW\_FILTER\_ALPHA**
 
@@ -90,7 +89,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_TXP\_VBW\_FILTER\_AUTO\_BANDWIDTH\_TRUE (1)|Specify video bandwidth in terms of the VBW to RBW ratio. The value of the video bandwidth is then computed by using the RFMXSPECAN\_ATTR\_TXP\_VBW\_FILTER\_VBW\_TO\_RBW\_RATIO attribute and the RFMXSPECAN\_ATTR\_TXP\_RBW\_FILTER\_BANDWIDTH attribute. The value of the RFMXSPECAN\_ATTR\_TXP\_VBW\_FILTER\_BANDWIDTH attribute is disregarded in this mode. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_TXP\_VBW\_FILTER\_BANDWIDTH**
 
@@ -123,7 +121,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_TXP\_THRESHOLD\_ENABLED\_TRUE (1)|The samples above the threshold level specified in the RFMXSPECAN\_ATTR\_TXP\_THRESHOLD\_LEVEL attribute are considered for the TXP measurement. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_TXP\_THRESHOLD\_TYPE**
 
@@ -138,7 +135,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_TXP\_THRESHOLD\_TYPE\_ABSOLUTE (1)|The threshold is the absolute power, in dBm. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_TXP\_THRESHOLD\_LEVEL**
 
@@ -163,7 +159,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_TXP\_AVERAGING\_ENABLED\_TRUE (1)|The TXP measurement uses the RFMXSPECAN\_ATTR\_TXP\_AVERAGING\_COUNT attribute as the number of acquisitions over which the TXP measurement is averaged. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_TXP\_AVERAGING\_COUNT**
 
@@ -189,7 +184,6 @@
 |RFMXSPECAN\_VAL\_TXP\_AVERAGING\_TYPE\_MAXIMUM (3)|The maximum instantaneous power in the power trace is retained from one acquisition to the next. |
 |RFMXSPECAN\_VAL\_TXP\_AVERAGING\_TYPE\_MINIMUM (4)|The minimum instantaneous power in the power trace is retained from one acquisition to the next. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_TXP\_ALL\_TRACES\_ENABLED**
 
@@ -240,4 +234,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the minimum power of the averaged power trace. This value is expressed in dBm.<br><br>You do not need to use a selector string to read this result for default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br>Get Function: RFmxSpecAn\_TXPGetResultsMinimumPower|
-

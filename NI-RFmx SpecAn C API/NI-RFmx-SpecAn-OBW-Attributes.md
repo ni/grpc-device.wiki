@@ -64,7 +64,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_OBW\_POWER\_UNITS\_DBM\_PER\_HZ (1)|The absolute powers are reported in dBm/Hz. |
 
-| :- | :- |
 
 # OBW RBW Filter
 
@@ -81,7 +80,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_OBW\_RBW\_AUTO\_TRUE (1)|The measurement computes the RBW. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_OBW\_RBW\_FILTER\_BANDWIDTH**
 
@@ -105,7 +103,6 @@
 |RFMXSPECAN\_VAL\_OBW\_RBW\_FILTER\_TYPE\_GAUSSIAN (1)|The RBW filter has a Gaussian response. |
 |RFMXSPECAN\_VAL\_OBW\_RBW\_FILTER\_TYPE\_FLAT (2)|The RBW filter has a flat response. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_OBW\_RBW\_FILTER\_BANDWIDTH\_DEFINITION**
 
@@ -120,7 +117,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_OBW\_RBW\_FILTER\_BANDWIDTH\_DEFINITION\_BIN\_WIDTH (2)|Defines the RBW in terms of the spectrum bin width computed using an FFT when you set the RFMXSPECAN\_ATTR\_OBW\_RBW\_FILTER\_TYPE attribute to FFT Based. |
 
-| :- | :- |
 
 # OBW Sweep Time
 
@@ -137,7 +133,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_OBW\_SWEEP\_TIME\_AUTO\_TRUE (1)|The measurement calculates the sweep time based on the value of the RFMXSPECAN\_ATTR\_OBW\_RBW\_FILTER\_BANDWIDTH attribute. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_OBW\_SWEEP\_TIME\_INTERVAL**
 
@@ -162,7 +157,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_OBW\_AVERAGING\_ENABLED\_TRUE (1)|The OBW measurement uses the RFMXSPECAN\_ATTR\_OBW\_AVERAGING\_COUNT attribute as the number of acquisitions over which the OBW measurement is averaged. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_OBW\_AVERAGING\_COUNT**
 
@@ -188,7 +182,6 @@
 |RFMXSPECAN\_VAL\_OBW\_AVERAGING\_TYPE\_MAXIMUM (3)|The peak power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 |RFMXSPECAN\_VAL\_OBW\_AVERAGING\_TYPE\_MINIMUM (4)|The least power in the spectrum at each frequency bin is retained from one acquisition to the next. |
 
-| :- | :- |
 
 # OBW FFT
 
@@ -211,7 +204,6 @@
 |RFMXSPECAN\_VAL\_OBW\_FFT\_WINDOW\_BLACKMAN\_HARRIS (6)|Useful as a good general purpose window, having side lobe rejection greater than 90 dB and having a moderately wide main lobe. |
 |RFMXSPECAN\_VAL\_OBW\_FFT\_WINDOW\_KAISER\_BESSEL (7)|Separates two tones with frequencies close to each other but with widely-differing amplitudes. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_OBW\_FFT\_PADDING**
 
@@ -234,7 +226,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_OBW\_AMPLITUDE\_CORRECTION\_TYPE\_SPECTRUM\_FREQUENCY\_BIN (1)|An individual frequency bin in the spectrum is compensated with the external attenuation value corresponding to that frequency. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_OBW\_ALL\_TRACES\_ENABLED**
 
@@ -293,4 +284,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Returns the frequency bin spacing of the spectrum acquired by the OBW measurement. This value is expressed in Hz.<br><br>You do not need to use a selector string to read this result for default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br>Get Function: RFmxSpecAn\_OBWGetResultsFrequencyResolution|
-

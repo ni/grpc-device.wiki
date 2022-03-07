@@ -52,4 +52,3 @@
 |**Access:**|read/write|
 |**Functions:**|RFmxSpecAn\_SetAttributeF64<br>RFmxSpecAn\_GetAttributeF64|
 |**Description:**|Specifies the time, in seconds, to wait before results are available in the RFmxSpecAn\_AttributeNode. Set this value to a time longer than expected for fetching the measurement. A value of -1 specifies that the RFmxSpecAn Attribute Node waits until the measurement is complete.<br><br>You do not need to use a selector string to configure or read this attribute for the default signal instance. Refer to the Selector Strings topic for information about the string syntax for named signals.<br><br>The default value is 10.<br><br>Get Function: RFmxSpecAn\_GetResultFetchTimeout<br>Set Function: RFmxSpecAn\_SetResultFetchTimeout|
-

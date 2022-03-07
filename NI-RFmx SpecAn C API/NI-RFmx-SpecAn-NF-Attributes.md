@@ -96,7 +96,6 @@
 |RFMXSPECAN\_VAL\_NF\_DUT\_TYPE\_DOWNCONVERTER (1)|Specifies that the DUT is a downconverter, that is, the IF frequency is the difference between the LO and RF frequencies. |
 |RFMXSPECAN\_VAL\_NF\_DUT\_TYPE\_UPCONVERTER (2)|Specifies that the DUT is an upconverter, that is, the IF frequency is the sum of LO and RF frequencies. |
 
-| :- | :- |
 
 # NF Frequency Converter
 
@@ -121,7 +120,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_FREQUENCY\_CONVERTER\_FREQUENCY\_CONTEXT\_IF (1)|Specifies that the frequency context is IF. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_NF\_FREQUENCY\_CONVERTER\_SIDEBAND**
 
@@ -136,7 +134,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_FREQUENCY\_CONVERTER\_SIDEBAND\_USB (1)|When the frequency context is IF, out of the two possible input frequencies that gets translated to IF, the lower is treated as the image frequency while the higher is treated as the RF (signal) frequency. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_NF\_FREQUENCY\_CONVERTER\_IMAGE\_REJECTION**
 
@@ -185,7 +182,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_AVERAGING\_ENABLED\_TRUE (1)|The NF measurement uses the value of the RFMXSPECAN\_ATTR\_NF\_AVERAGING\_COUNT attribute as the number of acquisitions for each frequency which you specify in the RFMXSPECAN\_ATTR\_NF\_FREQUENCY\_LIST attribute, over which the NF measurement is averaged. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_NF\_AVERAGING\_COUNT**
 
@@ -218,7 +214,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_EXTERNAL\_PREAMP\_PRESENT\_TRUE (1)|An external preamplifier present in the signal path. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_NF\_EXTERNAL\_PREAMP\_FREQUENCY**
 
@@ -253,7 +248,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_DUT\_INPUT\_LOSS\_COMPENSATION\_ENABLED\_TRUE (1)|The NF measurement accounts for the ohmic losses. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_NF\_DUT\_INPUT\_LOSS\_FREQUENCY**
 
@@ -294,7 +288,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_DUT\_OUTPUT\_LOSS\_COMPENSATION\_ENABLED\_TRUE (1)|The NF measurement accounts for the ohmic losses. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_NF\_DUT\_OUTPUT\_LOSS\_FREQUENCY**
 
@@ -335,7 +328,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_CALIBRATION\_LOSS\_COMPENSATION\_ENABLED\_TRUE (1)|The NF measurement accounts for the ohmic losses. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_NF\_CALIBRATION\_LOSS\_FREQUENCY**
 
@@ -374,7 +366,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_MEASUREMENT\_METHOD\_COLD\_SOURCE (1)|The NF measurement computes the noise figure of the DUT using a 50 ohm microwave termination as the noise source. Supported Devices: PXIe-5644/5645/5646/5840/5841, PXIe-5830/5831/5832 Refer to the NF concept topic for more information. |
 
-| :- | :- |
 
 # NF Y Factor
 
@@ -391,7 +382,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_Y\_FACTOR\_MODE\_CALIBRATE (1)|The NF measurement computes the noise characteristics of the analyzer. |
 
-| :- | :- |
 
 # NF Noise Source
 
@@ -450,7 +440,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_Y\_FACTOR\_NOISE\_SOURCE\_LOSS\_COMPENSATION\_ENABLED\_TRUE (1)|Ohmic losses are accounted for in the NF measurement. |
 
-| :- | :- |
 
 # **RFMXSPECAN\_ATTR\_NF\_Y\_FACTOR\_NOISE\_SOURCE\_LOSS\_FREQUENCY**
 
@@ -491,7 +480,6 @@
 | :- | :- |
 |RFMXSPECAN\_VAL\_NF\_COLD\_SOURCE\_MODE\_CALIBRATE (1)|The NF measurement computes the noise characteristics of the analyzer. |
 
-| :- | :- |
 
 # Input Termination
 
@@ -656,4 +644,3 @@
 |**Access:**|read only|
 |**Functions:**|RFmxSpecAn\_GetAttributeF64Array|
 |**Description:**|Returns the power measured at the frequencies specified by the RFMXSPECAN\_ATTR\_NF\_FREQUENCY\_LIST attribute. This value is expressed in dBm. A valid result is returned only when you set the RFMXSPECAN\_ATTR\_NF\_MEASUREMENT\_METHOD attribute to Cold-source.<br><br>You do not need to use a selector string to read this result for default signal and result instance. Refer to the Selector Strings topic for information about the string syntax for named signals and results.<br><br>Get Function: RFmxSpecAn\_NFGetResultsColdSourcePower|
-
