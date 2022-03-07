@@ -10,6 +10,14 @@ The following is a list of general differences between the NI-RFmx C API and the
 - All `Split` `Fetch` methods are not included in the grpc-device API.
 - See also: [General API Differences](General-API-Differences)
 
+# Error reporting
+
+As with the C API the `GetError` method can be used to get the latest detailed error message for a given `instrument` session.
+However, this method does not work reliably when called without an `instrument` session because `grpc-device` does not handle
+all request on the same thread.
+For error from `Initialize` methods, there is no `instrument` session to pass to `GetError`.
+The `error_message`, if any, is included in the `InitializeResponse`.
+
 # Session management
 
 In the RFmx C API, multiple calls to `Initialize` with the same `resource_name` will return the same `niRFmxInstrHandle` and increase the ref count. In the the gRPC API, each call will return a different `nidevice_grpc.Session` that maps to the same underlying `niRFmxInstrHandle`. Otherwise the behavior is the same, and each `nidevice_grpc.Session` must be closed with the corresponding `Close` method or `ResetServer`.
