@@ -463,7 +463,7 @@
   - [nxshutdown](https://github.com/ni/grpc-device/wiki/NI-XNET-Sockets-Functions#nxshutdown)
   - [nxsocket](https://github.com/ni/grpc-device/wiki/NI-XNET-Sockets-Functions#nxsocket)
   - [nxstrerr\_r](https://github.com/ni/grpc-device/wiki/NI-XNET-Sockets-Functions#nxstrerr_r)
-- [IP-Stack Functions](https://github.com/ni/grpc-device/wiki/NI-XNET-IP-Stack-Functions)
+- [IP Stack Functions](https://github.com/ni/grpc-device/wiki/NI-XNET-IP-Stack-Functions)
   - [nxIpStackClear](https://github.com/ni/grpc-device/wiki/NI-XNET-IP-Stack-Functions#nxipstackclear)
   - [nxIpStackCreate](https://github.com/ni/grpc-device/wiki/NI-XNET-IP-Stack-Functions#nxipstackcreate)
   - [nxIpStackFreeInfo](https://github.com/ni/grpc-device/wiki/NI-XNET-IP-Stack-Functions#nxipstackfreeinfo)
