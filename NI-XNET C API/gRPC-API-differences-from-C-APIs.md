@@ -1,23 +1,8 @@
-# Signal APIs
+See also: [General API Differences](https://github.com/ni/grpc-device/wiki/General-API-Differences)
 
-Some C APIs accepts size of output array as an input parameter, for example `nxReadSignalWaveform`
+# Signal Functions
 
-``` C
-nxStatus_t _NXFUNC nxReadSignalWaveform (
-    nxSessionRef_t SessionRef,
-    f64 Timeout,
-    nxTimestamp100ns_t * StartTime,
-    f64 * DeltaTime,
-    f64 * ValueBuffer,
-    u32 SizeOfValueBuffer,
-     u32 * NumberOfValuesReturned
-);
-
-```
-Here `SizeOfValueBuffer` is passed to the C API after allocating memory for the respective output arrays with that value.
-
-In gRPC API these parameters are not present, instead these are calculated internally by the gRPC API and those are passed to the underlying C API call.
-
+For the gRPC API to internally calculate the output array size, it is provided with few additional parameters.
 For example, the gRPC API definition for `ReadSignalWaveform` is 
 
 ``` proto
@@ -36,13 +21,11 @@ and samples_per_signal indicates the number of samples per signal user wants in 
 Internally the gRPC API calculates the output array size as `(samples_per_signals * number_of_signals)` and allocates the output array with this value.
 
 Similar thing is applicable to the following signal APIs
-- ReadSignalSinglePoint
-- ReadSignalXY
-- ConvertFramesToSignalSinglePoint
+- [ReadSignalSinglePoint](https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions#nxreadsignalsinglepoint)
+- [ReadSignalXY](https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions#nxreadsignalxy)
+- [ConvertFramesToSignalsSinglePoint](https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions#nxconvertframestosignalssinglepoint)
 
-# C APIs having `void*` parameters
-
-`Note`: Parameters which accept size for the corresponding void* parameter are removed from the gRPC APIs. Those are calculated internally by gRPC API and provided to the underlying C API.
+# Functions `void*` parameters
 
 - All APIs that accept or return `void*` have been updated in gRPC to return structured message with separate fields in message for each piece of information. For e.g. APIs that accept or return Frame object as void* instead return a `FrameBuffer` message which uses `oneof` to return frame based on interface being used for reading the frame. The FrameBuffer message looks like
 ``` proto
@@ -71,7 +54,7 @@ Each Frame* message contains fields appropriate for specific frame.
             bytes payload = 7;
         }
 ```
-- `ReadState/WriteState` have been modified on similar lines to return structured message instead of returning `void*` messages. In `ReadState` API where return value is `u32` containing bitfields for several pieces of information, gRPC response returns contains these bitfields in separate fields of the message. For e.g. if want to read `nxState_CANComm`, instead of return u32 value like C API, gRPC API return below message.
+- `ReadState/WriteState` APIs have been modified on similar lines to return structured message instead of returning `void*` messages. In `ReadState/WriteState` API where return value is `u32` containing bitfields for several pieces of information, gRPC response contains these bitfields in separate fields of the message. For e.g. if want to read `nxState_CANComm`, instead of return u32 value like C API, gRPC API return below message.
 ``` proto
     message CanCommResponse {
         CanCommState comm_state = 1;
@@ -120,8 +103,7 @@ Each Frame* message contains fields appropriate for specific frame.
 
 # Error reporting in Socket APIs
 
-The nxsocket API uses a `thread-local` get_last_error implementation as they're primary mechanism for error reporting. Even the error code must be retrieved with `nxgetlasterrornum`. This does not work when split into multiple service calls.
-Therefore `GetLastError` method is made `private` in xnetsocket and an additional parameter for getting last error is added with each of the gRPC socket APIs. For example
+Each gRPC Socket API has been added with parameters for getting Error number and Error message. For example
 
 ``` proto
 message AcceptResponse {
