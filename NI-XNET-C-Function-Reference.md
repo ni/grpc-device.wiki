@@ -1,3 +1,7 @@
+## gRPC API differences from C API
+
+- [API differences](https://github.com/ni/grpc-device/wiki/gRPC-API-differences-from-C-API)
+
 ## XNET General Functions
 - [General Functions](https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions)
   - [nxBlink](https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions#nxblink)
