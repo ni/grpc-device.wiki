@@ -469,5 +469,33 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-TCLK-Attribute-Functions">Attribute Functions</a></li>
                         </ul>
                 </details>
+                <!--  --------------NI-XNET details block------------------- -->
+                <details>
+                        <summary><a href="NI-XNET-C-Function-Reference">NI-XNET</a></summary>
+                        <ul>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/gRPC-API-differences-from-C-APIs">gRPC API differences from C APIs</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions">General Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Cluster-Properties">Cluster Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Database-Properties">Database Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Device-Properties">Device Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-ECU-Properties">ECU Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Frame-Properties">Frame Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Interface-Properties">Interface Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-LIN-Schedule-Entry-Properties">LIN Schedule Entry Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-LIN-Schedule-Properties">LIN Schedule Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-PDU-Properties">PDU Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Session-Ethernet-Properties">Session Ethernet Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Session-Frame-Properties">Session Frame Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Session-Interface-Properties">Session Interface Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Session-Properties">Session Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Session-SAE-J1939-Properties">Session SAE J1939 Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Signal-Properties">Signal Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-Subframe-Properties">Subframe Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-XNET-System-Properties">System Properties</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-IP-Stack-Functions">IP-Stack Functions</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-Socket-Options">Socket Options</a></li>
+                                <li><a href="https://github.com/ni/grpc-device/wiki/NI-XNET-Socket-Functions">Socket Functions</a></li>
+                        </ul>
+                </details>
         </blockquote>
 </details>

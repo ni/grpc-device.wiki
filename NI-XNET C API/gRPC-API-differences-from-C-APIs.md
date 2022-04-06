@@ -1,6 +1,6 @@
 See also: [General API Differences](https://github.com/ni/grpc-device/wiki/General-API-Differences)
 
-# Signal Functions
+## Changes for calculating output buffer size
 
 For the gRPC API to internally calculate the output array size, it is provided with few additional parameters.
 For example, the gRPC API definition for `ReadSignalWaveform` is 
@@ -20,12 +20,7 @@ Here two new parameters are added which are `samples_per_signal` and `number_of_
 and samples_per_signal indicates the number of samples per signal user wants in the output array.
 Internally the gRPC API calculates the output array size as `(samples_per_signals * number_of_signals)` and allocates the output array with this value.
 
-Similar thing is applicable to the following signal APIs
-- [ReadSignalSinglePoint](https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions#nxreadsignalsinglepoint)
-- [ReadSignalXY](https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions#nxreadsignalxy)
-- [ConvertFramesToSignalsSinglePoint](https://github.com/ni/grpc-device/wiki/NI-XNET-General-Functions#nxconvertframestosignalssinglepoint)
-
-# Functions `void*` parameters
+## Functions with `void*` parameters
 
 - All APIs that accept or return `void*` have been updated in gRPC to return structured message with separate fields in message for each piece of information. For e.g. APIs that accept or return Frame object as void* instead return a `FrameBuffer` message which uses `oneof` to return frame based on interface being used for reading the frame. The FrameBuffer message looks like
 ``` proto
@@ -54,20 +49,7 @@ Each Frame* message contains fields appropriate for specific frame.
             bytes payload = 7;
         }
 ```
-- `ReadState/WriteState` APIs have been modified on similar lines to return structured message instead of returning `void*` messages. In `ReadState/WriteState` API where return value is `u32` containing bitfields for several pieces of information, gRPC response contains these bitfields in separate fields of the message. For e.g. if want to read `nxState_CANComm`, instead of return u32 value like C API, gRPC API return below message.
-``` proto
-    message CanCommResponse {
-        CanCommState comm_state = 1;
-        uint32 comm_state_raw = 2;
-        uint32 transceiver_error = 3;
-        uint32 sleep = 4;
-        CanLastErr last_error = 5;
-        uint32 last_error_raw = 6;
-        uint32 transmit_error_counter = 7;
-        uint32 receive_error_counter = 8;
-    }
-```
-- `Get/Set` APIs have also been modified on similar lines. Based on datatypes of different PropertyIDs, oneof fields are used in request/response message. For example
+- `Get/Set Property` APIs have also been modified on similar lines. Based on datatypes of different PropertyIDs, oneof fields are used in request/response message. For example
 ``` proto
     message GetPropertyResponse {
         int32 status = 1;
@@ -101,9 +83,9 @@ Each Frame* message contains fields appropriate for specific frame.
 ```
 
 
-# Error reporting in Socket APIs
+## Error reporting in Socket APIs
 
-Each gRPC Socket API has been added with parameters for getting Error number and Error message. For example
+`nxGetLastError` is not exposed in gRPC, instead each gRPC Socket API has been added with parameters for getting Error number and Error message. For example
 
 ``` proto
 message AcceptResponse {
@@ -113,4 +95,20 @@ message AcceptResponse {
   string error_message = 4;
   int32 error_num = 5;
 }
+```
+
+## Bitfield changes in ReadState API
+
+- `ReadState` API has been modified on similar lines to return structured message instead of returning `void*` messages. In `ReadState` API where return value is `u32` containing bitfields for several pieces of information, gRPC response contains these bitfields in separate fields of the message. For e.g. if want to read `nxState_CANComm`, instead of return u32 value like C API, gRPC API return below message.
+``` proto
+    message CanCommResponse {
+        CanCommState comm_state = 1;
+        uint32 comm_state_raw = 2;
+        uint32 transceiver_error = 3;
+        uint32 sleep = 4;
+        CanLastErr last_error = 5;
+        uint32 last_error_raw = 6;
+        uint32 transmit_error_counter = 7;
+        uint32 receive_error_counter = 8;
+    }
 ```

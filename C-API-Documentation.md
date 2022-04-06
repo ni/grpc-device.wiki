@@ -17,6 +17,7 @@ The C Function Reference documentation is taken from help content released with 
 - [NI-SCOPE C Function Reference](https://github.com/ni/grpc-device/wiki/NI-SCOPE-C-Function-Reference)
 - [NI-SWITCH C Function Reference](https://github.com/ni/grpc-device/wiki/NI-SWITCH-C-Function-Reference)
 - [NI-TCLK C Function Reference](NI-TCLK-C-Function-Reference)
+- [NI-XNET C Function Reference](https://github.com/ni/grpc-device/wiki/NI-XNET-C-Function-Reference)
 
 # C API differences
 
