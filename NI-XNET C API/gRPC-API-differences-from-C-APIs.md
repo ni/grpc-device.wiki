@@ -1,8 +1,8 @@
 See also: [General API Differences](https://github.com/ni/grpc-device/wiki/General-API-Differences)
 
-## Changes for calculating output buffer size
+## Calculating output array size
 
-For the gRPC API to internally calculate the output array size, it is provided with few additional parameters.
+A few functions take in additional parameters to calculate the output array size.
 For example, the gRPC API definition for `ReadSignalWaveform` is 
 
 ``` proto
@@ -16,13 +16,13 @@ message ReadSignalWaveformRequest {
   uint32 number_of_signals = 5;
 }
 ```
-Here two new parameters are added which are `samples_per_signal` and `number_of_signals` because the client already knows the number of signals in the session
-and samples_per_signal indicates the number of samples per signal user wants in the output array.
-Internally the gRPC API calculates the output array size as `(samples_per_signals * number_of_signals)` and allocates the output array with this value.
+Here two new parameters `samples_per_signal` and `number_of_signals` are added. Internally the output array size is calculated as `(samples_per_signals * number_of_signals)`.
 
 ## Functions with `void*` parameters
 
-- All APIs that accept or return `void*` have been updated in gRPC to return structured message with separate fields in message for each piece of information. For e.g. APIs that accept or return Frame object as void* instead return a `FrameBuffer` message which uses `oneof` to return frame based on interface being used for reading the frame. The FrameBuffer message looks like
+- All APIs that accept or return `void*` have been updated in gRPC to return structured message with separate fields in message for each piece of information. For example, APIs that accept or return Frame object as void* instead return a `FrameBuffer` message which uses `oneof` to return a frame based on the API used to read the frame.
+The FrameBuffer message looks like
+
 ``` proto
         message FrameBufferRequest {
             oneof frame {
@@ -49,7 +49,7 @@ Each Frame* message contains fields appropriate for specific frame.
             bytes payload = 7;
         }
 ```
-- `Get/Set Property` APIs have also been modified on similar lines. Based on datatypes of different PropertyIDs, oneof fields are used in request/response message. For example
+- `Get/Set Property` APIs have also been modified on similar lines. Based on datatypes of different PropertyIDs, `oneof` fields are used in request/response message. For example
 ``` proto
     message GetPropertyResponse {
         int32 status = 1;
@@ -71,7 +71,7 @@ Each Frame* message contains fields appropriate for specific frame.
         }
     }
 ```
-- For the `void*` parameters which accepts `structs` in C `Socket APIs`, the gRPC equivalent has been implemented with `oneof or union` types. For example
+- For `void*` parameters which accept `structs` in C `Socket APIs`, the gRPC equivalent has been implemented with `oneof` or `union` types. For example
 
 ``` proto
     message SockAddr {
@@ -85,7 +85,7 @@ Each Frame* message contains fields appropriate for specific frame.
 
 ## Error reporting in Socket APIs
 
-`nxGetLastError` is not exposed in gRPC, instead each gRPC Socket API has been added with parameters for getting Error number and Error message. For example
+`nxGetLastError` is not exposed in gRPC. Instead, each gRPC Socket API has been added with parameters for getting Error number and Error message. For example
 
 ``` proto
 message AcceptResponse {
@@ -99,7 +99,8 @@ message AcceptResponse {
 
 ## Bitfield changes in ReadState API
 
-- `ReadState` API has been modified on similar lines to return structured message instead of returning `void*` messages. In `ReadState` API where return value is `u32` containing bitfields for several pieces of information, gRPC response contains these bitfields in separate fields of the message. For e.g. if want to read `nxState_CANComm`, instead of return u32 value like C API, gRPC API return below message.
+- The `ReadState` API returns a structured message instead of returning a `void*` message. While the ReadState API returns a u32 value containing bitfields for several pieces of information, the gRPC response contains these bitfields in separate parts of the message. For example, when reading `nxState_CANComm`, gRPC returns the following message.
+
 ``` proto
     message CanCommResponse {
         CanCommState comm_state = 1;
