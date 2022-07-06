@@ -73,7 +73,7 @@ Refer to this [video](https://www.youtube.com/watch?v=nI6i1hjKUt8) or the below 
    ```
    **Note** Install and import other libraries like matplotlib as required.
 
-6. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support#configuring-the-client-python-example) wiki page for details.
+6. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-Security-Support#configuring-the-client-python-example) wiki page for details.
 
 7. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/main/examples).
 
