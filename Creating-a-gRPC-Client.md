@@ -1,3 +1,9 @@
+#### Table of Contents
+- [Introduction](#Introduction)
+- [Creating a Python gRPC Client](#creating-a-python-grpc-client)
+- [Creating a C# gRPC Client](#creating-a-c-grpc-client)
+- [Troubleshooting](#Troubleshooting)
+
 # Introduction
 
 Each supported driver API has a corresponding `.proto` file in a sub-folder containing the driver name. All driver sub-folders are located under the `generated` folder [here](https://github.com/ni/grpc-device/tree/main/generated).  The `.proto` file describes the API used by clients to interact with the `ni_grpc_device_server` and the NI device(s) connected to the server. For example, the `.proto` file for NI-SCOPE can be found ([here](https://github.com/ni/grpc-device/tree/main/generated/niscope)). There is [an additional `.proto` file](https://github.com/ni/grpc-device/blob/main/source/protobuf/session.proto) that describes the [Session Utilities API](https://github.com/ni/grpc-device/wiki/Session-Utilities-API-Reference).
@@ -76,6 +82,136 @@ Refer to this [video](https://www.youtube.com/watch?v=nI6i1hjKUt8) or the below 
 6. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-Security-Support#configuring-the-client-python-example) wiki page for details.
 
 7. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/main/examples).
+
+# Creating a C# gRPC Client
+
+## Pre-requisites
+
+- Windows: .NET Framework 4.5+, Visual Studio 2013 or higher
+
+## Steps
+
+1. Open Visual Studio
+    1. Create a new project/solution
+    1. Select Class Library(.NET Framework) for the first project. 
+    1. In this example, we'll name the solution **NIDCPower** and the project **NIDCPowerProto**.
+
+2. Add the [Grpc](https://www.nuget.org/packages/Grpc/) and [Google.Protobuf](https://www.nuget.org/packages/Google.Protobuf) NuGet packages as dependencies of this **NIDCPowerProto** project 
+    1. Right click on project
+    1. Manage NuGet Packages
+    1. Install these packages using Browse option
+
+3. Add the [Grpc.Tools](https://www.nuget.org/packages/Grpc.Tools) NuGet package (version should be >= 1.17) to your project. This package enables you to generate code from the Protocol Buffer (.proto) files [as part of the build](https://github.com/grpc/grpc/blob/v1.38.0/src/csharp/BUILD-INTEGRATION.md).
+
+4. Add session.proto and nidcpower.proto files directly under the **NIDCPowerProto** project. Then Save All
+(Ctrl+ Shift + S) so that **NIDCPowerProto.csproj** gets updated.
+
+    Note: Proto files must be directly under this project. Placing them in other locations in the project may result in build errors due to the use of relative paths by Grpc.Tools.
+
+5. Open the **NIDCPowerProto.csproj** file in a plain text editor such as Notepad and mark the proto files **Protobuf** as shown below:
+
+    ```
+    <Protobuf Include="nidcpower.proto" />
+	<Protobuf Include="session.proto" />
+    ```
+
+6. Reload the project. Go to the Properties panel of those proto files and confirm that `Build Action` is listed as **Protobuf**:
+ 
+    ![BuildActionProtobuf](https://user-images.githubusercontent.com/77176215/177856760-5f0db600-5e8f-4887-b2dd-930685d976ab.PNG)
+
+7. Build the **NIDCPowerProto** project.
+    1. Build should create NIDCPowerProto.dll in the bin\Debug folder.
+    1. Build should also create the following 4 highlighted files(shown in image below) in obj\Debug folder. These are the gRPC generated files by [Grpc.Tools](https://www.nuget.org/packages/Grpc.Tools) NuGet package.
+
+        ![gRPCGeneratedFiles](https://user-images.githubusercontent.com/77176215/177856902-61c7c043-b325-46fd-9239-386b39f6e0d3.png)
+
+8. Create a new Console App (.NET Framework) within the solution to set up the gRPC client. In this example, we'll name the app **NIDCPowerClient**.
+
+9. Right-click on the NIDCPowerClient project in the solution explorer and **select** Add -> Reference -> NIDCPowerProto project -> OK.
+
+    ![AddProjectReference](https://user-images.githubusercontent.com/77176215/177856983-cdce065f-1d45-453d-b200-dd3d5a1b2f7e.PNG)
+
+10. Right-click on the NIDCPowerClient project again and select Manage NuGet Packages -> Install Using Browse to add the [Grpc](https://www.nuget.org/packages/Grpc/) and [Google.Protobuf](https://www.nuget.org/packages/Google.Protobuf) NuGet packages as project dependencies.
+
+11. Copy the client code below into Program.cs:
+
+    ```c#
+    using System;
+    using Grpc.Core;
+    using NationalInstruments.Grpc.DCPower;
+
+    namespace NIDCPowerClient
+    {
+        class Program
+        {
+            public static void Main(string[] args)
+            {
+                var server_address = "localhost";
+                var server_port = "31763";
+                var session_name = "NI-DCPower-Session";
+
+                // Resource name, channel name, and options for a simulated 4147 client.
+                var resource = "SimulatedDCPower";
+                var options = "Simulate=1,DriverSetup=Model:4147;BoardType:PXIe";
+                var channels = "0";
+
+                Channel channel = new Channel(server_address + ":" + server_port, ChannelCredentials.Insecure);
+
+                var client = new NiDCPower.NiDCPowerClient(channel);
+
+                var initialize_reply = client.InitializeWithChannels(new InitializeWithChannelsRequest
+                {
+                    SessionName = session_name,
+                    ResourceName = resource,
+                    Channels = channels,
+                    Reset = false,
+                    OptionString = options
+                });
+                var vi = initialize_reply.Vi;
+                if (initialize_reply.Status == 0)
+                {
+                    Console.WriteLine("Initialization was successful.");
+                }
+                else
+                {
+                    Console.WriteLine($"Initialization was not successful. Status is {initialize_reply.Status}");
+                }
+
+                client.Close(new CloseRequest
+                {
+                    Vi = vi
+                });
+
+                channel.ShutdownAsync().Wait();
+                Console.WriteLine("Press any key to exit...");
+                Console.ReadKey();
+            }
+        }
+    }
+    ```
+
+12. Build the **NIDCPowerClient** project. Check the `bin\Debug` folder to make sure the build generated the `NIDCPowerClient.exe` app.
+
+    ![ExecutableLocation](https://user-images.githubusercontent.com/77176215/177857032-8ac5e96e-3386-4316-9798-26b85c9b19a7.PNG)
+
+13. Run the **ni_grpc_device_server** obtained from our [release](https://github.com/ni/grpc-device/releases) on the server machine in one terminal.
+
+14. Run the **NIDCPowerClient.exe** obtained in step 12 in another terminal.
+
+## Reference links for using .NET Framework
+
+- https://grpc.io/docs/languages/csharp/quickstart/
+- https://github.com/grpc/grpc/tree/v1.38.0/examples/csharp/HelloworldLegacyCsproj
+- https://github.com/grpc/grpc/blob/master/src/csharp/BUILD-INTEGRATION.md
+- https://github.com/grpc/grpc/blob/v1.38.0/src/csharp/README.md#prerequisites
+- https://codelabs.developers.google.com/codelabs/cloud-grpc-csharp#0
+
+## Reference links if you need to use .NET Core:
+
+- https://grpc.io/docs/languages/csharp/quickstart/
+- https://github.com/grpc/grpc/tree/v1.38.0/examples/csharp/Helloworld
+- https://docs.microsoft.com/en-us/aspnet/core/tutorials/grpc/grpc-start?view=aspnetcore5.0&tabs=visual-studio#create-the-grpc-client-in-a-net-console-app
+- https://www.youtube.com/watch?v=ru5x_hDZ9Qw
 
 # Converting C API Calls to gRPC
 The gRPC API is based on the C APIs for each supported driver. See [Driver Documentation](https://github.com/ni/grpc-device/wiki/Driver-Documentation) for finding the right documentation for you. Applications developed against the C APIs can be converted to use the gRPC API
