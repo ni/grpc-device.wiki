@@ -17,9 +17,6 @@ A lot of our metadata was originally based on the [nimi-python repo](https://git
 1. Methods for initializing a session should be marked with `'init_method': True`.
     1. This is so the correct service body is generated to register the new session with the session_repository so clients can operate on it through the SessionUtilities service.
  
-### Custom Updates
-A CHANGES.md file should be added to the driver metadata folder and any manual updates should be captured there to make it clear what kind of updates we did. For instance, you can see the updates we did for niscope metadata in its corresponding [CHANGES.md file](https://github.com/ni/grpc-device/blob/main/source/codegen/metadata/niscope/CHANGES.md).
- 
 ### Common manual updates
 1. Add driver API methods that were left out in nimi-python
 1. Remove methods present in nimi-python metadata not in API header file (these were special for the nimi python interface)
