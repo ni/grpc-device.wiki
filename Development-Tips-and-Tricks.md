@@ -119,7 +119,7 @@ For IDE configuration:
  
 ## Setup
  
-1. `Ctrl+`, to open settings.
+1. `Ctrl+,` to open settings.
 1. Select `Workspace` settings.
 1. Navigate to Extensions -> Python.
 1. Select the checkbox for `Flake8 enabled`
