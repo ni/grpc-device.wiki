@@ -156,16 +156,27 @@ For IDE configuration:
 
 grpc-device builds a lot faster with [Ninja](https://ninja-build.org/) and it's easy to use with CMake.
  
-Install Ninja with your package manager (chocolatey on Windows)
- 
+Install Ninja with your package manager (chocolatey on Windows). On windows `nasm` is also required:
+
+```console
+choco install ninja
+choco install nasm
+```
+
 ## Command line
+
+Depending on your terminal config, you may need to run `vcvarsall.bat` to setup `CMAKE_C_COMPILER` and `CMAKE_CXX_COMPILER`:
+
+```console
+call "%VS140COMNTOOLS%..\..\VC\vcvarsall.bat" x64
+```
  
 Just add -GNinja to your configure call. (Clean first)
 ```console
 cmake .. -GNinja
 ```
- 
+
+See [gRPC docs](https://github.com/grpc/grpc/blob/master/BUILDING.md#windows-using-ninja-faster-build) for more details.
+
 ## VSCode extension
 In the CMake Tools extension, set the Generator setting to "Ninja" (with no quotes). You will probably have to clean and rebuild after that.
- 
-If you get an error about "The ASM_NASM compiler identification is unknown" and "No CMAKE_ASM_NASM_COMPILER could be found", installing nasm via chocolately (with "choco install nasm") may fix it.
