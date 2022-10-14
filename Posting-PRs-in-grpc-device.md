@@ -10,7 +10,7 @@ Create your own fork of the grpc-device repo. ([Contributing to projects](https:
  
 Create and modify branches in your fork of the repo. Note that you can also create PRs and trigger workflow actions in your fork repository as needed.
  
-When working with forks, you will need different git commands to interact with the upstream repo (or you can use the github UI). Example [Update main branch in your fork]):
+When working with forks, you will need different git commands to interact with the upstream repo (or you can use the github UI). Example from [Update main branch in your fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/configuring-a-remote-for-a-fork):
 
 ```
 git checkout main
