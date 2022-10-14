@@ -14,7 +14,7 @@ When working with forks, you will need different git commands to interact with t
 
 ```
 git checkout main
-git fetch upstream
+git fetch upstream main
 git merge upstream/main
 git push
 ```
