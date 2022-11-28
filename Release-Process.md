@@ -13,6 +13,19 @@ With that in mind for a new release consider the following options to determine 
 
 # Creating A Release
 
+## Update CMake project version
+
+Whatever the new release version is determined to be, make sure to update the project version in the CMakeLists.txt file. This determines the server executable version on Windows builds.
+
+The version will be towards the top of the CMakeLists.txt file and look like
+```cmake
+project(ni_grpc_device_server
+  LANGUAGES C CXX
+  VERSION 1.5.2)
+```
+
+For now, this needs to be updated by hand before creating the release branch. In the future, hopefully we'll have an automated process to pull this from a file and bump it automatically.
+
 ## Release Branch Creation
 1. Bug Fixes?
     1. Cherry pick the commits for the bug fixes to the releases/X.Y branch matching the release you're applying the bug fixes to.
