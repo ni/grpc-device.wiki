@@ -24,7 +24,7 @@ project(ni_grpc_device_server
   VERSION 1.5.2)
 ```
 
-For now, this needs to be updated by hand. In the future, hopefully we'll have an automated process to pull this version from a file and bump the file automatically upon a new release being published.
+For now, this needs to be updated by hand. Hopefully in the future we'll have an automated process to pull this version from a file and bump the file automatically upon a new release being published.
 
 ## Release Branch Creation
 1. Bug Fixes?
