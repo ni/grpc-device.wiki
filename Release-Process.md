@@ -13,9 +13,9 @@ With that in mind for a new release consider the following options to determine 
 
 # Creating A Release
 
-## Update CMake project version
+## Update CMake Project Version
 
-Whatever the new semantic version is determined to be, make sure to update the project version in the CMakeLists.txt file accordingly. This determines the server executable version on Windows builds.
+Make sure to update the project version in the CMakeLists.txt file according to the new semantic version. This adds the version info to the Windows grpc-device server executable.
 
 The version will be towards the top of the CMakeLists.txt file and look like
 ```cmake
