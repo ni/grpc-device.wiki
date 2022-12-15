@@ -29,7 +29,7 @@
     - [**niRFSG\_CreateConfigurationListStep**](#niRFSG_CreateConfigurationListStep)
     - [**niRFSG\_CheckIfConfigurationListExists**](#niRFSG_CheckIfConfigurationListExists)
     - [**niRFSG\_DeleteConfigurationList**](#niRFSG_DeleteConfigurationList)
-  - [**Configure Trigger**](#configure-trigger)
+  - [**Configure Trigger**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Configuration:-Configure-Trigger)
     - [**Start Trigger**](#start-trigger)
       - [**niRFSG\_ConfigureSoftwareStartTrigger**](#niRFSG_ConfigureSoftwareStartTrigger)
       - [**niRFSG\_ConfigureDigitalEdgeStartTrigger**](#niRFSG_ConfigureDigitalEdgeStartTrigger)
