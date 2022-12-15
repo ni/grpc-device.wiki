@@ -1,5 +1,3 @@
-# Configure Trigger
-
 # Start Trigger
 
 # **niRFSG\_ConfigureSoftwareStartTrigger**
