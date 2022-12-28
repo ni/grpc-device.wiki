@@ -21,7 +21,7 @@
       - [**niRFSG\_SetWaveformBurstStopLocations**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Burst-Location,-Marker-Event,-&-Configuring-Lists#niRFSG_SetWaveformBurstStopLocations)
       - [**niRFSG\_GetWaveformBurstStartLocations**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Burst-Location,-Marker-Event,-&-Configuring-Lists#niRFSG_GetWaveformBurstStartLocations)
       - [**niRFSG\_GetWaveformBurstStopLocations**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Burst-Location,-Marker-Event,-&-Configuring-Lists#niRFSG_GetWaveformBurstStopLocations)
-    - [**Marker Event**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Burst-Location,-Marker-Event,-&-Configuring-Lists#Marker Event)
+    - [**Marker Event**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Burst-Location,-Marker-Event,-&-Configuring-Lists#MarkerEvent)
       - [**niRFSG\_SetWaveformMarkerEventLocations**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Burst-Location,-Marker-Event,-&-Configuring-Lists#niRFSG_SetWaveformMarkerEventLocations)
       - [**niRFSG\_GetWaveformMarkerEventLocations**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Burst-Location,-Marker-Event,-&-Configuring-Lists#niRFSG_GetWaveformMarkerEventLocations)
   - [**Configure List**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Burst-Location,-Marker-Event,-&-Configuring-Lists)
