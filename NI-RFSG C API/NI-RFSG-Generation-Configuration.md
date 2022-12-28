@@ -1,6 +1,6 @@
 # Generation Configuration
   - [**Configure Waveform**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Configure-Waveform)
-    - [**niRFSG\_ConfigureGenerationMode**](#niRFSG_ConfigureGenerationMode)
+    - [**niRFSG\_ConfigureGenerationMode**](https://github.com/ni/grpc-device/wiki/NI-RFSG-Generation-Configuration:-Configure-Waveform#niRFSG_ConfigureGenerationMode)
     - [**niRFSG\_WriteArbWaveform**](#niRFSG_WriteArbWaveform)
     - [**niRFSG\_WriteArbWaveformF32**](#niRFSG_WriteArbWaveformF32)
     - [**niRFSG\_WriteArbWaveformComplexF64**](#niRFSG_WriteArbWaveformComplexF64)
