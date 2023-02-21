@@ -241,6 +241,13 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Advanced-Attributes">Advanced Attributes</a></li>
                         </ul>
                 </details>
+				<!--  --------------NI-RFmx GSM details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-GSM-C-Function-Reference">NI-RFmx GSM</a></summary>
+                        <ul>
+								<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-GSM-API-Differences">gRPC API Differences From C API</a></li>
+                        </ul>
+                </details>
                 <!--  --------------NI-RFmx Instr details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-Instruments-C-Function-Reference">NI-RFmx Instr</a></summary>
