@@ -246,7 +246,7 @@
                         <summary><a href="NI-RFmx-GSM-C-Function-Reference">NI-RFmx GSM</a></summary>
                         <ul>
 				<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-GSM-API-Differences">gRPC API Differences From C API</a></li>
-				<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-GSM-C-Function-Reference#c-api-functions">NI RFmx GSM C Functions</a></li>
+				<li><a href="https://www.ni.com/docs/en-US/bundle/rfmx-gsm/page/rfmxgsmcvi/bp_help_file_title.html">NI RFmx GSM C Functions</a></li>
                         </ul>
                 </details>
                 <!--  --------------NI-RFmx Instr details block------------------- -->
