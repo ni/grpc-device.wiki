@@ -241,6 +241,14 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-NR-Advanced-Attributes">Advanced Attributes</a></li>
                         </ul>
                 </details>
+                                <!--  --------------NI-RFmx WCDMA details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-WCDMA-C-Function-Reference">NI-RFmx WCDMA</a></summary>
+                        <ul>
+				<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-WCDMA-API-Differences">gRPC API Differences From C API</a></li>
+				<li><a href="https://www.ni.com/docs/en-US/bundle/rfmx-wcdma/page/rfmxwcdmacvi/bp_help_file_title.html">NI RFmx WCDMA C Functions</a></li>
+                        </ul>
+                </details>
 				<!--  --------------NI-RFmx GSM details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-GSM-C-Function-Reference">NI-RFmx GSM</a></summary>
