@@ -257,6 +257,14 @@
 				<li><a href="https://www.ni.com/docs/en-US/bundle/rfmx-gsm/page/rfmxgsmcvi/bp_help_file_title.html">NI RFmx GSM C Functions</a></li>
                         </ul>
                 </details>
+				<!--  --------------NI-RFmx CDMA2k details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-CDMA2k-C-Function-Reference">NI-RFmx CDMA2k</a></summary>
+                        <ul>
+				<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-CDMA2k-API-Differences">gRPC API Differences From C API</a></li>
+				<li><a href="https://www.ni.com/docs/en-US/bundle/rfmx-cdma2k/page/rfmxcdma2kcvi/bp_help_file_title.html">NI RFmx CDMA2k C Functions</a></li>
+                        </ul>
+                </details>
                 <!--  --------------NI-RFmx Instr details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-Instruments-C-Function-Reference">NI-RFmx Instr</a></summary>
