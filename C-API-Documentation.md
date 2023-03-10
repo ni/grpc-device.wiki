@@ -9,6 +9,7 @@ The C Function Reference documentation is taken from help content released with 
 - [NI-RFmx Bluetooth C Function Reference](NI-RFmx-Bluetooth-C-Function-Reference)
 - [NI-RFmx GSM C Function Reference](NI-RFmx-GSM-C-Function-Reference)
 - [NI-RFmx WCDMA C Function Reference](NI-RFmx-WCDMA-C-Function-Reference)
+- [NI-RFmx CDMA2k C Function Reference](NI-RFmx-CDMA2k-C-Function-Reference)
 - [NI-RFmx Instr C Function Reference](NI-RFmx-Instruments-C-Function-Reference)
 - [NI-RFmx LTE C Function Reference](NI-RFmx-LTE-C-Function-Reference)
 - [NI-RFmx NR C Function Reference](NI-RFmx-NR-C-Function-Reference)
