@@ -13,19 +13,6 @@ With that in mind for a new release consider the following options to determine 
 
 # Creating A Release
 
-## Update CMake Project Version
-
-Make sure to update the project version in the CMakeLists.txt file according to the new semantic version. This adds the version info to the Windows grpc-device server executable.
-
-The version will be towards the top of the CMakeLists.txt file and look like
-```cmake
-project(ni_grpc_device_server
-  LANGUAGES C CXX
-  VERSION 1.5.2)
-```
-
-For now, this needs to be updated by hand. Hopefully in the future we'll have an automated process to pull this version from a file and bump the file automatically upon a new release being published.
-
 ## Release Branch Creation
 1. Bug Fixes?
     1. Cherry pick the commits for the bug fixes to the releases/X.Y branch matching the release you're applying the bug fixes to.
@@ -55,6 +42,19 @@ The following are the manual updates you'll need to make to the draft release
 If you're planning to make a pre-release (v1.5.2-rc0 or v1.5.2-prerelease), you can either make a new release from scratch or use the automated draft release as a starting point and update the tag/title accordingly and mark the release pre-release before publishing.
 
 # Post Release Action(s)
+
+## Update CMake Project Version
+
+Make sure to update the project version in the CMakeLists.txt file in the main branch assuming the next version will be a Minor version bump. So previous release was vX.Y.Z then assume the next release will be vX.Y+1.0. This adds the version info to the Windows grpc-device server executable. We update main so anyone getting the executable from the main branch knows that it's for an upcoming release vs. the previous one. 
+
+The version will be towards the top of the CMakeLists.txt file and look like
+```cmake
+project(ni_grpc_device_server
+  LANGUAGES C CXX
+  VERSION 1.5.2)
+```
+
+For now, this needs to be updated by hand. Hopefully in the future we'll have an automated process to pull this version from a file and bump the file automatically upon a new release being published.
 
 ## Updating Linux RT Feed
 
