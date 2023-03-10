@@ -45,7 +45,7 @@ If you're planning to make a pre-release (v1.5.2-rc0 or v1.5.2-prerelease), you 
 
 ## Update CMake Project Version
 
-Make sure to update the project version in the CMakeLists.txt file in the main branch assuming the next version will be a Minor version bump. So previous release was vX.Y.Z then assume the next release will be vX.Y+1.0. This adds the version info to the Windows grpc-device server executable. We update main so anyone getting the executable from the main branch knows that it's for an upcoming release vs. the previous one. 
+Make sure to update the project version in the CMakeLists.txt file in the main branch assuming the next version will be a Minor version bump. So if you just created release vX.Y.Z then assume the next release will be vX.Y+1.0. This adds the version info to the Windows grpc-device server executable. We update main so anyone getting the executable from the main branch knows that it's for an upcoming release vs. the previous one. 
 
 The version will be towards the top of the CMakeLists.txt file and look like
 ```cmake
