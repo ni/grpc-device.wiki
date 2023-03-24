@@ -14,6 +14,7 @@ The C Function Reference documentation is taken from help content released with 
 - [NI-RFmx LTE C Function Reference](NI-RFmx-LTE-C-Function-Reference)
 - [NI-RFmx NR C Function Reference](NI-RFmx-NR-C-Function-Reference)
 - [NI-RFmx SpecAn C Function Reference](NI-RFmx-SpecAn-C-Function-Reference)
+- [NI-RFmx TD-SCDMA C Function Reference](NI-RFmx-TD-SCDMA-C-Function-Reference)
 - [NI-RFmx WLAN C Function Reference](NI-RFmx-WLAN-C-Function-Reference)
 - [NI-RFSA C Function Reference](https://github.com/ni/grpc-device/wiki/NI-RFSA-C-Function-Reference)
 - [NI-RFSG C Function Reference](https://github.com/ni/grpc-device/wiki/NI-RFSG-C-Function-Reference)
