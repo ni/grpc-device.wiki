@@ -358,6 +358,14 @@
                                 <li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-SpecAn-Advanced-Attributes">Advanced Attributes</a></li>
                         </ul>
                 </details>
+				<!--  --------------NI-RFmx TD-SCDMA details block------------------- -->
+                <details>
+                        <summary><a href="NI-RFmx-TD-SCDMA-C-Function-Reference">NI-RFmx TD-SCDMA</a></summary>
+                        <ul>
+				<li><a href="https://github.com/ni/grpc-device/wiki/NI-RFmx-TD-SCDMA-API-Differences">gRPC API Differences From C API</a></li>
+				<li><a href="https://www.ni.com/docs/en-US/bundle/rfmx-tdscdma/page/rfmxtdscdmacvi/bp_help_file_title.html">NI RFmx TD-SCDMA C Functions</a></li>
+                        </ul>
+                </details>
 				<!--  --------------NI-RFmx WLAN details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-WLAN-C-Function-Reference">NI-RFmx WLAN</a></summary>
