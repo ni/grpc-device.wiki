@@ -7,9 +7,9 @@ With that in mind for a new release consider the following options to determine 
 1. Bug fixes for a previous release
     1. Patch release and the new version should be `vX.Y.Z+1`
 1. New Features/drivers and/or binary compatible breaking changes. A binary compatible breaking changes are any updates to proto files such that pre-existing clients will still continue to work even if the server is updated. These PRs will be labeled with 'breaking-change'.
-    1. Minor Release so the new version will be `v.X.Y+1.0`
+    1. Minor Release so the new version will be `vX.Y+1.0`
 1. Binary-breaking changes. These are any changes to proto files where a pre-existing client will stop working with an updated server. Note that these type of changes should be extremely rare.
-    1. Major Release and the new version will be `v.X+1.0.0`
+    1. Major Release and the new version will be `vX+1.0.0`
 
 ## Release Branch Creation
 1. Bug Fixes?
@@ -69,7 +69,7 @@ If you're planning to make a pre-release (v1.5.2-rc0 or v1.5.2-prerelease), you 
 
 # Post Release Action(s)
 ## Updating Linux RT Feed
-Depending on the type of release and files that have been updated, it may make sense to update the version of grpc-device that Linux RT is pulling in. We have added a [Validate Linux RT Feed Package workflow](https://github.com/ni/grpc-device/actions/workflows/validate_linux_rt.yml) that will be triggered when a new release is made (i.e., when a new v.X.Y.Z tag is added). If it determines any files have changed that warrant bumping the version of grpc-device Linux RT is pulling in an issue will be created in the grpc-device repo. The issue will look like:
+Depending on the type of release and files that have been updated, it may make sense to update the version of grpc-device that Linux RT is pulling in. We have added a [Validate Linux RT Feed Package workflow](https://github.com/ni/grpc-device/actions/workflows/validate_linux_rt.yml) that will be triggered when a new release is made (i.e., when a new `vX.Y.Z` tag is added). If it determines any files have changed that warrant bumping the version of grpc-device Linux RT is pulling in an issue will be created in the grpc-device repo. The issue will look like:
 
 ![UpdateLinuxRTIssue](https://user-images.githubusercontent.com/77176215/181117668-fb75a781-cd45-45d5-9874-5a361763c38e.PNG)
 
