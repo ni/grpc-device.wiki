@@ -51,7 +51,7 @@ For now, this needs to be updated by hand. Hopefully in the future we'll have an
 # 6.Update dependencies.yml on AzDo
 Follow [this PR](https://dev.azure.com/ni/DevCentral/_git/ni-central/pullrequest/467597) for reference. Run _update-depslock_ after dependencies.yml has been updated.
 
-# 7. Complete draft release draft that was generated
+# 7. Publish draft release that was generated
 Follow [previous releases](https://github.com/ni/grpc-device/releases) for reference.
 The following are the manual updates you'll need to make to the draft release:
 
