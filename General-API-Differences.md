@@ -9,8 +9,8 @@ The following is a list of general differences between the NI Driver C APIs and 
   `statusOrRequiredSize` in the C API is just called `status` in the gRPC API. For more information on this, refer to [Array Size Parameters](#array-size-parameters).
 - Some functions in the C API use int32 parameters to represent booleans or enums.
   The corresponding functions in the gRPC API use enums or booleans for those parameters.
-- The driver names at the beginninig of functions are removed, e.g. DAQmxCreateAIVoltageChan in C will be CreateAIVoltageChan in gRPC
-- Some paramters have different names and values than in the C API. To find the name, go to the proto file, search for the function. There, you will find the mapped request message. The proto file also contains the message structure, with the parameter names, and the possible parameter values.
+- The driver names at the beginning of functions are removed, e.g. DAQmxCreateAIVoltageChan in C will be CreateAIVoltageChan in gRPC
+- Some parameters have different names and values than in the C API. To find the name, go to the proto file, search for the function. There, you will find the mapped request message. The proto file also contains the message structure, with the parameter names, and the possible parameter values.
 
 ## Array Size Parameters
 
