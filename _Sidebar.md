@@ -18,6 +18,8 @@
 
 <a href="General-API-Differences">gRPC API Differences From C API</a>
 
+<a href="Sharing-Driver-Sessions-Between-Clients">Sharing Driver Sessions Between Clients</a>
+
 <details>
         <summary><a href="C-API-Documentation">C API Docs</a></summary>
         <blockquote>
