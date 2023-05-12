@@ -76,6 +76,6 @@ message CreateTaskRequest {
 }
 ```
 
-NI-DAQmx tasks have names (independent of NI gRPC Device Server), which are used to refer to saved tasks in NI MAX and LabVIEW projects. The NI gRPC Device Server uses the session name as the NI-DAQmx task name. If a saved task with the same name exists in NI MAX, `CreateTaskRequest` will return an error, but you can use the `LoadTaskRequest` to load the saved task.
+NI-DAQmx tasks have names (independent of NI gRPC Device Server), which are used to refer to saved tasks in NI MAX and LabVIEW projects. The NI gRPC Device Server uses the session name as the NI-DAQmx task name. If a saved task with the same name exists in NI MAX, `CreateTaskRequest` will return an error, but you can use `LoadTaskRequest` to load the saved task.
 
 For documentation on gRPC session naming/initialization in the NI-DAQmx Python API, see the [`nidaqmx.grpc_session_options`](https://nidaqmx-python.readthedocs.io/en/latest/grpc_session_options.html) page.
