@@ -4,11 +4,11 @@ The NI gRPC Device Server allows sharing driver sessions between multiple gRPC c
 
 ## Session Naming
 
-Session names are user-specifed names that identify driver sessions on the NI gRPC Device Server. Specifying a name for a session enables sharing the session between multiple gRPC clients. To specify a session name, set the `session_name` field in the initialize request.
+Session names are user-specified names that identify driver sessions on the NI gRPC Device Server. Specifying a name for a session enables sharing the session between multiple gRPC clients. To specify a session name, set the `session_name` field in the initialize request.
 
 If you do not specify a session name, or you specify an empty string, the NI gRPC Device Server automatically chooses a unique name.
 
-For example, [niscope.proto](https://github.com/ni/grpc-device/blob/main/generated/niscope/niscope.proto) defines `InitWithOptionsRequest`:
+For example, [`niscope.proto`](https://github.com/ni/grpc-device/blob/main/generated/niscope/niscope.proto) defines `InitWithOptionsRequest`:
 ```proto
 message InitWithOptionsRequest {
   string session_name = 1;
@@ -44,7 +44,7 @@ When multiple clients execute this code:
 
 The `initialization_behavior` setting in the initialize request tells NI gRPC Device Server whether to create a new driver session or attach to an existing driver session.
 
-The `SessionInitializationBehavior` enum is defined in [session.proto](https://github.com/ni/grpc-device/blob/main/imports/protobuf/session.proto):
+The `SessionInitializationBehavior` enum is defined in [`session.proto`](https://github.com/ni/grpc-device/blob/main/imports/protobuf/session.proto):
 ```proto
 enum SessionInitializationBehavior {
   SESSION_INITIALIZATION_BEHAVIOR_UNSPECIFIED = 0;
@@ -62,6 +62,20 @@ Possible settings:
 
 ### NI Modular Instruments
 
-For NI Modular Instruments LabVIEW APIs, see the appropriate [Initialize for gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_initialize_with_independent_channels_for_grpc_session.html), [Attach gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_attach_grpc_session.html), and [Detach gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_detach_grpc_session.html) VIs for the API you are using.
+For documentation on gRPC session naming/initialization in NI Modular Instruments LabVIEW APIs, see the appropriate [Initialize for gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_initialize_with_independent_channels_for_grpc_session.html), [Attach gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_attach_grpc_session.html), and [Detach gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_detach_grpc_session.html) VIs for the API you are using.
 
-For NI Modular Instruments Python APIs, see the [gRPC Support](https://nimi-python.readthedocs.io/en/master/nidcpower/grpc_session_options.html) page for the API you are using.
+For documentation on gRPC session naming/initialization in NI Modular Instruments Python APIs, see the [gRPC Support](https://nimi-python.readthedocs.io/en/master/nidcpower/grpc_session_options.html) page for the API you are using.
+
+### NI-DAQmx
+
+For NI gRPC Device Server, a NI-DAQmx task is considered to be a type of driver session. [`nidaqmx.proto`](https://github.com/ni/grpc-device/blob/main/generated/nidaqmx/nidaqmx.proto)'s equivalent of the session initialize request is `CreateTaskRequest`:
+```proto
+message CreateTaskRequest {
+  string session_name = 1;
+  nidevice_grpc.SessionInitializationBehavior initialization_behavior = 2;
+}
+```
+
+NI-DAQmx tasks have names (independent of NI gRPC Device Server), which are used to refer to saved tasks in NI MAX and LabVIEW projects. The NI gRPC Device Server uses the session name as the NI-DAQmx task name. If a saved task with the same name exists in NI MAX, `CreateTaskRequest` will return an error, but you can use the `LoadTaskRequest` to load the saved task.
+
+For documentation on gRPC session naming/initialization in the NI-DAQmx Python API, see the [`nidaqmx.grpc_session_options`](https://nidaqmx-python.readthedocs.io/en/latest/grpc_session_options.html) page.
