@@ -8,7 +8,7 @@ Session names are user-specifed names that identify driver sessions on the NI gR
 
 If you do not specify a session name, or you specify an empty string, the NI gRPC Device Server automatically chooses a unique name.
 
-Example: [niscope.proto](https://github.com/ni/grpc-device/blob/main/generated/niscope/niscope.proto)
+For example, [niscope.proto](https://github.com/ni/grpc-device/blob/main/generated/niscope/niscope.proto) defines `InitWithOptionsRequest`:
 ```proto
 message InitWithOptionsRequest {
   string session_name = 1;
@@ -31,6 +31,14 @@ init_result = niscope_client.InitWithOptions(
     )
 )
 ```
+
+When multiple clients execute this code:
+- The first initialize call creates a session named "demo" on the server, with the specified resource name and option string.
+- Subsequent initialize calls returns the same session as the first call, without creating a new session.
+
+> **Note**
+> 
+> The NI gRPC Device Server only uses the session name to identify sessions. If a session with the specified name already exists, the NI gRPC Device Server ignores the specified resource name, channel string, option string, etc.
 
 ## Session Initialization Behavior
 
