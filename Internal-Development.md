@@ -4,3 +4,4 @@ Here's a collection of pages you may find useful while developing in the grpc-de
 - [Development Tips and Tricks](Development-Tips-and-Tricks)
 - [Code Generation Overview](Code-Generation-Overview)
 - [Release Process](Release-Process)
+- [Server Design](Server-Design)
