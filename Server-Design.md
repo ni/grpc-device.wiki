@@ -11,6 +11,7 @@ Key functions:
   - Owns service objects
   - Builds and runs the server
   - Waits for server shutdown (triggered by signal handler)
+  - System test equivalent: [source/tests/system/device_server.cpp](https://github.com/ni/grpc-device/blob/main/source/tests/system/device_server.cpp)
 - `register_all_services()`: [generated/register_all_services.cpp](https://github.com/ni/grpc-device/blob/main/generated/register_all_services.cpp)
   - Creates the resource repositories used to store session handles
   - Calls service registration functions
