@@ -62,9 +62,29 @@ Possible settings:
 
 ### NI Modular Instruments
 
+
 For documentation on gRPC session naming/initialization in NI Modular Instruments LabVIEW APIs, see the appropriate [Initialize for gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_initialize_with_independent_channels_for_grpc_session.html), [Attach gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_attach_grpc_session.html), and [Detach gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_detach_grpc_session.html) VIs for the API you are using.
 
 For documentation on gRPC session naming/initialization in NI Modular Instruments Python APIs, see the [gRPC Support](https://nidcpower.readthedocs.io/en/stable/grpc_session_options.html) page for the API you are using.
+
+#### Comparison of LabVIEW and Python APIs
+
+| Operation | LabVIEW | Python |
+| --------- | ------- | ------ |
+| Automatically create or attach | not supported | Specify `SessionInitializationBehavior.AUTO` (default) in gRPC options |
+| Automatically close or detach | not supported | Use context manager: `with Session(...) as session:` |
+| Create a new session on the server| Call `Initialize for gRPC Session` VI | Specify `SessionInitializationBehavior.INITIALIZE_SERVER_SESSION` in gRPC options |
+| Attach to an existing session on the server | Call `Attach gRPC Session` VI | Specify `SessionInitializationBehavior.ATTACH_TO_SERVER_SESSION` in gRPC options |
+| Detach from the session on the server | Call `Detach gRPC Session` VI | Discard session object without calling `session.close()` |
+| Close the session on the server | Call `close` VI | Call `session.close()` |
+
+> **Note**
+>
+> The `SessionInitializationBehavior` enum value names are different in Python vs. `session.proto`.
+
+> **Note**
+>
+> MeasurementLink measurement services in LabVIEW should use the `session exists` field in the `ReserveSessions` response to decide whether to create/close or attach/detach.
 
 ### NI-DAQmx
 
