@@ -64,7 +64,7 @@ Possible settings:
 
 For documentation on gRPC session naming/initialization in NI Modular Instruments LabVIEW APIs, see the appropriate [Initialize for gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_initialize_with_independent_channels_for_grpc_session.html), [Attach gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_attach_grpc_session.html), and [Detach gRPC Session](https://www.ni.com/docs/en-US/bundle/ni-dcpower-labview-api-ref/page/nidcpowerviref/nidcpower_detach_grpc_session.html) VIs for the API you are using.
 
-For documentation on gRPC session naming/initialization in NI Modular Instruments Python APIs, see the [gRPC Support](https://nimi-python.readthedocs.io/en/master/nidcpower/grpc_session_options.html) page for the API you are using.
+For documentation on gRPC session naming/initialization in NI Modular Instruments Python APIs, see the [gRPC Support](https://nidcpower.readthedocs.io/en/stable/grpc_session_options.html) page for the API you are using.
 
 ### NI-DAQmx
 
