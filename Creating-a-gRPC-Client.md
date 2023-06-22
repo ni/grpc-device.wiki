@@ -29,7 +29,13 @@ Refer to this [video](https://www.youtube.com/watch?v=nI6i1hjKUt8) or the below 
    ```
    > conda install grpcio-tools
    ```
-2. Determine whether to use the standard proto compiler or the Better Protobuf compiler to generate the supporting files from each `.proto` file. The latter produces a more idiomatic version of the gRPC API. For more information refer to the Better Protobuf repository [here](https://github.com/danielgtaylor/python-betterproto). If using the Better Protobuf compiler then install the `betterproto` tools, otherwise skip to the next step:
+
+2. (optional) Install `mypy-protobuf`, `types-protobuf`, and `grpc-stubs` to enable PEP 484 type hints for gRPC and Protocol Buffers. This enables text editors such as VS Code to more accurately auto-complete references to gRPC stub and message objects. Type hints are also a prerequisite for using static type checking tools such as `mypy` and `pyright`.
+   ```
+   > pip install mypy-protobuf types-protobuf grpc-stubs
+   ```
+
+3. Determine whether to use the standard proto compiler or the Better Protobuf compiler to generate the supporting files from each `.proto` file. The latter produces a more idiomatic version of the gRPC API. For more information refer to the Better Protobuf repository [here](https://github.com/danielgtaylor/python-betterproto). If using the Better Protobuf compiler then install the `betterproto` tools, otherwise skip to the next step:
 
    ```
    > pip install "betterproto[compiler]"
@@ -37,7 +43,7 @@ Refer to this [video](https://www.youtube.com/watch?v=nI6i1hjKUt8) or the below 
 
    **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof` types. The problem is that zero-value messages in a `oneof` group take priority based on order and overwrite other set values. Therefore, only the last field, the field that has '_raw` appended to the name, can be properly set without wrapper modification.
 
-3. Generate the supporting files for each API required by the client:
+4. Generate the supporting files for each API required by the client:
 
    Example commands ran from directory containing example file as organized in the client release
 
@@ -48,7 +54,14 @@ Refer to this [video](https://www.youtube.com/watch?v=nI6i1hjKUt8) or the below 
 
    Output for NI-SCOPE will be `session_pb2.py`, `session_pb2_grpc.py`, `nidevice_pb2.py`, `nidevice_pb2_grpc.py`,`niscope_pb2.py`, and `niscope_pb2_grpc.py`.
 
-   b. **Better Protobuf compiler:**
+   b. **Standard compiler with type hints:**
+   ```
+   > python -m grpc_tools.protoc -I="..\..\proto" --python_out=. --grpc_python_out=. --mypy_out=. --mypy_grpc_out=. session.proto nidevice.proto niscope.proto
+   ```
+
+   Output for NI-SCOPE will be `session_pb2.py`, `session_pb2_grpc.py`, `nidevice_pb2.py`, `nidevice_pb2_grpc.py`,`niscope_pb2.py`, and `niscope_pb2_grpc.py`, plus the corresponding `.pyi` files containing the type hints.
+
+   c. **Better Protobuf compiler:**
    ```
    >  mkdir nidevice
    >  cd nidevice
