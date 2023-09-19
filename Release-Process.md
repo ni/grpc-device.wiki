@@ -25,7 +25,7 @@ With that in mind for a new release consider the following options to determine 
 Before ni-central branches for release, follow [this link](https://github.com/ni/grpc-device/branches) then click on "New branch" to create a branch titled `releases/x.y`.
 
 # Automated Draft Release
-Whenever a `releases/X.Y` branch is updated (either created or merged into/cherry picked to) the CI will run, trigger our [create_release workflow](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), and create a draft release. If you look at the [grpc-device releases tab](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), you'll see the new draft release that will roughly look like this:
+Whenever a `releases/X.Y` branch is updated (either created or merged into/cherry picked to) the CI will run, which when finished will trigger our [create_release workflow](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), and create a draft release. If you look at the [grpc-device releases tab](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), you'll see the new draft release that will roughly look like this:
 
 ![Draft Release](https://user-images.githubusercontent.com/77176215/181117233-036062f2-efff-45c1-bd0b-2404adc7be43.PNG)
 
