@@ -36,9 +36,8 @@ It will have all the assets attached from the CI run and also have some of the s
 Follow [this PR](https://dev.azure.com/ni/DevCentral/_git/ni-central/pullrequest/515695) to update the `main` branch to pull in `ni-grpc-device-release-desktop`. We will make a change after branching to switch back to `*main-desktop`, but this way we do not need to submit a direct change into the ni-central release branch. 
 
 ## 4.2 After ni-central branches for release
-* Update version.yml on AzDo
-Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequest/462422) for reference.
-* Revert the change from the PR in 4.1 to switch back to pulling in `ni-grpc-device-main-desktop` and bump versions to the next release. Run _update-depslock_ after dependencies.yml has been updated.
+* Update version.yml on AzDo. Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequest/462422) for reference.
+* After step 5 is completed, revert the change from the PR in 4.1 to switch back to pulling in `ni-grpc-device-main-desktop` and bump versions to the next release. Run _update-depslock_ after dependencies.yml has been updated.
 
 # 5. Update CMakeLists.txt on GitHub
 Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
