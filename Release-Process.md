@@ -31,15 +31,7 @@ Whenever a `releases/X.Y` branch is updated (either created or merged into/cherr
 
 It will have all the assets attached from the CI run and also have some of the standard info we include on our releases.
 
-# 4. Bump versions in AzDO
-## 4.1. Before ni-central branches for release
-Follow [this PR](https://dev.azure.com/ni/DevCentral/_git/ni-central/pullrequest/515695) to update the `main` branch to pull in `ni-grpc-device-release-desktop`. We will make a change after branching to switch back to `*main-desktop`, but this way we do not need to submit a direct change into the ni-central release branch. 
-
-## 4.2 After ni-central branches for release
-* Update version.yml on AzDo. Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequest/462422) for reference.
-* After step 5 is completed, revert the change from the PR in 4.1 to switch back to pulling in `ni-grpc-device-main-desktop` and bump versions to the next release. Run _update-depslock_ after dependencies.yml has been updated.
-
-# 5. Update CMakeLists.txt on GitHub
+# 4. Update CMakeLists.txt on GitHub
 Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
 
 Make sure to update the project version in the CMakeLists.txt file in the main branch assuming the next version will be a Minor version bump. So if you just created release `vX.Y.Z` then assume the next release will be `vX.Y+1.0`. This adds the version info to the Windows grpc-device server executable. We update main so anyone getting the executable from the main branch knows that it's for an upcoming release vs. the previous one. 
@@ -53,7 +45,7 @@ project(ni_grpc_device_server
 
 For now, this needs to be updated by hand. Hopefully in the future we'll have an automated process to pull this version from a file and bump the file automatically upon a new release being published.
 
-# 7. Publish draft release that was generated
+# 5. Publish draft release that was generated
 Follow [previous releases](https://github.com/ni/grpc-device/releases) for reference.
 The following are the manual updates you'll need to make to the draft release:
 
@@ -65,6 +57,10 @@ The following are the manual updates you'll need to make to the draft release:
 - Do any manual testing you want to do with the Assets to validate bug fixes and new features.
 - Get the release peer-reviewed by someone to make sure everything looks good
 - Publish the release
+
+# 6. AFTER NI-CENTRAL BRANCHES FOR RELEASE: Bump versions in AzDO
+Update version.yml on AzDo. Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequest/462422) for reference.
+
 
 ## Creating A Release Candidate or Pre-Release
 If you're planning to make a pre-release (v1.5.2-rc0 or v1.5.2-prerelease), you can either make a new release from scratch or use the automated draft release as a starting point and update the tag/title accordingly and mark the release pre-release before publishing.
