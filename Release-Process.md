@@ -19,10 +19,10 @@ With that in mind, for a new release, consider the following options to determin
 1. Binary breaking changes?
     1. Create a new `releases/X.0` branch based off main.
 
-# 2. If there are in-flight PR's, inquire respective developers if they'd like to push their changes to the release.
+# 2. If there are in-flight PR's, ask respective developers if they'd like to merge their changes before the release branch is created.
 
 # 3. Create release branch
-Before ni-central branches for release, follow [this link](https://github.com/ni/grpc-device/branches) then click on "New branch" to create a branch titled `releases/x.y`.
+Before ni-central branches for release, follow [this link](https://github.com/ni/grpc-device/branches), click on "New branch", then title it `releases/x.y`.
 
 # Automated Draft Release
 Whenever a `releases/X.Y` branch is updated (either created or merged into/cherry picked to) the CI will run, which when finished will trigger our [create_release workflow](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), and create a draft release. If you look at the [grpc-device releases tab](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), you'll see the new draft release that will roughly look like this:
