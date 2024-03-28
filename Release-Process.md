@@ -1,8 +1,8 @@
 # 1. Determine release version
 
-We're generally following the standard [semantic versioning](https://semver.org/) scheme for grpc-device releases, where the version of the release will be whatever version main branch shows. Once the release has been made published, main will be bumped up to a newer version. The tags/releases will be in the form `vX.Y.Z`, where `v` is the standard prefix for version and `X`,`Y`, and `Z` are non-negative numbers representing the Major, Minor, and Patch version of the release, respectively.
+We're following the standard [semantic versioning](https://semver.org/) scheme for grpc-device releases, where the release version is what's shown in main branch. Once the release has been published, main will be bumped up to a newer version. The tags/releases will be in the form `vX.Y.Z`, where `v` is the standard prefix for version and `X`,`Y`, and `Z` are non-negative numbers representing the Major, Minor, and Patch version of the release, respectively.
 
-With that in mind for a new release consider the following options to determine which type of release you should make:
+With that in mind, for a new release, consider the following options to determine which type of release you should make:
 
 1. Bug fixes for a previous release
     1. Patch release and the new version should be `vX.Y.Z+1`
