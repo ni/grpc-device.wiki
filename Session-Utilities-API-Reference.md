@@ -1,6 +1,7 @@
 The purpose of this page is to document the API functions defined for the `SessionUtilities` service via [the `session_utilities.proto` file](https://github.com/ni/grpc-device/blob/main/source/protobuf/session_utilities.proto). The functions defined by the `SessionUtilities` service allow a client to manage reservations, reset the server state and enumerate devices. For Python examples demonstrating the use of this API click [here](https://github.com/ni/grpc-device/tree/main/examples/session).
 
 - [EnumerateDevices(EnumerateDevicesRequest)](#EnumerateDevicesEnumerateDevicesRequest)
+- [EnumerateInstalledSoftware(EnumerateInstalledSoftwareRequest)](#EnumerateInstalledSoftwareRequest)
 - [IsReservedByClient(IsReservedByClientRequest)](#IsReservedByClientIsReservedByClientRequest)
 - [Reserve(ReserveRequest)](#ReserveReserveRequest)
 - [ResetServer(ResetServerRequest)](#ResetServerResetServerRequest)
@@ -22,6 +23,27 @@ The purpose of this page is to document the API functions defined for the `Sessi
          * **vendor**: _The device vendor._
          * **serial_number**: _The device serial number._
          * **product_id**: _The device produce ID._
+
+   * **Status** : 
+      * **NOT_FOUND** : The System Configuration library was not found.
+      * **INTERNAL** : A System Configuration API operation failed.
+      * **OK** : No errors occurred.
+
+***
+
+## EnumerateInstalledSoftware(EnumerateInstalledSoftwareRequest)
+
+   _Provides a list of NI software installed on the server. The [NI System Configuration API](https://www.ni.com/en-in/support/downloads/drivers/download.system-configuration.html) must be installed on the server machine to use this function._
+
+   * **EnumerateInstalledSoftwareRequest** : _The request message, optionally indicating whether to include hidden packages or not._
+      * **include_hidden_packages**: _A Boolean to indicate whether to include hidden packages or not in the list of software. If omitted, defaults to false._
+
+   * **EnumerateInstalledSoftwareResponse** : _A response message containing the list of software._ 
+
+      * **SoftwareProperties **: _Properties that describe the installed software._
+         * **package_id**: _The package id._
+         * **package_version**: _The package version._
+         * **product_name**: _The product name._
 
    * **Status** : 
       * **NOT_FOUND** : The System Configuration library was not found.
