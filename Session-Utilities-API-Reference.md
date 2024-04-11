@@ -47,7 +47,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **Status** : 
       * **NOT_FOUND** : The System Configuration library was not found.
-      * **INTERNAL** : A System Configuration API operation failed.
+      * **UNKNOWN** : A System Configuration API operation failed.
       * **OK** : No errors occurred.
 
 ***
