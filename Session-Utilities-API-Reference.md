@@ -40,7 +40,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **EnumerateInstalledSoftwareResponse** : _A response message containing the list of software._ 
 
-      * **SoftwareProperties **: _Properties that describe the installed software._
+      * **SoftwareProperties**: _Properties that describe the installed software._
          * **package_id**: _The package id._
          * **package_version**: _The package version._
          * **product_name**: _The product name._
