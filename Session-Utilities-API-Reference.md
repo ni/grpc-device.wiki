@@ -38,7 +38,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
    * **EnumerateInstalledSoftwareRequest** : _The request message to get the set of NI installed software._
       * **include_hidden_packages**: _A Boolean to indicate whether to include hidden packages or not in the list of software. If omitted, defaults to false._
 
-   * **EnumerateInstalledSoftwareResponse** : _A response message containing the list of software._ 
+   * **EnumerateInstalledSoftwareResponse** : _A response message containing the list of installed NI software._ 
 
       * **SoftwareProperties**: _Properties that describe the installed software._
          * **package_id**: _The package id._
