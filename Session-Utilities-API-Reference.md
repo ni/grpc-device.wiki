@@ -35,7 +35,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    _Provides a list of NI software installed on the server. The [NI System Configuration API](https://www.ni.com/en-in/support/downloads/drivers/download.system-configuration.html) must be installed on the server machine to use this function._
 
-   * **EnumerateInstalledSoftwareRequest** : _The request message to get the set of NI installed software.
+   * **EnumerateInstalledSoftwareRequest** : _The request message to get the set of NI installed software._
       * **include_hidden_packages**: _A Boolean to indicate whether to include hidden packages or not in the list of software. If omitted, defaults to false._
 
    * **EnumerateInstalledSoftwareResponse** : _A response message containing the list of software._ 
