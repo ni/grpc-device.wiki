@@ -6,9 +6,9 @@ With that in mind, for a new release, consider the following options to determin
 
 1. Bug fixes for a previous release
     1. Patch release and the new version should be `vX.Y.Z+1`
-1. New Features/drivers and/or binary compatible breaking changes. A binary compatible breaking changes are any updates to proto files such that pre-existing clients will still continue to work even if the server is updated. These PRs will be labeled with 'breaking-change'.
+1. New Features/drivers and/or binary compatible changes. A binary compatible changes is any update to proto files such that pre-existing clients will continue to work when the server is updated. 
     1. Minor Release so the new version will be `vX.Y+1.0`
-1. Binary-breaking changes. These are any changes to proto files where a pre-existing client will stop working with an updated server. Note that these type of changes should be extremely rare.
+1. Binary-breaking changes. These are any changes to proto files where a pre-existing client will stop working with an updated server. Note that these type of changes should be extremely rare. These PRs will be labeled with 'breaking-change'.
     1. Major Release and the new version will be `vX+1.0.0`
 
 ## Release Branch Creation
