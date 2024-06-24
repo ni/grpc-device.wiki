@@ -32,6 +32,9 @@ Whenever a `releases/X.Y` branch is updated (either created or merged into/cherr
 It will have all the assets attached from the CI run and also have some of the standard info we include on our releases.
 
 # 4a. Bump version on AzDO
+> [!Warning]
+> Before bumping the version in azdo make sure the github actions started by the release branch has finished and the azdo pipelines have created final builds.
+
 Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequest/462422) for reference.
 
 # 4b. Bump version on GitHub
