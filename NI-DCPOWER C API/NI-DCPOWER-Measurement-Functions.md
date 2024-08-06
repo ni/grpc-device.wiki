@@ -199,11 +199,7 @@ Refer to the Acquiring Measurements topics in the *NI DC Power Supplies and SMUs
 |Name|Type|Description|
 |vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the niDCPower_InitializeWithIndependentChannels function.|
 |channelName|ViConstString|<p>Specifies the channel(s) to use. Specify the channel(s) using the form PXI1Slot3/0,PXI1Slot3/2-3,PXI1Slot4/2-3 or PXI1Slot3/0,PXI1Slot3/2:3,PXI1Slot4/2:3, where PXI1Slot3 and PXI1Slot4 are instrument resource names and 0, 2, and 3 are channels. </p><p>If you pass "" for this control, all channels in the session are used.</p>|
-|timeout|ViReal64|Specifies the maximum time allowed for this function to complete, in seconds. If the function does not complete within this time interval, NI-DCPower returns an error.|
-
-**Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application
-
-
+|timeout|ViReal64|<p>Specifies the maximum time allowed for this function to complete, in seconds. If the function does not complete within this time interval, NI-DCPower returns an error.</p><p>**Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application</p>|
 |count|ViInt32|Specifies the number of measurements to fetch. |
 |*Output*|||
 |Name|Type|Description|
