@@ -192,6 +192,14 @@
                                 <li><a href="NI-FGEN-5401-5411-5431">5401 5411 5431</a></li>
                         </ul>
                 </details>
+		<!--  --------------NI-FPGA details block------------------- -->
+                <details>
+                        <summary><a href="https://github.com/ni/grpc-device/wiki/NI-FGPA-C-Function-Reference">NI-FPGA</a></summary>
+                        <ul>
+				<li><a href="https://github.com/ni/grpc-device/wiki/NI-FPGA-API-Differences">gRPC API Differences From C API</a></li>
+				<li><a href="https://www.ni.com/docs/en-US/bundle/fpga-interface-c-api-ref/page/capi/api_reference.html">NI FPGA C Functions</a></li>
+                        </ul>
+                </details>
                 <!--  --------------NI-RFmx Bluetooth details block------------------- -->
                 <details>
                         <summary><a href="NI-RFmx-Bluetooth-C-Function-Reference">NI-RFmx Bluetooth</a></summary>
