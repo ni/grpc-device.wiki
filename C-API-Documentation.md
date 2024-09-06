@@ -5,6 +5,7 @@ The C Function Reference documentation is taken from help content released with 
 - [NI-DIGITAL PATTERN DRIVER C Function Reference](NI-DIGITAL-PATTERN-DRIVER-C-Function-Reference)
 - [NI-DMM C Function Reference](NI-DMM-C-Function-Reference)
 - [NI-FGEN C Function Reference](NI-FGEN-C-Function-Reference)
+- [NI-FPGA C Function Reference](https://github.com/ni/grpc-device/wiki/NI-FGPA-C-Function-Reference)
 - [NI-RFmx C Function Reference](NI-RFmx-C-Function-Reference)
 - [NI-RFmx Bluetooth C Function Reference](NI-RFmx-Bluetooth-C-Function-Reference)
 - [NI-RFmx GSM C Function Reference](NI-RFmx-GSM-C-Function-Reference)
