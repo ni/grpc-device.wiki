@@ -6,7 +6,7 @@ Follow the instructions on [Setup a Client for Streaming](https://github.com/ni/
 
 For this example, we will use the `BeginWriteArrayI16 `and `BeginReadArrayI16 `APIs, which are part of the sideband streaming functionality.
 
-These APIs utilize sideband streaming to transfer data between the client and the server. To see an example that uses gRPC streaming, refer to the [Setup a Client for Streaming](https://github.com/ni/grpc-device/wiki/Setup-a-Client-forStreaming).
+These APIs utilize sideband streaming to transfer data between the client and the server. To see an example that uses gRPC streaming, refer to the [Setup a Client for Streaming](https://github.com/ni/grpc-device/wiki/Setup-a-Client-for-Streaming).
 
 Below is the client code for initiating a sideband stream using these APIs:
 
