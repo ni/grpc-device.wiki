@@ -30,4 +30,4 @@ where status is the result of the API call and moniker is the structure passed i
 
 **BeginSidebandStream**: This uses sideband streaming, which internally utilizes raw sockets for communication.
 
-Check out how to setup a client for streaming here.
+Check out how to [Setup a Client for Streaming](https://github.com/ni/grpc-device/wiki/Setup-a-Client-for-Streaming)
