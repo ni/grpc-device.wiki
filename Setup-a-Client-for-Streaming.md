@@ -12,9 +12,9 @@ To use this method, follow these steps:
 
 * **Build the Sideband Repository:** You can find the repository and build instructions [here](https://github.com/ni/grpc-sideband/blob/main/docs/building.md).
 
-* **Locate the DLL:** Once the build is complete, locate the generated nisideband.dll file.
+* **Locate the DLL:** Once the build is complete, locate the generated `ni_grpc_sideband.dll` file.
 
-* **Copy the DLL:** Place the nisideband.dll file in the directory where your client application is located.
+* **Copy the DLL:** Place the `ni_grpc_sideband.dll` file in the directory where your client application is located.
 
 This allows the application to dynamically load the library at runtime.
 
@@ -30,7 +30,7 @@ This option is ON by default, which means the gRPC Sideband library will be stat
 
 For this example, we will use the `BeginReadDigitalScalarU32` API, which is a "StreamRead" type of API.
 
-This API uses gRPC streaming to function. To see an example that uses sideband streaming, refer to the [Setup a Client for Sideband Streaming](https://github.com/ni/grpc-device/wiki/Setup-a-client-for-streaming/_edit#link-to-sideband-streaming-page).
+This API uses gRPC streaming to function. To see an example that uses sideband streaming, refer to the [Sideband Streaming Example](https://github.com/ni/grpc-device/wiki/Sideband-Streaming-Example).
 
 Below is the client code for initiating a read stream using this API:
 
