@@ -36,7 +36,7 @@ Set it to true in your config file:
 
 ## Adding Client Code for Different Types of Streaming
 
-For this example, we will write a client code for Daqmx streaming. We will use the `BeginReadDigitalScalarU32` API, which is a "StreamRead" type of API.
+For this example, we will write a client code for streaming using a DAQmx API `ReadDigitalScalarU32`, which is a "StreamRead" type of API.
 
 This API uses gRPC streaming to function. To see an example that uses sideband streaming, refer to the [Sideband Streaming Example](https://github.com/ni/grpc-device/wiki/Sideband-Streaming-Example).
 
@@ -45,10 +45,10 @@ Below is the client code for initiating a read stream using this API:
     // Setup Daqmx task and request parameter
     BeginReadDigitalScalarU32Request request;
 
-    BeginReadDigitalScalarU32Response response;
     StubPtr stub = std::make_unique<NiDAQmx::Stub>(grpc::CreateChannel(target_str, creds)); // Create a gRPC stub to access DAQmx API functions over gRPC.
     ni::data_monikers::DataMoniker::Stub moniker_service(grpc::CreateChannel(target_str, creds)); //Create a Data Moniker stub to interact with moniker API for streaming data
 
+    BeginReadDigitalScalarU32Response response;
     stub->BeginReadDigitalScalarU32(&context, request, &response);
 
     auto begin_read_u32_response = response;
