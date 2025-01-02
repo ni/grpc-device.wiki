@@ -1,3 +1,6 @@
+> [!WARNING]  
+> Before starting the release process make sure that you have discussed with the owning team several weeks before needing a release as to align with already planned cycle release scheduling or if needing an off cycle release. This also makes sure that there is planned guidance to walk through the process if issues arise.
+
 # 1. Determine release version
 
 We're following the standard [semantic versioning](https://semver.org/) scheme for grpc-device releases, where the release version is what's shown in main branch. Once the release has been published, main will be bumped up to a newer version. The tags/releases will be in the form `vX.Y.Z`, where `v` is the standard prefix for version and `X`,`Y`, and `Z` are non-negative numbers representing the Major, Minor, and Patch version of the release, respectively.
