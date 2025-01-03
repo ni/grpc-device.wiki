@@ -1,4 +1,4 @@
-This page will guide you through the process of writing client application to use moniker based streaming using gRPC's built-in streaming support. Any of the APIs that support moniker based streaming can be used in conjunction with one or more APIs from `data_moniker.proto` listed below based on your application needs.
+This page will guide you through the process of writing client application to use moniker based streaming that uses gRPC streams for streaming data. Any of the APIs that support moniker based streaming can be used in conjunction with one or more APIs from `data_moniker.proto` listed below based on your application needs.
 
 - _`StreamRead`_: Used for reading data from grpc-device server
 - _`StreamWrite`_: Supports writing data to grpc-device server
