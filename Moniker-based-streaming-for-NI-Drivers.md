@@ -24,8 +24,8 @@ To identify APIs that support this type of streaming examine `.proto` file for c
 
 Moniker based streaming supports two types of streaming.
 
-#### Streaming using gRPC's streaming functionality
-`data_moniker.proto` exposes following APIs to stream data using gRPC's built-in streaming mechanism.
+#### Streaming using gRPC streams
+`data_moniker.proto` exposes following APIs that use gRPC streams for streaming the data.
 - StreamRead
 - StreamWrite
 - StreamReadWrite
@@ -55,5 +55,5 @@ To enable sideband based streaming, add following lines to `server_config.json`.
 }
 ```
 ### Examples
-- [Moniker streaming with gRPC's built in streaming](https://github.com/ni/grpc-device/wiki/Setup-a-Client-for-Streaming)
+- [Moniker streaming using gRPC streams](https://github.com/ni/grpc-device/wiki/Moniker-streaming-using-gRPC-streams)
 - [Moniker streaming using sideband mechanism](https://github.com/ni/grpc-device/wiki/Sideband-Streaming-Example)
