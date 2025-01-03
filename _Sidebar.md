@@ -24,7 +24,7 @@
         <summary><a href="https://github.com/ni/grpc-device/wiki/Moniker-based-streaming-for-NI-Drivers">Getting started with moniker based streaming</a></summary>
         <ul>
                  <li><a href="https://github.com/ni/grpc-device/wiki/Moniker-streaming-using-gRPC-streams">Moniker streaming using gRPC streams</a></li>
-                 <li><a href="https://github.com/ni/grpc-device/wiki/Sideband-Streaming-Example">Sideband Streaming Example</a></li>
+                 <li><a href="https://github.com/ni/grpc-device/wiki/Moniker-streaming-using-sideband-mechanism">Moniker streaming using sideband mechanism</a></li>
         </ul>
 </details>
 
