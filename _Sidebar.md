@@ -21,7 +21,7 @@
 <a href="Sharing-Driver-Sessions-Between-Clients">Sharing Driver Sessions Between Clients</a>
 
 <details>
-        <summary><a href="https://github.com/ni/grpc-device/wiki/Streaming-support-for-NI-Drivers">Streaming support for NI Drivers</a></summary>
+        <summary><a href="https://github.com/ni/grpc-device/wiki/Moniker-based-streaming-for-NI-Drivers">Getting started with moniker based streaming</a></summary>
         <ul>
                  <li><a href="https://github.com/ni/grpc-device/wiki/Setup-a-Client-for-Streaming">Setup a Client for Streaming</a></li>
                  <li><a href="https://github.com/ni/grpc-device/wiki/Sideband-Streaming-Example">Sideband Streaming Example</a></li>
