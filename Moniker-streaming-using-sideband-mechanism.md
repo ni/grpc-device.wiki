@@ -1,16 +1,9 @@
-This page contains an example of how to use sideband streaming with the DAQmx or FPGA APIs.
+This page contains an example of how to use sideband mechanism with moniker based streaming for streaming data to and from grpc-device server.
 
-Follow the instructions on [Setup a Client for Streaming](https://github.com/ni/grpc-device/wiki/Setup-a-Client-for-Streaming) for the initial setup required to proceed with sideband streaming.
+Sideband mechanism uses raw sockets instead of gRPC streams for streaming data to and from server. In most cases gRPC streaming support is sufficient. Scenarios where large amounts of data (>1-2GB/s) needs to be streamed, or the communication needs to happen with very low latency (<30us), sideband mechanism can help achieve higher throughput compared to using gRPC streams.
 
-## Feature Toggle for Sideband Streaming
-
-To enable sideband streaming with moniker, `moniker_streaming` and `moniker_streaming_sideband_support` feature toggles must be set to true. 
-Sideband streaming is enabled only when both of these feature toggles are set to true.
-
-Set them to true in your config file:
-
-    moniker_streaming: true
-    moniker_streaming_sideband_support: true    
+### Setup
+For streaming using sideband mechanism, client applications need to make use of additional library `ni_grpc_sideband`. This is available from [ni/grpc-sideband](https://github.com/ni/grpc-sideband) repo on GitHub. You can either build `ni_grpc_sideband` library separate and load it dynamically in your client application, or statically link to the library generated from grpc-sideband repo.
 
 ## Adding Client Code for Sideband Streaming
 
