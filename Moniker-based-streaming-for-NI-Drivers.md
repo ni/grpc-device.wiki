@@ -56,4 +56,4 @@ To enable sideband based streaming, add following lines to `server_config.json`.
 ```
 ### Examples
 - [Moniker streaming using gRPC streams](https://github.com/ni/grpc-device/wiki/Moniker-streaming-using-gRPC-streams)
-- [Moniker streaming using sideband mechanism](https://github.com/ni/grpc-device/wiki/Sideband-Streaming-Example)
+- [Moniker streaming using sideband mechanism](https://github.com/ni/grpc-device/wiki/Moniker-streaming-using-sideband-mechanism)
