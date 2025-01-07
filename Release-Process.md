@@ -2,7 +2,6 @@
 > Before starting the release process make sure that you have discussed with the owning team several weeks before needing a release as to align with already planned cycle release scheduling or if needing an off cycle release. This also makes sure that there is planned guidance to walk through the process if issues arise.
 
 # 1. Determine release version
-
 We're following the standard [semantic versioning](https://semver.org/) scheme for grpc-device releases, where the release version is what's shown in main branch. Once the release has been published, main will be bumped up to a newer version. The tags/releases will be in the form `vX.Y.Z`, where `v` is the standard prefix for version and `X`,`Y`, and `Z` are non-negative numbers representing the Major, Minor, and Patch version of the release, respectively.
 
 With that in mind, for a new release, consider the following options to determine which type of release you should make:
@@ -28,25 +27,14 @@ With that in mind, for a new release, consider the following options to determin
 Before ni-central branches for release, follow [this link](https://github.com/ni/grpc-device/branches), click on "New branch", then title it `releases/X.Y`.
 
 ## Automated Draft Release
-Whenever a `releases/X.Y` branch is updated (either created or merged into/cherry picked to) the CI will run, which when finished will trigger our [create_release workflow](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), and create a draft release. If you look at the [grpc-device releases tab](https://github.com/ni/grpc-device/releases), you'll see the new draft release that will roughly look like this:
-
+Whenever a `releases/X.Y` branch is updated (either created or merged into/cherry picked to), the CI will run, which when finished will trigger our [create_release workflow](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), and create a draft release. If you look at the [grpc-device releases tab](https://github.com/ni/grpc-device/releases), you'll see the new draft release that will roughly look like this:
 ![Draft Release](https://user-images.githubusercontent.com/77176215/181117233-036062f2-efff-45c1-bd0b-2404adc7be43.PNG)
 
 It will have all the assets attached from the CI run and also have some of the standard info we include on our releases.
 
-# 4a. Bump version on AzDO
-> [!Warning]
-> Before bumping the version in azdo make sure the github actions started by the release branch has finished and the [azdo pipelines](https://ni.visualstudio.com/DevCentral/_build?definitionId=13779) have created final builds.
-
-Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequest/462422) for reference.
-
-# 4b. Bump version on GitHub
-After step 4a is completed, Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
-
-# 5. Publish draft release that was generated
+# 4. Publish draft release that was generated
 Follow [previous releases](https://github.com/ni/grpc-device/releases) for reference.
 The following are the manual updates you'll need to make to the draft release:
-
 - Our automated draft release assumes it's a patch release, But if this is a Major or Minor release, update the title, tag, and version comparisons accordingly.
 - Fill out the _"Updates since..."_ and _"Breaking Changes"_ sections. When filling out the _"Updates since..."_ section, check the list of PRs(seen in the generated draft release) that went into the release and ping their authors for any high-level contributions this release worth being included.
 - _"Minor Breaking Changes:"_ are PRs labeled source-breaking, [found here](https://github.com/ni/grpc-device/pulls?q=is%3Aclosed+label%3Asource-breaking+is%3Apr). Please check that these changes were completed for this release.
@@ -55,6 +43,16 @@ The following are the manual updates you'll need to make to the draft release:
 - Do any manual testing you want to do with the Assets to validate bug fixes and new features.
 - Get the draft release peer-reviewed by someone to make sure everything looks good.
 - Publish the release. (congrats!🎆)
+
+# 5a. Bump version on AzDO
+> [!Warning]
+> Before bumping the version in azdo make sure the github actions started by the release branch has finished and the [azdo pipelines](https://ni.visualstudio.com/DevCentral/_build?definitionId=13779) have created final builds.
+
+Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequest/462422) for reference.
+
+# 5b. Bump version on GitHub
+After step 4a is completed, Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
+
 # 6. Update gprc-device installer to reference latest version
 Update [grpc_device_installer](https://dev.azure.com/ni/DevCentral/_git/ni-central?path=/src/grpc_device_installer/dependencies.yml&version=GBmain&_a=contents) to reference latest grpc-device exports.
 
