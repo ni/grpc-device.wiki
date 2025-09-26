@@ -50,7 +50,10 @@ The following are the manual updates you'll need to make to the draft release:
 
 Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequest/462422) for reference.
 
-# 5b. Bump version on GitHub
+# 5b. Check dashboard events
+Check that new [dashboard GPRC-device test events](https://dashboard.ni.systems/dashboard/#/products/ni%20grpc%20device/2.14.0/events) are created and disable the ones from the previous version.  Reference [Azdo bug 3331264](https://dev.azure.com/ni/DevCentral/_workitems/edit/3331264) for how events fail when they continue to run with the previous version in addition to the new one.
+
+# 5c. Bump version on GitHub
 After step 4a is completed, Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
 
 # 6. Update gprc-device installer to reference latest version
