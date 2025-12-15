@@ -54,7 +54,7 @@ Follow [this PR](https://ni.visualstudio.com/DevCentral/_git/ni-central/pullrequ
 Check that new [dashboard GPRC-device test events](https://dashboard.ni.systems/dashboard/#/products/ni%20grpc%20device/2.14.0/events) are created and disable the ones from the previous version.  Reference [Azdo bug 3331264](https://dev.azure.com/ni/DevCentral/_workitems/edit/3331264) for how events fail when they continue to run with the previous version in addition to the new one.
 
 # 5c. Bump version on GitHub
-After step 4a is completed, Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
+After step 5a is completed, Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
 
 # 6. Update gprc-device installer to reference latest version
 Update [grpc_device_installer](https://dev.azure.com/ni/DevCentral/_git/ni-central?path=/src/grpc_device_installer/dependencies.yml&version=GBmain&_a=contents) to reference latest grpc-device exports.
