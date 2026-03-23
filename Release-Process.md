@@ -57,7 +57,7 @@ Check that new [dashboard GPRC-device test events](https://dashboard.ni.systems/
 After step 5a is completed, Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
 
 # 6. Update gprc-device installer to reference latest version
-Update [grpc_device_installer](https://dev.azure.com/ni/DevCentral/_git/ni-central?path=/src/grpc_device_installer/dependencies.yml&version=GBmain&_a=contents) to reference latest grpc-device exports.
+After ni-central branches for release, update [grpc_device_installer](https://dev.azure.com/ni/DevCentral/_git/ni-central?path=/src/grpc_device_installer/dependencies.yml&version=GBmain&_a=contents) to reference latest grpc-device exports.
 
 ## Creating A Release Candidate or Pre-Release
 If you're planning to make a pre-release (v1.5.2-rc0 or v1.5.2-prerelease), you can either make a new release from scratch or use the automated draft release as a starting point and update the tag/title accordingly and mark the release pre-release before publishing.
