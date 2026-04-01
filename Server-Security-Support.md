@@ -61,6 +61,35 @@ config_file_folder/
 
 **Note:** The server's configuration (insecure, server-side TLS or mutual TLS) will always be printed to the terminal when the server starts.
 
+#### NI TLS Config Integration
+
+> **Available starting in grpc-device v2.18.0.**
+
+As an alternative to specifying certificate paths directly in the configuration file, the server
+supports delegating TLS configuration to the `ni-tls-config` package. When `ni-tls-config` is
+installed, it manages the TLS certificate lifecycle automatically (including renewal).
+
+To use this mode, set the `security` field to the string `"ni-tls-config"` instead of a
+certificate object:
+
+```json
+{
+   "port": 31763,
+   "security": "ni-tls-config"
+}
+```
+
+When the server starts with this configuration it will:
+1. Dynamically load the `nitlsconfig` library at runtime (no link-time dependency).
+2. Read the certificate mode and paths for the `ni-grpc-device` service from `ni-tls-config`.
+3. Start with the TLS credentials provided by `ni-tls-config`, or with insecure credentials
+   if the certificate mode is set to `Disabled`.
+
+If `ni-tls-config` is not installed and this mode is requested, the server will log an error
+and exit. If `ni-tls-config` is installed, the `ni-grpc-device.conf.yml` template file
+(copied to the server's installation directory) can be used to configure the certificate
+settings for this service.
+
 ## Creating Certificates
 
 A detailed explanation of security considerations is outside of the scope of this document. To read more about SSL/TLS in gRPC refer to [this document](https://grpc.io/docs/guides/auth/).
