@@ -24,7 +24,7 @@ With that in mind, for a new release, consider the following options to determin
 # 2. If there are in-flight PR's, ask respective developers if they'd like to merge their changes before the release branch is created.
 
 # 3. Create release branch
-Before ni-central branches for release, follow [this link](https://github.com/ni/grpc-device/branches), click on "New branch", then title it `releases/X.Y`.
+Follow [this link](https://github.com/ni/grpc-device/branches), click on "New branch", then title it `releases/X.Y`.
 
 ## Automated Draft Release
 Whenever a `releases/X.Y` branch is updated (either created or merged into/cherry picked to), the CI will run, which when finished will trigger our [create_release workflow](https://github.com/ni/grpc-device/actions/workflows/create_release.yml), and create a draft release. If you look at the [grpc-device releases tab](https://github.com/ni/grpc-device/releases), you'll see the new draft release that will roughly look like this:
@@ -57,7 +57,7 @@ Check that new [dashboard GPRC-device test events](https://dashboard.ni.systems/
 After step 5a is completed, Follow [this PR](https://github.com/ni/grpc-device/pull/893) for reference.
 
 # 6. Update gprc-device installer to reference latest version
-After ni-central branches for release, update [grpc_device_installer](https://dev.azure.com/ni/DevCentral/_git/ni-central?path=/src/grpc_device_installer/dependencies.yml&version=GBmain&_a=contents) to reference latest grpc-device exports.
+Update [grpc_device_installer](https://dev.azure.com/ni/DevCentral/_git/ni-central?path=/src/grpc_device_installer/dependencies.yml&version=GBmain&_a=contents) to reference latest grpc-device exports.
 
 # 7. Update grpc version being pulled in
 [Context](https://dev.azure.com/ni/DevCentral/_workitems/edit/3717547). Use [this](https://github.com/ni/grpc-device/pull/1161) for example.
