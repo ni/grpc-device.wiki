@@ -59,7 +59,7 @@ After step 5a is completed, Follow [this PR](https://github.com/ni/grpc-device/p
 # 6. Update gprc-device installer to reference latest version
 Update [grpc_device_installer](https://dev.azure.com/ni/DevCentral/_git/ni-central?path=/src/grpc_device_installer/dependencies.yml&version=GBmain&_a=contents) to reference latest grpc-device exports.
 
-# 7. Update grpc version being pulled in
+# 7. (Optional) Update grpc version being pulled in
 [Context](https://dev.azure.com/ni/DevCentral/_workitems/edit/3717547). Use [this](https://github.com/ni/grpc-device/pull/1161) for example.
 
 ## Creating A Release Candidate or Pre-Release
